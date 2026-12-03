@@ -1,633 +1,6 @@
 {
-  "updated": "2026-12-02T04:32:16.155694+00:00",
+  "updated": "2026-12-03T09:05:28.524973+00:00",
   "events": [
-    {
-      "id": "golf-euro-australian-pga-20261126",
-      "category": "golf-euro",
-      "sport": "Golf",
-      "competition": "DP World Tour",
-      "name": "BMW Australian PGA Championship \u2014 Coverage",
-      "start": "2026-11-26T01:00:00+00:00",
-      "start_time": null,
-      "coverage_time": "2026-11-26T01:00:00+00:00",
-      "coverage_source": "https://www.skysports.com/watch/golf-on-sky",
-      "start_source": null,
-      "channel": "Sky Sports Main Event / Sky Sports Golf",
-      "watch_url": "https://www.skysports.com/watch/golf-on-sky",
-      "streaming_note": "Sky Sports via Sky Go or NOW (subscription required)",
-      "sources": [
-        {
-          "provider": "dated-golf-broadcast",
-          "url": "https://www.skysports.com/watch/golf-on-sky",
-          "field": "coverage_time"
-        }
-      ],
-      "verification": "coverage-only",
-      "detail": "TV coverage, not tee time"
-    },
-    {
-      "id": "golf-let-andalucia-20261126",
-      "category": "golf-let",
-      "sport": "Golf",
-      "competition": "Ladies European Tour",
-      "name": "Andaluc\u00eda Costa del Sol Open de Espa\u00f1a \u2014 Round 1",
-      "start": "2026-11-26T13:00:00+00:00",
-      "start_time": null,
-      "coverage_time": "2026-11-26T13:00:00+00:00",
-      "coverage_source": "https://www.skysports.com/watch/golf-on-sky",
-      "start_source": null,
-      "channel": "Sky Sports Golf",
-      "watch_url": "https://www.skysports.com/watch/golf-on-sky",
-      "streaming_note": "Sky Sports via Sky Go or NOW (subscription required)",
-      "sources": [
-        {
-          "provider": "dated-golf-broadcast",
-          "url": "https://www.skysports.com/watch/golf-on-sky",
-          "field": "coverage_time"
-        }
-      ],
-      "verification": "coverage-only",
-      "detail": "TV coverage, not tee time"
-    },
-    {
-      "id": "soccer-uefa.europa-401915506",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Besiktas vs Hapoel Be'er",
-      "start": "2026-11-26T17:45:00+00:00",
-      "start_time": "2026-11-26T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915519",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Celta Vigo vs AFC Bournemouth",
-      "start": "2026-11-26T17:45:00+00:00",
-      "start_time": "2026-11-26T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915517",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Dinamo Zagreb vs Bayer Leverkusen",
-      "start": "2026-11-26T17:45:00+00:00",
-      "start_time": "2026-11-26T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915507",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Marseille vs Levski Sofia",
-      "start": "2026-11-26T17:45:00+00:00",
-      "start_time": "2026-11-26T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/490.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915521",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Olympiacos vs AC Milan",
-      "start": "2026-11-26T17:45:00+00:00",
-      "start_time": "2026-11-26T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 4",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915520",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "RB Salzburg vs Ararat-Armenia",
-      "start": "2026-11-26T17:45:00+00:00",
-      "start_time": "2026-11-26T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915508",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Union St.-Gilloise vs Lech Poznan",
-      "start": "2026-11-26T17:45:00+00:00",
-      "start_time": "2026-11-26T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915518",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Viktoria Plzen vs Benfica",
-      "start": "2026-11-26T17:45:00+00:00",
-      "start_time": "2026-11-26T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "football-nfl-401873081",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Detroit Lions vs Chicago Bears",
-      "start": "2026-11-26T18:00:00+00:00",
-      "start_time": "2026-11-26T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        },
-        {
-          "provider": "sky-sports",
-          "url": "https://www.skysports.com/watch/nfl-on-sky",
-          "field": "channel"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "Sky Sports NFL / Sky Sports Main Event",
-      "completed": true,
-      "result": "35 \u2013 39",
-      "tv_source": "https://www.skysports.com/watch/nfl-on-sky",
-      "tv_verification": "broadcaster-confirmed",
-      "coverage_time": "2026-11-26T17:00:00+00:00",
-      "coverage_source": "https://www.skysports.com/watch/nfl-on-sky"
-    },
-    {
-      "id": "soccer-uefa.europa-401915504",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Crystal Palace vs Real Sociedad",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915516",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Ferencvaros vs NK Celje",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915502",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Juventus vs Omonia Nicosia",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/617.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915501",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Lyon vs Lillestrom",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/987.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915505",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "NEC Nijmegen vs Stade Rennais",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915503",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "OFI Crete vs Anderlecht",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/441.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915514",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Sparta Prague vs AZ Alkmaar",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 4",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/140.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915513",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Sunderland vs Jagiellonia Bialystok",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915512",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Torreense vs Celtic",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/256.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915515",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "TSG Hoffenheim vs SK Sturm Graz",
-      "start": "2026-11-26T20:00:00+00:00",
-      "start_time": "2026-11-26T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "football-nfl-401873080",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Dallas Cowboys vs Philadelphia Eagles",
-      "start": "2026-11-26T21:30:00+00:00",
-      "start_time": "2026-11-26T21:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        },
-        {
-          "provider": "sky-sports",
-          "url": "https://www.skysports.com/watch/nfl-on-sky",
-          "field": "channel"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "Sky Sports NFL / Sky Sports Main Event",
-      "completed": true,
-      "result": "38 \u2013 39",
-      "tv_source": "https://www.skysports.com/watch/nfl-on-sky",
-      "tv_verification": "broadcaster-confirmed",
-      "coverage_time": "2026-11-26T21:00:00+00:00",
-      "coverage_source": "https://www.skysports.com/watch/nfl-on-sky"
-    },
-    {
-      "id": "football-nfl-401873082",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Buffalo Bills vs Kansas City Chiefs",
-      "start": "2026-11-27T01:20:00+00:00",
-      "start_time": "2026-11-27T01:20:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126&limit=250",
-          "field": "start_time"
-        },
-        {
-          "provider": "sky-sports",
-          "url": "https://www.skysports.com/watch/nfl-on-sky",
-          "field": "channel"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "Sky Sports NFL / Sky Sports Main Event",
-      "completed": true,
-      "result": "13 \u2013 10",
-      "tv_source": "https://www.skysports.com/watch/nfl-on-sky",
-      "tv_verification": "broadcaster-confirmed",
-      "coverage_time": "2026-11-27T01:10:00+00:00",
-      "coverage_source": "https://www.skysports.com/watch/nfl-on-sky"
-    },
     {
       "id": "golf-let-andalucia-20261127",
       "category": "golf-let",
@@ -3599,8 +2972,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "0 \u2013 4",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
@@ -3626,8 +2999,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
@@ -3653,8 +3026,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "1 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
@@ -3680,8 +3053,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
@@ -3707,8 +3080,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 0",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
@@ -3734,8 +3107,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "0 \u2013 0",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
@@ -3761,8 +3134,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
@@ -3788,8 +3161,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "1 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
@@ -3815,8 +3188,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
@@ -3842,8 +3215,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
