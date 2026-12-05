@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:24:37.412477+00:00",
+  "updated": "2026-12-05T16:24:09.006517+00:00",
   "events": [
     {
       "id": "soccer-ned.1-401875538",
@@ -1926,8 +1926,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "3 \u2013 0",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
@@ -1953,8 +1953,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "3 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
@@ -1980,8 +1980,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 4",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
@@ -2007,8 +2007,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "1 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
@@ -2034,8 +2034,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "1 \u2013 2",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
@@ -2061,8 +2061,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "1 \u2013 2",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
@@ -2088,8 +2088,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 0",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
@@ -2169,8 +2169,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 0",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
@@ -2309,33 +2309,6 @@
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-eng.1-401879210",
-      "category": "soccer-eng.1",
-      "sport": "Football",
-      "competition": "Premier League",
-      "name": "Manchester United vs Coventry City",
-      "start": "2026-12-05T15:00:00+00:00",
-      "start_time": "2026-12-05T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
@@ -2608,6 +2581,33 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/172.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+    },
+    {
+      "id": "soccer-eng.1-401879210",
+      "category": "soccer-eng.1",
+      "sport": "Football",
+      "competition": "Premier League",
+      "name": "Manchester United vs Coventry City",
+      "start": "2026-12-05T16:35:00+00:00",
+      "start_time": "2026-12-05T16:35:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "single-source",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
       "id": "soccer-ita.1-401875023",
