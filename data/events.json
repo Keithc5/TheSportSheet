@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:17:58.395109+00:00",
+  "updated": "2026-12-07T20:48:07.207022+00:00",
   "events": [
     {
       "id": "soccer-eng.1-401879221",
@@ -27,33 +27,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-esp.1-401882698",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Real Sociedad vs Real Madrid",
-      "start": "2026-12-02T18:00:00+00:00",
-      "start_time": "2026-12-02T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 4",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
       "id": "soccer-eng.1-401879222",
@@ -272,33 +245,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
-      "id": "soccer-esp.1-401882700",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Barcelona vs Atl\u00e9tico Madrid",
-      "start": "2026-12-02T20:30:00+00:00",
-      "start_time": "2026-12-02T20:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
       "id": "soccer-eng.1-401878749",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -373,33 +319,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/145.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-ger.1-401884718",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Bayern Munich vs SC Paderborn 07",
-      "start": "2026-12-04T19:30:00+00:00",
-      "start_time": "2026-12-04T19:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
     },
     {
       "id": "soccer-ita.1-401874984",
@@ -564,114 +483,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
-      "id": "soccer-eng.2-401880124",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Bolton Wanderers vs Blackburn Rovers",
-      "start": "2026-12-05T12:30:00+00:00",
-      "start_time": "2026-12-05T12:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880123",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Bristol City vs Swansea City",
-      "start": "2026-12-05T12:30:00+00:00",
-      "start_time": "2026-12-05T12:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 4",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880119",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Middlesbrough vs Derby County",
-      "start": "2026-12-05T12:30:00+00:00",
-      "start_time": "2026-12-05T12:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880114",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Watford vs Millwall",
-      "start": "2026-12-05T12:30:00+00:00",
-      "start_time": "2026-12-05T12:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
       "id": "soccer-esp.1-401882780",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -697,168 +508,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-ita.1-401874975",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Monza vs Como",
-      "start": "2026-12-05T14:00:00+00:00",
-      "start_time": "2026-12-05T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-ger.1-401884712",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "1. FC Union Berlin vs Hamburg SV",
-      "start": "2026-12-05T14:30:00+00:00",
-      "start_time": "2026-12-05T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ger.1-401884716",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Bayer Leverkusen vs Borussia M\u00f6nchengladbach",
-      "start": "2026-12-05T14:30:00+00:00",
-      "start_time": "2026-12-05T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ger.1-401884713",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "FC Augsburg vs FC Cologne",
-      "start": "2026-12-05T14:30:00+00:00",
-      "start_time": "2026-12-05T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ger.1-401884717",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "RB Leipzig vs Mainz",
-      "start": "2026-12-05T14:30:00+00:00",
-      "start_time": "2026-12-05T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ger.1-401884715",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "SC Freiburg vs TSG Hoffenheim",
-      "start": "2026-12-05T14:30:00+00:00",
-      "start_time": "2026-12-05T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
     },
     {
       "id": "soccer-eng.1-401879216",
@@ -942,168 +591,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
-      "id": "soccer-eng.2-401880121",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Cardiff City vs Lincoln City",
-      "start": "2026-12-05T15:00:00+00:00",
-      "start_time": "2026-12-05T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880120",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Charlton Athletic vs Birmingham City",
-      "start": "2026-12-05T15:00:00+00:00",
-      "start_time": "2026-12-05T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880118",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Norwich City vs Wrexham",
-      "start": "2026-12-05T15:00:00+00:00",
-      "start_time": "2026-12-05T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880117",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Portsmouth vs West Bromwich Albion",
-      "start": "2026-12-05T15:00:00+00:00",
-      "start_time": "2026-12-05T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/383.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880115",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Stoke City vs Queens Park Rangers",
-      "start": "2026-12-05T15:00:00+00:00",
-      "start_time": "2026-12-05T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880113",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Wolverhampton Wanderers vs Southampton",
-      "start": "2026-12-05T15:00:00+00:00",
-      "start_time": "2026-12-05T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
       "id": "soccer-esp.1-401882779",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -1158,60 +645,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
-      "id": "soccer-ned.1-401875521",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "Willem II vs Feyenoord Rotterdam",
-      "start": "2026-12-05T15:30:00+00:00",
-      "start_time": "2026-12-05T15:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-fra.1-401876384",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Lille vs AJ Auxerre",
-      "start": "2026-12-05T16:15:00+00:00",
-      "start_time": "2026-12-05T16:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/172.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
       "id": "soccer-eng.1-401879210",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -1237,33 +670,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-ita.1-401875023",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Frosinone vs Internazionale",
-      "start": "2026-12-05T17:00:00+00:00",
-      "start_time": "2026-12-05T17:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 4",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
       "id": "soccer-eng.1-401878747",
@@ -1320,60 +726,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
-      "id": "soccer-ger.1-401884714",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Eintracht Frankfurt vs Werder Bremen",
-      "start": "2026-12-05T17:30:00+00:00",
-      "start_time": "2026-12-05T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/137.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ned.1-401875523",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "Sparta Rotterdam vs NEC Nijmegen",
-      "start": "2026-12-05T17:45:00+00:00",
-      "start_time": "2026-12-05T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/147.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
       "id": "soccer-por.1-401885377",
       "category": "soccer-por.1",
       "sport": "Football",
@@ -1399,168 +751,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
-      "id": "soccer-ned.1-401875527",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "AZ Alkmaar vs PSV Eindhoven",
-      "start": "2026-12-05T19:00:00+00:00",
-      "start_time": "2026-12-05T19:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/148.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-ita.1-401874788",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Napoli vs Lecce",
-      "start": "2026-12-05T19:45:00+00:00",
-      "start_time": "2026-12-05T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-fra.1-401876382",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "AS Monaco vs Angers",
-      "start": "2026-12-05T19:45:00+00:00",
-      "start_time": "2026-12-05T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-fra.1-401876385",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Lens vs Le Havre AC",
-      "start": "2026-12-05T19:45:00+00:00",
-      "start_time": "2026-12-05T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-fra.1-401876381",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Paris FC vs Le Mans",
-      "start": "2026-12-05T19:45:00+00:00",
-      "start_time": "2026-12-05T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-fra.1-401876379",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Strasbourg vs Lorient",
-      "start": "2026-12-05T19:45:00+00:00",
-      "start_time": "2026-12-05T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/273.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
     },
     {
       "id": "soccer-eng.1-401879214",
@@ -1615,33 +805,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-ned.1-401875526",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "Fortuna Sittard vs PEC Zwolle",
-      "start": "2026-12-05T20:00:00+00:00",
-      "start_time": "2026-12-05T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
     },
     {
       "id": "soccer-por.1-401885382",
@@ -1723,60 +886,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-eng.2-401880122",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Burnley vs Preston North End",
-      "start": "2026-12-06T12:00:00+00:00",
-      "start_time": "2026-12-06T12:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-esp.1-401882781",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Osasuna vs Elche",
-      "start": "2026-12-06T13:00:00+00:00",
-      "start_time": "2026-12-06T13:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
       "id": "soccer-ned.1-401875528",
@@ -1914,141 +1023,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
-      "id": "soccer-fra.1-401876377",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Troyes vs Lyon",
-      "start": "2026-12-06T14:00:00+00:00",
-      "start_time": "2026-12-06T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-ger.1-401884711",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Schalke 04 vs Borussia Dortmund",
-      "start": "2026-12-06T14:30:00+00:00",
-      "start_time": "2026-12-06T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-esp.1-401882785",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Athletic Club vs Real Madrid",
-      "start": "2026-12-06T15:15:00+00:00",
-      "start_time": "2026-12-06T15:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-por.1-401885383",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Estrela vs Gil Vicente",
-      "start": "2026-12-06T15:30:00+00:00",
-      "start_time": "2026-12-06T15:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
-      "id": "soccer-por.1-401885378",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Rio Ave vs Casa Pia",
-      "start": "2026-12-06T15:30:00+00:00",
-      "start_time": "2026-12-06T15:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
       "id": "soccer-ned.1-401875529",
       "category": "soccer-ned.1",
       "sport": "Football",
@@ -2074,33 +1048,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-fra.1-401876380",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Stade Rennais vs Brest",
-      "start": "2026-12-06T16:15:00+00:00",
-      "start_time": "2026-12-06T16:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
     },
     {
       "id": "soccer-eng.1-401879209",
@@ -2130,33 +1077,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
-      "id": "soccer-ger.1-401884710",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "SV Elversberg vs VfB Stuttgart",
-      "start": "2026-12-06T16:30:00+00:00",
-      "start_time": "2026-12-06T16:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "5 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
       "id": "soccer-ita.1-401875006",
       "category": "soccer-ita.1",
       "sport": "Football",
@@ -2182,33 +1102,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-esp.1-401882782",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Getafe vs Valencia",
-      "start": "2026-12-06T17:30:00+00:00",
-      "start_time": "2026-12-06T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
       "id": "football-nfl-401873098",
@@ -2393,33 +1286,6 @@
       "tv_verification": "broadcaster-confirmed"
     },
     {
-      "id": "soccer-por.1-401885381",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Estoril vs Vit\u00f3ria de Guimaraes",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
       "id": "soccer-ita.1-401874995",
       "category": "soccer-ita.1",
       "sport": "Football",
@@ -2445,87 +1311,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-fra.1-401876383",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Marseille vs Nice",
-      "start": "2026-12-06T19:45:00+00:00",
-      "start_time": "2026-12-06T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-esp.1-401882784",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Atl\u00e9tico Madrid vs Real Betis",
-      "start": "2026-12-06T20:00:00+00:00",
-      "start_time": "2026-12-06T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "5 \u2013 6",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-por.1-401885380",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "FC Famalicao vs Acad\u00e9mico de Viseu",
-      "start": "2026-12-06T20:30:00+00:00",
-      "start_time": "2026-12-06T20:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
       "id": "football-nfl-401873103",
@@ -2670,8 +1455,8 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "2 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
@@ -2704,33 +1489,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-esp.1-401882778",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Sevilla vs M\u00e1laga",
-      "start": "2026-12-07T20:00:00+00:00",
-      "start_time": "2026-12-07T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261207&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261207&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
       "id": "soccer-por.1-401885384",
@@ -4142,7 +2900,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4151,61 +2909,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ita.1-401874775",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Udinese vs Frosinone",
-      "start": "2026-12-11T19:45:00+00:00",
-      "start_time": "2026-12-11T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261211&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261211&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-fra.1-401876375",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "AJ Auxerre vs Toulouse",
-      "start": "2026-12-11T19:45:00+00:00",
-      "start_time": "2026-12-11T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261211&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261211&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878924",
@@ -4235,6 +2940,62 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
+      "id": "soccer-ita.1-401874775",
+      "category": "soccer-ita.1",
+      "sport": "Football",
+      "competition": "Serie A",
+      "name": "Udinese vs Frosinone",
+      "start": "2026-12-11T19:45:00+00:00",
+      "start_time": "2026-12-11T19:45:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261211&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261211&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-fra.1-401876375",
+      "category": "soccer-fra.1",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "name": "AJ Auxerre vs Toulouse",
+      "start": "2026-12-11T19:45:00+00:00",
+      "start_time": "2026-12-11T19:45:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261211&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261211&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
       "id": "soccer-esp.1-401882773",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -4250,7 +3011,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4259,7 +3020,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880099",
@@ -4277,7 +3039,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4286,7 +3048,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885375",
@@ -4439,7 +3202,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4448,7 +3211,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884709",
@@ -4466,7 +3230,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4475,7 +3239,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884703",
@@ -4493,7 +3258,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4502,7 +3267,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884701",
@@ -4520,7 +3286,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4529,7 +3295,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884708",
@@ -4547,7 +3314,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4556,7 +3323,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879206",
@@ -4638,33 +3406,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-bel.1-401878923",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "KV Kortrijk vs Lommel SK",
-      "start": "2026-12-12T15:00:00+00:00",
-      "start_time": "2026-12-12T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5786.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
       "id": "soccer-eng.2-401880100",
@@ -4856,6 +3597,34 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
     },
     {
+      "id": "soccer-bel.1-401878923",
+      "category": "soccer-bel.1",
+      "sport": "Football",
+      "competition": "Belgian Pro League",
+      "name": "KV Kortrijk vs Lommel SK",
+      "start": "2026-12-12T15:00:00+00:00",
+      "start_time": "2026-12-12T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/5786.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
       "id": "soccer-esp.1-401882767",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -4881,33 +3650,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-por.1-401885373",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Estoril vs Santa Clara",
-      "start": "2026-12-12T15:30:00+00:00",
-      "start_time": "2026-12-12T15:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
       "id": "soccer-ned.1-401875516",
@@ -4937,6 +3679,34 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
     },
     {
+      "id": "soccer-por.1-401885373",
+      "category": "soccer-por.1",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "name": "Estoril vs Santa Clara",
+      "start": "2026-12-12T15:30:00+00:00",
+      "start_time": "2026-12-12T15:30:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261212&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261212&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
       "id": "soccer-fra.1-401876370",
       "category": "soccer-fra.1",
       "sport": "Football",
@@ -4952,7 +3722,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4961,7 +3731,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401874982",
@@ -4979,7 +3750,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4988,7 +3759,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878922",
@@ -5006,7 +3778,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5015,7 +3787,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/131235.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401878742",
@@ -5087,7 +3860,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5096,7 +3869,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875513",
@@ -5141,7 +3915,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5150,7 +3924,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401874821",
@@ -5168,7 +3943,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5177,7 +3952,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-fra.1-401876376",
@@ -5195,7 +3971,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5204,7 +3980,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-fra.1-401876374",
@@ -5222,7 +3999,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5231,7 +4008,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/170.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-fra.1-401876373",
@@ -5249,7 +4027,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5258,7 +4036,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-fra.1-401876371",
@@ -5276,7 +4055,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5285,7 +4064,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878921",
@@ -5303,7 +4083,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5312,7 +4092,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/13450.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3610.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878920",
@@ -5330,7 +4111,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5339,7 +4120,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/4691.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/559.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882775",
@@ -5411,7 +4193,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5420,7 +4202,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875514",
@@ -5465,7 +4248,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5474,7 +4257,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878919",
@@ -5666,33 +4450,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
-      "id": "soccer-ita.1-401874766",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Internazionale vs Torino",
-      "start": "2026-12-13T14:00:00+00:00",
-      "start_time": "2026-12-13T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
       "id": "soccer-fra.1-401876372",
       "category": "soccer-fra.1",
       "sport": "Football",
@@ -5720,6 +4477,34 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
     },
     {
+      "id": "soccer-ita.1-401874766",
+      "category": "soccer-ita.1",
+      "sport": "Football",
+      "competition": "Serie A",
+      "name": "Internazionale vs Torino",
+      "start": "2026-12-13T14:00:00+00:00",
+      "start_time": "2026-12-13T14:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
       "id": "soccer-eng.2-401880096",
       "category": "soccer-eng.2",
       "sport": "Football",
@@ -5735,7 +4520,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5744,7 +4529,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884706",
@@ -5843,7 +4629,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5852,7 +4638,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885370",
@@ -5870,7 +4657,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5879,7 +4666,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875519",
@@ -6005,7 +4793,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6014,7 +4802,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882768",
@@ -6284,7 +5073,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6293,7 +5082,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878917",
@@ -6404,33 +5194,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
     },
     {
-      "id": "soccer-ita.1-401875028",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Napoli vs AC Milan",
-      "start": "2026-12-13T19:45:00+00:00",
-      "start_time": "2026-12-13T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
       "id": "soccer-fra.1-401876368",
       "category": "soccer-fra.1",
       "sport": "Football",
@@ -6456,6 +5219,34 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+    },
+    {
+      "id": "soccer-ita.1-401875028",
+      "category": "soccer-ita.1",
+      "sport": "Football",
+      "competition": "Serie A",
+      "name": "Napoli vs AC Milan",
+      "start": "2026-12-13T19:45:00+00:00",
+      "start_time": "2026-12-13T19:45:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882769",
@@ -6500,7 +5291,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6509,7 +5300,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "football-nfl-401873118",
@@ -6615,7 +5407,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6624,7 +5416,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401874783",
@@ -6642,7 +5435,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6651,7 +5444,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879205",
@@ -6723,7 +5517,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6732,7 +5526,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "football-nfl-401873123",
@@ -6983,7 +5778,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6992,7 +5787,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880087",
@@ -7010,7 +5806,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7019,7 +5815,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880083",
@@ -7037,7 +5834,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7046,7 +5843,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/372.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880080",
@@ -7064,7 +5862,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7073,7 +5871,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880079",
@@ -7091,7 +5890,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7100,7 +5899,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/358.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882758",
@@ -7118,7 +5918,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7127,7 +5927,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401874973",
@@ -7145,7 +5946,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7154,7 +5955,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884698",
@@ -7172,7 +5974,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7181,7 +5983,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884696",
@@ -7199,7 +6002,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7208,7 +6011,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884695",
@@ -7226,7 +6030,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7235,7 +6039,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884692",
@@ -7253,7 +6058,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7262,7 +6067,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401878740",
@@ -7388,7 +6194,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7397,7 +6203,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/336.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880085",
@@ -7415,7 +6222,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7424,7 +6231,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880084",
@@ -7442,7 +6250,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7451,7 +6259,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880082",
@@ -7469,7 +6278,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7478,7 +6287,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880081",
@@ -7496,7 +6306,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7505,7 +6315,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880077",
@@ -7523,7 +6334,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7532,7 +6343,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882757",
@@ -7550,7 +6362,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7559,7 +6371,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875511",
@@ -7577,7 +6390,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7586,7 +6399,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/140.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401875044",
@@ -7604,7 +6418,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7613,7 +6427,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878913",
@@ -7685,7 +6500,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7694,7 +6509,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884699",
@@ -7712,7 +6528,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7721,7 +6537,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875508",
@@ -7739,7 +6556,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7748,7 +6565,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/151.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885366",
@@ -7766,7 +6584,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7775,34 +6593,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
-      "id": "soccer-ita.1-401874813",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "AS Roma vs Juventus",
-      "start": "2026-12-19T19:45:00+00:00",
-      "start_time": "2026-12-19T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878911",
@@ -7859,6 +6651,34 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
+      "id": "soccer-ita.1-401874813",
+      "category": "soccer-ita.1",
+      "sport": "Football",
+      "competition": "Serie A",
+      "name": "AS Roma vs Juventus",
+      "start": "2026-12-19T19:45:00+00:00",
+      "start_time": "2026-12-19T19:45:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
       "id": "soccer-esp.1-401882762",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -7874,7 +6694,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7883,7 +6703,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875510",
@@ -7901,7 +6722,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7910,7 +6731,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/146.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885364",
@@ -7928,7 +6750,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7937,7 +6759,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "football-nfl-401873125",
@@ -8026,7 +6849,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8035,7 +6858,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878910",
@@ -8080,7 +6904,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8089,7 +6913,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875509",
@@ -8242,7 +7067,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8251,7 +7076,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401875118",
@@ -8269,7 +7095,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8278,7 +7104,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884697",
@@ -8350,7 +7177,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8359,7 +7186,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885361",
@@ -8485,7 +7313,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8494,61 +7322,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-esp.1-401882766",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Alav\u00e9s vs Elche",
-      "start": "2026-12-20T17:30:00+00:00",
-      "start_time": "2026-12-20T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-esp.1-401882761",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Getafe vs Levante",
-      "start": "2026-12-20T17:30:00+00:00",
-      "start_time": "2026-12-20T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878908",
@@ -8576,6 +7351,62 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
+    },
+    {
+      "id": "soccer-esp.1-401882766",
+      "category": "soccer-esp.1",
+      "sport": "Football",
+      "competition": "La Liga",
+      "name": "Alav\u00e9s vs Elche",
+      "start": "2026-12-20T17:30:00+00:00",
+      "start_time": "2026-12-20T17:30:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-esp.1-401882761",
+      "category": "soccer-esp.1",
+      "sport": "Football",
+      "competition": "La Liga",
+      "name": "Getafe vs Levante",
+      "start": "2026-12-20T17:30:00+00:00",
+      "start_time": "2026-12-20T17:30:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "football-nfl-401873133",
@@ -8877,7 +7708,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8886,7 +7717,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882763",
@@ -8904,7 +7736,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8913,7 +7745,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885359",
