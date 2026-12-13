@@ -156,7 +156,7 @@ SOCCER_ALIASES={"man utd":"manchester united","man united":"manchester united",
  "man city":"manchester city","spurs":"tottenham hotspur",
  "nott'm forest":"nottingham forest","nottm forest":"nottingham forest",
  "brighton and hove albion":"brighton hove albion",
- "bournemouth":"afc bournemouth","wolves":"wolverhampton wanderers"}
+ "bournemouth":"afc bournemouth","wolves":"wolverhampton wanderers","brighton":"brighton hove albion","hull":"hull city","coventry":"coventry city","leeds":"leeds united","newcastle":"newcastle united","ipswich":"ipswich town"}
 def _club_key(value):
  value=norm(value).replace(" fc "," ").removesuffix(" fc")
  return SOCCER_ALIASES.get(value,value)
@@ -226,6 +226,10 @@ def attach_premier_league_tv(events):
  for row in records:
   if row.get("territory")!="IE" or not row.get("channels") or not row.get("source","").startswith("https://"):continue
   e=index.get((row.get("id"),row.get("date")))
+  if e is None:
+   parts=_fixture_parts(row)
+   candidates=[event for (identifier,date),event in index.items() if date==row.get("date") and len(parts)==2 and _fixture_parts(event)==parts]
+   if len(candidates)==1:e=candidates[0]
   if e is None:
    missing.append(row.get("id"))
    continue
