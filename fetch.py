@@ -408,7 +408,7 @@ def curated_fixtures(days):
    entry.setdefault("channel","")
    entry["start"]=start.isoformat()
    entry["start_time"]=start.isoformat()
-   entry["verification"]="cross-referenced" if len(entry.get("sources",[]))>1 else "official-schedule"
+   entry["verification"]="estimated" if entry.get("estimated_start") else ("cross-referenced" if len(entry.get("sources",[]))>1 else "official-schedule")
    entry.setdefault("sources",[{"provider":"verified-schedule","url":entry["start_source"],"field":"start_time"}])
    result.append(entry)
   except (KeyError,ValueError,TypeError,AttributeError) as exc:
