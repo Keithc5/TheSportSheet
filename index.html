@@ -373,9 +373,9 @@ const gallery=document.getElementById('iconGallery'),galleryButton=document.getE
 function toggleGallery(show){gallery.hidden=!show;galleryButton.setAttribute('aria-expanded',String(show));if(show)renderGallery()}
 galleryButton.onclick=()=>toggleGallery(gallery.hidden);
 document.getElementById('closeGallery').onclick=()=>toggleGallery(false);
-function isKickoffSport(e){return e.category==='gaa'||e.category==='football-nfl'||e.category==='racing-f1'||e.category.startsWith('soccer-')||e.category.startsWith('rugby')}
+function isKickoffSport(e){return e.category==='darts'||e.category==='gaa'||e.category==='football-nfl'||e.category==='racing-f1'||e.category.startsWith('soccer-')||e.category.startsWith('rugby')}
 function eventStart(e){return e.start_time!==undefined?e.start_time:(e.detail&&e.detail.includes('TV coverage start')?null:e.start)}
-function timeLabel(e){if(e.category==='gaa')return 'Throw-in';if(e.category==='football-nfl')return 'Kick-off';if(e.category==='racing-f1'){const name=(e.name+' '+(e.detail||'')).toLowerCase();return name.includes('sprint qualif')?'Sprint qualifying start':name.includes('qualif')?'Qualifying start':name.includes('sprint')?'Sprint start':name.includes('practice')?'Practice start':'Race start'}if(e.category.startsWith('soccer-')||e.category.startsWith('rugby'))return 'Kick-off';return 'Start'}
+function timeLabel(e){if(e.category==='darts')return e.estimated_start?'Estimated start':'Match start';if(e.category==='gaa')return 'Throw-in';if(e.category==='football-nfl')return 'Kick-off';if(e.category==='racing-f1'){const name=(e.name+' '+(e.detail||'')).toLowerCase();return name.includes('sprint qualif')?'Sprint qualifying start':name.includes('qualif')?'Qualifying start':name.includes('sprint')?'Sprint start':name.includes('practice')?'Practice start':'Race start'}if(e.category.startsWith('soccer-')||e.category.startsWith('rugby'))return 'Kick-off';return 'Start'}
 function coverageStart(e){return e.coverage_time||(e.detail&&e.detail.includes('TV coverage start')?e.start:null)}
 function primaryTime(e){return isKickoffSport(e)?eventStart(e):coverageStart(e)}
 function primaryLabel(e){return isKickoffSport(e)?timeLabel(e):'TV coverage'}
