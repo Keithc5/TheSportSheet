@@ -1,945 +1,6 @@
 {
-  "updated": "2026-12-12T23:08:09.582604+00:00",
+  "updated": "2026-12-13T10:00:00.303257+00:00",
   "events": [
-    {
-      "id": "soccer-ned.1-401875524",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "Heerenveen vs SC Cambuur",
-      "start": "2026-12-06T11:15:00+00:00",
-      "start_time": "2026-12-06T11:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-ita.1-401875017",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Genoa vs Torino",
-      "start": "2026-12-06T11:30:00+00:00",
-      "start_time": "2026-12-06T11:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-eng.2-401880122",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Burnley vs Preston North End",
-      "start": "2026-12-06T12:00:00+00:00",
-      "start_time": "2026-12-06T12:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-esp.1-401882781",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Osasuna vs Elche",
-      "start": "2026-12-06T13:00:00+00:00",
-      "start_time": "2026-12-06T13:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-ned.1-401875528",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "Ajax Amsterdam vs FC Utrecht",
-      "start": "2026-12-06T13:30:00+00:00",
-      "start_time": "2026-12-06T13:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/153.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-ned.1-401875525",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "Go Ahead Eagles vs FC Twente",
-      "start": "2026-12-06T13:30:00+00:00",
-      "start_time": "2026-12-06T13:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/152.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-eng.1-401879212",
-      "category": "soccer-eng.1",
-      "sport": "Football",
-      "competition": "Premier League",
-      "name": "Everton vs Fulham",
-      "start": "2026-12-06T14:00:00+00:00",
-      "start_time": "2026-12-06T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-eng.1-401878748",
-      "category": "soccer-eng.1",
-      "sport": "Football",
-      "competition": "Premier League",
-      "name": "Newcastle United vs Sunderland",
-      "start": "2026-12-06T14:00:00+00:00",
-      "start_time": "2026-12-06T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-ita.1-401875029",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Lazio vs Atalanta",
-      "start": "2026-12-06T14:00:00+00:00",
-      "start_time": "2026-12-06T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-fra.1-401876377",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Troyes vs Lyon",
-      "start": "2026-12-06T14:00:00+00:00",
-      "start_time": "2026-12-06T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-ger.1-401884711",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Schalke 04 vs Borussia Dortmund",
-      "start": "2026-12-06T14:30:00+00:00",
-      "start_time": "2026-12-06T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-esp.1-401882785",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Athletic Club vs Real Madrid",
-      "start": "2026-12-06T15:15:00+00:00",
-      "start_time": "2026-12-06T15:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-por.1-401885383",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Estrela vs Gil Vicente",
-      "start": "2026-12-06T15:30:00+00:00",
-      "start_time": "2026-12-06T15:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
-      "id": "soccer-por.1-401885378",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Rio Ave vs Casa Pia",
-      "start": "2026-12-06T15:30:00+00:00",
-      "start_time": "2026-12-06T15:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
-      "id": "soccer-ned.1-401875529",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "ADO Den Haag vs Excelsior",
-      "start": "2026-12-06T15:45:00+00:00",
-      "start_time": "2026-12-06T15:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-fra.1-401876380",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Stade Rennais vs Brest",
-      "start": "2026-12-06T16:15:00+00:00",
-      "start_time": "2026-12-06T16:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-eng.1-401879209",
-      "category": "soccer-eng.1",
-      "sport": "Football",
-      "competition": "Premier League",
-      "name": "Tottenham Hotspur vs Arsenal",
-      "start": "2026-12-06T16:30:00+00:00",
-      "start_time": "2026-12-06T16:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-ger.1-401884710",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "SV Elversberg vs VfB Stuttgart",
-      "start": "2026-12-06T16:30:00+00:00",
-      "start_time": "2026-12-06T16:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "5 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ita.1-401875006",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Juventus vs Udinese",
-      "start": "2026-12-06T17:00:00+00:00",
-      "start_time": "2026-12-06T17:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-esp.1-401882782",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Getafe vs Valencia",
-      "start": "2026-12-06T17:30:00+00:00",
-      "start_time": "2026-12-06T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "football-nfl-401873098",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Atlanta Falcons vs Detroit Lions",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "12 \u2013 20"
-    },
-    {
-      "id": "football-nfl-401873100",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Chicago Bears vs Jacksonville Jaguars",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "27 \u2013 9"
-    },
-    {
-      "id": "football-nfl-401873097",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Cleveland Browns vs Cincinnati Bengals",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "27 \u2013 10"
-    },
-    {
-      "id": "football-nfl-401873102",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Tennessee Titans vs Washington Commanders",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "27 \u2013 20"
-    },
-    {
-      "id": "football-nfl-401873099",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "New Orleans Saints vs Green Bay Packers",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "20 \u2013 33"
-    },
-    {
-      "id": "football-nfl-401873095",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "New York Giants vs San Francisco 49ers",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "23 \u2013 33"
-    },
-    {
-      "id": "football-nfl-401873101",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Tampa Bay Buccaneers vs Los Angeles Chargers",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "20 \u2013 12"
-    },
-    {
-      "id": "soccer-por.1-401885381",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Estoril vs Vit\u00f3ria de Guimaraes",
-      "start": "2026-12-06T18:00:00+00:00",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
-      "id": "soccer-ita.1-401874995",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "AC Milan vs Parma",
-      "start": "2026-12-06T19:45:00+00:00",
-      "start_time": "2026-12-06T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-fra.1-401876383",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Marseille vs Nice",
-      "start": "2026-12-06T19:45:00+00:00",
-      "start_time": "2026-12-06T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-esp.1-401882784",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Atl\u00e9tico Madrid vs Real Betis",
-      "start": "2026-12-06T20:00:00+00:00",
-      "start_time": "2026-12-06T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "5 \u2013 6",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-por.1-401885380",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "FC Famalicao vs Acad\u00e9mico de Viseu",
-      "start": "2026-12-06T20:30:00+00:00",
-      "start_time": "2026-12-06T20:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
-      "id": "football-nfl-401873103",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Denver Broncos vs Miami Dolphins",
-      "start": "2026-12-06T21:05:00+00:00",
-      "start_time": "2026-12-06T21:05:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "41 \u2013 10"
-    },
-    {
-      "id": "football-nfl-401873104",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Arizona Cardinals vs Philadelphia Eagles",
-      "start": "2026-12-06T21:05:00+00:00",
-      "start_time": "2026-12-06T21:05:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "39 \u2013 38"
-    },
-    {
-      "id": "football-nfl-401873106",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Minnesota Vikings vs Carolina Panthers",
-      "start": "2026-12-06T21:25:00+00:00",
-      "start_time": "2026-12-06T21:25:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "30 \u2013 17"
-    },
-    {
-      "id": "football-nfl-401873105",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "New England Patriots vs Buffalo Bills",
-      "start": "2026-12-06T21:25:00+00:00",
-      "start_time": "2026-12-06T21:25:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "26 \u2013 24"
-    },
-    {
-      "id": "football-nfl-401873107",
-      "category": "football-nfl",
-      "sport": "NFL",
-      "competition": "NFL",
-      "name": "Pittsburgh Steelers vs Houston Texans",
-      "start": "2026-12-07T01:20:00+00:00",
-      "start_time": "2026-12-07T01:20:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "13 \u2013 10"
-    },
     {
       "id": "soccer-ita.1-401875011",
       "category": "soccer-ita.1",
@@ -7324,6 +6385,136 @@
       "channel": "",
       "completed": false,
       "result": null
+    },
+    {
+      "id": "football-nfl-401873138",
+      "category": "football-nfl",
+      "sport": "NFL",
+      "competition": "NFL",
+      "name": "Minnesota Vikings vs Detroit Lions",
+      "start": "2026-12-21T01:20:00+00:00",
+      "start_time": "2026-12-21T01:20:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "single-source",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null
+    },
+    {
+      "id": "soccer-por.1-401885360",
+      "category": "soccer-por.1",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "name": "Rio Ave vs Benfica",
+      "start": "2026-12-21T18:45:00+00:00",
+      "start_time": "2026-12-21T18:45:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "single-source",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+    },
+    {
+      "id": "soccer-eng.1-401879202",
+      "category": "soccer-eng.1",
+      "sport": "Football",
+      "competition": "Premier League",
+      "name": "Chelsea vs Aston Villa",
+      "start": "2026-12-21T20:00:00+00:00",
+      "start_time": "2026-12-21T20:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261221&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261221&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "single-source",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+    },
+    {
+      "id": "soccer-esp.1-401882765",
+      "category": "soccer-esp.1",
+      "sport": "Football",
+      "competition": "La Liga",
+      "name": "Athletic Club vs Real Betis",
+      "start": "2026-12-21T20:00:00+00:00",
+      "start_time": "2026-12-21T20:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261221&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261221&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "single-source",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+    },
+    {
+      "id": "soccer-por.1-401885362",
+      "category": "soccer-por.1",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "name": "FC Famalicao vs FC Porto",
+      "start": "2026-12-21T20:45:00+00:00",
+      "start_time": "2026-12-21T20:45:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "single-source",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     }
   ]
 }
