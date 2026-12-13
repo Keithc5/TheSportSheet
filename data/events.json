@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:00:00.303257+00:00",
+  "updated": "2026-12-13T12:18:05.967759+00:00",
   "events": [
     {
       "id": "soccer-ita.1-401875011",
@@ -54,60 +54,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-esp.1-401882778",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Sevilla vs M\u00e1laga",
-      "start": "2026-12-07T20:00:00+00:00",
-      "start_time": "2026-12-07T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261207&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261207&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "6 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-por.1-401885384",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Alverca vs Moreirense",
-      "start": "2026-12-07T20:15:00+00:00",
-      "start_time": "2026-12-07T20:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261207&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261207&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
       "id": "football-nfl-401873108",
@@ -645,114 +591,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
     },
     {
-      "id": "soccer-esp.1-401882849",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Rayo Vallecano vs Athletic Club",
-      "start": "2026-12-09T19:00:00+00:00",
-      "start_time": "2026-12-09T19:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261209&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261209&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 5",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-eng.2-401880104",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Derby County vs Bristol City",
-      "start": "2026-12-09T19:45:00+00:00",
-      "start_time": "2026-12-09T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880103",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Lincoln City vs Stoke City",
-      "start": "2026-12-09T19:45:00+00:00",
-      "start_time": "2026-12-09T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/336.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880102",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Preston North End vs Portsmouth",
-      "start": "2026-12-09T19:45:00+00:00",
-      "start_time": "2026-12-09T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
       "id": "soccer-uefa.champions-401915367",
       "category": "soccer-uefa.champions",
       "sport": "Football",
@@ -942,519 +780,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png"
     },
     {
-      "id": "soccer-eng.2-401880101",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Southampton vs Burnley",
-      "start": "2026-12-09T20:00:00+00:00",
-      "start_time": "2026-12-09T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/379.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915511",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Anderlecht vs TSG Hoffenheim",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 4",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915500",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Ararat-Armenia vs NEC Nijmegen",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/147.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915494",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "AZ Alkmaar vs SK Sturm Graz",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915499",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Hapoel Be'er vs Juventus",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 5",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915496",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Jagiellonia Bialystok vs Crystal Palace",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915495",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Marseille vs Celta Vigo",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915487",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "NK Celje vs Olympiacos",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/435.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915498",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Omonia Nicosia vs Celtic",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/256.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915497",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Stade Rennais vs Dinamo Zagreb",
-      "start": "2026-12-10T17:45:00+00:00",
-      "start_time": "2026-12-10T17:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/597.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915493",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "AC Milan vs Sunderland",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915488",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "AFC Bournemouth vs Viktoria Plzen",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915492",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Bayer Leverkusen vs Besiktas",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915491",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Benfica vs OFI Crete",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "6 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915486",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Lech Poznan vs Ferencvaros",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/622.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915510",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Levski Sofia vs Lillestrom",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/987.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915485",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Lyon vs Union St.-Gilloise",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915489",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "RB Salzburg vs Sparta Prague",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/433.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
-      "id": "soccer-uefa.europa-401915490",
-      "category": "soccer-uefa.europa",
-      "sport": "Football",
-      "competition": "Europa League",
-      "name": "Real Sociedad vs Torreense",
-      "start": "2026-12-10T20:00:00+00:00",
-      "start_time": "2026-12-10T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
-    },
-    {
       "id": "football-nfl-401873109",
       "category": "football-nfl",
       "sport": "NFL",
@@ -1475,33 +800,6 @@
       "channel": "",
       "completed": true,
       "result": "9 \u2013 10"
-    },
-    {
-      "id": "soccer-ger.1-401884704",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Hamburg SV vs Schalke 04",
-      "start": "2026-12-11T19:30:00+00:00",
-      "start_time": "2026-12-11T19:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261211&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261211&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
     },
     {
       "id": "soccer-ita.1-401874775",
@@ -1556,114 +854,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-bel.1-401878924",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "Racing Genk vs OH Leuven",
-      "start": "2026-12-11T19:45:00+00:00",
-      "start_time": "2026-12-11T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261211&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261211&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/938.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5579.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
-    },
-    {
-      "id": "soccer-esp.1-401882773",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Elche vs Sevilla",
-      "start": "2026-12-11T20:00:00+00:00",
-      "start_time": "2026-12-11T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261211&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261211&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-eng.2-401880099",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Bolton Wanderers vs Wrexham",
-      "start": "2026-12-11T20:00:00+00:00",
-      "start_time": "2026-12-11T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261211&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261211&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-por.1-401885375",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Acad\u00e9mico de Viseu vs Arouca",
-      "start": "2026-12-11T20:15:00+00:00",
-      "start_time": "2026-12-11T20:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261211&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261211&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
       "id": "soccer-eng.2-401880094",
@@ -1747,168 +937,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
     },
     {
-      "id": "soccer-esp.1-401882771",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Levante vs Alav\u00e9s",
-      "start": "2026-12-12T13:00:00+00:00",
-      "start_time": "2026-12-12T13:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-ita.1-401874820",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Cagliari vs Venezia",
-      "start": "2026-12-12T14:00:00+00:00",
-      "start_time": "2026-12-12T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-ger.1-401884709",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Borussia Dortmund vs FC Augsburg",
-      "start": "2026-12-12T14:30:00+00:00",
-      "start_time": "2026-12-12T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ger.1-401884703",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "FC Cologne vs RB Leipzig",
-      "start": "2026-12-12T14:30:00+00:00",
-      "start_time": "2026-12-12T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ger.1-401884701",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "SC Paderborn 07 vs SV Elversberg",
-      "start": "2026-12-12T14:30:00+00:00",
-      "start_time": "2026-12-12T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 4",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ger.1-401884708",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "VfB Stuttgart vs 1. FC Union Berlin",
-      "start": "2026-12-12T14:30:00+00:00",
-      "start_time": "2026-12-12T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
       "id": "soccer-eng.1-401879206",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -1988,33 +1016,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-bel.1-401878923",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "KV Kortrijk vs Lommel SK",
-      "start": "2026-12-12T15:00:00+00:00",
-      "start_time": "2026-12-12T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5786.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
       "id": "soccer-eng.2-401880100",
@@ -2206,33 +1207,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
     },
     {
-      "id": "soccer-esp.1-401882767",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Villarreal vs Rayo Vallecano",
-      "start": "2026-12-12T15:15:00+00:00",
-      "start_time": "2026-12-12T15:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
       "id": "soccer-por.1-401885373",
       "category": "soccer-por.1",
       "sport": "Football",
@@ -2287,87 +1261,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
     },
     {
-      "id": "soccer-fra.1-401876370",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Paris Saint-Germain vs Paris FC",
-      "start": "2026-12-12T16:15:00+00:00",
-      "start_time": "2026-12-12T16:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-ita.1-401874982",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Lecce vs Sassuolo",
-      "start": "2026-12-12T17:00:00+00:00",
-      "start_time": "2026-12-12T17:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-bel.1-401878922",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "RAAL La Louvi\u00e8re vs Antwerp",
-      "start": "2026-12-12T17:15:00+00:00",
-      "start_time": "2026-12-12T17:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/131235.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
-    },
-    {
       "id": "soccer-eng.1-401878742",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -2393,60 +1286,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
-    },
-    {
-      "id": "soccer-esp.1-401882770",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "M\u00e1laga vs Barcelona",
-      "start": "2026-12-12T17:30:00+00:00",
-      "start_time": "2026-12-12T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 6",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-ger.1-401884705",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Borussia M\u00f6nchengladbach vs Eintracht Frankfurt",
-      "start": "2026-12-12T17:30:00+00:00",
-      "start_time": "2026-12-12T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
     },
     {
       "id": "soccer-ned.1-401875513",
@@ -2503,222 +1342,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
-      "id": "soccer-ita.1-401874821",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Como vs Bologna",
-      "start": "2026-12-12T19:45:00+00:00",
-      "start_time": "2026-12-12T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-fra.1-401876376",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Angers vs Strasbourg",
-      "start": "2026-12-12T19:45:00+00:00",
-      "start_time": "2026-12-12T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-fra.1-401876374",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Brest vs Troyes",
-      "start": "2026-12-12T19:45:00+00:00",
-      "start_time": "2026-12-12T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/170.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-fra.1-401876373",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Le Havre AC vs Le Mans",
-      "start": "2026-12-12T19:45:00+00:00",
-      "start_time": "2026-12-12T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-fra.1-401876371",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Nice vs Lens",
-      "start": "2026-12-12T19:45:00+00:00",
-      "start_time": "2026-12-12T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
-      "id": "soccer-bel.1-401878921",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "Waasland-Beveren vs Cercle Brugge KSV",
-      "start": "2026-12-12T19:45:00+00:00",
-      "start_time": "2026-12-12T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/13450.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3610.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
-    },
-    {
-      "id": "soccer-bel.1-401878920",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "Zulte-Waregem vs Standard Liege",
-      "start": "2026-12-12T19:45:00+00:00",
-      "start_time": "2026-12-12T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "4 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/4691.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/559.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
-    },
-    {
-      "id": "soccer-esp.1-401882775",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Real Betis vs Racing Santander",
-      "start": "2026-12-12T20:00:00+00:00",
-      "start_time": "2026-12-12T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
       "id": "soccer-ned.1-401875515",
       "category": "soccer-ned.1",
       "sport": "Football",
@@ -2771,33 +1394,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
-      "id": "soccer-ned.1-401875514",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "PSV Eindhoven vs Telstar",
-      "start": "2026-12-13T11:15:00+00:00",
-      "start_time": "2026-12-13T11:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261213&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261213&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
     },
     {
       "id": "soccer-ita.1-401875007",
@@ -2854,6 +1450,37 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
+      "id": "verified-darts-20261213-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ian White vs Kam Weng Cheng",
+      "start": "2026-12-13T12:30:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-13T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-esp.1-401882776",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -2869,7 +1496,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -2878,7 +1505,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261213-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Connor Scutt vs Carl Wilson",
+      "start": "2026-12-13T13:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-13T13:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-ned.1-401875518",
@@ -2896,7 +1555,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -2905,7 +1564,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875512",
@@ -2923,7 +1583,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -2932,7 +1592,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401878746",
@@ -3058,7 +1719,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3067,7 +1728,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880096",
@@ -3085,7 +1747,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3094,7 +1756,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261213-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Andrew Gilding vs Lok Yin Lee",
+      "start": "2026-12-13T14:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-13T14:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-ger.1-401884706",
@@ -3112,7 +1806,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3121,7 +1815,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878918",
@@ -3166,7 +1861,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3175,7 +1870,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261213-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Chris Dobey vs Cor Dekker",
+      "start": "2026-12-13T15:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-13T15:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-por.1-401885374",
@@ -3193,7 +1920,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3202,7 +1929,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885370",
@@ -3220,7 +1948,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3229,7 +1957,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875519",
@@ -3247,7 +1976,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3256,7 +1985,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/147.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-fra.1-401876369",
@@ -3274,7 +2004,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3283,7 +2013,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879208",
@@ -3328,7 +2059,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3337,7 +2068,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401874761",
@@ -3367,33 +2099,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
-      "id": "soccer-esp.1-401882768",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Real Sociedad vs Getafe",
-      "start": "2026-12-13T17:30:00+00:00",
-      "start_time": "2026-12-13T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
       "id": "soccer-bel.1-401878916",
       "category": "soccer-bel.1",
       "sport": "Football",
@@ -3419,6 +2124,34 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
+    },
+    {
+      "id": "soccer-esp.1-401882768",
+      "category": "soccer-esp.1",
+      "sport": "Football",
+      "competition": "La Liga",
+      "name": "Real Sociedad vs Getafe",
+      "start": "2026-12-13T17:30:00+00:00",
+      "start_time": "2026-12-13T17:30:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "football-nfl-401873119",
@@ -3648,7 +2381,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3657,7 +2390,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878917",
@@ -3702,7 +2436,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3711,7 +2445,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879207",
@@ -3741,6 +2476,37 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
+      "id": "verified-darts-20261213-5",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Madars Razma vs Paolo Nebrida",
+      "start": "2026-12-13T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-13T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-ned.1-401875520",
       "category": "soccer-ned.1",
       "sport": "Football",
@@ -3756,7 +2522,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3765,7 +2531,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401875028",
@@ -3810,7 +2577,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3819,7 +2586,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261213-6",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Lukas Wenig vs Vicky Pruim",
+      "start": "2026-12-13T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-13T20:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-esp.1-401882769",
@@ -3837,7 +2636,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3846,7 +2645,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885369",
@@ -3864,7 +2664,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3873,7 +2673,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261213-7",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Gian van Veen vs Fred Krueger",
+      "start": "2026-12-13T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-13T21:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "football-nfl-401873118",
@@ -3956,6 +2788,37 @@
       "tv_verification": "broadcaster-confirmed"
     },
     {
+      "id": "verified-darts-20261213-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Gary Anderson vs Jurjen van der Velde",
+      "start": "2026-12-13T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-13T22:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "football-nfl-401873122",
       "category": "football-nfl",
       "sport": "NFL",
@@ -3993,7 +2856,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4002,7 +2865,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261214-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Kim Huybrechts vs Haruki Muramatsu",
+      "start": "2026-12-14T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-14T19:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-ita.1-401874783",
@@ -4020,7 +2915,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4029,7 +2924,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879205",
@@ -4059,6 +2955,37 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
+      "id": "verified-darts-20261214-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Rob Cross vs Derek Coulson",
+      "start": "2026-12-14T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-14T20:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-esp.1-401882772",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -4074,7 +3001,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4083,7 +3010,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885368",
@@ -4113,6 +3041,68 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
+      "id": "verified-darts-20261214-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ross Smith vs Rusty-Jake Rodriguez",
+      "start": "2026-12-14T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-14T21:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261214-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Michael Smith vs Brody Klinge",
+      "start": "2026-12-14T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-14T22:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "football-nfl-401873123",
       "category": "football-nfl",
       "sport": "NFL",
@@ -4133,6 +3123,750 @@
       "channel": "",
       "completed": false,
       "result": null
+    },
+    {
+      "id": "verified-darts-20261215-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Justin Hood vs Daniel Larsson",
+      "start": "2026-12-15T12:30:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-15T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261215-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Daryl Gurney vs Andras Borbely",
+      "start": "2026-12-15T13:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T13:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261215-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Alan Soutar vs Alexander Merkx",
+      "start": "2026-12-15T14:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T14:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261215-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ryan Searle vs Tom Sykes",
+      "start": "2026-12-15T15:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T15:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261215-5",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Cristo Reyes vs Archie Self",
+      "start": "2026-12-15T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-15T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261215-6",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "James Hurrell vs Charlie Manby",
+      "start": "2026-12-15T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T20:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261215-7",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Jonny Clayton vs Joe Hunt",
+      "start": "2026-12-15T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T21:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261215-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Damon Heta vs Anton Ostlund",
+      "start": "2026-12-15T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T22:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261216-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Sebastian Bialecki vs Christian Perez",
+      "start": "2026-12-16T12:30:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-16T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261216-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Rob Owen vs David Cameron",
+      "start": "2026-12-16T13:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T13:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261216-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Kevin Doets vs Dawid Herberg",
+      "start": "2026-12-16T14:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T14:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261216-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Josh Rock vs Adam Gawlas",
+      "start": "2026-12-16T15:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T15:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261216-5",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Karel Sedlacek vs David Munyua",
+      "start": "2026-12-16T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-16T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261216-6",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Raymond van Barneveld vs Gemma Hayter",
+      "start": "2026-12-16T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T20:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261216-7",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Luke Humphries vs Owen Bates",
+      "start": "2026-12-16T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T21:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261216-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Niko Springer vs Tom Bissell",
+      "start": "2026-12-16T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T22:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261217-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Mensur Suljovic vs Stef Kosters",
+      "start": "2026-12-17T12:30:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-17T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261217-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ritchie Edhouse vs Darius Labanauskas",
+      "start": "2026-12-17T13:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-17T13:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261217-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Dirk van Duijvenbode vs Rudie van Staden",
+      "start": "2026-12-17T14:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-17T14:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261217-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Stephen Bunting vs Motomu Sakai",
+      "start": "2026-12-17T15:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-17T15:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261217-5",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Bradley Brooks vs Paul Krohne",
+      "start": "2026-12-17T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-17T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261217-6",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Jermaine Wattimena vs Jesus Salate",
+      "start": "2026-12-17T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-17T20:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261217-7",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Gerwyn Price vs Raymond Smith",
+      "start": "2026-12-17T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-17T21:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261217-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ricky Evans vs Darryl Pilgrim",
+      "start": "2026-12-17T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-17T22:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "football-nfl-401873124",
@@ -4157,6 +3891,130 @@
       "result": null
     },
     {
+      "id": "verified-darts-20261218-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Brendan Dolan vs Ryuta Arihara",
+      "start": "2026-12-18T12:30:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-18T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261218-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ryan Joyce vs Leon Weber",
+      "start": "2026-12-18T13:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-18T13:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261218-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Peter Wright vs Henry Coates",
+      "start": "2026-12-18T14:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-18T14:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261218-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Martin Schindler vs Mario Vandenbogaerde",
+      "start": "2026-12-18T15:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-18T15:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-ita.1-401875016",
       "category": "soccer-ita.1",
       "sport": "Football",
@@ -4172,7 +4030,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4181,7 +4039,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261218-5",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Mickey Mansell vs Cam Crabtree",
+      "start": "2026-12-18T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-18T19:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-ned.1-401875503",
@@ -4199,7 +4089,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4208,7 +4098,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/156.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884700",
@@ -4226,7 +4117,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4235,7 +4126,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/137.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401874996",
@@ -4253,7 +4145,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4262,7 +4154,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878914",
@@ -4280,7 +4173,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4289,7 +4182,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/5579.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880078",
@@ -4319,6 +4213,99 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
     },
     {
+      "id": "verified-darts-20261218-6",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Keane Barry vs Fallon Sherrock",
+      "start": "2026-12-18T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-18T20:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261218-7",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Michael van Gerwen vs Jose Marques",
+      "start": "2026-12-18T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-18T21:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261218-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "William O\u2019Connor vs Lihao Wen",
+      "start": "2026-12-18T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-18T22:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-eng.1-401879203",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -4346,6 +4333,37 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
+      "id": "verified-darts-20261219-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Richard Veenstra vs Man Lok Leung",
+      "start": "2026-12-19T12:30:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-19T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-eng.2-401880088",
       "category": "soccer-eng.2",
       "sport": "Football",
@@ -4361,7 +4379,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4370,7 +4388,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880087",
@@ -4388,7 +4407,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4397,7 +4416,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880083",
@@ -4415,7 +4435,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4424,7 +4444,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/372.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880080",
@@ -4442,7 +4463,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4451,7 +4472,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880079",
@@ -4469,7 +4491,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4478,7 +4500,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/358.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882758",
@@ -4496,7 +4519,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4505,7 +4528,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261219-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Dave Chisnall vs Lisa Ashton",
+      "start": "2026-12-19T13:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-19T13:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-ita.1-401874973",
@@ -4523,7 +4578,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4532,7 +4587,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261219-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Krzysztof Ratajski vs Jim Long",
+      "start": "2026-12-19T14:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-19T14:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-ger.1-401884698",
@@ -4550,7 +4637,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4559,7 +4646,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884696",
@@ -4577,7 +4665,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4586,7 +4674,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884695",
@@ -4604,7 +4693,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4613,7 +4702,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884692",
@@ -4631,7 +4721,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4640,7 +4730,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401878740",
@@ -4766,7 +4857,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4775,7 +4866,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/336.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880085",
@@ -4793,7 +4885,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4802,7 +4894,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880084",
@@ -4820,7 +4913,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4829,7 +4922,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880082",
@@ -4847,7 +4941,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4856,7 +4950,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880081",
@@ -4874,7 +4969,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4883,7 +4978,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401880077",
@@ -4901,7 +4997,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4910,7 +5006,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882757",
@@ -4928,7 +5025,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4937,7 +5034,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261219-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Danny Noppert vs Brayden Hall",
+      "start": "2026-12-19T15:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-19T15:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-ned.1-401875511",
@@ -4955,7 +5084,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4964,7 +5093,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/140.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401875044",
@@ -4982,7 +5112,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4991,7 +5121,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878913",
@@ -5063,7 +5194,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5072,7 +5203,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884699",
@@ -5090,7 +5222,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5099,7 +5231,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875508",
@@ -5117,7 +5250,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5126,7 +5259,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/151.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885366",
@@ -5144,7 +5278,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5153,34 +5287,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
-      "id": "soccer-ita.1-401874813",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "AS Roma vs Juventus",
-      "start": "2026-12-19T19:45:00+00:00",
-      "start_time": "2026-12-19T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250",
+      "id": "verified-darts-20261219-5",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Mike De Decker vs Nitin Kumar",
+      "start": "2026-12-19T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
       "sources": [
         {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250",
-          "field": "start_time"
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
         }
       ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "estimated_start": false,
+      "start_time": "2026-12-19T19:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-bel.1-401878911",
@@ -5237,6 +5376,65 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
+      "id": "soccer-ita.1-401874813",
+      "category": "soccer-ita.1",
+      "sport": "Football",
+      "competition": "Serie A",
+      "name": "AS Roma vs Juventus",
+      "start": "2026-12-19T19:45:00+00:00",
+      "start_time": "2026-12-19T19:45:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261219-6",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ricardo Pietreczko vs Daniel Klose",
+      "start": "2026-12-19T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-19T20:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-esp.1-401882762",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -5252,7 +5450,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5261,7 +5459,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875510",
@@ -5279,7 +5478,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5288,7 +5487,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/146.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885364",
@@ -5306,7 +5506,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5315,7 +5515,39 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "verified-darts-20261219-7",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Nathan Aspinall vs Jimmy van Schie",
+      "start": "2026-12-19T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-19T21:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "football-nfl-401873125",
@@ -5338,6 +5570,37 @@
       "channel": "",
       "completed": false,
       "result": null
+    },
+    {
+      "id": "verified-darts-20261219-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Luke Woodhouse vs Ben Robb",
+      "start": "2026-12-19T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-19T22:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "football-nfl-401873126",
@@ -5377,7 +5640,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5386,7 +5649,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401874836",
@@ -5404,7 +5668,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5413,7 +5677,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878910",
@@ -5485,7 +5750,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5494,7 +5759,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/152.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875504",
@@ -5512,7 +5778,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5521,7 +5787,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/145.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401878739",
@@ -5620,7 +5887,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5629,7 +5896,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401875118",
@@ -5647,7 +5915,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5656,7 +5924,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ger.1-401884697",
@@ -5674,7 +5943,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5683,7 +5952,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878909",
@@ -5755,7 +6025,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5764,7 +6034,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875507",
@@ -5782,7 +6053,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5791,7 +6062,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879204",
@@ -5836,7 +6108,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5845,7 +6117,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401875045",
@@ -5863,7 +6136,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5872,7 +6145,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882766",
@@ -6147,7 +6421,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6156,7 +6430,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/552.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-bel.1-401878907",
@@ -6201,7 +6476,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6210,7 +6485,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ned.1-401875505",
@@ -6228,7 +6504,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6237,7 +6513,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-ita.1-401874777",
@@ -6255,7 +6532,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6264,7 +6541,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882763",
@@ -6309,7 +6587,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6318,7 +6596,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "football-nfl-401873135",
