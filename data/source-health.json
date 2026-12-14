@@ -1,7 +1,6 @@
 {
-  "updated": "2026-12-13T12:21:08.588137+00:00",
+  "updated": "2026-12-14T02:29:50.320548+00:00",
   "collection_dates": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
@@ -15,50 +14,42 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
   ],
-  "total_events": 256,
+  "total_events": 342,
   "by_category": {
-    "soccer-ita.1": 21,
-    "soccer-esp.1": 20,
-    "soccer-por.1": 17,
-    "football-nfl": 31,
     "soccer-uefa.champions": 18,
+    "soccer-eng.2": 48,
+    "soccer-esp.1": 21,
+    "soccer-uefa.europa": 18,
+    "football-nfl": 45,
+    "soccer-ger.1": 18,
+    "soccer-ita.1": 20,
     "soccer-fra.1": 9,
-    "soccer-eng.2": 23,
-    "soccer-eng.1": 20,
-    "soccer-bel.1": 17,
-    "soccer-ned.1": 16,
-    "darts": 52,
-    "soccer-ger.1": 12
+    "soccer-bel.1": 27,
+    "soccer-por.1": 19,
+    "soccer-eng.1": 30,
+    "soccer-ned.1": 17,
+    "darts": 52
   },
   "failed_sources": {
-    "rugby": 15,
-    "rugby-urc": 15,
-    "rugby-autumn": 15,
-    "rugby-nations": 15,
-    "rugby-premiership": 15,
-    "rugby-top14": 15,
-    "rugby-champions": 15,
-    "soccer-esp.1": 8,
-    "soccer-ger.1": 10,
-    "soccer-ita.1": 10,
-    "soccer-fra.1": 9,
-    "soccer-por.1": 9,
-    "soccer-ned.1": 6,
-    "soccer-bel.1": 6,
-    "soccer-eng.2": 8,
-    "soccer-uefa.europa": 7,
-    "racing-f1": 1
+    "rugby": 20,
+    "rugby-urc": 20,
+    "rugby-autumn": 20,
+    "rugby-nations": 20,
+    "rugby-premiership": 20,
+    "rugby-top14": 20,
+    "rugby-champions": 20
   },
   "failed_source_dates": [
     {
       "source": "rugby",
-      "date": "2026-12-07",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby",
       "date": "2026-12-08",
       "message": "HTTP Error 400: Bad Request"
     },
@@ -128,8 +119,33 @@
       "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "rugby-urc",
-      "date": "2026-12-07",
+      "source": "rugby",
+      "date": "2026-12-22",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-23",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-24",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-25",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-26",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-27",
       "message": "HTTP Error 400: Bad Request"
     },
     {
@@ -203,8 +219,33 @@
       "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "rugby-autumn",
-      "date": "2026-12-07",
+      "source": "rugby-urc",
+      "date": "2026-12-22",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-23",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-24",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-25",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-26",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-27",
       "message": "HTTP Error 400: Bad Request"
     },
     {
@@ -278,8 +319,33 @@
       "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "rugby-nations",
-      "date": "2026-12-07",
+      "source": "rugby-autumn",
+      "date": "2026-12-22",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-23",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-24",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-25",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-26",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-27",
       "message": "HTTP Error 400: Bad Request"
     },
     {
@@ -353,8 +419,33 @@
       "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "rugby-premiership",
-      "date": "2026-12-07",
+      "source": "rugby-nations",
+      "date": "2026-12-22",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-23",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-24",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-25",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-26",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-27",
       "message": "HTTP Error 400: Bad Request"
     },
     {
@@ -428,8 +519,33 @@
       "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "rugby-top14",
-      "date": "2026-12-07",
+      "source": "rugby-premiership",
+      "date": "2026-12-22",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-23",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-24",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-25",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-26",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-27",
       "message": "HTTP Error 400: Bad Request"
     },
     {
@@ -475,7 +591,7 @@
     {
       "source": "rugby-top14",
       "date": "2026-12-16",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-top14",
@@ -500,12 +616,37 @@
     {
       "source": "rugby-top14",
       "date": "2026-12-21",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "rugby-champions",
-      "date": "2026-12-07",
-      "message": "HTTP Error 403: Forbidden"
+      "source": "rugby-top14",
+      "date": "2026-12-22",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-23",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-24",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-25",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-26",
+      "message": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-27",
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-champions",
@@ -520,22 +661,22 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-10",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-11",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-12",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-13",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-champions",
@@ -550,7 +691,7 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-16",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-champions",
@@ -570,452 +711,50 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-20",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-21",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "soccer-esp.1",
-      "date": "2026-12-09",
-      "message": "HTTP Error 403: Forbidden"
+      "source": "rugby-champions",
+      "date": "2026-12-22",
+      "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "soccer-esp.1",
-      "date": "2026-12-11",
-      "message": "HTTP Error 403: Forbidden"
+      "source": "rugby-champions",
+      "date": "2026-12-23",
+      "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "soccer-esp.1",
-      "date": "2026-12-13",
-      "message": "HTTP Error 403: Forbidden"
+      "source": "rugby-champions",
+      "date": "2026-12-24",
+      "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "soccer-esp.1",
-      "date": "2026-12-15",
-      "message": "HTTP Error 403: Forbidden"
+      "source": "rugby-champions",
+      "date": "2026-12-25",
+      "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "soccer-esp.1",
-      "date": "2026-12-16",
-      "message": "HTTP Error 403: Forbidden"
+      "source": "rugby-champions",
+      "date": "2026-12-26",
+      "message": "HTTP Error 400: Bad Request"
     },
     {
-      "source": "soccer-esp.1",
-      "date": "2026-12-17",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-esp.1",
-      "date": "2026-12-18",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-esp.1",
-      "date": "2026-12-19",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-08",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-10",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-11",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-12",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-14",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-16",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-17",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-18",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-19",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ger.1",
-      "date": "2026-12-20",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-08",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-09",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-10",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-13",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-14",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-15",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-18",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-19",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-20",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-21",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-07",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-08",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-13",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-14",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-15",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-16",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-19",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-20",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-fra.1",
-      "date": "2026-12-21",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-08",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-09",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-10",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-15",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-16",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-17",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-18",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-20",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-por.1",
-      "date": "2026-12-21",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ned.1",
-      "date": "2026-12-07",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ned.1",
-      "date": "2026-12-08",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ned.1",
-      "date": "2026-12-11",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ned.1",
-      "date": "2026-12-13",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ned.1",
-      "date": "2026-12-14",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-ned.1",
-      "date": "2026-12-17",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-07",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-11",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-18",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-19",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-20",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-21",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-08",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-09",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-10",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-11",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-13",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-14",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-17",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-21",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-uefa.europa",
-      "date": "2026-12-10",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-uefa.europa",
-      "date": "2026-12-11",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-uefa.europa",
-      "date": "2026-12-12",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-uefa.europa",
-      "date": "2026-12-15",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-uefa.europa",
-      "date": "2026-12-16",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-uefa.europa",
-      "date": "2026-12-19",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "soccer-uefa.europa",
-      "date": "2026-12-20",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-08",
-      "message": "HTTP Error 403: Forbidden"
+      "source": "rugby-champions",
+      "date": "2026-12-27",
+      "message": "HTTP Error 400: Bad Request"
     }
   ],
-  "carried_forward_fixtures": [
-    "soccer-esp.1-401882776",
-    "soccer-ned.1-401875518",
-    "soccer-ned.1-401875512",
-    "soccer-ita.1-401874766",
-    "soccer-fra.1-401876372",
-    "soccer-eng.2-401880096",
-    "soccer-esp.1-401882774",
-    "soccer-ned.1-401875519",
-    "soccer-fra.1-401876369",
-    "soccer-ita.1-401874761",
-    "soccer-esp.1-401882768",
-    "soccer-ned.1-401875520",
-    "soccer-ita.1-401875028",
-    "soccer-fra.1-401876368",
-    "soccer-esp.1-401882769",
-    "soccer-ita.1-401875032",
-    "soccer-ita.1-401874783",
-    "soccer-ita.1-401875016",
-    "soccer-ger.1-401884700",
-    "soccer-ita.1-401874996",
-    "soccer-bel.1-401878914",
-    "soccer-esp.1-401882758",
-    "soccer-ita.1-401874973",
-    "soccer-ger.1-401884698",
-    "soccer-ger.1-401884696",
-    "soccer-ger.1-401884695",
-    "soccer-ger.1-401884692",
-    "soccer-bel.1-401878915",
-    "soccer-esp.1-401882757",
-    "soccer-ita.1-401875044",
-    "soccer-bel.1-401878913",
-    "soccer-esp.1-401882760",
-    "soccer-ger.1-401884699",
-    "soccer-bel.1-401878911",
-    "soccer-bel.1-401878912",
-    "soccer-ita.1-401874813",
-    "soccer-esp.1-401882762",
-    "soccer-ita.1-401874836",
-    "soccer-bel.1-401878910",
-    "soccer-ita.1-401874785",
-    "soccer-ita.1-401875118",
-    "soccer-ger.1-401884697",
-    "soccer-bel.1-401878909",
-    "soccer-por.1-401885361",
-    "soccer-ger.1-401884694",
-    "soccer-ita.1-401875045",
-    "soccer-bel.1-401878908",
-    "soccer-por.1-401885365",
-    "soccer-bel.1-401878907",
-    "soccer-ger.1-401884693",
-    "soccer-ita.1-401874777",
-    "soccer-por.1-401885359",
-    "soccer-por.1-401885360",
-    "soccer-por.1-401885362"
-  ],
+  "carried_forward_fixtures": [],
   "gaa_crest_source": {
     "matched_team_appearances": 0,
     "missing_clubs": []
   },
   "source_requests": [
-    {
-      "source": "golf-pga",
-      "date": "2026-12-07",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261207&limit=250"
-    },
     {
       "source": "golf-pga",
       "date": "2026-12-08",
@@ -1115,11 +854,46 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "golf-euro",
-      "date": "2026-12-07",
+      "source": "golf-pga",
+      "date": "2026-12-22",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "golf-pga",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "golf-pga",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "golf-pga",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "golf-pga",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "golf-pga",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "golf-euro",
@@ -1220,11 +994,46 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "golf-lpga",
-      "date": "2026-12-07",
+      "source": "golf-euro",
+      "date": "2026-12-22",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "golf-euro",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "golf-euro",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "golf-euro",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "golf-euro",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "golf-euro",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "golf-lpga",
@@ -1325,11 +1134,46 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-eng.1",
-      "date": "2026-12-07",
+      "source": "golf-lpga",
+      "date": "2026-12-22",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "golf-lpga",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "golf-lpga",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "golf-lpga",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "golf-lpga",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "golf-lpga",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-eng.1",
@@ -1430,11 +1274,46 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-uefa.champions",
-      "date": "2026-12-07",
+      "source": "soccer-eng.1",
+      "date": "2026-12-22",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-eng.1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-eng.1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-eng.1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-eng.1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 7,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-eng.1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 3,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-uefa.champions",
@@ -1535,11 +1414,46 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-fifa.world",
-      "date": "2026-12-07",
+      "source": "soccer-uefa.champions",
+      "date": "2026-12-22",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-uefa.champions",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-uefa.champions",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-uefa.champions",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-uefa.champions",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-uefa.champions",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-fifa.world",
@@ -1640,11 +1554,46 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-nations",
-      "date": "2026-12-07",
+      "source": "soccer-fifa.world",
+      "date": "2026-12-22",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-fifa.world",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-fifa.world",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-fifa.world",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-fifa.world",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-fifa.world",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-nations",
@@ -1745,11 +1694,46 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "football-nfl",
-      "date": "2026-12-07",
+      "source": "soccer-nations",
+      "date": "2026-12-22",
       "status": "ok",
-      "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261207&limit=250"
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-nations",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-nations",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-nations",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-nations",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-nations",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "football-nfl",
@@ -1846,750 +1830,1030 @@
       "source": "football-nfl",
       "date": "2026-12-21",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "rugby",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
+      "source": "football-nfl",
+      "date": "2026-12-22",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261222&limit=250"
     },
     {
-      "source": "rugby",
-      "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
+      "source": "football-nfl",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261223&limit=250"
     },
     {
-      "source": "rugby",
-      "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-urc",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-premiership",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-top14",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "rugby-champions",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-esp.1",
-      "date": "2026-12-07",
+      "source": "football-nfl",
+      "date": "2026-12-24",
       "status": "ok",
       "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "football-nfl",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 3,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "football-nfl",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "football-nfl",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 10,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250"
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-08",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-09",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-10",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-11",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-12",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-13",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-08",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-09",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-10",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-11",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-12",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-13",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-urc",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-08",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-09",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-10",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-11",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-12",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-13",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-autumn",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-08",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-09",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-10",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-11",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-12",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-13",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-nations",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-08",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-09",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-10",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-11",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-12",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-13",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-premiership",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-08",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-09",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-10",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-11",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-12",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-13",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-top14",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-08",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-09",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-10",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-11",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-12",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-13",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
+    },
+    {
+      "source": "rugby-champions",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 400: Bad Request",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
@@ -2601,9 +2865,9 @@
     {
       "source": "soccer-esp.1",
       "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261209&limit=250"
     },
     {
       "source": "soccer-esp.1",
@@ -2615,9 +2879,9 @@
     {
       "source": "soccer-esp.1",
       "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261211&limit=250"
     },
     {
       "source": "soccer-esp.1",
@@ -2629,9 +2893,9 @@
     {
       "source": "soccer-esp.1",
       "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 4,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213&limit=250"
     },
     {
       "source": "soccer-esp.1",
@@ -2643,37 +2907,37 @@
     {
       "source": "soccer-esp.1",
       "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261215&limit=250"
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261216&limit=250"
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261217&limit=250"
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261218&limit=250"
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 4,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219&limit=250"
     },
     {
       "source": "soccer-esp.1",
@@ -2690,18 +2954,53 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-ger.1",
-      "date": "2026-12-07",
+      "source": "soccer-esp.1",
+      "date": "2026-12-22",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261208&limit=250"
     },
     {
       "source": "soccer-ger.1",
@@ -2713,23 +3012,23 @@
     {
       "source": "soccer-ger.1",
       "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261210&limit=250"
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261211&limit=250"
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 5,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=250"
     },
     {
       "source": "soccer-ger.1",
@@ -2741,9 +3040,9 @@
     {
       "source": "soccer-ger.1",
       "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261214&limit=250"
     },
     {
       "source": "soccer-ger.1",
@@ -2755,37 +3054,37 @@
     {
       "source": "soccer-ger.1",
       "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261216&limit=250"
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261217&limit=250"
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261218&limit=250"
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 5,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=250"
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 3,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261220&limit=250"
     },
     {
       "source": "soccer-ger.1",
@@ -2795,32 +3094,67 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-ita.1",
-      "date": "2026-12-07",
+      "source": "soccer-ger.1",
+      "date": "2026-12-22",
       "status": "ok",
-      "count": 2,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261207&limit=250"
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-ita.1",
       "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261208&limit=250"
     },
     {
       "source": "soccer-ita.1",
       "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261209&limit=250"
     },
     {
       "source": "soccer-ita.1",
       "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261210&limit=250"
     },
     {
       "source": "soccer-ita.1",
@@ -2839,23 +3173,23 @@
     {
       "source": "soccer-ita.1",
       "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 4,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=250"
     },
     {
       "source": "soccer-ita.1",
       "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 2,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261214&limit=250"
     },
     {
       "source": "soccer-ita.1",
       "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261215&limit=250"
     },
     {
       "source": "soccer-ita.1",
@@ -2874,44 +3208,79 @@
     {
       "source": "soccer-ita.1",
       "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 2,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=250"
     },
     {
       "source": "soccer-ita.1",
       "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 3,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250"
     },
     {
       "source": "soccer-ita.1",
       "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 5,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250"
     },
     {
       "source": "soccer-ita.1",
       "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-fra.1",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "source": "soccer-ita.1",
+      "date": "2026-12-22",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261208&limit=250"
     },
     {
       "source": "soccer-fra.1",
@@ -2944,30 +3313,30 @@
     {
       "source": "soccer-fra.1",
       "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 3,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261213&limit=250"
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261214&limit=250"
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261215&limit=250"
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261216&limit=250"
     },
     {
       "source": "soccer-fra.1",
@@ -2986,51 +3355,86 @@
     {
       "source": "soccer-fra.1",
       "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261219&limit=250"
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261220&limit=250"
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-por.1",
-      "date": "2026-12-07",
+      "source": "soccer-fra.1",
+      "date": "2026-12-22",
       "status": "ok",
-      "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261207&limit=250"
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261208&limit=250"
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261209&limit=250"
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261210&limit=250"
     },
     {
       "source": "soccer-por.1",
@@ -3063,30 +3467,30 @@
     {
       "source": "soccer-por.1",
       "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261215&limit=250"
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261216&limit=250"
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261217&limit=250"
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261218&limit=250"
     },
     {
       "source": "soccer-por.1",
@@ -3098,30 +3502,65 @@
     {
       "source": "soccer-por.1",
       "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 3,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261220&limit=250"
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 2,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-ned.1",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "source": "soccer-por.1",
+      "date": "2026-12-22",
+      "status": "ok",
+      "count": 2,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-ned.1",
       "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261208&limit=250"
     },
     {
       "source": "soccer-ned.1",
@@ -3140,9 +3579,9 @@
     {
       "source": "soccer-ned.1",
       "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261211&limit=250"
     },
     {
       "source": "soccer-ned.1",
@@ -3154,16 +3593,16 @@
     {
       "source": "soccer-ned.1",
       "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 5,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261213&limit=250"
     },
     {
       "source": "soccer-ned.1",
       "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261214&limit=250"
     },
     {
       "source": "soccer-ned.1",
@@ -3182,9 +3621,9 @@
     {
       "source": "soccer-ned.1",
       "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261217&limit=250"
     },
     {
       "source": "soccer-ned.1",
@@ -3215,11 +3654,46 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "soccer-bel.1",
-      "date": "2026-12-07",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "source": "soccer-ned.1",
+      "date": "2026-12-22",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-bel.1",
@@ -3245,9 +3719,9 @@
     {
       "source": "soccer-bel.1",
       "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261211&limit=250"
     },
     {
       "source": "soccer-bel.1",
@@ -3294,65 +3768,100 @@
     {
       "source": "soccer-bel.1",
       "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261218&limit=250"
     },
     {
       "source": "soccer-bel.1",
       "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 4,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261219&limit=250"
     },
     {
       "source": "soccer-bel.1",
       "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 4,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250"
     },
     {
       "source": "soccer-bel.1",
       "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-07",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261221&limit=250"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-22",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 5,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 4,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-eng.2",
       "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 8,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261208&limit=250"
     },
     {
       "source": "soccer-eng.2",
       "date": "2026-12-09",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 4,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261209&limit=250"
     },
     {
       "source": "soccer-eng.2",
       "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261210&limit=250"
     },
     {
       "source": "soccer-eng.2",
       "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261211&limit=250"
     },
     {
       "source": "soccer-eng.2",
@@ -3364,16 +3873,16 @@
     {
       "source": "soccer-eng.2",
       "date": "2026-12-13",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261213&limit=250"
     },
     {
       "source": "soccer-eng.2",
       "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261214&limit=250"
     },
     {
       "source": "soccer-eng.2",
@@ -3392,9 +3901,9 @@
     {
       "source": "soccer-eng.2",
       "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261217&limit=250"
     },
     {
       "source": "soccer-eng.2",
@@ -3420,16 +3929,51 @@
     {
       "source": "soccer-eng.2",
       "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-uefa.europa",
-      "date": "2026-12-07",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261221&limit=250"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-22",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 12,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "soccer-uefa.europa",
@@ -3448,23 +3992,23 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-10",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 18,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=250"
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-11",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261211&limit=250"
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-12",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261212&limit=250"
     },
     {
       "source": "soccer-uefa.europa",
@@ -3483,16 +4027,16 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261215&limit=250"
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261216&limit=250"
     },
     {
       "source": "soccer-uefa.europa",
@@ -3511,16 +4055,16 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-19",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261219&limit=250"
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261220&limit=250"
     },
     {
       "source": "soccer-uefa.europa",
@@ -3530,18 +4074,53 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261221&limit=250"
     },
     {
-      "source": "racing-f1",
-      "date": "2026-12-07",
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-22",
       "status": "ok",
       "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261207&limit=250"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261227&limit=250"
     },
     {
       "source": "racing-f1",
       "date": "2026-12-08",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261208&limit=250"
     },
     {
       "source": "racing-f1",
@@ -3633,11 +4212,53 @@
       "status": "ok",
       "count": 0,
       "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261221&limit=250"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-22",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261227&limit=250"
     }
   ],
-  "successful_requests": 196,
-  "failed_requests": 179,
-  "verified_start_times": 256,
+  "successful_requests": 360,
+  "failed_requests": 140,
+  "verified_start_times": 342,
   "coverage_only": 0,
   "cross_referenced": 13,
   "official_schedule_issues": [],
@@ -3646,11 +4267,6 @@
     "missing_curated": [],
     "missing_curated_channels": [],
     "rugby_by_day": {
-      "2026-12-07": {
-        "total": 0,
-        "with_tv": 0,
-        "without_tv": 0
-      },
       "2026-12-08": {
         "total": 0,
         "with_tv": 0,
@@ -3720,10 +4336,39 @@
         "total": 0,
         "with_tv": 0,
         "without_tv": 0
+      },
+      "2026-12-22": {
+        "total": 0,
+        "with_tv": 0,
+        "without_tv": 0
+      },
+      "2026-12-23": {
+        "total": 0,
+        "with_tv": 0,
+        "without_tv": 0
+      },
+      "2026-12-24": {
+        "total": 0,
+        "with_tv": 0,
+        "without_tv": 0
+      },
+      "2026-12-25": {
+        "total": 0,
+        "with_tv": 0,
+        "without_tv": 0
+      },
+      "2026-12-26": {
+        "total": 0,
+        "with_tv": 0,
+        "without_tv": 0
+      },
+      "2026-12-27": {
+        "total": 0,
+        "with_tv": 0,
+        "without_tv": 0
       }
     },
     "no_rugby_dates": [
-      "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
@@ -3737,7 +4382,13 @@
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27"
     ]
   },
   "tv_confirmed": 56,
@@ -3795,10 +4446,10 @@
       "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
     }
   ],
-  "tv_unconfirmed": 200,
+  "tv_unconfirmed": 286,
   "f1_official_sessions": 0,
   "golf_verified_coverage_sessions": 0,
-  "unverified_start_times": 150,
+  "unverified_start_times": 290,
   "conflicts": [],
   "limitations": [
     "Empty API results do not prove no events are scheduled.",
