@@ -1,0 +1,29 @@
+/* Shared competition navigation. Styles are scoped to this feature. */
+.competition-link,.competition-secondary{display:inline-flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;line-height:1.2;font-weight:700;font-size:12px;color:#b9f4dc;background:#122e39;border:1px solid #477b82;border-radius:8px;padding:7px 10px;white-space:nowrap;min-height:32px}
+.competition-link:hover,.competition-secondary:hover{background:#1d4650;border-color:#94e6ca;color:#e9fff7}
+.competition-link:focus-visible,.competition-secondary:focus-visible{outline:2px solid #a2ed8b;outline-offset:3px}
+.competition-link span,.competition-secondary span{font-size:12px}
+.competition-group-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.competition-group-meta .competition-link{padding:4px 8px;min-height:28px;font-size:11px}
+.compact-single-label .competition-link{margin-left:auto}
+.event-main .competition-link{margin-top:5px}
+.fixture .meta .competition-link{font-size:11px;padding:5px 8px;min-height:28px}
+.fixture .meta .competition-name{min-width:0;overflow-wrap:anywhere;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.competition-directory{padding:0 2px 12px}
+.competition-intro{font-size:13px;color:#aabed0;margin:6px 0 22px;line-height:1.5}
+.competition-section{margin:0 0 23px}
+.competition-section h3{font-size:16px;margin:0 0 10px;color:#e6f4f3;font-weight:750}
+.competition-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:10px}
+.competition-card{border:1px solid #345266;background:#142637;border-radius:13px;padding:14px;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.competition-card-title{display:flex;flex-direction:column;gap:4px;min-width:0}
+.competition-card-title strong{font-size:16px;line-height:1.35;color:#f0f7ff}
+.competition-card-title small{font-size:12px;color:#abc1cf}
+.competition-actions{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.competition-actions .competition-link,.competition-actions .competition-secondary{min-height:38px}
+.competition-secondary{color:#c3d6e5;background:transparent;border-color:#4b6175}
+#sportChips[hidden],#status[hidden]{display:none!important}
+@media(max-width:650px){.competition-group-meta{gap:4px}.competition-group-meta .competition-link{font-size:10px;padding:4px 5px;min-height:26px}.competition-card{padding:13px}.competition-grid{grid-template-columns:1fr}}
+
+/* Allow the extra navigation item to wrap on compact desktop layouts. */
+@media(max-width:950px){.site-header{flex-wrap:wrap;gap:10px}.site-header .header-actions{flex-wrap:wrap;min-width:0}.site-header .view-nav{flex-wrap:wrap;min-width:0}}
+@media(max-width:700px){.site-header .header-actions{width:100%;flex-direction:row;align-items:center;justify-content:space-between;gap:6px}.site-header .view-nav{min-width:0;flex:1 1 255px}.site-header .view-nav button{white-space:normal}.site-header .header-settings-stack{margin-left:auto}}
