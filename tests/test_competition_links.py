@@ -16,8 +16,8 @@ class CompetitionTests(unittest.TestCase):
  def test_both_views_use_native_shared_view(self):
   for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
    text=page.read_text()
-   self.assertIn('href="'+prefix+'competition-links.css?v=8"',text)
-   self.assertIn('src="'+prefix+'competition-links.js?v=8"',text)
+   self.assertIn('href="'+prefix+'competition-links.css?v=9"',text)
+   self.assertIn('src="'+prefix+'competition-links.js?v=9"',text)
    self.assertIn('data-view="competitions"',text)
    self.assertIn('SportSheetCompetitionLinks?.mount(',text)
    self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
