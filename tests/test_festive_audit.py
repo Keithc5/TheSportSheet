@@ -100,8 +100,34 @@ Premier League, Sky Sports Golf (13:30)
   reports=fetch.audit_expected(records,dates,reference)
   for report in reports:
    if report["category"] in ("rugby-urc","rugby-premiership","rugby-top14","darts","gaa"):
-    self.assertEqual(report["expected"],report["exact_start_times"],report)
+    self.assertEqual(report["expected"],report["exact_start_times"]+report["matched_estimated_slots"],report)
     self.assertFalse(report["missing"])
   fetch.validate_output(records)
+
+ def test_darts_match_level_inventory_and_estimated_times(self):
+  dates=[dt.date(2026,12,22),dt.date(2026,12,23)]
+  rows,issues=fetch.curated_fixtures(dates)
+  self.assertFalse(issues)
+  darts=[e for e in rows if e["category"]=="darts"]
+  self.assertEqual(len(darts),16)
+  self.assertTrue(all(" vs " in e["name"] and e.get("estimated_start") and e["verification"]=="estimated" and not e.get("session") for e in darts))
+  sessions={}
+  for e in darts:sessions.setdefault(e["session_start"],[]).append(e["match_order"])
+  self.assertEqual(len(sessions),4)
+  self.assertTrue(all(sorted(order)==[1,2,3,4] for order in sessions.values()))
+  ref=fetch.expected_reference()
+  group=next(g for g in ref["groups"] if g["id"]=="darts-round2-matches")
+  report=fetch.audit_expected(darts,dates,{"groups":[group]})[0]
+  self.assertEqual(report["matched"],16)
+  self.assertEqual(report["matched_estimated_slots"],16)
+  self.assertEqual(report["exact_start_times"],0)
+  broken=[dict(e) for e in darts]
+  broken[0]["estimated_start"]=False
+  report=fetch.audit_expected(broken,dates,{"groups":[group]})[0]
+  self.assertEqual(report["matched_estimated_slots"],15)
+  self.assertEqual(len(report["time_mismatches"]),1)
+  report=fetch.audit_expected(darts[1:],dates,{"groups":[group]})[0]
+  self.assertEqual(report["matched"],15)
+  self.assertEqual(len(report["missing"]),1)
 
 if __name__=="__main__":unittest.main()

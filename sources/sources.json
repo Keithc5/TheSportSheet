@@ -652,6 +652,43 @@
       "notes": "Two senior semi-finals January 3 confirmed; lower-tier fixtures tracked separately.",
       "last_checked": "2026-12-22",
       "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "pdc-worlds-round2-order-2026",
+      "name": "PDC official World Championship order of play (round two)",
+      "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
+      "type": "official-website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "fixtures",
+        "fixture_order",
+        "session_start"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "16 named matches confirmed 22–23 December. Refresh order of play daily; later-round session-only placeholders must be replaced as individual matches are announced.",
+      "last_checked": "2026-12-22",
+      "code": "data/verified-fixtures.json; data/expected-fixtures.json"
+    },
+    {
+      "id": "dartcloud-worlds-2026",
+      "name": "DartCloud World Championship schedule",
+      "url": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
+      "type": "website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "fixtures",
+        "estimated_match_start_times"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "Round 2 match time estimates from CET converted to GMT; not guaranteed match times or proof of future official session allocation.",
+      "last_checked": "2026-12-22",
+      "code": "data/verified-fixtures.json; data/expected-fixtures.json"
     }
   ]
 }
