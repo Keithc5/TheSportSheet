@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:08:53.747913+00:00",
+  "updated": "2026-12-22T10:53:51.718521+00:00",
   "collection_dates": [
     "2026-12-16",
     "2026-12-17",
@@ -21,9 +21,9 @@
     "2027-01-02",
     "2027-01-03"
   ],
-  "total_events": 327,
+  "total_events": 339,
   "by_category": {
-    "darts": 48,
+    "darts": 60,
     "football-nfl": 46,
     "soccer-ita.1": 20,
     "soccer-ned.1": 9,
@@ -4059,13 +4059,64 @@
   "successful_requests": 342,
   "failed_requests": 133,
   "empty_successful_requests": 283,
-  "timestamped_start_times": 323,
-  "verified_start_times": 112,
+  "timestamped_start_times": 335,
+  "verified_start_times": 108,
   "coverage_only": 0,
   "pending_kickoffs": 4,
-  "cross_referenced": 100,
+  "estimated_match_starts": 40,
+  "darts_sessions_awaiting_order_of_play": [
+    {
+      "name": "World Championship \u2014 Round 3 afternoon",
+      "start": "2026-12-27T12:30:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Round 3 evening",
+      "start": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Round 3 afternoon",
+      "start": "2026-12-28T12:30:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Round 3 evening",
+      "start": "2026-12-28T19:00:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Round 3 afternoon",
+      "start": "2026-12-29T12:30:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Rounds 3 and 4 evening",
+      "start": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Round 4 afternoon",
+      "start": "2026-12-30T12:30:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Round 4 evening",
+      "start": "2026-12-30T19:00:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Quarter-finals afternoon",
+      "start": "2027-01-01T12:30:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Quarter-finals evening",
+      "start": "2027-01-01T19:00:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Semi-finals",
+      "start": "2027-01-02T19:30:00+00:00"
+    },
+    {
+      "name": "World Championship \u2014 Final",
+      "start": "2027-01-03T20:00:00+00:00"
+    }
+  ],
+  "cross_referenced": 96,
   "official_schedule_issues": [],
-  "curated_fixtures": 90,
+  "curated_fixtures": 102,
   "inventory": {
     "missing_curated": [],
     "missing_curated_channels": [],
@@ -4202,6 +4253,7 @@
         "expected": 14,
         "matched": 14,
         "exact_start_times": 14,
+        "matched_estimated_slots": 0,
         "recall_pct": 100.0,
         "missing": [],
         "time_mismatches": [],
@@ -4227,6 +4279,7 @@
         "expected": 10,
         "matched": 10,
         "exact_start_times": 10,
+        "matched_estimated_slots": 0,
         "recall_pct": 100.0,
         "missing": [],
         "time_mismatches": [],
@@ -4251,6 +4304,7 @@
         "expected": 14,
         "matched": 14,
         "exact_start_times": 14,
+        "matched_estimated_slots": 0,
         "recall_pct": 100.0,
         "missing": [],
         "time_mismatches": [],
@@ -4263,11 +4317,6 @@
         "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
         "checked_at": "2026-12-22",
         "covered_dates": [
-          "2026-12-22",
-          "2026-12-23",
-          "2026-12-24",
-          "2026-12-25",
-          "2026-12-26",
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
@@ -4277,9 +4326,10 @@
           "2027-01-02",
           "2027-01-03"
         ],
-        "expected": 16,
-        "matched": 16,
-        "exact_start_times": 16,
+        "expected": 12,
+        "matched": 12,
+        "exact_start_times": 12,
+        "matched_estimated_slots": 0,
         "recall_pct": 100.0,
         "missing": [],
         "time_mismatches": [],
@@ -4297,6 +4347,7 @@
         "expected": 2,
         "matched": 2,
         "exact_start_times": 2,
+        "matched_estimated_slots": 0,
         "recall_pct": 100.0,
         "missing": [],
         "time_mismatches": [],
@@ -4322,6 +4373,7 @@
         "expected": 30,
         "matched": 30,
         "exact_start_times": 30,
+        "matched_estimated_slots": 0,
         "recall_pct": 100.0,
         "missing": [],
         "time_mismatches": [],
@@ -4343,6 +4395,26 @@
         "expected": 16,
         "matched": 16,
         "exact_start_times": 16,
+        "matched_estimated_slots": 0,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
+      },
+      {
+        "group": "darts-round2-matches",
+        "category": "darts",
+        "competition": "PDC World Championship",
+        "source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
+        "checked_at": "2026-12-22",
+        "covered_dates": [
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "expected": 16,
+        "matched": 16,
+        "exact_start_times": 0,
+        "matched_estimated_slots": 16,
         "recall_pct": 100.0,
         "missing": [],
         "time_mismatches": [],
@@ -4418,7 +4490,7 @@
       }
     ]
   },
-  "tv_confirmed": 103,
+  "tv_confirmed": 115,
   "nfl_tv_source": {
     "status": "ok",
     "count": 9,
@@ -4480,6 +4552,7 @@
     "Single-source ESPN fixture times are provisional, not independently confirmed.",
     "NFL Sky Sports broadcast selections are refreshed from the dated weekly Sky guide with verified fallback records; unlisted games are not assumed to be on Sky.",
     "Coverage is measured only for dated independent inventory windows; all other competition/date coverage is unknown.",
+    "Darts individual match starts are estimates unless explicitly confirmed; sessions without announced order of play remain placeholders.",
     "TV channels are only confirmed when supplied by a verified, dated source; blank means unconfirmed, not unavailable."
   ]
 }
