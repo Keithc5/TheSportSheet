@@ -1,58 +1,93 @@
-/* Curated live information links, shared by desktop and installable mobile app.
-   These are source-owned pages, not scraped or cached standings/results. */
+/* Native, shared competition views. Data is refreshed with the fixture feed. */
 (function(root,factory){
- const api=factory();
- if(typeof module==='object'&&module.exports)module.exports=api;
- else root.SportSheetCompetitionLinks=api;
+ const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.SportSheetCompetitionLinks=api;
 })(typeof globalThis==='object'?globalThis:this,function(){
  'use strict';
  const tables=Object.freeze({
-  'soccer-eng.1':{name:'Premier League',group:'Domestic leagues',provider:'Premier League',url:'https://www.premierleague.com/en/tables/premier-league'},
-  'soccer-eng.2':{name:'EFL Championship',group:'Domestic leagues',provider:'Sky Sports',url:'https://www.skysports.com/championship-table'},
-  'soccer-esp.1':{name:'La Liga',group:'Domestic leagues',provider:'La Liga',url:'https://www.laliga.com/en-GB/laliga-easports/standing'},
-  'soccer-ger.1':{name:'Bundesliga',group:'Domestic leagues',provider:'Bundesliga',url:'https://www.bundesliga.com/en/bundesliga/table'},
-  'soccer-ita.1':{name:'Serie A',group:'Domestic leagues',provider:'Sky Sports',url:'https://www.skysports.com/serie-a-table'},
-  'soccer-fra.1':{name:'Ligue 1',group:'Domestic leagues',provider:'Sky Sports',url:'https://www.skysports.com/ligue-1-table'},
-  'soccer-por.1':{name:'Primeira Liga',group:'Domestic leagues',provider:'Liga Portugal',url:'https://www.ligaportugal.pt/competicao/liga-portugal-betclic/classificacao'},
-  'soccer-ned.1':{name:'Eredivisie',group:'Domestic leagues',provider:'Sky Sports',url:'https://www.skysports.com/eredivisie-table'},
-  'soccer-bel.1':{name:'Belgian Pro League',group:'Domestic leagues',provider:'Flashscore',url:'https://www.flashscore.com/football/belgium/jupiler-pro-league/standings/'},
-  'soccer-uefa.champions':{name:'UEFA Champions League',group:'European & international',provider:'UEFA',url:'https://www.uefa.com/uefachampionsleague/standings/'},
-  'soccer-uefa.europa':{name:'UEFA Europa League',group:'European & international',provider:'UEFA',url:'https://www.uefa.com/uefaeuropaleague/standings/'},
-  'soccer-nations':{name:'UEFA Nations League',group:'European & international',provider:'UEFA',url:'https://www.uefa.com/uefanationsleague/standings/'},
-  'soccer-fifa.world':{name:'FIFA World Cup (group tables)',group:'European & international',provider:'Flashscore',url:'https://www.flashscore.com/football/world/world-championship/standings/'},
-  'soccer-wsl':{name:'Women’s Super League',group:'Women’s football',provider:'WSL Football',url:'https://www.wslfootball.com/standings/wsl'}
+  'soccer-eng.1':{name:'Premier League',group:'Domestic leagues'},
+  'soccer-eng.2':{name:'EFL Championship',group:'Domestic leagues'},
+  'soccer-esp.1':{name:'La Liga',group:'Domestic leagues'},
+  'soccer-ger.1':{name:'Bundesliga',group:'Domestic leagues'},
+  'soccer-ita.1':{name:'Serie A',group:'Domestic leagues'},
+  'soccer-fra.1':{name:'Ligue 1',group:'Domestic leagues'},
+  'soccer-por.1':{name:'Primeira Liga',group:'Domestic leagues'},
+  'soccer-ned.1':{name:'Eredivisie',group:'Domestic leagues'},
+  'soccer-bel.1':{name:'Belgian Pro League',group:'Domestic leagues'},
+  'soccer-uefa.champions':{name:'UEFA Champions League',group:'European & international'},
+  'soccer-uefa.europa':{name:'UEFA Europa League',group:'European & international'},
+  'soccer-nations':{name:'UEFA Nations League',group:'European & international'},
+  'soccer-fifa.world':{name:'FIFA World Cup (group tables)',group:'European & international'},
+  'soccer-wsl':{name:'Women’s Super League',group:'Women’s football'}
  });
- const darts=Object.freeze({name:'PDC World Championship',group:'Darts',provider:'Flashscore',url:'https://www.flashscore.com/darts/world/pdc-world-championship/draw/',type:'draw',
-  alternatives:Object.freeze([
-   {label:'Bracket paths',provider:'Dave Sport',url:'https://dave.sport/darts/world-darts-championship/draw/'},
-   {label:'Official draw',provider:'PDC',url:'https://www.pdc.tv/tournaments/paddy-power-world-darts-championship'}
-  ])});
+ const darts=Object.freeze({name:'PDC World Championship',group:'Darts',type:'draw'});
+ const catalog={...tables,'darts-world':darts};
  const h=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- function forEvent(event){
-  const category=String(event?.category||'');
-  // Never send another darts tournament to the Worlds bracket.
-  if(category==='darts')return /^(?:pdc |paddy power )?world (?:darts )?championship$/i.test(String(event.competition||'').trim())?darts:null;
-  // This category has historically been labelled "International"; only link a
-  // World Cup event to World Cup group tables, never a generic friendly.
-  if(category==='soccer-fifa.world'&&!/world cup/i.test(String(event.competition||'')))return null;
-  return Object.prototype.hasOwnProperty.call(tables,category)?tables[category]:null;
+ function keyForEvent(e){
+  const k=String(e?.category||'');
+  if(k==='darts')return /^(?:pdc |paddy power )?world (?:darts )?championship$/i.test(String(e.competition||'').trim())?'darts-world':null;
+  if(k==='soccer-fifa.world'&&!/world cup/i.test(String(e.competition||'')))return null;
+  return Object.prototype.hasOwnProperty.call(tables,k)?k:null;
  }
- function anchor(item,label,competitionName,css='competition-link'){
-  return '<a class="'+h(css)+'" href="'+h(item.url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+h(label+' for '+competitionName+' on '+item.provider+' (opens in a new tab)')+'" title="'+h(item.provider+' · Opens in a new tab')+'">'+h(label)+' <span aria-hidden="true">↗</span></a>';
- }
- function eventLink(event){
-  const item=forEvent(event);
-  return item?anchor(item,item.type==='draw'?'View draw':'Table',item.name):'';
- }
+ function forEvent(e){return catalog[keyForEvent(e)]||null}
+ function button(key,label,cls='competition-link'){return '<button type="button" class="'+cls+'" data-competition="'+h(key)+'">'+h(label)+'</button>'}
+ function eventLink(e){const k=keyForEvent(e);return k?button(k,k==='darts-world'?'View draw':'Table'):''}
  function renderDirectory(){
-  const groups=['Domestic leagues','European & international','Women’s football','Darts'];
-  const rows=[...Object.values(tables),darts];
-  return '<div class="competition-directory"><p class="competition-intro">Open up-to-date standings and tournament draws at their source. Links open in a new tab.</p>'+groups.map(group=>{
-   return '<section class="competition-section"><h3>'+h(group)+'</h3><div class="competition-grid">'+rows.filter(item=>item.group===group).map(item=>{
-    const alt=(item.alternatives||[]).map(a=>anchor(a,a.label,item.name,'competition-secondary')).join('');
-    return '<article class="competition-card"><div class="competition-card-title"><strong>'+h(item.name)+'</strong><small>'+h(item.provider)+'</small></div><div class="competition-actions">'+anchor(item,item.type==='draw'?'View live draw':'View standings',item.name)+alt+'</div></article>';
-   }).join('')+'</div></section>';
-  }).join('')+'</div>';
+  return '<div class="competition-directory"><p class="competition-intro">League standings and tournament draws, updated with The Sport Sheet.</p>'+['Domestic leagues','European & international','Women’s football','Darts'].map(group=>'<section class="competition-section"><h3>'+h(group)+'</h3><div class="competition-grid">'+Object.entries(catalog).filter(([,v])=>v.group===group).map(([k,v])=>'<button type="button" class="competition-card competition-option" data-competition="'+h(k)+'"><span class="competition-card-title"><strong>'+h(v.name)+'</strong><small>'+(v.type==='draw'?'Tournament bracket':'Standings')+'</small></span><span class="competition-chevron" aria-hidden="true">›</span></button>').join('')+'</div></section>').join('')+'</div>';
  }
- return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory});
+ function timestamp(x){if(!x)return 'Unknown';const d=new Date(x);return isNaN(d)?h(x):h(new Intl.DateTimeFormat('en-IE',{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Dublin'}).format(d))}
+ function meta(data){return '<div class="competition-meta"><span>'+h(data.season||'')+'</span><span>Source: '+h(data.source||'')+'</span><span>Checked '+timestamp(data.checkedAt)+' (Ireland)</span>'+(data.sourceUpdate?'<span>Source update: '+h(data.sourceUpdate)+'</span>':'')+(data.stale?'<span class="competition-warning">Last verified data · latest refresh unavailable</span>':'')+'</div>'}
+ function table(data){
+  return meta(data)+data.groups.map(g=>'<section class="standings-group">'+(data.groups.length>1?'<h3>'+h(g.name)+'</h3>':'')+'<div class="standings-scroll" tabindex="0" role="region" aria-label="'+h(g.name)+' standings"><table class="standings-table"><thead><tr>'+['#','Team','P','W','D','L','GF','GA','GD','Pts'].map((v,i)=>'<th scope="col"'+(i===1?' class="team-col"':'')+'>'+v+'</th>').join('')+'</tr></thead><tbody>'+g.rows.map(r=>'<tr><td>'+h(r.rank)+'</td><th scope="row" class="team-col">'+h(r.team)+'</th>'+['p','w','d','l','gf','ga','gd','pts'].map(k=>'<td'+(k==='pts'?' class="standings-points"':'')+'>'+h(k==='gd'&&r[k]>0?'+'+r[k]:r[k]??'–')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></section>').join('')+'<p class="competition-footnote">P played · W won · D drawn · L lost · GF goals for · GA goals against · GD goal difference · Pts points. Provider ranking and points deductions are preserved.</p>';
+ }
+ const roundNames=['Round 1','Round 2','Round 3','Round 4','Quarter-finals','Semi-finals','Final'];
+ const roundWins=[3,3,4,4,5,6,7];
+ function buildBracket(draw){
+  const norm=s=>String(s||'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+  const resultMap=new Map((draw.results||[]).map(r=>[r.players.map(norm).sort().join('|'),r]));
+  let rounds=[];
+  for(let r=0;r<7;r++){
+   const prev=rounds[r-1],len=64/(2**r);
+   let matches=[];
+   for(let i=0;i<len;i++){
+    const source=r===0?draw.matches[i]:null;
+    const feeders=r===0?[]:[prev[2*i],prev[2*i+1]];
+    const slots=r===0?source.players.map((name,j)=>({name,seed:j===0?source.seed:null,possible:[name]})):feeders.map(m=>m.winner?{...m.winner,possible:[m.winner.name]}:{name:null,possible:m.slots.flatMap(s=>s.possible),from:m.id});
+    let scores=null,winner=null;
+    if(slots.every(s=>s.name)){const result=resultMap.get(slots.map(s=>norm(s.name)).sort().join('|'));if(result){let v=slots.map(s=>result.scores[result.players.findIndex(n=>norm(n)===norm(s.name))]);if(v.every(n=>Number.isInteger(n)&&n>=0)&&Math.max(...v)===roundWins[r]&&Math.min(...v)<roundWins[r]){scores=v;winner=slots[v[0]>v[1]?0:1]}}}
+    matches.push({id:'R'+(r+1)+' · '+(i+1),slots,scores,winner,round:r,index:i});
+   }rounds.push(matches);
+  }return rounds;
+ }
+ function drawView(draw,state){
+  const rounds=buildBracket(draw),r=state.round??(rounds.findIndex(ms=>ms.some(m=>!m.winner))<0?6:rounds.findIndex(ms=>ms.some(m=>!m.winner))),half=state.half||'top';
+  const options=roundNames.map((name,i)=>'<button type="button" class="competition-tab" data-round="'+i+'" aria-pressed="'+(i===r)+'">'+h(name)+'</button>').join('');
+  const total=rounds.flat().filter(m=>m.winner).length;
+  function card(m){
+   const next=m.round<6?'R'+(m.round+2)+' · '+(Math.floor(m.index/2)+1):'Champion';
+   return '<article class="draw-match"><div class="draw-match-heading"><span>'+h(m.id)+'</span><span>'+h(m.winner?'Final':m.slots.every(s=>s.name)?'Scheduled / pending':'To be decided')+'</span></div>'+m.slots.map((s,j)=>'<div class="draw-player '+(m.winner?.name===s.name?'draw-winner':'')+'"><div>'+(s.name?(s.seed?'<small class="draw-seed">'+h(s.seed)+'</small> ':'')+h(s.name):'<span class="draw-tbd">'+h('Winner '+s.from)+'</span>'+(s.possible.length<=4?'<small class="draw-possible">'+s.possible.map(h).join(' / ')+'</small>':''))+'</div><b>'+h(m.scores?.[j]??'–')+'</b></div>').join('')+'<small class="draw-path">'+(m.round<6?'Winner advances to '+next:'Tournament final')+'</small></article>';
+  }
+  const visible=r===6?[6]:[r,r+1,...(r<5?[r+2]:[])];
+  const displayed=visible.map(i=>{let ms=rounds[i];if(i<6)ms=half==='top'?ms.slice(0,ms.length/2):ms.slice(ms.length/2);return '<section class="draw-round"><h3>'+h(roundNames[i])+' <small>First to '+roundWins[i]+' sets</small></h3><div class="draw-matches">'+ms.map(card).join('')+'</div></section>'}).join('');
+  return meta(draw)+'<div class="draw-toolbar"><div class="draw-summary"><strong>'+total+' / 127</strong> matches completed <span>·</span> 128 players</div><div class="draw-halves" aria-label="Draw half">'+['top','bottom'].map(v=>'<button type="button" class="competition-tab" data-half="'+v+'" aria-pressed="'+(half===v)+'">'+(v==='top'?'Top half':'Bottom half')+'</button>').join('')+'</div></div><div class="draw-round-picker" aria-label="Select round">'+options+'</div><p class="competition-footnote">Scroll across to follow the bracket. Match references connect winners to their next opponent; unconfirmed slots show possible players, not predictions.</p><div class="draw-board" style="grid-template-columns:repeat('+visible.length+',minmax(240px,1fr))" role="region" aria-label="Tournament draw" tabindex="0">'+displayed+'</div>';
+ }
+ function renderDetail(key,data,state={}){
+  const item=catalog[key],info=key==='darts-world'?data?.darts:data?.tables?.[key];
+  if(!item)return renderDirectory();
+  return '<div class="competition-detail"><div class="competition-detail-nav">'+button('','‹ All tables & draws')+'<label>Competition <select data-competition-select aria-label="Choose competition">'+Object.entries(catalog).map(([k,v])=>'<option value="'+h(k)+'"'+(k===key?' selected':'')+'>'+h(v.name)+'</option>').join('')+'</select></label></div><h2>'+h(item.name)+'</h2>'+(!info?'<div class="competition-empty">No verified data available yet. Please try again after the next refresh.</div>':key==='darts-world'?drawView(info,state):table(info))+'</div>';
+ }
+ let cached=null,cachedAt=0,pending=null;
+ function loadData(url){
+  if(cached&&Date.now()-cachedAt<120000)return Promise.resolve(cached);
+  if(!pending)pending=fetch(url,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{cached=data;cachedAt=Date.now();return data}).finally(()=>pending=null);
+  return pending;
+ }
+ // Mount after the host switches its normal navigation to the competitions view.
+ function mount(element,key,url,state={}){
+  const token=String(Math.random());element.dataset.competitionRender=token;
+  if(!key){element.innerHTML=renderDirectory();return}
+  element.innerHTML=renderDetail(key,cached,state);
+  if(!cached)element.innerHTML=element.innerHTML.replace('No verified data available yet. Please try again after the next refresh.','Loading latest verified competition data…');
+  loadData(url).then(data=>{if(element.dataset.competitionRender===token)element.innerHTML=renderDetail(key,data,state)}).catch(()=>{if(element.dataset.competitionRender===token)element.innerHTML=renderDetail(key,cached,state)});
+ }
+ return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount});
 });

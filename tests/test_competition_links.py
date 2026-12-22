@@ -1,64 +1,95 @@
-"""Competition navigation must stay available without fixture data or a live scraper."""
+"""Standings coverage, data validation and native competition navigation."""
+import json
 import pathlib
 import re
 import shutil
 import subprocess
 import unittest
+from unittest.mock import patch
+import fetch_competitions as f
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
+DATA=json.loads((ROOT/'data/competitions.json').read_text())
+SEED=json.loads((ROOT/'data/darts-draw-seed.json').read_text())
 
-class CompetitionLinksTests(unittest.TestCase):
- def test_both_views_load_shared_catalogue_and_styles(self):
-  desktop=(ROOT/'index.html').read_text()
-  mobile=(ROOT/'app/index.html').read_text()
-  for page, prefix in ((desktop,'./app/'),(mobile,'./')):
-   self.assertIn('href="'+prefix+'competition-links.css"',page)
-   self.assertIn('src="'+prefix+'competition-links.js"',page)
-   self.assertIn('data-view="competitions"',page)
-   self.assertIn('SportSheetCompetitionLinks?.renderDirectory()',page)
-   self.assertIn('SportSheetCompetitionLinks?.eventLink(',page)
-  for asset in ('competition-links.js','competition-links.css'):
-   self.assertTrue((ROOT/'app'/asset).is_file())
-   self.assertIn("'./"+asset+"'",(ROOT/'app/sw.js').read_text())
+class CompetitionTests(unittest.TestCase):
+ def test_both_views_use_native_shared_view(self):
+  for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
+   text=page.read_text()
+   self.assertIn('href="'+prefix+'competition-links.css"',text)
+   self.assertIn('src="'+prefix+'competition-links.js"',text)
+   self.assertIn('data-view="competitions"',text)
+   self.assertIn('SportSheetCompetitionLinks?.mount(',text)
+   self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
+   self.assertIn('data-competition-select',text)
+  self.assertIn('/data/competitions.json',(ROOT/'app/sw.js').read_text())
 
- def test_all_configured_football_categories_have_a_resource(self):
+ def test_all_14_tables_complete(self):
   desktop=(ROOT/'index.html').read_text()
-  source=(ROOT/'app/competition-links.js').read_text()
   keys=set(re.findall(r"\['(soccer-[^']+)'\s*,",desktop))
-  resources=set(re.findall(r"'(soccer-[^']+)'\s*:\s*\{",source))
-  self.assertGreaterEqual(len(keys),14)
-  self.assertEqual(keys,resources)
+  source=(ROOT/'app/competition-links.js').read_text()
+  self.assertEqual(keys,set(re.findall(r"'(soccer-[^']+)'\s*:\s*\{",source)))
+  self.assertEqual(keys,set(DATA['tables']))
+  self.assertEqual(len(keys),14)
+  for _,(key,sizes) in f.LEAGUES.items():
+   f.validate_table(DATA['tables'][key],sizes)
+
+ def test_integrity_and_failure_fallback(self):
+  old=DATA['tables']['soccer-eng.1']
+  bad=json.loads(json.dumps(old))
+  bad['groups'][0]['rows'][0]['p']+=1
+  with self.assertRaises(ValueError): f.validate_table(bad,[20])
+  with patch.object(f,'get',side_effect=OSError('unavailable')):
+   key,table=f.refresh_table(('eng.1',f.LEAGUES['eng.1']), DATA['tables'])
+  self.assertTrue(table['stale'])
+  self.assertEqual(table['groups'],old['groups'])
+
+ def test_bracket_complete_and_confirmed(self):
+  f.validate_seed(SEED)
+  rounds=f.advance(SEED, SEED['results'])
+  self.assertEqual([len(x) for x in rounds],[64,32,16,8,4,2,1])
+  self.assertEqual(sum(m[1] is not None for r in rounds for m in r),80)
+  self.assertEqual(rounds[2][0][0],['Luke Littler','Scott Williams'])
+  self.assertIsNone(rounds[2][0][1])
+  self.assertIsNone(rounds[-1][0][1])
+  self.assertEqual(rounds[1][16][0],['Gian van Veen','Henry Coates'])
+
+ def test_parse_darts_result_only_with_exact_pair_and_final_score(self):
+  # include the existing source coverage so changed markup is detected.
+  links=''.join('<a>'+r['players'][0]+' '+str(r['scores'][0])+' '+r['players'][1]+' '+str(r['scores'][1])+'</a>' for r in SEED['results'])
+  page='<h1>World Championship 2026/27</h1>'+links+'<a>Gian van Veen 3 Henry Coates 1</a><a>Daryl Gurney 2 Mensur Suljovic 1</a>'
+  results=f.result_candidates(page,SEED,SEED['results'])
+  self.assertEqual(len(results),81)
+  self.assertEqual(f.advance(SEED,results)[2][8][0][0],'Gian van Veen')
+  with self.assertRaises(ValueError): f.result_candidates('<h1>2026/27</h1>',SEED,SEED['results'])
 
  @unittest.skipUnless(shutil.which('node'),'Node not installed')
- def test_lookup_and_live_source_link_safety(self):
+ def test_actual_rendered_views(self):
   script="""
 const assert=require('node:assert/strict');
 const api=require('./app/competition-links.js');
-const groups=Object.entries(api.tables);
-assert.equal(groups.length,14);
-assert.equal(new Set(groups.map(([,row])=>row.url)).size,groups.length);
-for(const [category,row] of groups){
- assert.ok(row.url.startsWith('https://'));
- const event={category,competition:category==='soccer-fifa.world'?'FIFA World Cup':row.name};
- assert.equal(api.forEvent(event),row);
- const html=api.eventLink(event);
- assert.ok(html.includes('href="'+row.url+'"'));
- assert.ok(html.includes('target="_blank" rel="noopener noreferrer"'));
-}
-assert.equal(api.eventLink({category:'soccer-fifa.world',competition:'International friendly'}),'');
-assert.equal(api.eventLink({category:'rugby-urc'}),'');
-assert.equal(api.eventLink({category:'__proto__'}),'');
-assert.equal(api.eventLink({category:'darts',competition:'Premier League Darts'}),'');
-assert.equal(api.forEvent({category:'darts',competition:'PDC World Championship'}),api.darts);
-assert.ok(api.eventLink({category:'darts',competition:'PDC World Championship'}).includes('View draw'));
+const data=require('./data/competitions.json');
 const dir=api.renderDirectory();
-for(const [,row] of groups)assert.ok(dir.includes(row.url));
-assert.ok(dir.includes(api.darts.url));
-for(const a of api.darts.alternatives)assert.ok(dir.includes(a.url));
-assert.ok(dir.includes('Women’s football'));
-assert.ok(dir.includes('new tab'));
-assert.equal((dir.match(/target="_blank"/g)||[]).length,17);
+assert.equal(Object.keys(api.tables).length,14);
+assert.ok(!dir.includes('target="_blank"')&&!dir.includes('href='));
+for(const [k,v] of Object.entries(api.tables)){
+ const detail=api.renderDetail(k,data);
+ assert(detail.includes('<table'));
+ assert.equal((detail.match(/<th scope="row"/g)||[]).length,data.tables[k].groups.reduce((n,g)=>n+g.rows.length,0));
+ assert.ok(api.eventLink({category:k,competition:k==='soccer-fifa.world'?'FIFA World Cup':v.name}).includes('data-competition="'+k+'"'));
+}
+const bracket=api.buildBracket(data.darts);
+assert.deepEqual(bracket.map(r=>r.length),[64,32,16,8,4,2,1]);
+assert.equal(bracket[2][0].slots[0].name,'Luke Littler');
+assert.equal(bracket[2][0].slots[1].name,'Scott Williams');
+assert.equal(bracket[3][0].slots[0].name,null);
+assert.deepEqual(bracket[3][0].slots[0].possible,['Luke Littler','Scott Williams']);
+assert.ok(api.renderDetail('darts-world',data,{round:2,half:'top'}).includes('Luke Littler / Scott Williams'));
+assert.ok(api.renderDetail('darts-world',data,{round:1,half:'bottom'}).includes('Gian van Veen'));
+assert.ok(api.eventLink({category:'darts',competition:'PDC World Championship'}).includes('data-competition="darts-world"'));
+assert.equal(api.eventLink({category:'darts',competition:'Premier League Darts'}),'');
+assert.equal(api.eventLink({category:'soccer-fifa.world',competition:'International friendly'}),'');
+assert.equal(api.eventLink({category:'__proto__'}),'');
 """
   subprocess.run(['node','-e',script],cwd=ROOT,check=True)
-
 if __name__=='__main__':unittest.main()

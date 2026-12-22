@@ -1,0 +1,5907 @@
+{
+  "schemaVersion": 1,
+  "tables": {
+    "soccer-eng.1": {
+      "source": "ESPN",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "groups": [
+        {
+          "name": "2026-27 English Premier League",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Arsenal",
+              "p": 16,
+              "w": 11,
+              "d": 4,
+              "l": 1,
+              "gf": 28,
+              "ga": 14,
+              "gd": 14,
+              "pts": 37
+            },
+            {
+              "rank": 2,
+              "team": "Manchester City",
+              "p": 16,
+              "w": 9,
+              "d": 4,
+              "l": 3,
+              "gf": 32,
+              "ga": 21,
+              "gd": 11,
+              "pts": 31
+            },
+            {
+              "rank": 3,
+              "team": "Brighton & Hove Albion",
+              "p": 16,
+              "w": 9,
+              "d": 3,
+              "l": 4,
+              "gf": 32,
+              "ga": 11,
+              "gd": 21,
+              "pts": 30
+            },
+            {
+              "rank": 4,
+              "team": "Liverpool",
+              "p": 16,
+              "w": 8,
+              "d": 5,
+              "l": 3,
+              "gf": 23,
+              "ga": 16,
+              "gd": 7,
+              "pts": 29
+            },
+            {
+              "rank": 5,
+              "team": "Leeds United",
+              "p": 16,
+              "w": 7,
+              "d": 6,
+              "l": 3,
+              "gf": 22,
+              "ga": 12,
+              "gd": 10,
+              "pts": 27
+            },
+            {
+              "rank": 6,
+              "team": "Brentford",
+              "p": 16,
+              "w": 6,
+              "d": 7,
+              "l": 3,
+              "gf": 29,
+              "ga": 17,
+              "gd": 12,
+              "pts": 25
+            },
+            {
+              "rank": 7,
+              "team": "Aston Villa",
+              "p": 16,
+              "w": 6,
+              "d": 7,
+              "l": 3,
+              "gf": 29,
+              "ga": 23,
+              "gd": 6,
+              "pts": 25
+            },
+            {
+              "rank": 8,
+              "team": "Newcastle United",
+              "p": 16,
+              "w": 7,
+              "d": 4,
+              "l": 5,
+              "gf": 25,
+              "ga": 21,
+              "gd": 4,
+              "pts": 25
+            },
+            {
+              "rank": 9,
+              "team": "Hull City",
+              "p": 16,
+              "w": 6,
+              "d": 6,
+              "l": 4,
+              "gf": 22,
+              "ga": 16,
+              "gd": 6,
+              "pts": 24
+            },
+            {
+              "rank": 10,
+              "team": "Chelsea",
+              "p": 16,
+              "w": 7,
+              "d": 2,
+              "l": 7,
+              "gf": 30,
+              "ga": 29,
+              "gd": 1,
+              "pts": 23
+            },
+            {
+              "rank": 11,
+              "team": "AFC Bournemouth",
+              "p": 16,
+              "w": 6,
+              "d": 5,
+              "l": 5,
+              "gf": 22,
+              "ga": 22,
+              "gd": 0,
+              "pts": 23
+            },
+            {
+              "rank": 12,
+              "team": "Tottenham Hotspur",
+              "p": 16,
+              "w": 5,
+              "d": 5,
+              "l": 6,
+              "gf": 17,
+              "ga": 17,
+              "gd": 0,
+              "pts": 20
+            },
+            {
+              "rank": 13,
+              "team": "Nottingham Forest",
+              "p": 16,
+              "w": 4,
+              "d": 6,
+              "l": 6,
+              "gf": 17,
+              "ga": 21,
+              "gd": -4,
+              "pts": 18
+            },
+            {
+              "rank": 14,
+              "team": "Everton",
+              "p": 16,
+              "w": 4,
+              "d": 6,
+              "l": 6,
+              "gf": 18,
+              "ga": 23,
+              "gd": -5,
+              "pts": 18
+            },
+            {
+              "rank": 15,
+              "team": "Coventry City",
+              "p": 16,
+              "w": 5,
+              "d": 1,
+              "l": 10,
+              "gf": 17,
+              "ga": 34,
+              "gd": -17,
+              "pts": 16
+            },
+            {
+              "rank": 16,
+              "team": "Sunderland",
+              "p": 16,
+              "w": 3,
+              "d": 5,
+              "l": 8,
+              "gf": 14,
+              "ga": 25,
+              "gd": -11,
+              "pts": 14
+            },
+            {
+              "rank": 17,
+              "team": "Fulham",
+              "p": 16,
+              "w": 2,
+              "d": 7,
+              "l": 7,
+              "gf": 15,
+              "ga": 23,
+              "gd": -8,
+              "pts": 13
+            },
+            {
+              "rank": 18,
+              "team": "Crystal Palace",
+              "p": 16,
+              "w": 3,
+              "d": 3,
+              "l": 10,
+              "gf": 22,
+              "ga": 38,
+              "gd": -16,
+              "pts": 12
+            },
+            {
+              "rank": 19,
+              "team": "Ipswich Town",
+              "p": 16,
+              "w": 3,
+              "d": 3,
+              "l": 10,
+              "gf": 18,
+              "ga": 35,
+              "gd": -17,
+              "pts": 12
+            },
+            {
+              "rank": 20,
+              "team": "Manchester United",
+              "p": 16,
+              "w": 2,
+              "d": 5,
+              "l": 9,
+              "gf": 21,
+              "ga": 35,
+              "gd": -14,
+              "pts": 11
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-ita.1": {
+      "source": "ESPN",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "groups": [
+        {
+          "name": "2026-2027 Italian Serie A",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Lazio",
+              "p": 16,
+              "w": 13,
+              "d": 3,
+              "l": 0,
+              "gf": 40,
+              "ga": 15,
+              "gd": 25,
+              "pts": 42
+            },
+            {
+              "rank": 2,
+              "team": "Internazionale",
+              "p": 16,
+              "w": 11,
+              "d": 4,
+              "l": 1,
+              "gf": 48,
+              "ga": 25,
+              "gd": 23,
+              "pts": 37
+            },
+            {
+              "rank": 3,
+              "team": "AC Milan",
+              "p": 16,
+              "w": 10,
+              "d": 5,
+              "l": 1,
+              "gf": 32,
+              "ga": 16,
+              "gd": 16,
+              "pts": 35
+            },
+            {
+              "rank": 4,
+              "team": "AS Roma",
+              "p": 16,
+              "w": 10,
+              "d": 3,
+              "l": 3,
+              "gf": 41,
+              "ga": 17,
+              "gd": 24,
+              "pts": 33
+            },
+            {
+              "rank": 5,
+              "team": "Como",
+              "p": 16,
+              "w": 10,
+              "d": 3,
+              "l": 3,
+              "gf": 26,
+              "ga": 14,
+              "gd": 12,
+              "pts": 33
+            },
+            {
+              "rank": 6,
+              "team": "Juventus",
+              "p": 16,
+              "w": 8,
+              "d": 3,
+              "l": 5,
+              "gf": 27,
+              "ga": 17,
+              "gd": 10,
+              "pts": 27
+            },
+            {
+              "rank": 7,
+              "team": "Frosinone",
+              "p": 16,
+              "w": 8,
+              "d": 3,
+              "l": 5,
+              "gf": 37,
+              "ga": 32,
+              "gd": 5,
+              "pts": 27
+            },
+            {
+              "rank": 8,
+              "team": "Bologna",
+              "p": 16,
+              "w": 7,
+              "d": 4,
+              "l": 5,
+              "gf": 22,
+              "ga": 18,
+              "gd": 4,
+              "pts": 25
+            },
+            {
+              "rank": 9,
+              "team": "Atalanta",
+              "p": 16,
+              "w": 6,
+              "d": 5,
+              "l": 5,
+              "gf": 30,
+              "ga": 29,
+              "gd": 1,
+              "pts": 23
+            },
+            {
+              "rank": 10,
+              "team": "Napoli",
+              "p": 16,
+              "w": 5,
+              "d": 6,
+              "l": 5,
+              "gf": 22,
+              "ga": 18,
+              "gd": 4,
+              "pts": 21
+            },
+            {
+              "rank": 11,
+              "team": "Torino",
+              "p": 16,
+              "w": 5,
+              "d": 4,
+              "l": 7,
+              "gf": 22,
+              "ga": 25,
+              "gd": -3,
+              "pts": 19
+            },
+            {
+              "rank": 12,
+              "team": "Monza",
+              "p": 16,
+              "w": 6,
+              "d": 1,
+              "l": 9,
+              "gf": 26,
+              "ga": 31,
+              "gd": -5,
+              "pts": 19
+            },
+            {
+              "rank": 13,
+              "team": "Cagliari",
+              "p": 16,
+              "w": 5,
+              "d": 2,
+              "l": 9,
+              "gf": 11,
+              "ga": 22,
+              "gd": -11,
+              "pts": 17
+            },
+            {
+              "rank": 14,
+              "team": "Genoa",
+              "p": 16,
+              "w": 5,
+              "d": 2,
+              "l": 9,
+              "gf": 15,
+              "ga": 27,
+              "gd": -12,
+              "pts": 17
+            },
+            {
+              "rank": 15,
+              "team": "Sassuolo",
+              "p": 16,
+              "w": 4,
+              "d": 3,
+              "l": 9,
+              "gf": 22,
+              "ga": 34,
+              "gd": -12,
+              "pts": 15
+            },
+            {
+              "rank": 16,
+              "team": "Lecce",
+              "p": 16,
+              "w": 4,
+              "d": 1,
+              "l": 11,
+              "gf": 15,
+              "ga": 33,
+              "gd": -18,
+              "pts": 13
+            },
+            {
+              "rank": 17,
+              "team": "Fiorentina",
+              "p": 16,
+              "w": 3,
+              "d": 3,
+              "l": 10,
+              "gf": 21,
+              "ga": 34,
+              "gd": -13,
+              "pts": 12
+            },
+            {
+              "rank": 18,
+              "team": "Udinese",
+              "p": 16,
+              "w": 3,
+              "d": 3,
+              "l": 10,
+              "gf": 18,
+              "ga": 33,
+              "gd": -15,
+              "pts": 12
+            },
+            {
+              "rank": 19,
+              "team": "Venezia",
+              "p": 16,
+              "w": 3,
+              "d": 2,
+              "l": 11,
+              "gf": 11,
+              "ga": 28,
+              "gd": -17,
+              "pts": 11
+            },
+            {
+              "rank": 20,
+              "team": "Parma",
+              "p": 16,
+              "w": 3,
+              "d": 2,
+              "l": 11,
+              "gf": 12,
+              "ga": 30,
+              "gd": -18,
+              "pts": 11
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-fra.1": {
+      "source": "ESPN",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "groups": [
+        {
+          "name": "French Ligue 1 2026-27",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Paris Saint-Germain",
+              "p": 14,
+              "w": 11,
+              "d": 2,
+              "l": 1,
+              "gf": 31,
+              "ga": 12,
+              "gd": 19,
+              "pts": 35
+            },
+            {
+              "rank": 2,
+              "team": "Marseille",
+              "p": 14,
+              "w": 9,
+              "d": 0,
+              "l": 5,
+              "gf": 29,
+              "ga": 18,
+              "gd": 11,
+              "pts": 27
+            },
+            {
+              "rank": 3,
+              "team": "Paris FC",
+              "p": 14,
+              "w": 7,
+              "d": 3,
+              "l": 4,
+              "gf": 21,
+              "ga": 13,
+              "gd": 8,
+              "pts": 24
+            },
+            {
+              "rank": 4,
+              "team": "Lyon",
+              "p": 14,
+              "w": 7,
+              "d": 2,
+              "l": 5,
+              "gf": 20,
+              "ga": 15,
+              "gd": 5,
+              "pts": 23
+            },
+            {
+              "rank": 5,
+              "team": "AS Monaco",
+              "p": 14,
+              "w": 6,
+              "d": 5,
+              "l": 3,
+              "gf": 21,
+              "ga": 18,
+              "gd": 3,
+              "pts": 23
+            },
+            {
+              "rank": 6,
+              "team": "Stade Rennais",
+              "p": 14,
+              "w": 7,
+              "d": 2,
+              "l": 5,
+              "gf": 32,
+              "ga": 30,
+              "gd": 2,
+              "pts": 23
+            },
+            {
+              "rank": 7,
+              "team": "Lille",
+              "p": 14,
+              "w": 6,
+              "d": 4,
+              "l": 4,
+              "gf": 16,
+              "ga": 13,
+              "gd": 3,
+              "pts": 22
+            },
+            {
+              "rank": 8,
+              "team": "Lorient",
+              "p": 14,
+              "w": 6,
+              "d": 4,
+              "l": 4,
+              "gf": 14,
+              "ga": 11,
+              "gd": 3,
+              "pts": 22
+            },
+            {
+              "rank": 9,
+              "team": "Brest",
+              "p": 14,
+              "w": 6,
+              "d": 3,
+              "l": 5,
+              "gf": 23,
+              "ga": 17,
+              "gd": 6,
+              "pts": 21
+            },
+            {
+              "rank": 10,
+              "team": "Lens",
+              "p": 14,
+              "w": 6,
+              "d": 2,
+              "l": 6,
+              "gf": 25,
+              "ga": 20,
+              "gd": 5,
+              "pts": 20
+            },
+            {
+              "rank": 11,
+              "team": "Nice",
+              "p": 14,
+              "w": 6,
+              "d": 2,
+              "l": 6,
+              "gf": 22,
+              "ga": 19,
+              "gd": 3,
+              "pts": 20
+            },
+            {
+              "rank": 12,
+              "team": "Toulouse",
+              "p": 14,
+              "w": 4,
+              "d": 6,
+              "l": 4,
+              "gf": 20,
+              "ga": 20,
+              "gd": 0,
+              "pts": 18
+            },
+            {
+              "rank": 13,
+              "team": "Le Mans",
+              "p": 14,
+              "w": 3,
+              "d": 6,
+              "l": 5,
+              "gf": 17,
+              "ga": 24,
+              "gd": -7,
+              "pts": 15
+            },
+            {
+              "rank": 14,
+              "team": "Troyes",
+              "p": 14,
+              "w": 4,
+              "d": 2,
+              "l": 8,
+              "gf": 13,
+              "ga": 24,
+              "gd": -11,
+              "pts": 14
+            },
+            {
+              "rank": 15,
+              "team": "Strasbourg",
+              "p": 14,
+              "w": 4,
+              "d": 1,
+              "l": 9,
+              "gf": 21,
+              "ga": 27,
+              "gd": -6,
+              "pts": 13
+            },
+            {
+              "rank": 16,
+              "team": "AJ Auxerre",
+              "p": 14,
+              "w": 3,
+              "d": 4,
+              "l": 7,
+              "gf": 16,
+              "ga": 29,
+              "gd": -13,
+              "pts": 13
+            },
+            {
+              "rank": 17,
+              "team": "Angers",
+              "p": 14,
+              "w": 3,
+              "d": 2,
+              "l": 9,
+              "gf": 13,
+              "ga": 30,
+              "gd": -17,
+              "pts": 11
+            },
+            {
+              "rank": 18,
+              "team": "Le Havre AC",
+              "p": 14,
+              "w": 2,
+              "d": 2,
+              "l": 10,
+              "gf": 14,
+              "ga": 28,
+              "gd": -14,
+              "pts": 8
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-eng.2": {
+      "source": "Sky Sports",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "19 December, 4:50pm",
+      "groups": [
+        {
+          "name": "Standings",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Middlesbrough",
+              "p": 22,
+              "w": 13,
+              "d": 6,
+              "l": 3,
+              "gf": 41,
+              "ga": 24,
+              "gd": 17,
+              "pts": 45
+            },
+            {
+              "rank": 2,
+              "team": "Wolverhampton Wanderers",
+              "p": 22,
+              "w": 12,
+              "d": 6,
+              "l": 4,
+              "gf": 38,
+              "ga": 24,
+              "gd": 14,
+              "pts": 42
+            },
+            {
+              "rank": 3,
+              "team": "West Bromwich Albion",
+              "p": 22,
+              "w": 12,
+              "d": 6,
+              "l": 4,
+              "gf": 34,
+              "ga": 20,
+              "gd": 14,
+              "pts": 42
+            },
+            {
+              "rank": 4,
+              "team": "Stoke City",
+              "p": 22,
+              "w": 13,
+              "d": 3,
+              "l": 6,
+              "gf": 32,
+              "ga": 25,
+              "gd": 7,
+              "pts": 42
+            },
+            {
+              "rank": 5,
+              "team": "Birmingham City",
+              "p": 22,
+              "w": 10,
+              "d": 6,
+              "l": 6,
+              "gf": 37,
+              "ga": 26,
+              "gd": 11,
+              "pts": 36
+            },
+            {
+              "rank": 6,
+              "team": "Southampton",
+              "p": 22,
+              "w": 11,
+              "d": 6,
+              "l": 5,
+              "gf": 40,
+              "ga": 27,
+              "gd": 13,
+              "pts": 35
+            },
+            {
+              "rank": 7,
+              "team": "Swansea City",
+              "p": 22,
+              "w": 10,
+              "d": 5,
+              "l": 7,
+              "gf": 35,
+              "ga": 28,
+              "gd": 7,
+              "pts": 35
+            },
+            {
+              "rank": 8,
+              "team": "West Ham United",
+              "p": 22,
+              "w": 9,
+              "d": 7,
+              "l": 6,
+              "gf": 44,
+              "ga": 28,
+              "gd": 16,
+              "pts": 34
+            },
+            {
+              "rank": 9,
+              "team": "Norwich City",
+              "p": 22,
+              "w": 9,
+              "d": 5,
+              "l": 8,
+              "gf": 44,
+              "ga": 33,
+              "gd": 11,
+              "pts": 32
+            },
+            {
+              "rank": 10,
+              "team": "Sheffield United",
+              "p": 22,
+              "w": 8,
+              "d": 8,
+              "l": 6,
+              "gf": 33,
+              "ga": 26,
+              "gd": 7,
+              "pts": 32
+            },
+            {
+              "rank": 11,
+              "team": "Queens Park Rangers",
+              "p": 22,
+              "w": 8,
+              "d": 8,
+              "l": 6,
+              "gf": 31,
+              "ga": 26,
+              "gd": 5,
+              "pts": 32
+            },
+            {
+              "rank": 12,
+              "team": "Wrexham",
+              "p": 22,
+              "w": 8,
+              "d": 8,
+              "l": 6,
+              "gf": 26,
+              "ga": 24,
+              "gd": 2,
+              "pts": 32
+            },
+            {
+              "rank": 13,
+              "team": "Bolton Wanderers",
+              "p": 22,
+              "w": 9,
+              "d": 3,
+              "l": 10,
+              "gf": 34,
+              "ga": 40,
+              "gd": -6,
+              "pts": 30
+            },
+            {
+              "rank": 14,
+              "team": "Portsmouth",
+              "p": 22,
+              "w": 8,
+              "d": 5,
+              "l": 9,
+              "gf": 23,
+              "ga": 24,
+              "gd": -1,
+              "pts": 29
+            },
+            {
+              "rank": 15,
+              "team": "Blackburn Rovers",
+              "p": 22,
+              "w": 8,
+              "d": 5,
+              "l": 9,
+              "gf": 31,
+              "ga": 34,
+              "gd": -3,
+              "pts": 29
+            },
+            {
+              "rank": 16,
+              "team": "Cardiff City",
+              "p": 22,
+              "w": 7,
+              "d": 7,
+              "l": 8,
+              "gf": 40,
+              "ga": 41,
+              "gd": -1,
+              "pts": 28
+            },
+            {
+              "rank": 17,
+              "team": "Charlton Athletic",
+              "p": 22,
+              "w": 6,
+              "d": 7,
+              "l": 9,
+              "gf": 22,
+              "ga": 31,
+              "gd": -9,
+              "pts": 25
+            },
+            {
+              "rank": 18,
+              "team": "Millwall",
+              "p": 22,
+              "w": 6,
+              "d": 6,
+              "l": 10,
+              "gf": 30,
+              "ga": 36,
+              "gd": -6,
+              "pts": 24
+            },
+            {
+              "rank": 19,
+              "team": "Lincoln City",
+              "p": 22,
+              "w": 5,
+              "d": 6,
+              "l": 11,
+              "gf": 22,
+              "ga": 37,
+              "gd": -15,
+              "pts": 21
+            },
+            {
+              "rank": 20,
+              "team": "Watford",
+              "p": 22,
+              "w": 5,
+              "d": 5,
+              "l": 12,
+              "gf": 22,
+              "ga": 38,
+              "gd": -16,
+              "pts": 20
+            },
+            {
+              "rank": 21,
+              "team": "Derby County",
+              "p": 22,
+              "w": 4,
+              "d": 7,
+              "l": 11,
+              "gf": 20,
+              "ga": 37,
+              "gd": -17,
+              "pts": 19
+            },
+            {
+              "rank": 22,
+              "team": "Bristol City",
+              "p": 22,
+              "w": 5,
+              "d": 4,
+              "l": 13,
+              "gf": 20,
+              "ga": 41,
+              "gd": -21,
+              "pts": 19
+            },
+            {
+              "rank": 23,
+              "team": "Burnley",
+              "p": 22,
+              "w": 2,
+              "d": 11,
+              "l": 9,
+              "gf": 30,
+              "ga": 43,
+              "gd": -13,
+              "pts": 17
+            },
+            {
+              "rank": 24,
+              "team": "Preston North End",
+              "p": 22,
+              "w": 3,
+              "d": 6,
+              "l": 13,
+              "gf": 22,
+              "ga": 38,
+              "gd": -16,
+              "pts": 15
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-esp.1": {
+      "source": "Sky Sports",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "21 December, 9:29pm",
+      "groups": [
+        {
+          "name": "Standings",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Barcelona",
+              "p": 18,
+              "w": 17,
+              "d": 0,
+              "l": 1,
+              "gf": 71,
+              "ga": 18,
+              "gd": 53,
+              "pts": 51
+            },
+            {
+              "rank": 2,
+              "team": "Real Madrid",
+              "p": 18,
+              "w": 14,
+              "d": 1,
+              "l": 3,
+              "gf": 47,
+              "ga": 14,
+              "gd": 33,
+              "pts": 43
+            },
+            {
+              "rank": 3,
+              "team": "Atletico Madrid",
+              "p": 18,
+              "w": 12,
+              "d": 2,
+              "l": 4,
+              "gf": 39,
+              "ga": 22,
+              "gd": 17,
+              "pts": 38
+            },
+            {
+              "rank": 4,
+              "team": "Real Betis",
+              "p": 17,
+              "w": 9,
+              "d": 4,
+              "l": 4,
+              "gf": 29,
+              "ga": 25,
+              "gd": 4,
+              "pts": 31
+            },
+            {
+              "rank": 5,
+              "team": "Sevilla",
+              "p": 17,
+              "w": 8,
+              "d": 5,
+              "l": 4,
+              "gf": 32,
+              "ga": 23,
+              "gd": 9,
+              "pts": 29
+            },
+            {
+              "rank": 6,
+              "team": "Athletic Club",
+              "p": 17,
+              "w": 7,
+              "d": 6,
+              "l": 4,
+              "gf": 28,
+              "ga": 18,
+              "gd": 10,
+              "pts": 27
+            },
+            {
+              "rank": 7,
+              "team": "Villarreal",
+              "p": 17,
+              "w": 8,
+              "d": 3,
+              "l": 6,
+              "gf": 29,
+              "ga": 21,
+              "gd": 8,
+              "pts": 27
+            },
+            {
+              "rank": 8,
+              "team": "Real Sociedad",
+              "p": 18,
+              "w": 8,
+              "d": 1,
+              "l": 9,
+              "gf": 28,
+              "ga": 37,
+              "gd": -9,
+              "pts": 25
+            },
+            {
+              "rank": 9,
+              "team": "Alaves",
+              "p": 17,
+              "w": 6,
+              "d": 6,
+              "l": 5,
+              "gf": 27,
+              "ga": 24,
+              "gd": 3,
+              "pts": 24
+            },
+            {
+              "rank": 10,
+              "team": "Espanyol",
+              "p": 17,
+              "w": 5,
+              "d": 6,
+              "l": 6,
+              "gf": 19,
+              "ga": 17,
+              "gd": 2,
+              "pts": 21
+            },
+            {
+              "rank": 11,
+              "team": "Rayo Vallecano",
+              "p": 17,
+              "w": 6,
+              "d": 3,
+              "l": 8,
+              "gf": 21,
+              "ga": 32,
+              "gd": -11,
+              "pts": 21
+            },
+            {
+              "rank": 12,
+              "team": "Racing Santander",
+              "p": 17,
+              "w": 6,
+              "d": 3,
+              "l": 8,
+              "gf": 25,
+              "ga": 40,
+              "gd": -15,
+              "pts": 21
+            },
+            {
+              "rank": 13,
+              "team": "Deportivo La Coruna",
+              "p": 17,
+              "w": 4,
+              "d": 7,
+              "l": 6,
+              "gf": 20,
+              "ga": 27,
+              "gd": -7,
+              "pts": 19
+            },
+            {
+              "rank": 14,
+              "team": "Osasuna",
+              "p": 17,
+              "w": 5,
+              "d": 4,
+              "l": 8,
+              "gf": 17,
+              "ga": 32,
+              "gd": -15,
+              "pts": 19
+            },
+            {
+              "rank": 15,
+              "team": "Valencia",
+              "p": 17,
+              "w": 4,
+              "d": 5,
+              "l": 8,
+              "gf": 15,
+              "ga": 25,
+              "gd": -10,
+              "pts": 17
+            },
+            {
+              "rank": 16,
+              "team": "Getafe",
+              "p": 17,
+              "w": 4,
+              "d": 4,
+              "l": 9,
+              "gf": 9,
+              "ga": 26,
+              "gd": -17,
+              "pts": 16
+            },
+            {
+              "rank": 17,
+              "team": "Celta Vigo",
+              "p": 17,
+              "w": 2,
+              "d": 8,
+              "l": 7,
+              "gf": 14,
+              "ga": 21,
+              "gd": -7,
+              "pts": 14
+            },
+            {
+              "rank": 18,
+              "team": "Levante",
+              "p": 17,
+              "w": 2,
+              "d": 7,
+              "l": 8,
+              "gf": 22,
+              "ga": 31,
+              "gd": -9,
+              "pts": 13
+            },
+            {
+              "rank": 19,
+              "team": "Elche",
+              "p": 17,
+              "w": 2,
+              "d": 6,
+              "l": 9,
+              "gf": 17,
+              "ga": 28,
+              "gd": -11,
+              "pts": 12
+            },
+            {
+              "rank": 20,
+              "team": "Malaga",
+              "p": 17,
+              "w": 0,
+              "d": 5,
+              "l": 12,
+              "gf": 15,
+              "ga": 43,
+              "gd": -28,
+              "pts": 5
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-ger.1": {
+      "source": "Sky Sports",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "20 December, 8:21pm",
+      "groups": [
+        {
+          "name": "Standings",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Bayer Leverkusen",
+              "p": 14,
+              "w": 10,
+              "d": 1,
+              "l": 3,
+              "gf": 36,
+              "ga": 20,
+              "gd": 16,
+              "pts": 31
+            },
+            {
+              "rank": 2,
+              "team": "SC Freiburg",
+              "p": 14,
+              "w": 9,
+              "d": 3,
+              "l": 2,
+              "gf": 30,
+              "ga": 15,
+              "gd": 15,
+              "pts": 30
+            },
+            {
+              "rank": 3,
+              "team": "Borussia Dortmund",
+              "p": 14,
+              "w": 9,
+              "d": 3,
+              "l": 2,
+              "gf": 23,
+              "ga": 13,
+              "gd": 10,
+              "pts": 30
+            },
+            {
+              "rank": 4,
+              "team": "Bayern Munich",
+              "p": 14,
+              "w": 8,
+              "d": 5,
+              "l": 1,
+              "gf": 34,
+              "ga": 13,
+              "gd": 21,
+              "pts": 29
+            },
+            {
+              "rank": 5,
+              "team": "RB Leipzig",
+              "p": 14,
+              "w": 8,
+              "d": 1,
+              "l": 5,
+              "gf": 38,
+              "ga": 23,
+              "gd": 15,
+              "pts": 25
+            },
+            {
+              "rank": 6,
+              "team": "FC Augsburg",
+              "p": 14,
+              "w": 6,
+              "d": 3,
+              "l": 5,
+              "gf": 34,
+              "ga": 27,
+              "gd": 7,
+              "pts": 21
+            },
+            {
+              "rank": 7,
+              "team": "SV 07 Elversberg",
+              "p": 14,
+              "w": 6,
+              "d": 2,
+              "l": 6,
+              "gf": 27,
+              "ga": 28,
+              "gd": -1,
+              "pts": 20
+            },
+            {
+              "rank": 8,
+              "team": "Eintracht Frankfurt",
+              "p": 14,
+              "w": 5,
+              "d": 5,
+              "l": 4,
+              "gf": 23,
+              "ga": 29,
+              "gd": -6,
+              "pts": 20
+            },
+            {
+              "rank": 9,
+              "team": "Werder Bremen",
+              "p": 14,
+              "w": 5,
+              "d": 4,
+              "l": 5,
+              "gf": 25,
+              "ga": 25,
+              "gd": 0,
+              "pts": 19
+            },
+            {
+              "rank": 9,
+              "team": "TSG Hoffenheim",
+              "p": 14,
+              "w": 6,
+              "d": 1,
+              "l": 7,
+              "gf": 25,
+              "ga": 25,
+              "gd": 0,
+              "pts": 19
+            },
+            {
+              "rank": 11,
+              "team": "Cologne",
+              "p": 14,
+              "w": 4,
+              "d": 5,
+              "l": 5,
+              "gf": 22,
+              "ga": 20,
+              "gd": 2,
+              "pts": 17
+            },
+            {
+              "rank": 12,
+              "team": "Mainz",
+              "p": 14,
+              "w": 5,
+              "d": 2,
+              "l": 7,
+              "gf": 27,
+              "ga": 30,
+              "gd": -3,
+              "pts": 17
+            },
+            {
+              "rank": 13,
+              "team": "Stuttgart",
+              "p": 14,
+              "w": 5,
+              "d": 2,
+              "l": 7,
+              "gf": 22,
+              "ga": 25,
+              "gd": -3,
+              "pts": 17
+            },
+            {
+              "rank": 14,
+              "team": "Hamburg",
+              "p": 14,
+              "w": 5,
+              "d": 2,
+              "l": 7,
+              "gf": 14,
+              "ga": 29,
+              "gd": -15,
+              "pts": 17
+            },
+            {
+              "rank": 15,
+              "team": "SC Paderborn 07",
+              "p": 14,
+              "w": 3,
+              "d": 4,
+              "l": 7,
+              "gf": 19,
+              "ga": 24,
+              "gd": -5,
+              "pts": 13
+            },
+            {
+              "rank": 16,
+              "team": "Schalke",
+              "p": 14,
+              "w": 3,
+              "d": 4,
+              "l": 7,
+              "gf": 11,
+              "ga": 22,
+              "gd": -11,
+              "pts": 13
+            },
+            {
+              "rank": 17,
+              "team": "1. FC Union Berlin",
+              "p": 14,
+              "w": 1,
+              "d": 4,
+              "l": 9,
+              "gf": 12,
+              "ga": 37,
+              "gd": -25,
+              "pts": 7
+            },
+            {
+              "rank": 18,
+              "team": "Mönchengladbach",
+              "p": 14,
+              "w": 1,
+              "d": 3,
+              "l": 10,
+              "gf": 19,
+              "ga": 36,
+              "gd": -17,
+              "pts": 6
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-ned.1": {
+      "source": "Sky Sports",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "20 December, 8:11pm",
+      "groups": [
+        {
+          "name": "Standings",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "PSV Eindhoven",
+              "p": 17,
+              "w": 13,
+              "d": 2,
+              "l": 2,
+              "gf": 55,
+              "ga": 18,
+              "gd": 37,
+              "pts": 41
+            },
+            {
+              "rank": 2,
+              "team": "Ajax",
+              "p": 17,
+              "w": 10,
+              "d": 6,
+              "l": 1,
+              "gf": 42,
+              "ga": 17,
+              "gd": 25,
+              "pts": 36
+            },
+            {
+              "rank": 3,
+              "team": "Heerenveen",
+              "p": 17,
+              "w": 10,
+              "d": 4,
+              "l": 3,
+              "gf": 34,
+              "ga": 19,
+              "gd": 15,
+              "pts": 34
+            },
+            {
+              "rank": 4,
+              "team": "FC Twente",
+              "p": 16,
+              "w": 10,
+              "d": 3,
+              "l": 3,
+              "gf": 39,
+              "ga": 17,
+              "gd": 22,
+              "pts": 33
+            },
+            {
+              "rank": 5,
+              "team": "AZ Alkmaar",
+              "p": 17,
+              "w": 9,
+              "d": 3,
+              "l": 5,
+              "gf": 34,
+              "ga": 22,
+              "gd": 12,
+              "pts": 30
+            },
+            {
+              "rank": 6,
+              "team": "Feyenoord",
+              "p": 17,
+              "w": 7,
+              "d": 5,
+              "l": 5,
+              "gf": 45,
+              "ga": 32,
+              "gd": 13,
+              "pts": 26
+            },
+            {
+              "rank": 7,
+              "team": "Fortuna Sittard",
+              "p": 17,
+              "w": 6,
+              "d": 6,
+              "l": 5,
+              "gf": 23,
+              "ga": 25,
+              "gd": -2,
+              "pts": 24
+            },
+            {
+              "rank": 8,
+              "team": "NEC Nijmegen",
+              "p": 17,
+              "w": 6,
+              "d": 5,
+              "l": 6,
+              "gf": 28,
+              "ga": 26,
+              "gd": 2,
+              "pts": 23
+            },
+            {
+              "rank": 9,
+              "team": "Groningen",
+              "p": 17,
+              "w": 6,
+              "d": 5,
+              "l": 6,
+              "gf": 40,
+              "ga": 39,
+              "gd": 1,
+              "pts": 23
+            },
+            {
+              "rank": 10,
+              "team": "Go Ahead Eagles",
+              "p": 17,
+              "w": 5,
+              "d": 6,
+              "l": 6,
+              "gf": 27,
+              "ga": 37,
+              "gd": -10,
+              "pts": 21
+            },
+            {
+              "rank": 11,
+              "team": "Excelsior",
+              "p": 16,
+              "w": 6,
+              "d": 2,
+              "l": 8,
+              "gf": 23,
+              "ga": 34,
+              "gd": -11,
+              "pts": 20
+            },
+            {
+              "rank": 12,
+              "team": "Cambuur Leeuwarden",
+              "p": 17,
+              "w": 5,
+              "d": 4,
+              "l": 8,
+              "gf": 33,
+              "ga": 37,
+              "gd": -4,
+              "pts": 19
+            },
+            {
+              "rank": 13,
+              "team": "FC Utrecht",
+              "p": 17,
+              "w": 5,
+              "d": 4,
+              "l": 8,
+              "gf": 28,
+              "ga": 44,
+              "gd": -16,
+              "pts": 19
+            },
+            {
+              "rank": 14,
+              "team": "PEC Zwolle",
+              "p": 17,
+              "w": 4,
+              "d": 5,
+              "l": 8,
+              "gf": 17,
+              "ga": 29,
+              "gd": -12,
+              "pts": 17
+            },
+            {
+              "rank": 15,
+              "team": "Sparta Rotterdam",
+              "p": 16,
+              "w": 4,
+              "d": 4,
+              "l": 8,
+              "gf": 26,
+              "ga": 40,
+              "gd": -14,
+              "pts": 16
+            },
+            {
+              "rank": 16,
+              "team": "Telstar",
+              "p": 17,
+              "w": 3,
+              "d": 5,
+              "l": 9,
+              "gf": 23,
+              "ga": 34,
+              "gd": -11,
+              "pts": 14
+            },
+            {
+              "rank": 17,
+              "team": "ADO Den Haag",
+              "p": 16,
+              "w": 2,
+              "d": 4,
+              "l": 10,
+              "gf": 19,
+              "ga": 35,
+              "gd": -16,
+              "pts": 10
+            },
+            {
+              "rank": 18,
+              "team": "Willem II",
+              "p": 17,
+              "w": 1,
+              "d": 5,
+              "l": 11,
+              "gf": 14,
+              "ga": 45,
+              "gd": -31,
+              "pts": 8
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-uefa.champions": {
+      "source": "EuroStandings",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "21 December 2026",
+      "groups": [
+        {
+          "name": "League phase",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Real Madrid",
+              "p": 6,
+              "w": 6,
+              "d": 0,
+              "l": 0,
+              "gf": 22,
+              "ga": 10,
+              "gd": 12,
+              "pts": 18
+            },
+            {
+              "rank": 2,
+              "team": "Barcelona",
+              "p": 6,
+              "w": 5,
+              "d": 0,
+              "l": 1,
+              "gf": 20,
+              "ga": 8,
+              "gd": 12,
+              "pts": 15
+            },
+            {
+              "rank": 3,
+              "team": "Paris Saint-Germain",
+              "p": 6,
+              "w": 4,
+              "d": 2,
+              "l": 0,
+              "gf": 23,
+              "ga": 8,
+              "gd": 15,
+              "pts": 14
+            },
+            {
+              "rank": 4,
+              "team": "Como",
+              "p": 6,
+              "w": 4,
+              "d": 1,
+              "l": 1,
+              "gf": 20,
+              "ga": 6,
+              "gd": 14,
+              "pts": 13
+            },
+            {
+              "rank": 5,
+              "team": "Real Betis",
+              "p": 6,
+              "w": 4,
+              "d": 1,
+              "l": 1,
+              "gf": 10,
+              "ga": 6,
+              "gd": 4,
+              "pts": 13
+            },
+            {
+              "rank": 6,
+              "team": "Borussia Dortmund",
+              "p": 6,
+              "w": 4,
+              "d": 1,
+              "l": 1,
+              "gf": 10,
+              "ga": 7,
+              "gd": 3,
+              "pts": 13
+            },
+            {
+              "rank": 7,
+              "team": "Liverpool",
+              "p": 6,
+              "w": 4,
+              "d": 0,
+              "l": 2,
+              "gf": 18,
+              "ga": 12,
+              "gd": 6,
+              "pts": 12
+            },
+            {
+              "rank": 8,
+              "team": "Sporting CP",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 10,
+              "ga": 6,
+              "gd": 4,
+              "pts": 11
+            },
+            {
+              "rank": 9,
+              "team": "Arsenal",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 11,
+              "ga": 8,
+              "gd": 3,
+              "pts": 11
+            },
+            {
+              "rank": 10,
+              "team": "Aston Villa",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 13,
+              "ga": 8,
+              "gd": 5,
+              "pts": 10
+            },
+            {
+              "rank": 11,
+              "team": "Manchester City",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 15,
+              "ga": 11,
+              "gd": 4,
+              "pts": 10
+            },
+            {
+              "rank": 12,
+              "team": "Galatasaray",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 12,
+              "ga": 12,
+              "gd": 0,
+              "pts": 10
+            },
+            {
+              "rank": 13,
+              "team": "Inter Milan",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 11,
+              "ga": 8,
+              "gd": 3,
+              "pts": 9
+            },
+            {
+              "rank": 14,
+              "team": "FC Porto",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 9,
+              "ga": 8,
+              "gd": 1,
+              "pts": 9
+            },
+            {
+              "rank": 15,
+              "team": "Club Brugge",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 12,
+              "ga": 12,
+              "gd": 0,
+              "pts": 9
+            },
+            {
+              "rank": 16,
+              "team": "Villarreal",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 13,
+              "ga": 16,
+              "gd": -3,
+              "pts": 9
+            },
+            {
+              "rank": 17,
+              "team": "Fenerbahçe",
+              "p": 6,
+              "w": 2,
+              "d": 3,
+              "l": 1,
+              "gf": 9,
+              "ga": 13,
+              "gd": -4,
+              "pts": 9
+            },
+            {
+              "rank": 18,
+              "team": "Bayern Munich",
+              "p": 6,
+              "w": 2,
+              "d": 2,
+              "l": 2,
+              "gf": 16,
+              "ga": 12,
+              "gd": 4,
+              "pts": 8
+            },
+            {
+              "rank": 19,
+              "team": "Atlético Madrid",
+              "p": 6,
+              "w": 2,
+              "d": 2,
+              "l": 2,
+              "gf": 7,
+              "ga": 6,
+              "gd": 1,
+              "pts": 8
+            },
+            {
+              "rank": 20,
+              "team": "Manchester United",
+              "p": 6,
+              "w": 2,
+              "d": 2,
+              "l": 2,
+              "gf": 11,
+              "ga": 11,
+              "gd": 0,
+              "pts": 8
+            },
+            {
+              "rank": 21,
+              "team": "Shakhtar Donetsk",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 7,
+              "ga": 5,
+              "gd": 2,
+              "pts": 7
+            },
+            {
+              "rank": 22,
+              "team": "LASK",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 12,
+              "ga": 12,
+              "gd": 0,
+              "pts": 7
+            },
+            {
+              "rank": 23,
+              "team": "VfB Stuttgart",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 7,
+              "ga": 7,
+              "gd": 0,
+              "pts": 7
+            },
+            {
+              "rank": 24,
+              "team": "Viking FK",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 12,
+              "ga": 14,
+              "gd": -2,
+              "pts": 7
+            },
+            {
+              "rank": 25,
+              "team": "Napoli",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 10,
+              "ga": 14,
+              "gd": -4,
+              "pts": 7
+            },
+            {
+              "rank": 26,
+              "team": "RB Leipzig",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 9,
+              "ga": 13,
+              "gd": -4,
+              "pts": 7
+            },
+            {
+              "rank": 27,
+              "team": "Lille",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 7,
+              "ga": 11,
+              "gd": -4,
+              "pts": 7
+            },
+            {
+              "rank": 28,
+              "team": "Bodø/Glimt",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 5,
+              "ga": 13,
+              "gd": -8,
+              "pts": 7
+            },
+            {
+              "rank": 29,
+              "team": "Roma",
+              "p": 6,
+              "w": 1,
+              "d": 3,
+              "l": 2,
+              "gf": 12,
+              "ga": 10,
+              "gd": 2,
+              "pts": 6
+            },
+            {
+              "rank": 30,
+              "team": "Lens",
+              "p": 6,
+              "w": 2,
+              "d": 0,
+              "l": 4,
+              "gf": 9,
+              "ga": 19,
+              "gd": -10,
+              "pts": 6
+            },
+            {
+              "rank": 31,
+              "team": "PSV Eindhoven",
+              "p": 6,
+              "w": 1,
+              "d": 2,
+              "l": 3,
+              "gf": 5,
+              "ga": 10,
+              "gd": -5,
+              "pts": 5
+            },
+            {
+              "rank": 32,
+              "team": "Slavia Prague",
+              "p": 6,
+              "w": 1,
+              "d": 1,
+              "l": 4,
+              "gf": 10,
+              "ga": 13,
+              "gd": -3,
+              "pts": 4
+            },
+            {
+              "rank": 33,
+              "team": "AEK Athens",
+              "p": 6,
+              "w": 1,
+              "d": 1,
+              "l": 4,
+              "gf": 8,
+              "ga": 15,
+              "gd": -7,
+              "pts": 4
+            },
+            {
+              "rank": 34,
+              "team": "Feyenoord",
+              "p": 6,
+              "w": 1,
+              "d": 0,
+              "l": 5,
+              "gf": 6,
+              "ga": 15,
+              "gd": -9,
+              "pts": 3
+            },
+            {
+              "rank": 35,
+              "team": "Sabah FK",
+              "p": 6,
+              "w": 1,
+              "d": 0,
+              "l": 5,
+              "gf": 7,
+              "ga": 18,
+              "gd": -11,
+              "pts": 3
+            },
+            {
+              "rank": 36,
+              "team": "Slovan Bratislava",
+              "p": 6,
+              "w": 0,
+              "d": 0,
+              "l": 6,
+              "gf": 1,
+              "ga": 22,
+              "gd": -21,
+              "pts": 0
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-uefa.europa": {
+      "source": "Sky Sports",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "10 December, 10:03pm",
+      "groups": [
+        {
+          "name": "League phase",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Juventus",
+              "p": 6,
+              "w": 5,
+              "d": 1,
+              "l": 0,
+              "gf": 20,
+              "ga": 6,
+              "gd": 14,
+              "pts": 16
+            },
+            {
+              "rank": 2,
+              "team": "Bayer Leverkusen",
+              "p": 6,
+              "w": 5,
+              "d": 0,
+              "l": 1,
+              "gf": 14,
+              "ga": 1,
+              "gd": 13,
+              "pts": 15
+            },
+            {
+              "rank": 3,
+              "team": "Benfica",
+              "p": 6,
+              "w": 5,
+              "d": 0,
+              "l": 1,
+              "gf": 19,
+              "ga": 8,
+              "gd": 11,
+              "pts": 15
+            },
+            {
+              "rank": 4,
+              "team": "Bournemouth",
+              "p": 6,
+              "w": 5,
+              "d": 0,
+              "l": 1,
+              "gf": 15,
+              "ga": 6,
+              "gd": 9,
+              "pts": 15
+            },
+            {
+              "rank": 5,
+              "team": "Ferencvaros",
+              "p": 6,
+              "w": 4,
+              "d": 1,
+              "l": 1,
+              "gf": 12,
+              "ga": 5,
+              "gd": 7,
+              "pts": 13
+            },
+            {
+              "rank": 6,
+              "team": "NEC Nijmegen",
+              "p": 6,
+              "w": 4,
+              "d": 1,
+              "l": 1,
+              "gf": 14,
+              "ga": 12,
+              "gd": 2,
+              "pts": 13
+            },
+            {
+              "rank": 7,
+              "team": "Union Saint-Gilloise",
+              "p": 6,
+              "w": 3,
+              "d": 3,
+              "l": 0,
+              "gf": 14,
+              "ga": 6,
+              "gd": 8,
+              "pts": 12
+            },
+            {
+              "rank": 8,
+              "team": "AZ Alkmaar",
+              "p": 6,
+              "w": 4,
+              "d": 0,
+              "l": 2,
+              "gf": 12,
+              "ga": 6,
+              "gd": 6,
+              "pts": 12
+            },
+            {
+              "rank": 9,
+              "team": "Olympiakos FC",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 7,
+              "ga": 6,
+              "gd": 1,
+              "pts": 11
+            },
+            {
+              "rank": 10,
+              "team": "TSG Hoffenheim",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 13,
+              "ga": 8,
+              "gd": 5,
+              "pts": 10
+            },
+            {
+              "rank": 11,
+              "team": "Besiktas",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 13,
+              "ga": 13,
+              "gd": 0,
+              "pts": 10
+            },
+            {
+              "rank": 12,
+              "team": "Red Bull Salzburg",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 6,
+              "ga": 8,
+              "gd": -2,
+              "pts": 10
+            },
+            {
+              "rank": 13,
+              "team": "Crystal Palace",
+              "p": 6,
+              "w": 2,
+              "d": 3,
+              "l": 1,
+              "gf": 13,
+              "ga": 9,
+              "gd": 4,
+              "pts": 9
+            },
+            {
+              "rank": 14,
+              "team": "AC Milan",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 11,
+              "ga": 9,
+              "gd": 2,
+              "pts": 9
+            },
+            {
+              "rank": 15,
+              "team": "Anderlecht",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 10,
+              "ga": 8,
+              "gd": 2,
+              "pts": 9
+            },
+            {
+              "rank": 16,
+              "team": "FC Viktoria Plzen",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 10,
+              "ga": 9,
+              "gd": 1,
+              "pts": 9
+            },
+            {
+              "rank": 17,
+              "team": "Rennes",
+              "p": 6,
+              "w": 2,
+              "d": 3,
+              "l": 1,
+              "gf": 7,
+              "ga": 7,
+              "gd": 0,
+              "pts": 9
+            },
+            {
+              "rank": 18,
+              "team": "Lyon",
+              "p": 6,
+              "w": 2,
+              "d": 3,
+              "l": 1,
+              "gf": 8,
+              "ga": 9,
+              "gd": -1,
+              "pts": 9
+            },
+            {
+              "rank": 19,
+              "team": "Celtic",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 11,
+              "ga": 14,
+              "gd": -3,
+              "pts": 9
+            },
+            {
+              "rank": 20,
+              "team": "Real Sociedad",
+              "p": 6,
+              "w": 2,
+              "d": 2,
+              "l": 2,
+              "gf": 13,
+              "ga": 8,
+              "gd": 5,
+              "pts": 8
+            },
+            {
+              "rank": 21,
+              "team": "Levski Sofia",
+              "p": 6,
+              "w": 2,
+              "d": 2,
+              "l": 2,
+              "gf": 7,
+              "ga": 7,
+              "gd": 0,
+              "pts": 8
+            },
+            {
+              "rank": 22,
+              "team": "Sunderland",
+              "p": 6,
+              "w": 2,
+              "d": 2,
+              "l": 2,
+              "gf": 5,
+              "ga": 8,
+              "gd": -3,
+              "pts": 8
+            },
+            {
+              "rank": 23,
+              "team": "Dinamo Zagreb",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 6,
+              "ga": 8,
+              "gd": -2,
+              "pts": 7
+            },
+            {
+              "rank": 24,
+              "team": "Marseille",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 4,
+              "ga": 7,
+              "gd": -3,
+              "pts": 7
+            },
+            {
+              "rank": 25,
+              "team": "Torreense",
+              "p": 6,
+              "w": 2,
+              "d": 0,
+              "l": 4,
+              "gf": 10,
+              "ga": 14,
+              "gd": -4,
+              "pts": 6
+            },
+            {
+              "rank": 26,
+              "team": "NK Celje",
+              "p": 6,
+              "w": 1,
+              "d": 3,
+              "l": 2,
+              "gf": 6,
+              "ga": 10,
+              "gd": -4,
+              "pts": 6
+            },
+            {
+              "rank": 27,
+              "team": "Omonia Nicosia",
+              "p": 6,
+              "w": 2,
+              "d": 0,
+              "l": 4,
+              "gf": 9,
+              "ga": 14,
+              "gd": -5,
+              "pts": 6
+            },
+            {
+              "rank": 28,
+              "team": "OFI",
+              "p": 6,
+              "w": 2,
+              "d": 0,
+              "l": 4,
+              "gf": 7,
+              "ga": 13,
+              "gd": -6,
+              "pts": 6
+            },
+            {
+              "rank": 29,
+              "team": "Jagiellonia Bialystok",
+              "p": 6,
+              "w": 1,
+              "d": 2,
+              "l": 3,
+              "gf": 7,
+              "ga": 10,
+              "gd": -3,
+              "pts": 5
+            },
+            {
+              "rank": 30,
+              "team": "Lech Poznan",
+              "p": 6,
+              "w": 1,
+              "d": 2,
+              "l": 3,
+              "gf": 6,
+              "ga": 15,
+              "gd": -9,
+              "pts": 5
+            },
+            {
+              "rank": 31,
+              "team": "Sparta Prague",
+              "p": 6,
+              "w": 1,
+              "d": 1,
+              "l": 4,
+              "gf": 8,
+              "ga": 11,
+              "gd": -3,
+              "pts": 4
+            },
+            {
+              "rank": 32,
+              "team": "Celta Vigo",
+              "p": 6,
+              "w": 1,
+              "d": 1,
+              "l": 4,
+              "gf": 6,
+              "ga": 9,
+              "gd": -3,
+              "pts": 4
+            },
+            {
+              "rank": 33,
+              "team": "Sturm Graz",
+              "p": 6,
+              "w": 1,
+              "d": 1,
+              "l": 4,
+              "gf": 4,
+              "ga": 10,
+              "gd": -6,
+              "pts": 4
+            },
+            {
+              "rank": 34,
+              "team": "Lillestrom",
+              "p": 6,
+              "w": 0,
+              "d": 3,
+              "l": 3,
+              "gf": 5,
+              "ga": 13,
+              "gd": -8,
+              "pts": 3
+            },
+            {
+              "rank": 35,
+              "team": "Hapoel Beer-Sheva",
+              "p": 6,
+              "w": 0,
+              "d": 1,
+              "l": 5,
+              "gf": 3,
+              "ga": 15,
+              "gd": -12,
+              "pts": 1
+            },
+            {
+              "rank": 36,
+              "team": "Ararat-Armenia",
+              "p": 6,
+              "w": 0,
+              "d": 0,
+              "l": 6,
+              "gf": 6,
+              "ga": 19,
+              "gd": -13,
+              "pts": 0
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-wsl": {
+      "source": "Sky Sports",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "21 December, 3:02pm",
+      "groups": [
+        {
+          "name": "Standings",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Chelsea Women",
+              "p": 13,
+              "w": 10,
+              "d": 3,
+              "l": 0,
+              "gf": 36,
+              "ga": 7,
+              "gd": 29,
+              "pts": 33
+            },
+            {
+              "rank": 2,
+              "team": "Manchester City Women",
+              "p": 13,
+              "w": 9,
+              "d": 2,
+              "l": 2,
+              "gf": 35,
+              "ga": 17,
+              "gd": 18,
+              "pts": 29
+            },
+            {
+              "rank": 3,
+              "team": "London City Lionesses",
+              "p": 13,
+              "w": 8,
+              "d": 2,
+              "l": 3,
+              "gf": 33,
+              "ga": 19,
+              "gd": 14,
+              "pts": 26
+            },
+            {
+              "rank": 4,
+              "team": "Tottenham Hotspur Women",
+              "p": 13,
+              "w": 8,
+              "d": 2,
+              "l": 3,
+              "gf": 30,
+              "ga": 19,
+              "gd": 11,
+              "pts": 26
+            },
+            {
+              "rank": 5,
+              "team": "Manchester United Women",
+              "p": 13,
+              "w": 6,
+              "d": 4,
+              "l": 3,
+              "gf": 15,
+              "ga": 14,
+              "gd": 1,
+              "pts": 22
+            },
+            {
+              "rank": 6,
+              "team": "Arsenal Women",
+              "p": 13,
+              "w": 5,
+              "d": 6,
+              "l": 2,
+              "gf": 18,
+              "ga": 12,
+              "gd": 6,
+              "pts": 21
+            },
+            {
+              "rank": 7,
+              "team": "Liverpool Women",
+              "p": 13,
+              "w": 4,
+              "d": 4,
+              "l": 5,
+              "gf": 22,
+              "ga": 19,
+              "gd": 3,
+              "pts": 16
+            },
+            {
+              "rank": 8,
+              "team": "West Ham United Women",
+              "p": 13,
+              "w": 5,
+              "d": 1,
+              "l": 7,
+              "gf": 14,
+              "ga": 22,
+              "gd": -8,
+              "pts": 16
+            },
+            {
+              "rank": 9,
+              "team": "Brighton and Hove Albion Women",
+              "p": 13,
+              "w": 4,
+              "d": 3,
+              "l": 6,
+              "gf": 19,
+              "ga": 19,
+              "gd": 0,
+              "pts": 15
+            },
+            {
+              "rank": 10,
+              "team": "Aston Villa Women",
+              "p": 13,
+              "w": 3,
+              "d": 5,
+              "l": 5,
+              "gf": 13,
+              "ga": 20,
+              "gd": -7,
+              "pts": 14
+            },
+            {
+              "rank": 11,
+              "team": "Everton Women",
+              "p": 13,
+              "w": 3,
+              "d": 3,
+              "l": 7,
+              "gf": 10,
+              "ga": 20,
+              "gd": -10,
+              "pts": 12
+            },
+            {
+              "rank": 12,
+              "team": "Birmingham City Women",
+              "p": 13,
+              "w": 2,
+              "d": 3,
+              "l": 8,
+              "gf": 16,
+              "ga": 29,
+              "gd": -13,
+              "pts": 9
+            },
+            {
+              "rank": 13,
+              "team": "Crystal Palace Women",
+              "p": 13,
+              "w": 2,
+              "d": 5,
+              "l": 6,
+              "gf": 15,
+              "ga": 30,
+              "gd": -15,
+              "pts": 8
+            },
+            {
+              "rank": 14,
+              "team": "Charlton Athletic Women",
+              "p": 13,
+              "w": 0,
+              "d": 1,
+              "l": 12,
+              "gf": 6,
+              "ga": 35,
+              "gd": -29,
+              "pts": 1
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-por.1": {
+      "source": "EuroStandings",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "21 December 2026",
+      "groups": [
+        {
+          "name": "Standings",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "FC Porto",
+              "p": 15,
+              "w": 14,
+              "d": 1,
+              "l": 0,
+              "gf": 38,
+              "ga": 12,
+              "gd": 26,
+              "pts": 43
+            },
+            {
+              "rank": 2,
+              "team": "Benfica",
+              "p": 15,
+              "w": 13,
+              "d": 1,
+              "l": 1,
+              "gf": 46,
+              "ga": 14,
+              "gd": 32,
+              "pts": 40
+            },
+            {
+              "rank": 3,
+              "team": "Sporting CP",
+              "p": 14,
+              "w": 9,
+              "d": 3,
+              "l": 2,
+              "gf": 31,
+              "ga": 15,
+              "gd": 16,
+              "pts": 30
+            },
+            {
+              "rank": 4,
+              "team": "Santa Clara",
+              "p": 15,
+              "w": 7,
+              "d": 5,
+              "l": 3,
+              "gf": 21,
+              "ga": 13,
+              "gd": 8,
+              "pts": 26
+            },
+            {
+              "rank": 5,
+              "team": "Gil Vicente",
+              "p": 15,
+              "w": 7,
+              "d": 3,
+              "l": 5,
+              "gf": 15,
+              "ga": 14,
+              "gd": 1,
+              "pts": 24
+            },
+            {
+              "rank": 6,
+              "team": "Arouca",
+              "p": 15,
+              "w": 6,
+              "d": 5,
+              "l": 4,
+              "gf": 17,
+              "ga": 13,
+              "gd": 4,
+              "pts": 23
+            },
+            {
+              "rank": 7,
+              "team": "SC Braga",
+              "p": 14,
+              "w": 6,
+              "d": 3,
+              "l": 5,
+              "gf": 19,
+              "ga": 17,
+              "gd": 2,
+              "pts": 21
+            },
+            {
+              "rank": 8,
+              "team": "Académico de Viseu",
+              "p": 14,
+              "w": 6,
+              "d": 3,
+              "l": 5,
+              "gf": 18,
+              "ga": 19,
+              "gd": -1,
+              "pts": 21
+            },
+            {
+              "rank": 9,
+              "team": "FC Alverca",
+              "p": 15,
+              "w": 5,
+              "d": 3,
+              "l": 7,
+              "gf": 21,
+              "ga": 21,
+              "gd": 0,
+              "pts": 18
+            },
+            {
+              "rank": 10,
+              "team": "Famalicão",
+              "p": 15,
+              "w": 4,
+              "d": 5,
+              "l": 6,
+              "gf": 23,
+              "ga": 25,
+              "gd": -2,
+              "pts": 17
+            },
+            {
+              "rank": 11,
+              "team": "Nacional",
+              "p": 15,
+              "w": 5,
+              "d": 2,
+              "l": 8,
+              "gf": 15,
+              "ga": 25,
+              "gd": -10,
+              "pts": 17
+            },
+            {
+              "rank": 12,
+              "team": "Moreirense",
+              "p": 15,
+              "w": 4,
+              "d": 4,
+              "l": 7,
+              "gf": 18,
+              "ga": 27,
+              "gd": -9,
+              "pts": 16
+            },
+            {
+              "rank": 13,
+              "team": "Vitória Guimarães",
+              "p": 15,
+              "w": 3,
+              "d": 6,
+              "l": 6,
+              "gf": 15,
+              "ga": 15,
+              "gd": 0,
+              "pts": 15
+            },
+            {
+              "rank": 14,
+              "team": "Estrela Amadora",
+              "p": 15,
+              "w": 3,
+              "d": 6,
+              "l": 6,
+              "gf": 22,
+              "ga": 27,
+              "gd": -5,
+              "pts": 15
+            },
+            {
+              "rank": 15,
+              "team": "Rio Ave",
+              "p": 15,
+              "w": 3,
+              "d": 3,
+              "l": 9,
+              "gf": 15,
+              "ga": 32,
+              "gd": -17,
+              "pts": 12
+            },
+            {
+              "rank": 16,
+              "team": "Casa Pia",
+              "p": 15,
+              "w": 2,
+              "d": 5,
+              "l": 8,
+              "gf": 10,
+              "ga": 25,
+              "gd": -15,
+              "pts": 11
+            },
+            {
+              "rank": 17,
+              "team": "CS Marítimo",
+              "p": 14,
+              "w": 2,
+              "d": 3,
+              "l": 9,
+              "gf": 14,
+              "ga": 29,
+              "gd": -15,
+              "pts": 9
+            },
+            {
+              "rank": 18,
+              "team": "Estoril Praia",
+              "p": 13,
+              "w": 1,
+              "d": 3,
+              "l": 9,
+              "gf": 8,
+              "ga": 23,
+              "gd": -15,
+              "pts": 6
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-bel.1": {
+      "source": "FoxesGoal",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "21 December 2026",
+      "groups": [
+        {
+          "name": "Standings",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Union Saint-Gilloise",
+              "p": 15,
+              "w": 12,
+              "d": 3,
+              "l": 0,
+              "gf": 40,
+              "ga": 10,
+              "gd": 30,
+              "pts": 39
+            },
+            {
+              "rank": 2,
+              "team": "Club Brugge",
+              "p": 15,
+              "w": 11,
+              "d": 2,
+              "l": 2,
+              "gf": 37,
+              "ga": 16,
+              "gd": 21,
+              "pts": 35
+            },
+            {
+              "rank": 3,
+              "team": "Anderlecht",
+              "p": 15,
+              "w": 10,
+              "d": 2,
+              "l": 3,
+              "gf": 21,
+              "ga": 12,
+              "gd": 9,
+              "pts": 32
+            },
+            {
+              "rank": 4,
+              "team": "Gent",
+              "p": 15,
+              "w": 9,
+              "d": 2,
+              "l": 4,
+              "gf": 25,
+              "ga": 15,
+              "gd": 10,
+              "pts": 29
+            },
+            {
+              "rank": 5,
+              "team": "Sporting Charleroi",
+              "p": 15,
+              "w": 9,
+              "d": 2,
+              "l": 4,
+              "gf": 30,
+              "ga": 21,
+              "gd": 9,
+              "pts": 29
+            },
+            {
+              "rank": 6,
+              "team": "Genk",
+              "p": 15,
+              "w": 6,
+              "d": 4,
+              "l": 5,
+              "gf": 27,
+              "ga": 22,
+              "gd": 5,
+              "pts": 22
+            },
+            {
+              "rank": 7,
+              "team": "Standard Liège",
+              "p": 15,
+              "w": 6,
+              "d": 3,
+              "l": 6,
+              "gf": 25,
+              "ga": 24,
+              "gd": 1,
+              "pts": 21
+            },
+            {
+              "rank": 8,
+              "team": "Zulte-Waregem",
+              "p": 15,
+              "w": 5,
+              "d": 4,
+              "l": 6,
+              "gf": 23,
+              "ga": 27,
+              "gd": -4,
+              "pts": 19
+            },
+            {
+              "rank": 9,
+              "team": "Lommel SK",
+              "p": 15,
+              "w": 4,
+              "d": 6,
+              "l": 5,
+              "gf": 20,
+              "ga": 20,
+              "gd": 0,
+              "pts": 18
+            },
+            {
+              "rank": 10,
+              "team": "SK Beveren",
+              "p": 15,
+              "w": 5,
+              "d": 3,
+              "l": 7,
+              "gf": 18,
+              "ga": 24,
+              "gd": -6,
+              "pts": 18
+            },
+            {
+              "rank": 11,
+              "team": "Sint-Truiden",
+              "p": 15,
+              "w": 4,
+              "d": 5,
+              "l": 6,
+              "gf": 34,
+              "ga": 30,
+              "gd": 4,
+              "pts": 17
+            },
+            {
+              "rank": 12,
+              "team": "Westerlo",
+              "p": 15,
+              "w": 5,
+              "d": 2,
+              "l": 8,
+              "gf": 30,
+              "ga": 37,
+              "gd": -7,
+              "pts": 17
+            },
+            {
+              "rank": 13,
+              "team": "OH Leuven",
+              "p": 15,
+              "w": 4,
+              "d": 4,
+              "l": 7,
+              "gf": 16,
+              "ga": 21,
+              "gd": -5,
+              "pts": 16
+            },
+            {
+              "rank": 14,
+              "team": "Antwerp",
+              "p": 15,
+              "w": 4,
+              "d": 4,
+              "l": 7,
+              "gf": 23,
+              "ga": 29,
+              "gd": -6,
+              "pts": 16
+            },
+            {
+              "rank": 15,
+              "team": "Cercle Brugge",
+              "p": 15,
+              "w": 4,
+              "d": 4,
+              "l": 7,
+              "gf": 21,
+              "ga": 29,
+              "gd": -8,
+              "pts": 16
+            },
+            {
+              "rank": 16,
+              "team": "Mechelen",
+              "p": 15,
+              "w": 3,
+              "d": 4,
+              "l": 8,
+              "gf": 16,
+              "ga": 33,
+              "gd": -17,
+              "pts": 13
+            },
+            {
+              "rank": 17,
+              "team": "La Louvière",
+              "p": 15,
+              "w": 3,
+              "d": 3,
+              "l": 9,
+              "gf": 20,
+              "ga": 32,
+              "gd": -12,
+              "pts": 12
+            },
+            {
+              "rank": 18,
+              "team": "KV Kortrijk",
+              "p": 15,
+              "w": 1,
+              "d": 3,
+              "l": 11,
+              "gf": 8,
+              "ga": 32,
+              "gd": -24,
+              "pts": 6
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-nations": {
+      "source": "HornFootball (ESPN)",
+      "season": "2026/27",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "19 December 2026 · league phase complete",
+      "groups": [
+        {
+          "name": "Group A1",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "France",
+              "p": 6,
+              "w": 4,
+              "d": 1,
+              "l": 1,
+              "gf": 10,
+              "ga": 6,
+              "gd": 4,
+              "pts": 13
+            },
+            {
+              "rank": 2,
+              "team": "Belgium",
+              "p": 6,
+              "w": 4,
+              "d": 0,
+              "l": 2,
+              "gf": 12,
+              "ga": 7,
+              "gd": 5,
+              "pts": 12
+            },
+            {
+              "rank": 3,
+              "team": "Italy",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 12,
+              "ga": 10,
+              "gd": 2,
+              "pts": 10
+            },
+            {
+              "rank": 4,
+              "team": "Türkiye",
+              "p": 6,
+              "w": 0,
+              "d": 0,
+              "l": 6,
+              "gf": 4,
+              "ga": 15,
+              "gd": -11,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group A2",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Germany",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 11,
+              "ga": 3,
+              "gd": 8,
+              "pts": 11
+            },
+            {
+              "rank": 2,
+              "team": "Netherlands",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 14,
+              "ga": 10,
+              "gd": 4,
+              "pts": 11
+            },
+            {
+              "rank": 3,
+              "team": "Greece",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 6,
+              "ga": 10,
+              "gd": -4,
+              "pts": 11
+            },
+            {
+              "rank": 4,
+              "team": "Serbia",
+              "p": 6,
+              "w": 0,
+              "d": 0,
+              "l": 6,
+              "gf": 4,
+              "ga": 12,
+              "gd": -8,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group A3",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "England",
+              "p": 6,
+              "w": 5,
+              "d": 0,
+              "l": 1,
+              "gf": 19,
+              "ga": 6,
+              "gd": 13,
+              "pts": 15
+            },
+            {
+              "rank": 2,
+              "team": "Spain",
+              "p": 6,
+              "w": 5,
+              "d": 0,
+              "l": 1,
+              "gf": 16,
+              "ga": 8,
+              "gd": 8,
+              "pts": 15
+            },
+            {
+              "rank": 3,
+              "team": "Croatia",
+              "p": 6,
+              "w": 2,
+              "d": 0,
+              "l": 4,
+              "gf": 7,
+              "ga": 17,
+              "gd": -10,
+              "pts": 6
+            },
+            {
+              "rank": 4,
+              "team": "Czechia",
+              "p": 6,
+              "w": 0,
+              "d": 0,
+              "l": 6,
+              "gf": 3,
+              "ga": 14,
+              "gd": -11,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group A4",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Portugal",
+              "p": 6,
+              "w": 5,
+              "d": 0,
+              "l": 1,
+              "gf": 13,
+              "ga": 10,
+              "gd": 3,
+              "pts": 15
+            },
+            {
+              "rank": 2,
+              "team": "Norway",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 12,
+              "ga": 11,
+              "gd": 1,
+              "pts": 9
+            },
+            {
+              "rank": 3,
+              "team": "Denmark",
+              "p": 6,
+              "w": 3,
+              "d": 0,
+              "l": 3,
+              "gf": 13,
+              "ga": 11,
+              "gd": 2,
+              "pts": 9
+            },
+            {
+              "rank": 4,
+              "team": "Wales",
+              "p": 6,
+              "w": 1,
+              "d": 0,
+              "l": 5,
+              "gf": 5,
+              "ga": 11,
+              "gd": -6,
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "name": "Group B1",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Switzerland",
+              "p": 6,
+              "w": 5,
+              "d": 1,
+              "l": 0,
+              "gf": 15,
+              "ga": 1,
+              "gd": 14,
+              "pts": 16
+            },
+            {
+              "rank": 2,
+              "team": "Slovenia",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 8,
+              "ga": 3,
+              "gd": 5,
+              "pts": 11
+            },
+            {
+              "rank": 3,
+              "team": "Scotland",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 5,
+              "ga": 10,
+              "gd": -5,
+              "pts": 7
+            },
+            {
+              "rank": 4,
+              "team": "North Macedonia",
+              "p": 6,
+              "w": 0,
+              "d": 0,
+              "l": 6,
+              "gf": 1,
+              "ga": 15,
+              "gd": -14,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group B2",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Northern Ireland",
+              "p": 6,
+              "w": 3,
+              "d": 3,
+              "l": 0,
+              "gf": 6,
+              "ga": 1,
+              "gd": 5,
+              "pts": 12
+            },
+            {
+              "rank": 2,
+              "team": "Hungary",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 6,
+              "ga": 3,
+              "gd": 3,
+              "pts": 11
+            },
+            {
+              "rank": 3,
+              "team": "Ukraine",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 3,
+              "ga": 6,
+              "gd": -3,
+              "pts": 7
+            },
+            {
+              "rank": 4,
+              "team": "Georgia",
+              "p": 6,
+              "w": 0,
+              "d": 2,
+              "l": 4,
+              "gf": 0,
+              "ga": 5,
+              "gd": -5,
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "name": "Group B3",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Austria",
+              "p": 6,
+              "w": 3,
+              "d": 3,
+              "l": 0,
+              "gf": 11,
+              "ga": 6,
+              "gd": 5,
+              "pts": 12
+            },
+            {
+              "rank": 2,
+              "team": "Republic of Ireland",
+              "p": 6,
+              "w": 2,
+              "d": 2,
+              "l": 2,
+              "gf": 9,
+              "ga": 5,
+              "gd": 4,
+              "pts": 8
+            },
+            {
+              "rank": 3,
+              "team": "Kosovo",
+              "p": 6,
+              "w": 1,
+              "d": 3,
+              "l": 2,
+              "gf": 3,
+              "ga": 7,
+              "gd": -4,
+              "pts": 6
+            },
+            {
+              "rank": 4,
+              "team": "Israel",
+              "p": 6,
+              "w": 0,
+              "d": 4,
+              "l": 2,
+              "gf": 3,
+              "ga": 8,
+              "gd": -5,
+              "pts": 4
+            }
+          ]
+        },
+        {
+          "name": "Group B4",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Sweden",
+              "p": 6,
+              "w": 4,
+              "d": 2,
+              "l": 0,
+              "gf": 11,
+              "ga": 6,
+              "gd": 5,
+              "pts": 14
+            },
+            {
+              "rank": 2,
+              "team": "Bosnia-Herzegovina",
+              "p": 6,
+              "w": 3,
+              "d": 2,
+              "l": 1,
+              "gf": 10,
+              "ga": 7,
+              "gd": 3,
+              "pts": 11
+            },
+            {
+              "rank": 3,
+              "team": "Poland",
+              "p": 6,
+              "w": 1,
+              "d": 2,
+              "l": 3,
+              "gf": 9,
+              "ga": 7,
+              "gd": 2,
+              "pts": 5
+            },
+            {
+              "rank": 4,
+              "team": "Romania",
+              "p": 6,
+              "w": 1,
+              "d": 0,
+              "l": 5,
+              "gf": 6,
+              "ga": 16,
+              "gd": -10,
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "name": "Group C1",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Albania",
+              "p": 6,
+              "w": 5,
+              "d": 0,
+              "l": 1,
+              "gf": 12,
+              "ga": 3,
+              "gd": 9,
+              "pts": 15
+            },
+            {
+              "rank": 2,
+              "team": "Belarus",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 7,
+              "ga": 4,
+              "gd": 3,
+              "pts": 10
+            },
+            {
+              "rank": 3,
+              "team": "Finland",
+              "p": 6,
+              "w": 3,
+              "d": 1,
+              "l": 2,
+              "gf": 16,
+              "ga": 6,
+              "gd": 10,
+              "pts": 10
+            },
+            {
+              "rank": 4,
+              "team": "San Marino",
+              "p": 6,
+              "w": 0,
+              "d": 0,
+              "l": 6,
+              "gf": 3,
+              "ga": 25,
+              "gd": -22,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group C2",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Montenegro",
+              "p": 6,
+              "w": 5,
+              "d": 1,
+              "l": 0,
+              "gf": 13,
+              "ga": 6,
+              "gd": 7,
+              "pts": 16
+            },
+            {
+              "rank": 2,
+              "team": "Cyprus",
+              "p": 6,
+              "w": 2,
+              "d": 2,
+              "l": 2,
+              "gf": 7,
+              "ga": 8,
+              "gd": -1,
+              "pts": 8
+            },
+            {
+              "rank": 3,
+              "team": "Armenia",
+              "p": 6,
+              "w": 1,
+              "d": 3,
+              "l": 2,
+              "gf": 5,
+              "ga": 6,
+              "gd": -1,
+              "pts": 6
+            },
+            {
+              "rank": 4,
+              "team": "Latvia",
+              "p": 6,
+              "w": 0,
+              "d": 2,
+              "l": 4,
+              "gf": 3,
+              "ga": 8,
+              "gd": -5,
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "name": "Group C3",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Slovakia",
+              "p": 6,
+              "w": 3,
+              "d": 3,
+              "l": 0,
+              "gf": 13,
+              "ga": 6,
+              "gd": 7,
+              "pts": 12
+            },
+            {
+              "rank": 2,
+              "team": "Faroe Islands",
+              "p": 6,
+              "w": 1,
+              "d": 5,
+              "l": 0,
+              "gf": 8,
+              "ga": 7,
+              "gd": 1,
+              "pts": 8
+            },
+            {
+              "rank": 3,
+              "team": "Moldova",
+              "p": 6,
+              "w": 2,
+              "d": 1,
+              "l": 3,
+              "gf": 5,
+              "ga": 10,
+              "gd": -5,
+              "pts": 7
+            },
+            {
+              "rank": 4,
+              "team": "Kazakhstan",
+              "p": 6,
+              "w": 0,
+              "d": 3,
+              "l": 3,
+              "gf": 8,
+              "ga": 11,
+              "gd": -3,
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "name": "Group C4",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Iceland",
+              "p": 6,
+              "w": 4,
+              "d": 2,
+              "l": 0,
+              "gf": 15,
+              "ga": 1,
+              "gd": 14,
+              "pts": 14
+            },
+            {
+              "rank": 2,
+              "team": "Estonia",
+              "p": 6,
+              "w": 3,
+              "d": 3,
+              "l": 0,
+              "gf": 5,
+              "ga": 2,
+              "gd": 3,
+              "pts": 12
+            },
+            {
+              "rank": 3,
+              "team": "Bulgaria",
+              "p": 6,
+              "w": 1,
+              "d": 1,
+              "l": 4,
+              "gf": 4,
+              "ga": 12,
+              "gd": -8,
+              "pts": 4
+            },
+            {
+              "rank": 4,
+              "team": "Luxembourg",
+              "p": 6,
+              "w": 1,
+              "d": 0,
+              "l": 5,
+              "gf": 2,
+              "ga": 11,
+              "gd": -9,
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "name": "Group D1",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Malta",
+              "p": 4,
+              "w": 2,
+              "d": 2,
+              "l": 0,
+              "gf": 5,
+              "ga": 3,
+              "gd": 2,
+              "pts": 8
+            },
+            {
+              "rank": 2,
+              "team": "Andorra",
+              "p": 4,
+              "w": 1,
+              "d": 1,
+              "l": 2,
+              "gf": 3,
+              "ga": 3,
+              "gd": 0,
+              "pts": 4
+            },
+            {
+              "rank": 3,
+              "team": "Gibraltar",
+              "p": 4,
+              "w": 0,
+              "d": 3,
+              "l": 1,
+              "gf": 2,
+              "ga": 4,
+              "gd": -2,
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "name": "Group D2",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Azerbaijan",
+              "p": 4,
+              "w": 2,
+              "d": 2,
+              "l": 0,
+              "gf": 3,
+              "ga": 1,
+              "gd": 2,
+              "pts": 8
+            },
+            {
+              "rank": 2,
+              "team": "Lithuania",
+              "p": 4,
+              "w": 2,
+              "d": 1,
+              "l": 1,
+              "gf": 5,
+              "ga": 3,
+              "gd": 2,
+              "pts": 7
+            },
+            {
+              "rank": 3,
+              "team": "Liechtenstein",
+              "p": 4,
+              "w": 0,
+              "d": 1,
+              "l": 3,
+              "gf": 1,
+              "ga": 5,
+              "gd": -4,
+              "pts": 1
+            }
+          ]
+        }
+      ]
+    },
+    "soccer-fifa.world": {
+      "source": "Sporting News; AS (Group F)",
+      "season": "2026",
+      "checkedAt": "2026-12-22T13:00:00Z",
+      "sourceUpdate": "June 2026 · group stage complete",
+      "groups": [
+        {
+          "name": "Group A",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Mexico",
+              "p": 3,
+              "w": 3,
+              "d": 0,
+              "l": 0,
+              "gf": 6,
+              "ga": 0,
+              "gd": 6,
+              "pts": 9
+            },
+            {
+              "rank": 2,
+              "team": "South Africa",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 2,
+              "ga": 3,
+              "gd": -1,
+              "pts": 4
+            },
+            {
+              "rank": 3,
+              "team": "South Korea",
+              "p": 3,
+              "w": 1,
+              "d": 0,
+              "l": 2,
+              "gf": 2,
+              "ga": 3,
+              "gd": -1,
+              "pts": 3
+            },
+            {
+              "rank": 4,
+              "team": "Czechia",
+              "p": 3,
+              "w": 0,
+              "d": 1,
+              "l": 2,
+              "gf": 2,
+              "ga": 6,
+              "gd": -4,
+              "pts": 1
+            }
+          ]
+        },
+        {
+          "name": "Group B",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Switzerland",
+              "p": 3,
+              "w": 2,
+              "d": 1,
+              "l": 0,
+              "gf": 7,
+              "ga": 3,
+              "gd": 4,
+              "pts": 7
+            },
+            {
+              "rank": 2,
+              "team": "Canada",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 8,
+              "ga": 3,
+              "gd": 5,
+              "pts": 4
+            },
+            {
+              "rank": 3,
+              "team": "Bosnia and Herzegovina",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 5,
+              "ga": 6,
+              "gd": -1,
+              "pts": 4
+            },
+            {
+              "rank": 4,
+              "team": "Qatar",
+              "p": 3,
+              "w": 0,
+              "d": 1,
+              "l": 2,
+              "gf": 2,
+              "ga": 10,
+              "gd": -8,
+              "pts": 1
+            }
+          ]
+        },
+        {
+          "name": "Group C",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Brazil",
+              "p": 3,
+              "w": 2,
+              "d": 1,
+              "l": 0,
+              "gf": 7,
+              "ga": 1,
+              "gd": 6,
+              "pts": 7
+            },
+            {
+              "rank": 2,
+              "team": "Morocco",
+              "p": 3,
+              "w": 2,
+              "d": 1,
+              "l": 0,
+              "gf": 6,
+              "ga": 3,
+              "gd": 3,
+              "pts": 7
+            },
+            {
+              "rank": 3,
+              "team": "Scotland",
+              "p": 3,
+              "w": 1,
+              "d": 0,
+              "l": 2,
+              "gf": 1,
+              "ga": 4,
+              "gd": -3,
+              "pts": 3
+            },
+            {
+              "rank": 4,
+              "team": "Haiti",
+              "p": 3,
+              "w": 0,
+              "d": 0,
+              "l": 3,
+              "gf": 2,
+              "ga": 8,
+              "gd": -6,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group D",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "United States",
+              "p": 3,
+              "w": 2,
+              "d": 0,
+              "l": 1,
+              "gf": 8,
+              "ga": 4,
+              "gd": 4,
+              "pts": 6
+            },
+            {
+              "rank": 2,
+              "team": "Australia",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 2,
+              "ga": 2,
+              "gd": 0,
+              "pts": 4
+            },
+            {
+              "rank": 3,
+              "team": "Paraguay",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 1,
+              "ga": 2,
+              "gd": -1,
+              "pts": 4
+            },
+            {
+              "rank": 4,
+              "team": "Turkey",
+              "p": 3,
+              "w": 1,
+              "d": 0,
+              "l": 2,
+              "gf": 4,
+              "ga": 7,
+              "gd": -3,
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "name": "Group E",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Germany",
+              "p": 3,
+              "w": 2,
+              "d": 0,
+              "l": 1,
+              "gf": 10,
+              "ga": 4,
+              "gd": 6,
+              "pts": 6
+            },
+            {
+              "rank": 2,
+              "team": "Ivory Coast",
+              "p": 3,
+              "w": 2,
+              "d": 0,
+              "l": 1,
+              "gf": 4,
+              "ga": 2,
+              "gd": 2,
+              "pts": 6
+            },
+            {
+              "rank": 3,
+              "team": "Ecuador",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 2,
+              "ga": 2,
+              "gd": 0,
+              "pts": 4
+            },
+            {
+              "rank": 4,
+              "team": "Curacao",
+              "p": 3,
+              "w": 0,
+              "d": 1,
+              "l": 2,
+              "gf": 1,
+              "ga": 9,
+              "gd": -8,
+              "pts": 1
+            }
+          ]
+        },
+        {
+          "name": "Group F",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Netherlands",
+              "p": 3,
+              "w": 2,
+              "d": 1,
+              "l": 0,
+              "gf": 10,
+              "ga": 4,
+              "gd": 6,
+              "pts": 7
+            },
+            {
+              "rank": 2,
+              "team": "Japan",
+              "p": 3,
+              "w": 1,
+              "d": 2,
+              "l": 0,
+              "gf": 7,
+              "ga": 3,
+              "gd": 4,
+              "pts": 5
+            },
+            {
+              "rank": 3,
+              "team": "Sweden",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 7,
+              "ga": 7,
+              "gd": 0,
+              "pts": 4
+            },
+            {
+              "rank": 4,
+              "team": "Tunisia",
+              "p": 3,
+              "w": 0,
+              "d": 0,
+              "l": 3,
+              "gf": 2,
+              "ga": 12,
+              "gd": -10,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group G",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Belgium",
+              "p": 3,
+              "w": 1,
+              "d": 2,
+              "l": 0,
+              "gf": 5,
+              "ga": 3,
+              "gd": 2,
+              "pts": 5
+            },
+            {
+              "rank": 2,
+              "team": "Egypt",
+              "p": 3,
+              "w": 1,
+              "d": 2,
+              "l": 0,
+              "gf": 2,
+              "ga": 1,
+              "gd": 1,
+              "pts": 5
+            },
+            {
+              "rank": 3,
+              "team": "Iran",
+              "p": 3,
+              "w": 0,
+              "d": 3,
+              "l": 0,
+              "gf": 3,
+              "ga": 3,
+              "gd": 0,
+              "pts": 3
+            },
+            {
+              "rank": 4,
+              "team": "New Zealand",
+              "p": 3,
+              "w": 0,
+              "d": 1,
+              "l": 2,
+              "gf": 3,
+              "ga": 6,
+              "gd": -3,
+              "pts": 1
+            }
+          ]
+        },
+        {
+          "name": "Group H",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Spain",
+              "p": 3,
+              "w": 2,
+              "d": 1,
+              "l": 0,
+              "gf": 6,
+              "ga": 1,
+              "gd": 5,
+              "pts": 7
+            },
+            {
+              "rank": 2,
+              "team": "Cape Verde",
+              "p": 3,
+              "w": 0,
+              "d": 3,
+              "l": 0,
+              "gf": 2,
+              "ga": 2,
+              "gd": 0,
+              "pts": 3
+            },
+            {
+              "rank": 3,
+              "team": "Uruguay",
+              "p": 3,
+              "w": 0,
+              "d": 2,
+              "l": 1,
+              "gf": 3,
+              "ga": 4,
+              "gd": -1,
+              "pts": 2
+            },
+            {
+              "rank": 4,
+              "team": "Saudi Arabia",
+              "p": 3,
+              "w": 0,
+              "d": 2,
+              "l": 1,
+              "gf": 0,
+              "ga": 4,
+              "gd": -4,
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "name": "Group I",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "France",
+              "p": 3,
+              "w": 3,
+              "d": 0,
+              "l": 0,
+              "gf": 10,
+              "ga": 2,
+              "gd": 8,
+              "pts": 9
+            },
+            {
+              "rank": 2,
+              "team": "Norway",
+              "p": 3,
+              "w": 2,
+              "d": 0,
+              "l": 1,
+              "gf": 8,
+              "ga": 7,
+              "gd": 1,
+              "pts": 6
+            },
+            {
+              "rank": 3,
+              "team": "Senegal",
+              "p": 3,
+              "w": 1,
+              "d": 0,
+              "l": 2,
+              "gf": 8,
+              "ga": 6,
+              "gd": 2,
+              "pts": 3
+            },
+            {
+              "rank": 4,
+              "team": "Iraq",
+              "p": 3,
+              "w": 0,
+              "d": 0,
+              "l": 3,
+              "gf": 1,
+              "ga": 12,
+              "gd": -11,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group J",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Argentina",
+              "p": 3,
+              "w": 3,
+              "d": 0,
+              "l": 0,
+              "gf": 8,
+              "ga": 1,
+              "gd": 7,
+              "pts": 9
+            },
+            {
+              "rank": 2,
+              "team": "Austria",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 7,
+              "ga": 7,
+              "gd": 0,
+              "pts": 4
+            },
+            {
+              "rank": 3,
+              "team": "Algeria",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 5,
+              "ga": 7,
+              "gd": -2,
+              "pts": 4
+            },
+            {
+              "rank": 4,
+              "team": "Jordan",
+              "p": 3,
+              "w": 0,
+              "d": 0,
+              "l": 3,
+              "gf": 3,
+              "ga": 8,
+              "gd": -5,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group K",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "Colombia",
+              "p": 3,
+              "w": 2,
+              "d": 1,
+              "l": 0,
+              "gf": 4,
+              "ga": 1,
+              "gd": 3,
+              "pts": 7
+            },
+            {
+              "rank": 2,
+              "team": "Portugal",
+              "p": 3,
+              "w": 1,
+              "d": 2,
+              "l": 0,
+              "gf": 6,
+              "ga": 1,
+              "gd": 5,
+              "pts": 5
+            },
+            {
+              "rank": 3,
+              "team": "DR Congo",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 4,
+              "ga": 3,
+              "gd": 1,
+              "pts": 4
+            },
+            {
+              "rank": 4,
+              "team": "Uzbekistan",
+              "p": 3,
+              "w": 0,
+              "d": 0,
+              "l": 3,
+              "gf": 2,
+              "ga": 11,
+              "gd": -9,
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Group L",
+          "rows": [
+            {
+              "rank": 1,
+              "team": "England",
+              "p": 3,
+              "w": 2,
+              "d": 1,
+              "l": 0,
+              "gf": 6,
+              "ga": 2,
+              "gd": 4,
+              "pts": 7
+            },
+            {
+              "rank": 2,
+              "team": "Croatia",
+              "p": 3,
+              "w": 2,
+              "d": 0,
+              "l": 1,
+              "gf": 5,
+              "ga": 5,
+              "gd": 0,
+              "pts": 6
+            },
+            {
+              "rank": 3,
+              "team": "Ghana",
+              "p": 3,
+              "w": 1,
+              "d": 1,
+              "l": 1,
+              "gf": 2,
+              "ga": 2,
+              "gd": 0,
+              "pts": 4
+            },
+            {
+              "rank": 4,
+              "team": "Panama",
+              "p": 2,
+              "w": 0,
+              "d": 0,
+              "l": 2,
+              "gf": 0,
+              "ga": 2,
+              "gd": -2,
+              "pts": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "darts": {
+    "name": "PDC World Championship",
+    "season": "2026/27",
+    "checkedAt": "2026-12-22T13:00:00Z",
+    "source": "PDC official draw; Dave.Sport results",
+    "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
+    "matches": [
+      {
+        "players": [
+          "Luke Littler",
+          "Christian Kist"
+        ],
+        "seed": 1
+      },
+      {
+        "players": [
+          "Maik Kuivenhoven",
+          "Adam Sevada"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Joe Cullen",
+          "Tommy Morris"
+        ],
+        "seed": 32
+      },
+      {
+        "players": [
+          "Scott Williams",
+          "Jeffrey de Zwaan"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Chris Dobey",
+          "Cor Dekker"
+        ],
+        "seed": 16
+      },
+      {
+        "players": [
+          "Ian White",
+          "Kam Weng Cheng"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Kevin Doets",
+          "Dawid Herberg"
+        ],
+        "seed": 17
+      },
+      {
+        "players": [
+          "Connor Scutt",
+          "Carl Wilson"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "James Wade",
+          "Beau Greaves"
+        ],
+        "seed": 8
+      },
+      {
+        "players": [
+          "Gabriel Clemens",
+          "Mal Cuming"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Cameron Menzies",
+          "Jack Drayton"
+        ],
+        "seed": 25
+      },
+      {
+        "players": [
+          "Jeffrey de Graaf",
+          "David Fidler"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Nathan Aspinall",
+          "Jimmy van Schie"
+        ],
+        "seed": 9
+      },
+      {
+        "players": [
+          "Callan Rydz",
+          "Kaya Baysal"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Rob Cross",
+          "Derek Coulson"
+        ],
+        "seed": 24
+      },
+      {
+        "players": [
+          "Ricardo Pietreczko",
+          "Daniel Klose"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Luke Humphries",
+          "Owen Bates"
+        ],
+        "seed": 4
+      },
+      {
+        "players": [
+          "Bradley Brooks",
+          "Paul Krohne"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "William O'Connor",
+          "Lihao Wen"
+        ],
+        "seed": 29
+      },
+      {
+        "players": [
+          "Ritchie Edhouse",
+          "Darius Labanauskas"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Josh Rock",
+          "Adam Gawlas"
+        ],
+        "seed": 13
+      },
+      {
+        "players": [
+          "James Hurrell",
+          "Charlie Manby"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Jermaine Wattimena",
+          "Jesus Salate"
+        ],
+        "seed": 20
+      },
+      {
+        "players": [
+          "Ricky Evans",
+          "Darryl Pilgrim"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Jonny Clayton",
+          "Joe Hunt"
+        ],
+        "seed": 5
+      },
+      {
+        "players": [
+          "Cristo Reyes",
+          "Archie Self"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Andrew Gilding",
+          "Lok Yin Lee"
+        ],
+        "seed": 28
+      },
+      {
+        "players": [
+          "Kim Huybrechts",
+          "Haruki Muramatsu"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Martin Schindler",
+          "Mario Vandenbogaerde"
+        ],
+        "seed": 12
+      },
+      {
+        "players": [
+          "Karel Sedlacek",
+          "David Munyua"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Krzysztof Ratajski",
+          "Jim Long"
+        ],
+        "seed": 21
+      },
+      {
+        "players": [
+          "Sebastian Bialecki",
+          "Christian Perez"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Gian van Veen",
+          "Fred Krueger"
+        ],
+        "seed": 2
+      },
+      {
+        "players": [
+          "Peter Wright",
+          "Henry Coates"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Daryl Gurney",
+          "Andras Borbely"
+        ],
+        "seed": 31
+      },
+      {
+        "players": [
+          "Mensur Suljovic",
+          "Stef Kosters"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Danny Noppert",
+          "Brayden Hall"
+        ],
+        "seed": 15
+      },
+      {
+        "players": [
+          "Justin Hood",
+          "Daniel Larsson"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Gary Anderson",
+          "Jurjen van der Velde"
+        ],
+        "seed": 18
+      },
+      {
+        "players": [
+          "Michael Smith",
+          "Brody Klinge"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Ross Smith",
+          "Rusty-Jake Rodriguez"
+        ],
+        "seed": 7
+      },
+      {
+        "players": [
+          "Rob Owen",
+          "David Cameron"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Niels Zonneveld",
+          "Gary Mawson"
+        ],
+        "seed": 26
+      },
+      {
+        "players": [
+          "Madars Razma",
+          "Paolo Nebrida"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Stephen Bunting",
+          "Motomu Sakai"
+        ],
+        "seed": 10
+      },
+      {
+        "players": [
+          "Lukas Wenig",
+          "Vicky Pruim"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Dirk van Duijvenbode",
+          "Rudie van Staden"
+        ],
+        "seed": 23
+      },
+      {
+        "players": [
+          "Raymond van Barneveld",
+          "Gemma Hayter"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Gerwyn Price",
+          "Raymond Smith"
+        ],
+        "seed": 3
+      },
+      {
+        "players": [
+          "Alan Soutar",
+          "Alexander Merkx"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Niko Springer",
+          "Tom Bissell"
+        ],
+        "seed": 30
+      },
+      {
+        "players": [
+          "Brendan Dolan",
+          "Ryuta Arihara"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Ryan Searle",
+          "Tom Sykes"
+        ],
+        "seed": 14
+      },
+      {
+        "players": [
+          "Mickey Mansell",
+          "Cam Crabtree"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Luke Woodhouse",
+          "Ben Robb"
+        ],
+        "seed": 19
+      },
+      {
+        "players": [
+          "Richard Veenstra",
+          "Man Lok Leung"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Michael van Gerwen",
+          "Jose Marques"
+        ],
+        "seed": 6
+      },
+      {
+        "players": [
+          "Keane Barry",
+          "Fallon Sherrock"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Ryan Joyce",
+          "Leon Weber"
+        ],
+        "seed": 27
+      },
+      {
+        "players": [
+          "Mike De Decker",
+          "Nitin Kumar"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Wessel Nijman",
+          "Jamai van den Herik"
+        ],
+        "seed": 11
+      },
+      {
+        "players": [
+          "Max Hopp",
+          "Greg Ritchie"
+        ],
+        "seed": null
+      },
+      {
+        "players": [
+          "Damon Heta",
+          "Anton Ostlund"
+        ],
+        "seed": 22
+      },
+      {
+        "players": [
+          "Dave Chisnall",
+          "Lisa Ashton"
+        ],
+        "seed": null
+      }
+    ],
+    "results": [
+      {
+        "players": [
+          "Luke Littler",
+          "Christian Kist"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Maik Kuivenhoven",
+          "Adam Sevada"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Joe Cullen",
+          "Tommy Morris"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Scott Williams",
+          "Jeffrey de Zwaan"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Chris Dobey",
+          "Cor Dekker"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Ian White",
+          "Kam Weng Cheng"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Kevin Doets",
+          "Dawid Herberg"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Connor Scutt",
+          "Carl Wilson"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "James Wade",
+          "Beau Greaves"
+        ],
+        "scores": [
+          0,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Gabriel Clemens",
+          "Mal Cuming"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Cameron Menzies",
+          "Jack Drayton"
+        ],
+        "scores": [
+          0,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Jeffrey de Graaf",
+          "David Fidler"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Nathan Aspinall",
+          "Jimmy van Schie"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Callan Rydz",
+          "Kaya Baysal"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Rob Cross",
+          "Derek Coulson"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Ricardo Pietreczko",
+          "Daniel Klose"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Luke Humphries",
+          "Owen Bates"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Bradley Brooks",
+          "Paul Krohne"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "William O'Connor",
+          "Lihao Wen"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Ritchie Edhouse",
+          "Darius Labanauskas"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Josh Rock",
+          "Adam Gawlas"
+        ],
+        "scores": [
+          1,
+          3
+        ]
+      },
+      {
+        "players": [
+          "James Hurrell",
+          "Charlie Manby"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Jermaine Wattimena",
+          "Jesus Salate"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Ricky Evans",
+          "Darryl Pilgrim"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Jonny Clayton",
+          "Joe Hunt"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Cristo Reyes",
+          "Archie Self"
+        ],
+        "scores": [
+          1,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Andrew Gilding",
+          "Lok Yin Lee"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Kim Huybrechts",
+          "Haruki Muramatsu"
+        ],
+        "scores": [
+          0,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Martin Schindler",
+          "Mario Vandenbogaerde"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Karel Sedlacek",
+          "David Munyua"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Krzysztof Ratajski",
+          "Jim Long"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Sebastian Bialecki",
+          "Christian Perez"
+        ],
+        "scores": [
+          1,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Gian van Veen",
+          "Fred Krueger"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Peter Wright",
+          "Henry Coates"
+        ],
+        "scores": [
+          1,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Daryl Gurney",
+          "Andras Borbely"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Mensur Suljovic",
+          "Stef Kosters"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Danny Noppert",
+          "Brayden Hall"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Justin Hood",
+          "Daniel Larsson"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Gary Anderson",
+          "Jurjen van der Velde"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Michael Smith",
+          "Brody Klinge"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Ross Smith",
+          "Rusty-Jake Rodriguez"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Rob Owen",
+          "David Cameron"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Niels Zonneveld",
+          "Gary Mawson"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Madars Razma",
+          "Paolo Nebrida"
+        ],
+        "scores": [
+          1,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Stephen Bunting",
+          "Motomu Sakai"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Lukas Wenig",
+          "Vicky Pruim"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Dirk van Duijvenbode",
+          "Rudie van Staden"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Raymond van Barneveld",
+          "Gemma Hayter"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Gerwyn Price",
+          "Raymond Smith"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Alan Soutar",
+          "Alexander Merkx"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Niko Springer",
+          "Tom Bissell"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Brendan Dolan",
+          "Ryuta Arihara"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Ryan Searle",
+          "Tom Sykes"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Mickey Mansell",
+          "Cam Crabtree"
+        ],
+        "scores": [
+          0,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Luke Woodhouse",
+          "Ben Robb"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Richard Veenstra",
+          "Man Lok Leung"
+        ],
+        "scores": [
+          0,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Michael van Gerwen",
+          "Jose Marques"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Keane Barry",
+          "Fallon Sherrock"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Ryan Joyce",
+          "Leon Weber"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Mike De Decker",
+          "Nitin Kumar"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Wessel Nijman",
+          "Jamai van den Herik"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Max Hopp",
+          "Greg Ritchie"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Damon Heta",
+          "Anton Ostlund"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Dave Chisnall",
+          "Lisa Ashton"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Luke Littler",
+          "Adam Sevada"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Joe Cullen",
+          "Scott Williams"
+        ],
+        "scores": [
+          0,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Cor Dekker",
+          "Ian White"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Kevin Doets",
+          "Connor Scutt"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Beau Greaves",
+          "Gabriel Clemens"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Jack Drayton",
+          "Jeffrey de Graaf"
+        ],
+        "scores": [
+          3,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Nathan Aspinall",
+          "Callan Rydz"
+        ],
+        "scores": [
+          1,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Rob Cross",
+          "Ricardo Pietreczko"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Luke Humphries",
+          "Bradley Brooks"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "William O'Connor",
+          "Ritchie Edhouse"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Adam Gawlas",
+          "Charlie Manby"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Jermaine Wattimena",
+          "Ricky Evans"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Joe Hunt",
+          "Archie Self"
+        ],
+        "scores": [
+          2,
+          3
+        ]
+      },
+      {
+        "players": [
+          "Andrew Gilding",
+          "Haruki Muramatsu"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      },
+      {
+        "players": [
+          "Martin Schindler",
+          "Karel Sedlacek"
+        ],
+        "scores": [
+          3,
+          0
+        ]
+      },
+      {
+        "players": [
+          "Krzysztof Ratajski",
+          "Christian Perez"
+        ],
+        "scores": [
+          3,
+          1
+        ]
+      }
+    ]
+  }
+}
