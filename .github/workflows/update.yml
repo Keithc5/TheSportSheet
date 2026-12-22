@@ -8,6 +8,8 @@ on:
     paths:
       - 'app/**'
       - 'fetch.py'
+      - 'fetch_competitions.py'
+      - 'data/darts-draw-seed.json'
       - 'tests/**'
       - 'data/verified-tv-*.json'
       - 'data/nfl-tv-verified.json'
@@ -39,11 +41,13 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_*.py'
       - name: Retrieve and audit sports fixtures
         run: python fetch.py
+      - name: Refresh verified standings and tournament draws
+        run: python fetch_competitions.py
       - name: Publish fixture and source-health reports
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/events.json data/source-health.json
+          git add data/events.json data/source-health.json data/competitions.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh validated sports fixtures and source audit'
             for attempt in 1 2 3 4 5; do
