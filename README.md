@@ -61,3 +61,12 @@ The additional ESPN league identifiers must be verified individually. Recurring 
 
 ### NFL TV listings
 Sky Sports NFL and Sky Sports+ assignments are matched by both teams and Irish fixture date, using the weekly [Sky Sports NFL guide](https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend). Dated, independently checked listings are stored in `data/nfl-tv-verified.json`. `fetch.py` refreshes weekly Sky assignments on each scheduled run, preserves broadcaster provenance, and leaves games without verified Sky assignments unconfirmed rather than guessing. Sky Sports+ is not the same as Sky Sports NFL.\n
+## Festive coverage audit (22 December 2026)
+
+- `data/expected-fixtures.json` contains dated, independently enumerated fixture groups for URC, Premiership Rugby, Top 14, PDC sessions, senior GAA club football, Premier League and NFL Week 16. The collector reports matched versus expected, exact kickoff agreement, missing and ambiguous entries. Coverage outside these windows is still unknown; this inventory is **not** an automatically refreshed source.
+- Dated corrections are merged from `data/verified-fixtures.json`, with official or cross-checked timestamps and Irish broadcaster provenance. Individual darts match times are not guessed; confirmed session starts are labelled as such.
+- Irish Premier League TV matches require both clubs, date and kickoff when available. The Sky UK watch guide can independently support kickoff, but cannot alone confirm Irish broadcast rights. Conflicting December 30 listings are queued in the audit instead of guessed.
+- Four NFL Week 17 midnight-US placeholder kickoffs are shown as date/time TBC until their schedule changes. The official pending-kickoff reference does not remove a fixture. Source health distinguishes timestamped from verified starts and field-specific cross-references.
+- Read-only PR validation runs offline unit tests and JSON syntax checks. The main refresh workflow still owns publishing the generated snapshot.
+
+Remaining work: live permissioned rugby adapters are not yet validated. The current source supplement only covers the documented festive window; continue daily discovery and independent inventory maintenance.
