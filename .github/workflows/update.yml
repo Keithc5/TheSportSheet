@@ -22,6 +22,7 @@ on:
       - '.github/workflows/update.yml'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: weekend-fixtures
   cancel-in-progress: false
@@ -45,6 +46,8 @@ jobs:
       - name: Retrieve and audit sports fixtures
         run: python fetch.py
       - name: Publish fixture and source-health reports
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -54,7 +57,10 @@ jobs:
             for attempt in 1 2 3 4 5; do
               git fetch origin main
               git rebase origin/main
-              if git push origin HEAD:main; then exit 0; fi
+              if git push origin HEAD:main; then
+                gh workflow run pages.yml --ref main
+                exit 0
+              fi
               echo "Concurrent update detected; retrying publish ($attempt/5)"
               sleep $((attempt * 3))
             done
