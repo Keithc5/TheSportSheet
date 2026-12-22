@@ -9,6 +9,7 @@ on:
       - 'app/**'
       - 'fetch.py'
       - 'fetch_competitions.py'
+      - 'darts_results.py'
       - 'data/darts-draw-seed.json'
       - 'tests/**'
       - 'data/verified-tv-*.json'
@@ -39,10 +40,10 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Check fixture coverage and TV source tests
         run: python -m unittest discover -s tests -p 'test_*.py'
-      - name: Retrieve and audit sports fixtures
-        run: python fetch.py
       - name: Refresh verified standings and tournament draws
         run: python fetch_competitions.py
+      - name: Retrieve and audit sports fixtures
+        run: python fetch.py
       - name: Publish fixture and source-health reports
         run: |
           git config user.name 'github-actions[bot]'

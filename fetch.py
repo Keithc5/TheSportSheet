@@ -15,6 +15,7 @@ import random
 from html.parser import HTMLParser
 from collections import Counter, defaultdict
 from zoneinfo import ZoneInfo
+from darts_results import apply_darts_results, load_draw
 
 ROOT = pathlib.Path(__file__).parent
 TZ = ZoneInfo("Europe/Dublin")
@@ -632,6 +633,7 @@ def main():
  events=sorted(unique.values(),key=lambda e:e.get("start_time") or e.get("coverage_time") or e["start"])
  reference=expected_reference()
  pending=mark_pending_kickoffs(events,reference)
+ darts_results_count=apply_darts_results(events,load_draw())
  validate_output(events)
  inventory=validate_inventory(events,curated,days)
  expected_reports=audit_expected(events,days,reference)
@@ -656,6 +658,7 @@ def main():
   "coverage_only":sum(not e.get("start_time") and bool(e.get("coverage_time")) for e in events),
   "pending_kickoffs":len(pending),
   "estimated_match_starts":sum(e.get("estimated_start") is True for e in events),
+  "darts_verified_results_attached":darts_results_count,
   "darts_sessions_awaiting_order_of_play":[{"name":e["name"],"start":e["start"]} for e in events if e.get("category")=="darts" and e.get("session")],
   "cross_referenced":sum(e.get("verification")=="cross-referenced" for e in events),
   "official_schedule_issues":official_issues+curated_issues,

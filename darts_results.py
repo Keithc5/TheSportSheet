@@ -1,0 +1,105 @@
+"""Attach only bracket-validated PDC final scores to their dated fixture rows."""
+import datetime as dt
+import json
+import re
+from pathlib import Path
+from zoneinfo import ZoneInfo
+import fetch_competitions as competitions
+
+ROOT=Path(__file__).resolve().parent
+EVENTS=ROOT/'data'/'events.json'
+TZ=ZoneInfo('Europe/Dublin')
+
+def fixture_pair(event, draw, now):
+    if event.get('category')!='darts' or event.get('competition')!='PDC World Championship' or event.get('session'):
+        return None
+    season=re.fullmatch(r'(\d{4})[/–-](?:20)?(\d{2})',str(draw.get('season','')))
+    if not season or int(season[2])!=(int(season[1])+1)%100:
+        return None
+    try:
+        start=dt.datetime.fromisoformat((event.get('start_time') or event['start']).replace('Z','+00:00'))
+        if start.tzinfo is None or start>now:
+            return None
+        day=start.astimezone(TZ).date()
+        if not dt.date(int(season[1]),12,1)<=day<=dt.date(int(season[1])+1,1,31):
+            return None
+    except (ValueError,TypeError,KeyError,AttributeError):
+        return None
+    names=re.split(r'\s+(?:vs\.?|v\.?|versus)\s+',event.get('name',''),flags=re.I)
+    if len(names)!=2 or not all(competitions.norm(n) for n in names):
+        return None
+    return names,start
+
+def apply_darts_results(events, draw, now=None):
+    """Match the exact pair and tournament season; use only confirmed bracket winners."""
+    if not draw:
+        return 0
+    now=now or dt.datetime.now(dt.timezone.utc)
+    competitions.validate_seed(draw)
+    results=competitions.result_index(draw['results'])
+    confirmed={}
+    for round_index,round_matches in enumerate(competitions.advance(draw,draw['results'])):
+        for players,winner in round_matches:
+            if winner:
+                key=competitions.pair_key(players)
+                if key in confirmed:
+                    raise ValueError('Ambiguous pair in confirmed draw')
+                confirmed[key]=(results[key],round_index,winner)
+    count=0
+    for event in events:
+        pair=fixture_pair(event,draw,now)
+        if not pair:
+            continue
+        names,_=pair
+        known=confirmed.get(competitions.pair_key(names))
+        if not known:
+            continue
+        result,round_index,_winner=known
+        # A labelled round must agree with the verified bracket. Never use a
+        # similarly named session or a result from another tournament/season.
+        detail=str(event.get('detail','')).lower()
+        match=re.search(r'\bround\s+(one|two|three|four|[1-4])\b',detail)
+        if match and {'one':0,'two':1,'three':2,'four':3,'1':0,'2':1,'3':2,'4':3}[match[1]]!=round_index:
+            continue
+        source_names=[competitions.norm(n) for n in result['players']]
+        scores=[result['scores'][source_names.index(competitions.norm(n))] for n in names]
+        update={'completed':True,'result':' – '.join(map(str,scores)),'result_scores':scores,
+                'result_winner':names[scores.index(max(scores))],
+                'result_source':competitions.DAVES_DRAW,'result_verification':'bracket-validated-final'}
+        if any(event.get(k)!=v for k,v in update.items()):
+            event.update(update)
+            event['result_checked_at']=draw.get('checkedAt')
+            count+=1
+    return count
+
+def load_draw():
+    return json.loads(competitions.DATA.read_text()).get('darts') if competitions.DATA.exists() else None
+
+def refresh_current_results():
+    """Lightweight scheduled refresh only around known, started PDC fixtures."""
+    if not EVENTS.exists() or not competitions.DATA.exists():
+        return
+    feed=json.loads(EVENTS.read_text())
+    data=json.loads(competitions.DATA.read_text())
+    old=data.get('darts')
+    if not old:
+        return
+    now=dt.datetime.now(dt.timezone.utc)
+    # First attach any already validated scores, including after deployment.
+    changed=apply_darts_results(feed['events'],old,now)
+    active=any(pair and not event.get('completed') and now-pair[1]<=dt.timedelta(hours=18)
+               for event in feed['events'] if (pair:=fixture_pair(event,old,now)))
+    if active:
+        draw=competitions.refresh_draw(json.loads(competitions.DRAW.read_text()),old)
+        if draw!=old:
+            data['darts']=draw
+            competitions.DATA.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+        changed+=apply_darts_results(feed['events'],draw,now)
+    if changed:
+        # Keep the overall schedule timestamp unchanged; only results were checked.
+        feed['dartsResultsUpdated']=now.isoformat()
+        EVENTS.write_text(json.dumps(feed,ensure_ascii=True,indent=2)+'\n')
+    print(f'Attached {changed} verified darts results (active match check: {active})')
+
+if __name__=='__main__':
+    refresh_current_results()

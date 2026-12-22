@@ -22,6 +22,27 @@
  const darts=Object.freeze({name:'PDC World Championship',group:'Darts',type:'draw'});
  const catalog={...tables,'darts-world':darts};
  const h=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ // The fixture sheet keeps the whole selected local day, including final scores.
+ function fixtureVisible(e,age,sameDay){return Number.isFinite(age)&&(sameDay||(e.completed!==true&&age<=10800000))}
+ function resultVisible(e,age){return e.completed===true||(Number.isFinite(age)&&age>10800000)}
+ function fixtureResult(e){
+  if(e.completed!==true)return '';
+  const value=e.result??e.score??e.final_score;
+  return typeof value==='string'?value.trim():typeof value==='number'?String(value):'';
+ }
+ function dartsFixtureMatchup(e){
+  if(e.category!=='darts'||e.session)return '';
+  const parts=String(e.name||'').split(/\s+(?:vs\.?|v\.?|versus)\s+/i);
+  if(parts.length!==2)return '';
+  const score=fixtureResult(e),scores=e.result_scores;
+  const winner=score&&Array.isArray(scores)&&scores.length===2&&scores.every(Number.isInteger)&&scores[0]!==scores[1]?(scores[0]>scores[1]?0:1):-1;
+  return '<div class="darts-fixture-matchup"><span class="darts-fixture-player'+(winner===0?' fixture-winner':'')+'">'+h(parts[0])+'</span><span class="'+(score?'fixture-final-score':'darts-fixture-versus')+'"'+(score?' aria-label="Final score '+h(score)+'" title="Verified final set score"':'')+'>'+h(score||'vs')+'</span><span class="darts-fixture-player'+(winner===1?' fixture-winner':'')+'">'+h(parts[1])+'</span></div>';
+ }
+ function resultBadge(e){
+  if(e.completed!==true)return '';
+  const score=fixtureResult(e);
+  return score?'<span class="fixture-final-score" aria-label="Final score '+h(score)+'">Final '+h(score)+'</span>':'<span class="fixture-result-pending">Final · score not confirmed</span>';
+ }
  function keyForEvent(e){
   const k=String(e?.category||'');
   if(k==='darts')return /^(?:pdc |paddy power )?world (?:darts )?championship$/i.test(String(e.competition||'').trim())?'darts-world':null;
@@ -171,5 +192,5 @@
   const update=data=>{if(element.dataset.competitionRender===token&&(data!==initial||!initial))content.innerHTML=competitionBody(key,data,state)};
   loadData(url).then(update).catch(()=>update(cached));
  }
- return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation});
+ return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation,fixtureVisible,resultVisible,fixtureResult,dartsFixtureMatchup,resultBadge});
 });
