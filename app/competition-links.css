@@ -125,3 +125,14 @@
 .standings-scroll{isolation:isolate}
 #fixtures .competition-detail-nav{top:56px;z-index:2}
 @media(max-width:650px){.competition-detail-nav{gap:7px;padding:8px 0}.competition-detail-nav .competition-back,.competition-back-footer .competition-back{min-height:42px;font-size:14px;padding:8px 12px}.competition-detail-nav label{font-size:12px}.competition-detail-nav select{padding:7px}}
+
+/* Today's verified results stay in the fixture sheet, not a separate score feed. */
+.darts-fixture-matchup{flex:2 1 330px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;min-width:0;font-size:15px;font-weight:700;line-height:1.3}
+.darts-fixture-player{min-width:0;overflow-wrap:anywhere}
+.darts-fixture-player.fixture-winner{color:#c6f9a9;font-weight:850}
+.darts-fixture-versus{color:#a8bed0;font-size:12px;text-align:center;padding:5px 8px}
+.fixture-final-score{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-variant-numeric:tabular-nums;background:#1f4636;color:#d0ffb3;border:1px solid #78ab71;border-radius:7px;padding:5px 10px;font-size:16px;font-weight:850;line-height:1.25}
+.fixture-result-pending{font-size:12px;color:#c5d4e0}
+.fixture-finished .compact-meta span,.fixture-finished .kickoff small{color:#c6f9a9;font-weight:700}
+.fixture-finished .compact-meta strong{color:#d7e3ed}
+@media(max-width:650px){.darts-fixture-matchup{flex-basis:100%;font-size:14px;gap:7px}.fixture-final-score{font-size:15px;padding:4px 8px}}
