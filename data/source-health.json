@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:56:56.607438+00:00",
+  "updated": "2026-12-22T10:08:53.747913+00:00",
   "collection_dates": [
     "2026-12-16",
     "2026-12-17",
@@ -21,9 +21,9 @@
     "2027-01-02",
     "2027-01-03"
   ],
-  "total_events": 269,
+  "total_events": 327,
   "by_category": {
-    "darts": 32,
+    "darts": 48,
     "football-nfl": 46,
     "soccer-ita.1": 20,
     "soccer-ned.1": 9,
@@ -33,6 +33,10 @@
     "soccer-eng.1": 40,
     "soccer-esp.1": 19,
     "soccer-por.1": 19,
+    "rugby-urc": 14,
+    "rugby-premiership": 10,
+    "rugby-top14": 14,
+    "gaa": 4,
     "soccer-fra.1": 9
   },
   "failed_sources": {
@@ -714,7 +718,16 @@
   "carried_forward_fixtures": [],
   "gaa_crest_source": {
     "matched_team_appearances": 0,
-    "missing_clubs": []
+    "missing_clubs": [
+      "Ardagh",
+      "Caherlistrane",
+      "Canovee",
+      "Crossmaglen Rangers",
+      "Cuala",
+      "Nemo Rangers",
+      "Salthill-Knocknacarra",
+      "Uibh Laoire"
+    ]
   },
   "source_requests": [
     {
@@ -4045,11 +4058,14 @@
   ],
   "successful_requests": 342,
   "failed_requests": 133,
-  "verified_start_times": 269,
+  "empty_successful_requests": 283,
+  "timestamped_start_times": 323,
+  "verified_start_times": 112,
   "coverage_only": 0,
-  "cross_referenced": 8,
+  "pending_kickoffs": 4,
+  "cross_referenced": 100,
   "official_schedule_issues": [],
-  "curated_fixtures": 32,
+  "curated_fixtures": 90,
   "inventory": {
     "missing_curated": [],
     "missing_curated_channels": [],
@@ -4105,18 +4121,18 @@
         "without_tv": 0
       },
       "2026-12-26": {
-        "total": 0,
-        "with_tv": 0,
+        "total": 4,
+        "with_tv": 4,
         "without_tv": 0
       },
       "2026-12-27": {
-        "total": 0,
-        "with_tv": 0,
-        "without_tv": 0
+        "total": 13,
+        "with_tv": 9,
+        "without_tv": 4
       },
       "2026-12-28": {
-        "total": 0,
-        "with_tv": 0,
+        "total": 1,
+        "with_tv": 1,
         "without_tv": 0
       },
       "2026-12-29": {
@@ -4135,19 +4151,19 @@
         "without_tv": 0
       },
       "2027-01-01": {
-        "total": 0,
-        "with_tv": 0,
+        "total": 1,
+        "with_tv": 1,
         "without_tv": 0
       },
       "2027-01-02": {
-        "total": 0,
-        "with_tv": 0,
-        "without_tv": 0
+        "total": 16,
+        "with_tv": 2,
+        "without_tv": 14
       },
       "2027-01-03": {
-        "total": 0,
+        "total": 3,
         "with_tv": 0,
-        "without_tv": 0
+        "without_tv": 3
       }
     },
     "no_rugby_dates": [
@@ -4161,76 +4177,300 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03"
+      "2026-12-31"
+    ],
+    "independent_expected_groups": [
+      {
+        "group": "urc",
+        "category": "rugby-urc",
+        "competition": "URC",
+        "source": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+        "checked_at": "2026-12-22",
+        "covered_dates": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "expected": 14,
+        "matched": 14,
+        "exact_start_times": 14,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
+      },
+      {
+        "group": "prem",
+        "category": "rugby-premiership",
+        "competition": "Premiership Rugby",
+        "source": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+        "checked_at": "2026-12-22",
+        "covered_dates": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "expected": 10,
+        "matched": 10,
+        "exact_start_times": 10,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
+      },
+      {
+        "group": "top14",
+        "category": "rugby-top14",
+        "competition": "Top 14",
+        "source": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+        "checked_at": "2026-12-22",
+        "covered_dates": [
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "expected": 14,
+        "matched": 14,
+        "exact_start_times": 14,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
+      },
+      {
+        "group": "darts",
+        "category": "darts",
+        "competition": "PDC World Championship",
+        "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+        "checked_at": "2026-12-22",
+        "covered_dates": [
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "expected": 16,
+        "matched": 16,
+        "exact_start_times": 16,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
+      },
+      {
+        "group": "gaa-senior",
+        "category": "gaa",
+        "competition": "All-Ireland Senior Club Football",
+        "source": "https://munster.gaa.ie/fixtures/events-calendar/",
+        "checked_at": "2026-12-22",
+        "covered_dates": [
+          "2027-01-03"
+        ],
+        "expected": 2,
+        "matched": 2,
+        "exact_start_times": 2,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
+      },
+      {
+        "group": "pl",
+        "category": "soccer-eng.1",
+        "competition": "Premier League",
+        "source": "https://www.premierleague.com/en/news/4713230",
+        "checked_at": "2026-12-22",
+        "covered_dates": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "expected": 30,
+        "matched": 30,
+        "exact_start_times": 30,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
+      },
+      {
+        "group": "nfl16",
+        "category": "football-nfl",
+        "competition": "NFL",
+        "source": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+        "checked_at": "2026-12-22",
+        "covered_dates": [
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "expected": 16,
+        "matched": 16,
+        "exact_start_times": 16,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
+      }
+    ],
+    "pending_kickoff_ids": [
+      "football-nfl-401873157",
+      "football-nfl-401873158",
+      "football-nfl-401873159",
+      "football-nfl-401873160"
+    ],
+    "tv_conflicts": [
+      {
+        "name": "Fulham vs Arsenal",
+        "date": "2026-12-30",
+        "category": "soccer-eng.1",
+        "source_a": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+        "listed_channels_a": [
+          "Sky Sports Main Event"
+        ],
+        "source_b": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+        "listed_channels_b": [
+          "Sky Sports Football"
+        ],
+        "checked_at": "2026-12-22",
+        "status": "review Irish channel allocation"
+      },
+      {
+        "name": "Manchester United vs Sunderland",
+        "date": "2026-12-30",
+        "category": "soccer-eng.1",
+        "source_a": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+        "listed_channels_a": [
+          "Sky Sports Premier League"
+        ],
+        "source_b": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+        "listed_channels_b": [
+          "Sky Sports Main Event"
+        ],
+        "checked_at": "2026-12-22",
+        "status": "review Irish channel allocation"
+      },
+      {
+        "name": "Newcastle United vs Nottingham Forest",
+        "date": "2026-12-30",
+        "category": "soccer-eng.1",
+        "source_a": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+        "listed_channels_a": [
+          "Sky Sports Cricket"
+        ],
+        "source_b": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+        "listed_channels_b": [
+          "Sky Sports+"
+        ],
+        "checked_at": "2026-12-22",
+        "status": "review Irish channel allocation"
+      },
+      {
+        "name": "Aston Villa vs Liverpool",
+        "date": "2026-12-30",
+        "category": "soccer-eng.1",
+        "source_a": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+        "listed_channels_a": [
+          "Sky Sports Football"
+        ],
+        "source_b": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+        "listed_channels_b": [
+          "Sky Sports Premier League"
+        ],
+        "checked_at": "2026-12-22",
+        "status": "review Irish channel allocation"
+      }
     ]
   },
-  "tv_confirmed": 38,
+  "tv_confirmed": 103,
   "nfl_tv_source": {
     "status": "ok",
     "count": 9,
     "source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend",
-    "matched_fixtures": 6
+    "matched_fixtures": 14
   },
   "premier_league_tv_source": {
-    "verified_listings": 33,
-    "matched_fixtures": 0,
-    "missing_fixture_ids": [
-      "soccer-eng.1-401879233",
-      "soccer-eng.1-401879236",
-      "soccer-eng.1-401879232",
-      "soccer-eng.1-401879234",
-      "soccer-eng.1-401878755",
-      "soccer-eng.1-401879237",
-      "soccer-eng.1-401879225",
-      "soccer-eng.1-401878752",
-      "soccer-eng.1-401879231",
-      "soccer-eng.1-401879230",
-      "soccer-eng.1-401879228",
-      "soccer-eng.1-401879224",
-      "soccer-eng.1-401878753",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ]
+    "verified_listings": 20,
+    "archived_or_out_of_window_listings": 21,
+    "matched_fixtures": 20,
+    "missing_fixture_ids": [],
+    "time_conflicts": []
   },
   "broadcaster_tv_source": [
     {
       "provider": "Sky Sports",
       "status": "ok",
-      "parsed": 0,
-      "matched": 0,
+      "parsed": 15,
+      "matched": 15,
+      "irish_tv_gaps": [
+        {
+          "id": "soccer-eng.1-401879191",
+          "candidate_channels": [
+            "Sky Sports Main Event"
+          ]
+        },
+        {
+          "id": "soccer-eng.1-401879188",
+          "candidate_channels": [
+            "Sky Sports Premier League"
+          ]
+        },
+        {
+          "id": "soccer-eng.1-401879187",
+          "candidate_channels": [
+            "Sky Sports Cricket"
+          ]
+        },
+        {
+          "id": "soccer-eng.1-401879194",
+          "candidate_channels": [
+            "Sky Sports Football"
+          ]
+        }
+      ],
       "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
     }
   ],
-  "tv_unconfirmed": 231,
+  "tv_unconfirmed": 224,
   "f1_official_sessions": 0,
   "golf_verified_coverage_sessions": 0,
-  "unverified_start_times": 237,
+  "unverified_start_times": 187,
   "conflicts": [],
   "limitations": [
     "Empty API results do not prove no events are scheduled.",
@@ -4239,7 +4479,7 @@
     "Official F1 timetable must be refreshed as each new Grand Prix approaches.",
     "Single-source ESPN fixture times are provisional, not independently confirmed.",
     "NFL Sky Sports broadcast selections are refreshed from the dated weekly Sky guide with verified fallback records; unlisted games are not assumed to be on Sky.",
-    "Coverage percentage cannot be calculated without independent expected-event inventory.",
+    "Coverage is measured only for dated independent inventory windows; all other competition/date coverage is unknown.",
     "TV channels are only confirmed when supplied by a verified, dated source; blank means unconfirmed, not unavailable."
   ]
 }

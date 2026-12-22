@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:56:56.607438+00:00",
+  "updated": "2026-12-22T10:08:53.747913+00:00",
   "events": [
     {
       "id": "verified-darts-20261216-1",
@@ -30,7 +30,7 @@
       ],
       "estimated_start": false,
       "start_time": "2026-12-16T12:30:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "official-schedule"
     },
     {
       "id": "verified-darts-20261216-2",
@@ -154,7 +154,7 @@
       ],
       "estimated_start": false,
       "start_time": "2026-12-16T19:00:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "official-schedule"
     },
     {
       "id": "verified-darts-20261216-6",
@@ -278,7 +278,7 @@
       ],
       "estimated_start": false,
       "start_time": "2026-12-17T12:30:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "official-schedule"
     },
     {
       "id": "verified-darts-20261217-2",
@@ -402,7 +402,7 @@
       ],
       "estimated_start": false,
       "start_time": "2026-12-17T19:00:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "official-schedule"
     },
     {
       "id": "verified-darts-20261217-6",
@@ -548,7 +548,7 @@
       ],
       "estimated_start": false,
       "start_time": "2026-12-18T12:30:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "official-schedule"
     },
     {
       "id": "verified-darts-20261218-2",
@@ -726,7 +726,7 @@
       ],
       "estimated_start": false,
       "start_time": "2026-12-18T19:00:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "official-schedule"
     },
     {
       "id": "soccer-ger.1-401884700",
@@ -943,18 +943,25 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+          "field": "channel"
         }
       ],
       "verification": "single-source",
       "detail": "",
-      "channel": "",
+      "channel": "TNT Sports 1 / TNT Sports Ultimate",
       "completed": true,
       "result": "1 \u2013 4",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-eng.2-401880088",
@@ -1120,7 +1127,7 @@
       ],
       "estimated_start": false,
       "start_time": "2026-12-19T12:30:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "official-schedule"
     },
     {
       "id": "soccer-esp.1-401882758",
@@ -1769,18 +1776,25 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+          "field": "channel"
         }
       ],
       "verification": "single-source",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": true,
       "result": "2 \u2013 1",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-esp.1-401882760",
@@ -1919,7 +1933,7 @@
       ],
       "estimated_start": false,
       "start_time": "2026-12-19T19:00:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "official-schedule"
     },
     {
       "id": "soccer-ita.1-401874813",
@@ -2403,18 +2417,25 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261220&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+          "field": "channel"
         }
       ],
       "verification": "single-source",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports+",
       "completed": true,
       "result": "4 \u2013 0",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-eng.1-401879198",
@@ -2457,18 +2478,25 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261220&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+          "field": "channel"
         }
       ],
       "verification": "single-source",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports+",
       "completed": true,
       "result": "2 \u2013 2",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-ita.1-401874785",
@@ -2673,18 +2701,25 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261220&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+          "field": "channel"
         }
       ],
       "verification": "single-source",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": true,
       "result": "3 \u2013 2",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-ger.1-401884694",
@@ -3350,18 +3385,25 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261221&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+          "field": "channel"
         }
       ],
       "verification": "single-source",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": true,
       "result": "0 \u2013 2",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-esp.1-401882765",
@@ -3436,8 +3478,47 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null
+      "completed": true,
+      "result": "20 \u2013 23"
+    },
+    {
+      "id": "verified-darts-20261222-world-championship-round-2-afternoon",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 2 afternoon",
+      "start": "2026-12-22T12:30:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; Gurney v Suljovic; Zonneveld v Nebrida; Noppert v Hood; Bunting v Wenig",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 2 afternoon",
+      "start_time": "2026-12-22T12:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-por.1-401885363",
@@ -3467,6 +3548,45 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
+      "id": "verified-darts-20261222-world-championship-round-2-evening",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 2 evening",
+      "start": "2026-12-22T19:00:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; Van Duijvenbode v Van Barneveld; Anderson v Smith; Van Veen v Coates; Ross Smith v Owen",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 2 evening",
+      "start_time": "2026-12-22T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-por.1-401885358",
       "category": "soccer-por.1",
       "sport": "Football",
@@ -3494,6 +3614,84 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
+      "id": "verified-darts-20261223-world-championship-round-2-afternoon",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 2 afternoon",
+      "start": "2026-12-23T12:30:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; Springer v Arihara; Joyce v Kumar; Raymond Smith v Soutar; Woodhouse v Man Lok Leung",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 2 afternoon",
+      "start_time": "2026-12-23T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261223-world-championship-round-2-evening",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 2 evening",
+      "start": "2026-12-23T19:00:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; Nijman v Hopp; Searle v Crabtree; Van Gerwen v Barry; Heta v Chisnall",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 2 evening",
+      "start_time": "2026-12-23T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "football-nfl-401873140",
       "category": "football-nfl",
       "sport": "NFL",
@@ -3507,13 +3705,26 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261224&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Action",
       "completed": false,
-      "result": null
+      "result": null,
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "broadcaster-confirmed"
     },
     {
       "id": "football-nfl-401873141",
@@ -3529,13 +3740,26 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "netflix",
+          "url": "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule?inapp=true-65",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Netflix",
       "completed": false,
-      "result": null
+      "result": null,
+      "tv_source": "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule?inapp=true-65",
+      "tv_verification": "broadcaster-confirmed"
     },
     {
       "id": "football-nfl-401873142",
@@ -3551,13 +3775,26 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "netflix",
+          "url": "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule?inapp=true-65",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Netflix",
       "completed": false,
-      "result": null
+      "result": null,
+      "tv_source": "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule?inapp=true-65",
+      "tv_verification": "broadcaster-confirmed"
     },
     {
       "id": "football-nfl-401873143",
@@ -3573,13 +3810,26 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Action",
       "completed": false,
-      "result": null
+      "result": null,
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "broadcaster-confirmed"
     },
     {
       "id": "soccer-eng.1-401878737",
@@ -3595,18 +3845,36 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.fotmob.com/tv-guide/ie",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "TNT Sports 1",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-bel.1-401878906",
@@ -3703,9 +3971,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3730,9 +4004,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3757,9 +4037,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -3784,18 +4070,36 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.fotmob.com/tv-guide/ie",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Premier Sports 1",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-bel.1-401878903",
@@ -4095,6 +4399,72 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
     },
     {
+      "id": "verified-rugby-urc-20261226-dragons-vs-cardiff-rugby",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Dragons vs Cardiff Rugby",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "Premier Sports 2",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Rodney Parade",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20261226-bristol-bears-vs-newcastle-red-bulls",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Bristol Bears vs Newcastle Red Bulls",
+      "start": "2026-12-26T15:05:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "TNT Sports 1",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-26T15:05:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-bel.1-401878902",
       "category": "soccer-bel.1",
       "sport": "Football",
@@ -4135,18 +4505,101 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
+    },
+    {
+      "id": "verified-rugby-urc-20261226-ospreys-vs-scarlets",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Ospreys vs Scarlets",
+      "start": "2026-12-26T17:30:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "Premier Sports 2",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "St Helen's",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-26T17:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20261226-sale-sharks-vs-gloucester",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Sale Sharks vs Gloucester",
+      "start": "2026-12-26T17:30:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "TNT Sports 1",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-26T17:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-bel.1-401878899",
@@ -4216,18 +4669,35 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "football-nfl-401873145",
@@ -4243,9 +4713,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4265,9 +4741,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261226&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4301,6 +4783,104 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
+      "id": "verified-darts-20261227-world-championship-round-3-afternoon",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 3 afternoon",
+      "start": "2026-12-27T12:30:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 3 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 3 afternoon",
+      "start_time": "2026-12-27T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20261227-pau-vs-clermont-auvergne",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Pau vs Clermont Auvergne",
+      "start": "2026-12-27T13:00:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+      "channel": "Premier Sports 1",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T13:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-urc-20261227-benetton-vs-zebre",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Benetton vs Zebre",
+      "start": "2026-12-27T13:30:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "Stadio Monigo",
+      "checked_at": "2026-12-22",
+      "start_time": "2026-12-27T13:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-eng.1-401878736",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -4314,18 +4894,35 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Premier League / Sky Sports Main Event",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-bel.1-401878905",
@@ -4353,6 +4950,183 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
+    },
+    {
+      "id": "verified-rugby-urc-20261227-edinburgh-vs-glasgow-warriors",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Edinburgh vs Glasgow Warriors",
+      "start": "2026-12-27T15:00:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "Premier Sports 2",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Murrayfield",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20261227-castres-olympique-vs-bordeaux-begles",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Castres Olympique vs Bordeaux-Begles",
+      "start": "2026-12-27T15:00:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2026-12-27T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20261227-montpellier-vs-bayonne",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Montpellier vs Bayonne",
+      "start": "2026-12-27T15:00:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2026-12-27T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20261227-perpignan-vs-lyon",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Perpignan vs Lyon",
+      "start": "2026-12-27T15:00:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2026-12-27T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20261227-rc-vannes-vs-la-rochelle",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "RC Vannes vs La Rochelle",
+      "start": "2026-12-27T15:00:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+      "channel": "Premier Sports 1",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20261227-exeter-chiefs-vs-saracens",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Exeter Chiefs vs Saracens",
+      "start": "2026-12-27T15:05:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "TNT Sports 1",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T15:05:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-por.1-401885351",
@@ -4395,18 +5169,68 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
+    },
+    {
+      "id": "verified-rugby-top14-20261227-racing-92-vs-stade-francais",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Racing 92 vs Stade Francais",
+      "start": "2026-12-27T17:05:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+      "channel": "Premier Sports 2",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T17:05:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-bel.1-401878904",
@@ -4436,6 +5260,72 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
+      "id": "verified-rugby-urc-20261227-ulster-vs-connacht",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Ulster vs Connacht",
+      "start": "2026-12-27T17:30:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "Premier Sports 1",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Affidea Stadium",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T17:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20261227-bath-vs-leicester-tigers",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Bath vs Leicester Tigers",
+      "start": "2026-12-27T17:30:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "TNT Sports 1",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T17:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "football-nfl-401873146",
       "category": "football-nfl",
       "sport": "NFL",
@@ -4449,9 +5339,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4471,9 +5367,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4493,9 +5395,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4515,9 +5423,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4537,9 +5451,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4559,9 +5479,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4608,18 +5534,145 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
+    },
+    {
+      "id": "verified-darts-20261227-world-championship-round-3-evening",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 3 evening",
+      "start": "2026-12-27T19:00:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 3 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 3 evening",
+      "start_time": "2026-12-27T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-urc-20261227-munster-vs-leinster",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Munster vs Leinster",
+      "start": "2026-12-27T19:45:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "TG4 / Premier Sports 1",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "tg4",
+          "url": "https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Thomond Park",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T19:45:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20261227-toulouse-vs-toulon",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Toulouse vs Toulon",
+      "start": "2026-12-27T20:05:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+      "channel": "Premier Sports 2",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j13",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-27T20:05:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "football-nfl-401873152",
@@ -4635,9 +5688,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -4657,13 +5716,26 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Virgin Media Three",
       "completed": false,
-      "result": null
+      "result": null,
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "broadcaster-confirmed"
     },
     {
       "id": "football-nfl-401873154",
@@ -4679,13 +5751,98 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Action",
       "completed": false,
-      "result": null
+      "result": null,
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "broadcaster-confirmed"
+    },
+    {
+      "id": "verified-darts-20261228-world-championship-round-3-afternoon",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 3 afternoon",
+      "start": "2026-12-28T12:30:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 3 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 3 afternoon",
+      "start_time": "2026-12-28T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20261228-harlequins-vs-northampton-saints",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Harlequins vs Northampton Saints",
+      "start": "2026-12-28T17:00:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "TNT Sports 1 / ITV4",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2026-12-28T17:00:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-por.1-401885354",
@@ -4742,6 +5899,45 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
+      "id": "verified-darts-20261228-world-championship-round-3-evening",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 3 evening",
+      "start": "2026-12-28T19:00:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 3 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 3 evening",
+      "start_time": "2026-12-28T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-por.1-401885352",
       "category": "soccer-por.1",
       "sport": "Football",
@@ -4782,13 +5978,65 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261228&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-nfl16",
+          "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Action",
       "completed": false,
-      "result": null
+      "result": null,
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "broadcaster-confirmed"
+    },
+    {
+      "id": "verified-darts-20261229-world-championship-round-3-afternoon",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 3 afternoon",
+      "start": "2026-12-29T12:30:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 3 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 3 afternoon",
+      "start_time": "2026-12-29T12:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-eng.2-401879666",
@@ -4845,6 +6093,45 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
+      "id": "verified-darts-20261229-world-championship-rounds-3-and-4-evening",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Rounds 3 and 4 evening",
+      "start": "2026-12-29T19:00:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 1 round 3 and 2 round 4 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Rounds 3 and 4 evening",
+      "start_time": "2026-12-29T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-eng.1-401879190",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -4858,18 +6145,35 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports+",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-eng.1-401879186",
@@ -4885,18 +6189,35 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Main Event",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-eng.2-401879676",
@@ -5182,18 +6503,35 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Premier League",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-eng.2-401879670",
@@ -5250,6 +6588,84 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
+      "id": "verified-darts-20261230-world-championship-round-4-afternoon",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 4 afternoon",
+      "start": "2026-12-30T12:30:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 3 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 4 afternoon",
+      "start_time": "2026-12-30T12:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20261230-world-championship-round-4-evening",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Round 4 evening",
+      "start": "2026-12-30T19:00:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 3 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Round 4 evening",
+      "start_time": "2026-12-30T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-eng.1-401878730",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -5263,18 +6679,35 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://news.paddypower.com/football/premier-league/2026/12/21/premier-league-tv-channel-guide-schedule/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Tennis",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://news.paddypower.com/football/premier-league/2026/12/21/premier-league-tv-channel-guide-schedule/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-eng.1-401879193",
@@ -5290,18 +6723,35 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://news.paddypower.com/football/premier-league/2026/12/21/premier-league-tv-channel-guide-schedule/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Golf",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://news.paddypower.com/football/premier-league/2026/12/21/premier-league-tv-channel-guide-schedule/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-eng.1-401879191",
@@ -5317,9 +6767,14 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5344,9 +6799,14 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5371,9 +6831,14 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5398,9 +6863,14 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5425,18 +6895,35 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://news.paddypower.com/football/premier-league/2026/12/21/premier-league-tv-channel-guide-schedule/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "channel"
+        },
+        {
+          "provider": "Sky Sports",
+          "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports+",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://news.paddypower.com/football/premier-league/2026/12/21/premier-league-tv-channel-guide-schedule/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-por.1-401885356",
@@ -5479,13 +6966,20 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
         }
       ],
       "verification": "single-source",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Action",
       "completed": false,
-      "result": null
+      "result": null,
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "broadcaster-confirmed"
     },
     {
       "id": "soccer-eng.2-401879660",
@@ -5513,6 +7007,45 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+    },
+    {
+      "id": "verified-darts-20270101-world-championship-quarter-finals-afternoon",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Quarter-finals afternoon",
+      "start": "2027-01-01T12:30:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 2 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Quarter-finals afternoon",
+      "start_time": "2027-01-01T12:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-eng.2-401879665",
@@ -5812,6 +7345,78 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
     },
     {
+      "id": "verified-darts-20270101-world-championship-quarter-finals-evening",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Quarter-finals evening",
+      "start": "2027-01-01T19:00:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 2 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Quarter-finals evening",
+      "start_time": "2027-01-01T19:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20270101-gloucester-vs-bristol-bears",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Gloucester vs Bristol Bears",
+      "start": "2027-01-01T19:45:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "TNT Sports 1",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-times",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-01T19:45:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-eng.1-401879182",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -5825,18 +7430,36 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+          "field": "channel"
+        },
+        {
+          "provider": "secondary-tv-reference",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "channel"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
-      "channel": "",
+      "channel": "Sky Sports Premier League",
       "completed": false,
       "result": null,
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "tv_verification": "fixture-specific-irish-listing"
     },
     {
       "id": "soccer-ita.1-401875057",
@@ -5879,9 +7502,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5918,6 +7547,32 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+    },
+    {
+      "id": "verified-rugby-top14-20270102-la-rochelle-vs-pau",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "La Rochelle vs Pau",
+      "start": "2027-01-02T13:30:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T13:30:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-ita.1-401875014",
@@ -5974,6 +7629,80 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
+      "id": "verified-gaa-20270102-uibh-laoire-vs-caherlistrane",
+      "category": "gaa",
+      "sport": "GAA",
+      "competition": "All-Ireland Intermediate Club Football",
+      "name": "Uibh Laoire vs Caherlistrane",
+      "start": "2027-01-02T14:30:00+00:00",
+      "start_source": "https://munster.gaa.ie/fixtures/events-calendar/",
+      "channel": "Sp\u00f3rt TG4 YouTube",
+      "sources": [
+        {
+          "provider": "gaa-official",
+          "url": "https://munster.gaa.ie/fixtures/events-calendar/",
+          "field": "start_time"
+        },
+        {
+          "provider": "gaa-official",
+          "url": "https://www.gaa.ie/article/fixture-details-for-aib-all-ireland-club-intermediate-and-junior-football-semi-finals",
+          "field": "fixture_date"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://munster.gaa.ie/",
+          "field": "channel"
+        }
+      ],
+      "detail": "FBD Semple Stadium",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://munster.gaa.ie/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-02T14:30:00+00:00",
+      "verification": "official-schedule",
+      "team_logos": [
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "verified-gaa-20270102-canovee-vs-ardagh",
+      "category": "gaa",
+      "sport": "GAA",
+      "competition": "All-Ireland Junior Club Football",
+      "name": "Canovee vs Ardagh",
+      "start": "2027-01-02T14:30:00+00:00",
+      "start_source": "https://munster.gaa.ie/fixtures/events-calendar/",
+      "channel": "Sp\u00f3rt TG4 YouTube",
+      "sources": [
+        {
+          "provider": "gaa-official",
+          "url": "https://munster.gaa.ie/fixtures/events-calendar/",
+          "field": "start_time"
+        },
+        {
+          "provider": "gaa-official",
+          "url": "https://www.gaa.ie/article/fixture-details-for-aib-all-ireland-club-intermediate-and-junior-football-semi-finals",
+          "field": "fixture_date"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://munster.gaa.ie/",
+          "field": "channel"
+        }
+      ],
+      "detail": "ECC Pearse Stadium",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://munster.gaa.ie/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-02T14:30:00+00:00",
+      "verification": "official-schedule",
+      "team_logos": [
+        "",
+        ""
+      ]
+    },
+    {
       "id": "soccer-eng.1-401879185",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -5987,9 +7716,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6014,9 +7749,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6041,9 +7782,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6068,9 +7815,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6095,9 +7848,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6107,6 +7866,122 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
+    },
+    {
+      "id": "verified-rugby-urc-20270102-sharks-vs-lions",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Sharks vs Lions",
+      "start": "2027-01-02T15:00:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "TG4",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "tg4",
+          "url": "https://www.tg4.ie/en/information/press/press-releases/2026-2/tg4-confirms-36-live-bkt-urc-games-and-grand-final-for-2026-27-season/",
+          "field": "channel"
+        },
+        {
+          "provider": "tg4",
+          "url": "https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Kings Park",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.tg4.ie/en/information/press/press-releases/2026-2/tg4-confirms-36-live-bkt-urc-games-and-grand-final-for-2026-27-season/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-02T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-urc-20270102-zebre-vs-glasgow-warriors",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Zebre vs Glasgow Warriors",
+      "start": "2027-01-02T15:00:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "Stadio Sergio Lanfranchi",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-urc-20270102-scarlets-vs-dragons",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Scarlets vs Dragons",
+      "start": "2027-01-02T15:00:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "Parc y Scarlets",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20270102-saracens-vs-bath",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Saracens vs Bath",
+      "start": "2027-01-02T15:05:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T15:05:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-esp.1-401882753",
@@ -6134,6 +8009,110 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+    },
+    {
+      "id": "verified-rugby-top14-20270102-bordeaux-begles-vs-perpignan",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Bordeaux-Begles vs Perpignan",
+      "start": "2027-01-02T15:35:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T15:35:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20270102-clermont-auvergne-vs-rc-vannes",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Clermont Auvergne vs RC Vannes",
+      "start": "2027-01-02T15:35:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T15:35:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20270102-lyon-vs-racing-92",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Lyon vs Racing 92",
+      "start": "2027-01-02T15:35:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T15:35:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20270102-stade-francais-vs-castres-olympique",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Stade Francais vs Castres Olympique",
+      "start": "2027-01-02T15:35:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T15:35:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-fra.1-401876367",
@@ -6190,6 +8169,44 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
+      "id": "verified-rugby-urc-20270102-connacht-vs-munster",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Connacht vs Munster",
+      "start": "2027-01-02T17:15:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "TG4",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "tg4",
+          "url": "https://www.tg4.ie/en/information/press/press-releases/2026-2/tg4-confirms-36-live-bkt-urc-games-and-grand-final-for-2026-27-season/",
+          "field": "channel"
+        },
+        {
+          "provider": "tg4",
+          "url": "https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Dexcom Stadium",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.tg4.ie/en/information/press/press-releases/2026-2/tg4-confirms-36-live-bkt-urc-games-and-grand-final-for-2026-27-season/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-02T17:15:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-eng.1-401878729",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -6203,9 +8220,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6244,6 +8267,149 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
+      "id": "verified-rugby-urc-20270102-edinburgh-vs-benetton",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Edinburgh vs Benetton",
+      "start": "2027-01-02T17:30:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "Hive Stadium",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T17:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-urc-20270102-cardiff-rugby-vs-ospreys",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Cardiff Rugby vs Ospreys",
+      "start": "2027-01-02T17:30:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "Cardiff Arms Park",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T17:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20270102-leicester-tigers-vs-exeter-chiefs",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Leicester Tigers vs Exeter Chiefs",
+      "start": "2027-01-02T17:30:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T17:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20270102-newcastle-red-bulls-vs-harlequins",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Newcastle Red Bulls vs Harlequins",
+      "start": "2027-01-02T17:30:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T17:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-darts-20270102-world-championship-semi-finals",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Semi-finals",
+      "start": "2027-01-02T19:30:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start; 2 matches",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Semi-finals",
+      "start_time": "2027-01-02T19:30:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-ita.1-401874986",
       "category": "soccer-ita.1",
       "sport": "Football",
@@ -6269,6 +8435,32 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+    },
+    {
+      "id": "verified-rugby-urc-20270102-leinster-vs-ulster",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Leinster vs Ulster",
+      "start": "2027-01-02T19:45:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "Laya Arena",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T19:45:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-esp.1-401882754",
@@ -6406,6 +8598,32 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
     },
     {
+      "id": "verified-rugby-top14-20270102-bayonne-vs-toulouse",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Bayonne vs Toulouse",
+      "start": "2027-01-02T20:00:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-02T20:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-por.1-401885340",
       "category": "soccer-por.1",
       "sport": "Football",
@@ -6439,20 +8657,27 @@
       "competition": "NFL",
       "name": "New England Patriots vs Denver Broncos",
       "start": "2027-01-03T05:00:00+00:00",
-      "start_time": "2027-01-03T05:00:00+00:00",
+      "start_time": null,
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
       "sources": [
         {
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "nfl-official",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/news/05%2014%2026%20-%202026%20NFL%20Schedule%20-%20By%20Week.pdf#page=17",
+          "field": "pending_kickoff"
         }
       ],
-      "verification": "single-source",
+      "verification": "pending-kickoff",
       "detail": "",
       "channel": "",
       "completed": false,
-      "result": null
+      "result": null,
+      "time_tbc": true,
+      "data_warning": "Official NFL Week 17 lists date, kickoff and network TBD; midnight ET placeholder is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873158",
@@ -6461,20 +8686,27 @@
       "competition": "NFL",
       "name": "Los Angeles Chargers vs Kansas City Chiefs",
       "start": "2027-01-03T05:00:00+00:00",
-      "start_time": "2027-01-03T05:00:00+00:00",
+      "start_time": null,
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
       "sources": [
         {
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "nfl-official",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/news/05%2014%2026%20-%202026%20NFL%20Schedule%20-%20By%20Week.pdf#page=17",
+          "field": "pending_kickoff"
         }
       ],
-      "verification": "single-source",
+      "verification": "pending-kickoff",
       "detail": "",
       "channel": "",
       "completed": false,
-      "result": null
+      "result": null,
+      "time_tbc": true,
+      "data_warning": "Official NFL Week 17 lists date, kickoff and network TBD; midnight ET placeholder is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873159",
@@ -6483,20 +8715,27 @@
       "competition": "NFL",
       "name": "Tampa Bay Buccaneers vs Los Angeles Rams",
       "start": "2027-01-03T05:00:00+00:00",
-      "start_time": "2027-01-03T05:00:00+00:00",
+      "start_time": null,
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
       "sources": [
         {
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "nfl-official",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/news/05%2014%2026%20-%202026%20NFL%20Schedule%20-%20By%20Week.pdf#page=17",
+          "field": "pending_kickoff"
         }
       ],
-      "verification": "single-source",
+      "verification": "pending-kickoff",
       "detail": "",
       "channel": "",
       "completed": false,
-      "result": null
+      "result": null,
+      "time_tbc": true,
+      "data_warning": "Official NFL Week 17 lists date, kickoff and network TBD; midnight ET placeholder is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873160",
@@ -6505,20 +8744,27 @@
       "competition": "NFL",
       "name": "Jacksonville Jaguars vs Washington Commanders",
       "start": "2027-01-03T05:00:00+00:00",
-      "start_time": "2027-01-03T05:00:00+00:00",
+      "start_time": null,
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
       "sources": [
         {
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "nfl-official",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/news/05%2014%2026%20-%202026%20NFL%20Schedule%20-%20By%20Week.pdf#page=17",
+          "field": "pending_kickoff"
         }
       ],
-      "verification": "single-source",
+      "verification": "pending-kickoff",
       "detail": "",
       "channel": "",
       "completed": false,
-      "result": null
+      "result": null,
+      "time_tbc": true,
+      "data_warning": "Official NFL Week 17 lists date, kickoff and network TBD; midnight ET placeholder is not a confirmed kickoff."
     },
     {
       "id": "soccer-ita.1-401874793",
@@ -6575,6 +8821,43 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
+      "id": "verified-gaa-20270103-nemo-rangers-vs-salthill-knocknacarra",
+      "category": "gaa",
+      "sport": "GAA",
+      "competition": "All-Ireland Senior Club Football",
+      "name": "Nemo Rangers vs Salthill-Knocknacarra",
+      "start": "2027-01-03T13:30:00+00:00",
+      "start_source": "https://www.gaa.ie/article/upcoming-aib-all-ireland-club-championships-fixtures-confirmed",
+      "channel": "TG4",
+      "sources": [
+        {
+          "provider": "gaa-official",
+          "url": "https://www.gaa.ie/article/upcoming-aib-all-ireland-club-championships-fixtures-confirmed",
+          "field": "start_time"
+        },
+        {
+          "provider": "gaa-official",
+          "url": "https://munster.gaa.ie/fixtures/events-calendar/",
+          "field": "start_time"
+        },
+        {
+          "provider": "tg4",
+          "url": "https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/",
+          "field": "channel"
+        }
+      ],
+      "detail": "TUS Gaelic Grounds",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-03T13:30:00+00:00",
+      "verification": "official-schedule",
+      "team_logos": [
+        "",
+        ""
+      ]
+    },
+    {
       "id": "soccer-eng.1-401879183",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -6588,9 +8871,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270103&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6683,6 +8972,58 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
     },
     {
+      "id": "verified-rugby-urc-20270103-stormers-vs-bulls",
+      "category": "rugby-urc",
+      "sport": "Rugby",
+      "competition": "URC",
+      "name": "Stormers vs Bulls",
+      "start": "2027-01-03T14:00:00+00:00",
+      "start_source": "https://www.unitedrugby.com/?lang=en",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "urc-official",
+          "url": "https://www.unitedrugby.com/?lang=en",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "DHL Stadium",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-03T14:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-premiership-20270103-northampton-saints-vs-sale-sharks",
+      "category": "rugby-premiership",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "name": "Northampton Saints vs Sale Sharks",
+      "start": "2027-01-03T15:00:00+00:00",
+      "start_source": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+          "field": "start_time"
+        },
+        {
+          "provider": "sky-scoreboard",
+          "url": "https://www.skysports.com/rugby-union/competitions/gallagher-prem/fixtures",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-03T15:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
       "id": "soccer-esp.1-401882749",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -6735,6 +9076,38 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+    },
+    {
+      "id": "verified-gaa-20270103-crossmaglen-rangers-vs-cuala",
+      "category": "gaa",
+      "sport": "GAA",
+      "competition": "All-Ireland Senior Club Football",
+      "name": "Crossmaglen Rangers vs Cuala",
+      "start": "2027-01-03T15:30:00+00:00",
+      "start_source": "https://www.gaa.ie/article/upcoming-aib-all-ireland-club-championships-fixtures-confirmed",
+      "channel": "TG4",
+      "sources": [
+        {
+          "provider": "gaa-official",
+          "url": "https://www.gaa.ie/article/upcoming-aib-all-ireland-club-championships-fixtures-confirmed",
+          "field": "start_time"
+        },
+        {
+          "provider": "tg4",
+          "url": "https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Kingspan Breffni",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-03T15:30:00+00:00",
+      "verification": "official-schedule",
+      "team_logos": [
+        "",
+        ""
+      ]
     },
     {
       "id": "soccer-fra.1-401876365",
@@ -6804,9 +9177,15 @@
           "provider": "espn",
           "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270103&limit=250",
           "field": "start_time"
+        },
+        {
+          "provider": "independent-inventory-pl",
+          "url": "https://www.premierleague.com/en/news/4713230",
+          "field": "start_time",
+          "checked_at": "2026-12-22"
         }
       ],
-      "verification": "single-source",
+      "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7132,6 +9511,71 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+    },
+    {
+      "id": "verified-darts-20270103-world-championship-final",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "World Championship \u2014 Final",
+      "start": "2027-01-03T20:00:00+00:00",
+      "start_source": "https://developer.pdc.tv/wcfaq",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/wcfaq",
+          "field": "start_time"
+        },
+        {
+          "provider": "venue-schedule",
+          "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+          "field": "start_time"
+        },
+        {
+          "provider": "broadcaster",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "field": "channel"
+        },
+        {
+          "provider": "pdc-official",
+          "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+          "field": "channel"
+        }
+      ],
+      "detail": "Session start",
+      "checked_at": "2026-12-22",
+      "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+      "tv_verification": "dated-irish-listing",
+      "session": "Final",
+      "start_time": "2027-01-03T20:00:00+00:00",
+      "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-rugby-top14-20270103-toulon-vs-montpellier",
+      "category": "rugby-top14",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "name": "Toulon vs Montpellier",
+      "start": "2027-01-03T20:05:00+00:00",
+      "start_source": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+      "channel": "",
+      "sources": [
+        {
+          "provider": "lnr-top14",
+          "url": "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14",
+          "field": "start_time"
+        },
+        {
+          "provider": "rte-rugby",
+          "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+          "field": "start_time"
+        }
+      ],
+      "detail": "",
+      "checked_at": "2026-12-22",
+      "start_time": "2027-01-03T20:05:00+00:00",
+      "verification": "cross-referenced"
     },
     {
       "id": "soccer-por.1-401885349",
