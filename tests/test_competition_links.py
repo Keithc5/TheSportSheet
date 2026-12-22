@@ -16,8 +16,8 @@ class CompetitionTests(unittest.TestCase):
  def test_both_views_use_native_shared_view(self):
   for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
    text=page.read_text()
-   self.assertIn('href="'+prefix+'competition-links.css"',text)
-   self.assertIn('src="'+prefix+'competition-links.js"',text)
+   self.assertIn('href="'+prefix+'competition-links.css?v=4"',text)
+   self.assertIn('src="'+prefix+'competition-links.js?v=4"',text)
    self.assertIn('data-view="competitions"',text)
    self.assertIn('SportSheetCompetitionLinks?.mount(',text)
    self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
@@ -75,6 +75,9 @@ assert.ok(!dir.includes('target="_blank"')&&!dir.includes('href='));
 for(const [k,v] of Object.entries(api.tables)){
  const detail=api.renderDetail(k,data);
  assert(detail.includes('<table'));
+ assert(detail.includes('<th scope="col" title="Team" class="team-col">Team</th><th scope="col" title="Points" class="standings-points">Pts</th>'));
+ assert.match(detail, /<col class="rank-col"><col class="team-width"><col class="points-col">/);
+ assert.equal((detail.match(/<td class="standings-points">/g)||[]).length,data.tables[k].groups.reduce((n,g)=>n+g.rows.length,0));
  assert.equal((detail.match(/<th scope="row"/g)||[]).length,data.tables[k].groups.reduce((n,g)=>n+g.rows.length,0));
  assert.ok(api.eventLink({category:k,competition:k==='soccer-fifa.world'?'FIFA World Cup':v.name}).includes('data-competition="'+k+'"'));
 }

@@ -37,20 +37,49 @@
 .competition-detail-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .competition-detail-nav label{display:flex;align-items:center;gap:8px;color:#acbfcc;font-size:12px}
 .competition-detail-nav select{background:#122637;color:#e8f4fa;border:1px solid #456477;border-radius:8px;padding:8px;max-width:100%;font:inherit}
-.competition-meta{display:flex;flex-wrap:wrap;gap:7px 16px;font-size:12px;color:#abc1cf;margin:8px 0 18px;line-height:1.45}
+.competition-meta{display:flex;flex-wrap:wrap;gap:7px 16px;font-size:13px;color:#d2e0eb;margin:8px 0 15px;line-height:1.45}
 .competition-warning{color:#ffd59c;font-weight:700}
-.standings-group{margin:0 0 18px;min-width:0}
-.standings-group h3{margin:12px 0 9px;color:#e7f2f5;font-size:16px}
-.standings-scroll{overflow-x:auto;border:1px solid #345266;border-radius:12px;background:#142637;max-width:100%}
-.standings-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;color:#e2eef5;font-size:13px;white-space:nowrap;min-width:590px}
-.standings-table th,.standings-table td{padding:10px 11px;text-align:right;border-bottom:1px solid #2a4355}
-.standings-table thead th{background:#1d3547;color:#b8cbd7;font-size:11px;font-weight:700;letter-spacing:.03em}
-.standings-table .team-col{text-align:left;min-width:150px;white-space:normal;line-height:1.35}
-.standings-table tbody th{font-weight:600}
-.standings-table tbody tr:nth-child(even){background:#172d3e}
+/* High-contrast standings: compact light rows, fixed numeric columns and a
+   pinned position/team so mobile readers retain context when scrolling. */
+.standings-group{margin:0 0 18px;min-width:0;max-width:960px}
+.standings-group h3{margin:12px 0 9px;color:#f0f7ff;font-size:18px;font-weight:800}
+.standings-scroll{--standings-rank-width:46px;overflow-x:auto;border:1px solid #b0bfce;border-radius:10px;background:#fff;max-width:100%;scrollbar-color:#8498aa #e6edf3;color-scheme:light}
+.standings-scroll:focus-visible{outline:2px solid #a2ed8b;outline-offset:3px}
+.standings-table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%;min-width:730px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;color:#142536;font-size:16px;font-weight:650;line-height:1.3}
+.standings-table col.rank-col{width:var(--standings-rank-width)}
+.standings-table col.points-col{width:72px}
+.standings-table col.stat-col{width:60px}
+.standings-table th,.standings-table td{padding:7px 8px;text-align:right;border-bottom:1px solid #cbd6df;vertical-align:middle}
+.standings-table thead th{background:#24394d;color:#fff;font-size:13px;font-weight:800;letter-spacing:.015em;padding-top:10px;padding-bottom:10px;border-color:#1a2c3d}
+.standings-table thead th:first-child,.standings-table tbody td:first-child{text-align:center}
+.standings-table .team-col{text-align:left;white-space:normal;overflow-wrap:break-word}
+.standings-table tbody th{font-weight:750}
+.standings-table tbody tr{--standings-row:#fff;background:var(--standings-row)}
+.standings-table tbody tr:nth-child(even){--standings-row:#eaf0f5}
+.standings-table tbody tr:hover{--standings-row:#dce7f1}
 .standings-table tbody tr:last-child>*{border-bottom:0}
-.standings-table .standings-points{font-weight:850;color:#baf88b;background:rgba(132,219,106,.07)}
-.competition-footnote{font-size:12px;color:#aabed0;line-height:1.55;margin:10px 0}
+.standings-table tbody td:first-child{color:#31475a;font-size:15px;font-weight:800}
+.standings-table .standings-points{font-size:17px;font-weight:850;color:#164b2a;background:#dbefcf;border-right:1px solid #b0c9a8}
+.standings-table tbody tr:nth-child(even) .standings-points{background:#cfe7c3}
+.standings-table thead .standings-points{font-size:13px;color:#fff;background:#285a36;border-right-color:#285a36}
+.standings-table tr>:first-child{position:sticky;left:0;z-index:1}
+.standings-table tr>.team-col{position:sticky;left:var(--standings-rank-width);z-index:1;box-shadow:1px 0 0 #b0bfce}
+.standings-table tbody tr>:first-child,.standings-table tbody tr>.team-col{background:var(--standings-row)}
+.standings-table thead tr>:first-child,.standings-table thead tr>.team-col{z-index:2}
+.standings-swipe{display:none;margin:0 0 8px;color:#e0e9f1;font-size:12px;font-weight:650}
+@media(max-width:740px){
+ .standings-scroll{--standings-rank-width:34px}
+ .standings-table{min-width:590px;font-size:14px}
+ .standings-table col.points-col{width:52px}
+ .standings-table col.stat-col{width:48px}
+ .standings-table th,.standings-table td{padding:6px 6px}
+ .standings-table thead th,.standings-table thead .standings-points{font-size:12px}
+ .standings-table tbody td:first-child{font-size:13px}
+ .standings-table .standings-points{font-size:15px}
+ .standings-table .team-col{line-height:1.25}
+ .standings-swipe{display:block}
+}
+.competition-footnote{font-size:13px;color:#cfdae5;line-height:1.55;margin:10px 0}
 .competition-empty{padding:28px 14px;color:#bacbd6;background:#142637;border:1px solid #345266;border-radius:12px}
 .draw-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 12px}
 .draw-summary{font-size:13px;color:#b6c8d6}.draw-summary strong{color:#baf88b}
@@ -69,4 +98,4 @@
 .draw-tbd{color:#aabed0;font-size:12px}.draw-possible{display:block;color:#cadde7;font-size:11px;line-height:1.4;margin-top:3px}
 .draw-path{display:block;padding:7px 10px;color:#9fb7c8;font-size:10px;border-top:1px solid #2b4353}
 .draw-round:nth-child(2) .draw-matches{padding-top:38px;gap:84px}.draw-round:nth-child(3) .draw-matches{padding-top:115px;gap:230px}
-@media(max-width:650px){.competition-detail-nav label{width:100%;justify-content:space-between}.competition-detail-nav select{flex:1;min-width:0}.standings-table th,.standings-table td{padding:9px 8px}.standings-table{min-width:530px;font-size:12px}.standings-table .team-col{min-width:135px}.draw-board{grid-template-columns:repeat(3,240px)}.competition-tab{padding:8px 9px}}
+@media(max-width:650px){.competition-detail-nav label{width:100%;justify-content:space-between}.competition-detail-nav select{flex:1;min-width:0}.draw-board{grid-template-columns:repeat(3,240px)}.competition-tab{padding:8px 9px}}
