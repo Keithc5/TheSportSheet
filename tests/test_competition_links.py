@@ -16,8 +16,8 @@ class CompetitionTests(unittest.TestCase):
  def test_both_views_use_native_shared_view(self):
   for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
    text=page.read_text()
-   self.assertIn('href="'+prefix+'competition-links.css?v=5"',text)
-   self.assertIn('src="'+prefix+'competition-links.js?v=5"',text)
+   self.assertIn('href="'+prefix+'competition-links.css?v=6"',text)
+   self.assertIn('src="'+prefix+'competition-links.js?v=6"',text)
    self.assertIn('data-view="competitions"',text)
    self.assertIn('SportSheetCompetitionLinks?.mount(',text)
    self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
@@ -133,6 +133,28 @@ assert.equal(screen.view,'results');
 const html=api.renderDetail('soccer-eng.1',null,{},'Back to Fixtures');
 assert.equal((html.match(/data-competition-back/g)||[]).length,2);
 assert.equal((html.match(/Back to Fixtures/g)||[]).length,2);
+"""
+  subprocess.run(['node','-e',script],cwd=ROOT,check=True)
+ @unittest.skipUnless(shutil.which('node'),'Node not installed')
+ def test_loading_preserves_back_controls(self):
+  script="""
+const assert=require('node:assert/strict');
+const api=require('./app/competition-links.js');
+const data=require('./data/competitions.json');
+let writes=0,html='',resolve;
+const content={innerHTML:''};
+const root={dataset:{},get innerHTML(){return html},set innerHTML(value){html=value;writes++},querySelector(selector){assert.equal(selector,'[data-competition-content]');return content}};
+global.fetch=()=>new Promise(r=>resolve=r);
+(async()=>{
+ api.mount(root,'soccer-eng.1','data/competitions.json',{},'Back to Fixtures');
+ assert.equal(writes,1);
+ assert.match(html,/Back to Fixtures/);
+ assert.match(content.innerHTML,/Loading/);
+ resolve({ok:true,json:async()=>data});
+ await new Promise(setImmediate);
+ assert.equal(writes,1,'Async refresh must not replace the navigation controls');
+ assert.match(content.innerHTML,/<table/);
+})().catch(err=>{console.error(err);process.exitCode=1});
 """
   subprocess.run(['node','-e',script],cwd=ROOT,check=True)
 if __name__=='__main__':unittest.main()

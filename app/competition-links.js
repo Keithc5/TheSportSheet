@@ -132,10 +132,14 @@
   return Object.freeze({open,goView,back,backLabel});
  }
  function backButton(label){return '<button type="button" class="competition-back" data-competition-back><span aria-hidden="true">←</span> '+h(label)+'</button>'}
+ function competitionBody(key,data,state){
+  const info=key==='darts-world'?data?.darts:data?.tables?.[key];
+  return (!info?'<div class="competition-empty">No verified data available yet. Please try again after the next refresh.</div>':key==='darts-world'?drawView(info,state):table(info));
+ }
  function renderDetail(key,data,state={},backLabel='Back to Tables & draws'){
-  const item=catalog[key],info=key==='darts-world'?data?.darts:data?.tables?.[key];
+  const item=catalog[key];
   if(!item)return renderDirectory();
-  return '<div class="competition-detail"><div class="competition-detail-nav">'+backButton(backLabel)+'<label>Competition <select data-competition-select aria-label="Choose competition">'+Object.entries(catalog).map(([k,v])=>'<option value="'+h(k)+'"'+(k===key?' selected':'')+'>'+h(v.name)+'</option>').join('')+'</select></label></div><h2>'+h(item.name)+'</h2>'+(!info?'<div class="competition-empty">No verified data available yet. Please try again after the next refresh.</div>':key==='darts-world'?drawView(info,state):table(info))+'<div class="competition-back-footer">'+backButton(backLabel)+'</div></div>';
+  return '<div class="competition-detail"><div class="competition-detail-nav">'+backButton(backLabel)+'<label>Competition <select data-competition-select aria-label="Choose competition">'+Object.entries(catalog).map(([k,v])=>'<option value="'+h(k)+'"'+(k===key?' selected':'')+'>'+h(v.name)+'</option>').join('')+'</select></label></div><h2>'+h(item.name)+'</h2>'+'<div data-competition-content>'+competitionBody(key,data,state)+'</div>'+'<div class="competition-back-footer">'+backButton(backLabel)+'</div></div>';
  }
  let cached=null,cachedAt=0,pending=null;
  function loadData(url){
@@ -147,9 +151,14 @@
  function mount(element,key,url,state={},backLabel='Back to Tables & draws'){
   const token=String(Math.random());element.dataset.competitionRender=token;
   if(!key){element.innerHTML=renderDirectory();return}
-  element.innerHTML=renderDetail(key,cached,state,backLabel);
-  if(!cached)element.innerHTML=element.innerHTML.replace('No verified data available yet. Please try again after the next refresh.','Loading latest verified competition data…');
-  loadData(url).then(data=>{if(element.dataset.competitionRender===token)element.innerHTML=renderDetail(key,data,state,backLabel)}).catch(()=>{if(element.dataset.competitionRender===token)element.innerHTML=renderDetail(key,cached,state,backLabel)});
+  const initial=cached;
+  element.innerHTML=renderDetail(key,initial,state,backLabel);
+  const content=element.querySelector('[data-competition-content]');
+  if(!initial)content.innerHTML='<div class="competition-empty">Loading latest verified competition data…</div>';
+  // Keep the Back button and selector mounted while data loads. Replacing
+  // them during a tap could swallow the click, especially on mobile.
+  const update=data=>{if(element.dataset.competitionRender===token&&(data!==initial||!initial))content.innerHTML=competitionBody(key,data,state)};
+  loadData(url).then(update).catch(()=>update(cached));
  }
  return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation});
 });
