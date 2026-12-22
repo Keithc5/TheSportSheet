@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-12-22",
   "purpose": "Research and operational inventory; candidate does not imply verified access, licensing or accuracy.",
   "status_definitions": {
     "working": "Confirmed successful recurring automated retrieval",
@@ -215,8 +215,8 @@
       ],
       "status": "candidate",
       "automation": "not-implemented",
-      "notes": "Check intercounty and club coverage and reliable IDs.",
-      "last_checked": null,
+      "notes": "Check intercounty and club coverage and reliable IDs. Dated December 2026/January 2027 fixture verification performed manually; official auto adapter remains unproven.",
+      "last_checked": "2026-12-22",
       "code": null
     },
     {
@@ -233,8 +233,8 @@
       ],
       "status": "candidate",
       "automation": "not-implemented",
-      "notes": "Only major PDC tournaments should be selected.",
-      "last_checked": null,
+      "notes": "Only major PDC tournaments should be selected. Dated December 2026/January 2027 fixture verification performed manually; official auto adapter remains unproven.",
+      "last_checked": "2026-12-22",
       "code": null
     },
     {
@@ -412,8 +412,8 @@
       ],
       "status": "candidate",
       "automation": "not-implemented",
-      "notes": "Cross-check source candidate; no automated parser validated.",
-      "last_checked": null,
+      "notes": "Cross-check source candidate; no automated parser validated. Dated December 2026/January 2027 fixture verification performed manually; official auto adapter remains unproven.",
+      "last_checked": "2026-12-22",
       "code": null
     },
     {
@@ -430,8 +430,8 @@
       ],
       "status": "candidate",
       "automation": "not-implemented",
-      "notes": "Cross-check source candidate; no automated parser validated.",
-      "last_checked": null,
+      "notes": "Cross-check source candidate; no automated parser validated. Dated December 2026/January 2027 fixture verification performed manually; official auto adapter remains unproven.",
+      "last_checked": "2026-12-22",
       "code": null
     },
     {
@@ -466,9 +466,192 @@
       ],
       "status": "candidate",
       "automation": "not-implemented",
-      "notes": "Cross-check source candidate; no automated parser validated.",
-      "last_checked": null,
+      "notes": "Cross-check source candidate; no automated parser validated. Dated December 2026/January 2027 fixture verification performed manually; official auto adapter remains unproven.",
+      "last_checked": "2026-12-22",
       "code": null
+    },
+    {
+      "id": "rte-urc-fixtures",
+      "name": "RTÉ URC fixture list",
+      "url": "https://www.rte.ie/sport/results/rugby/united-rugby-championship/34235/fixtures/",
+      "type": "website",
+      "sports": [
+        "Rugby"
+      ],
+      "data": [
+        "fixtures",
+        "start_times"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "14 December 26–January 3 fixtures corroborated with URC official schedule.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "rte-prem-fixtures",
+      "name": "RTÉ Gallagher Premiership",
+      "url": "https://www.rte.ie/sport/results/rugby/premiership/47186/fixtures/",
+      "type": "website",
+      "sports": [
+        "Rugby"
+      ],
+      "data": [
+        "fixtures",
+        "start_times"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "10 fixtures cross-checked against Sky Sports scoreboard; official adapter unproven.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "rte-top14-fixtures",
+      "name": "RTÉ Top 14 fixtures",
+      "url": "https://www.rte.ie/sport/results/rugby/top-14/43093/fixtures/",
+      "type": "website",
+      "sports": [
+        "Rugby"
+      ],
+      "data": [
+        "fixtures",
+        "start_times"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "14 fixtures checked with LNR round 13/14 local times; Ireland is one hour behind France in December/January.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "irish-times-christmas-2026",
+      "name": "Irish Times Christmas TV guide",
+      "url": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
+      "type": "website",
+      "sports": [
+        "Football",
+        "Rugby",
+        "NFL",
+        "Darts"
+      ],
+      "data": [
+        "irish_tv_channels"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "Dated guide used for exact match channels; four Dec 30 PL selections conflict with Sky and require review. Not a recurring feed.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "pdc-worlds-session-2026-27",
+      "name": "PDC official World Championship session schedule",
+      "url": "https://developer.pdc.tv/wcfaq",
+      "type": "website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "sessions",
+        "start_times"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "16 sessions December 22–January 3 explicitly checked with Alexandra Palace schedule; no individual match kickoff inferred.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "pl-festive-2026",
+      "name": "Premier League festive fixture release",
+      "url": "https://www.premierleague.com/en/news/4713230",
+      "type": "website",
+      "sports": [
+        "Football"
+      ],
+      "data": [
+        "fixtures",
+        "start_times"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "30 Premier League fixtures and start times verified against generated snapshot December 26–January 3.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "nfl-week16-2026",
+      "name": "NFL finalized Week 16 schedule",
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "type": "website",
+      "sports": [
+        "NFL"
+      ],
+      "data": [
+        "fixtures",
+        "start_times"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "All 16 fixtures in Irish dates December 25–29 checked; convert ET to GMT (+5h).",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "tg4-festive-2026",
+      "name": "TG4 festive live sport guide",
+      "url": "https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/",
+      "type": "website",
+      "sports": [
+        "Rugby",
+        "GAA"
+      ],
+      "data": [
+        "irish_tv_channels"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "Official dated broadcaster announcement; not repeat broadcasts.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "alexandra-palace-worlds-2026",
+      "name": "Alexandra Palace World Darts Championship schedule",
+      "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+      "type": "website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "sessions",
+        "start_times"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "Venue corroboration of official PDC session schedule.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
+    },
+    {
+      "id": "gaa-club-semis-2027",
+      "name": "GAA confirmed club championship semi-finals",
+      "url": "https://www.gaa.ie/article/upcoming-aib-all-ireland-club-championships-fixtures-confirmed",
+      "type": "website",
+      "sports": [
+        "GAA"
+      ],
+      "data": [
+        "fixtures",
+        "start_times",
+        "irish_tv_channels"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "Two senior semi-finals January 3 confirmed; lower-tier fixtures tracked separately.",
+      "last_checked": "2026-12-22",
+      "code": "data/expected-fixtures.json; data/verified-fixtures.json"
     }
   ]
 }

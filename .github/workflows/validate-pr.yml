@@ -1,0 +1,25 @@
+name: Validate fixture changes
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  fixture-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline collector regression tests
+        run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Validate data files
+        run: |
+          python -m json.tool data/expected-fixtures.json >/dev/null
+          python -m json.tool data/verified-fixtures.json >/dev/null
+          python -m json.tool data/premier-league-tv-verified.json >/dev/null
+          python -m json.tool data/nfl-tv-verified.json >/dev/null

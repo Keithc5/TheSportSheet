@@ -9,6 +9,7 @@ import os
 import re
 import urllib.request
 import urllib.error
+from urllib.parse import urlparse
 import time
 import random
 from html.parser import HTMLParser
@@ -154,49 +155,49 @@ BROADCAST_GUIDES = [
 ]
 SOCCER_ALIASES={"man utd":"manchester united","man united":"manchester united",
  "man city":"manchester city","spurs":"tottenham hotspur",
- "nott'm forest":"nottingham forest","nottm forest":"nottingham forest",
+ "nott'm forest":"nottingham forest","nottm forest":"nottingham forest","nott m forest":"nottingham forest",
  "brighton and hove albion":"brighton hove albion",
  "bournemouth":"afc bournemouth","wolves":"wolverhampton wanderers","brighton":"brighton hove albion","hull":"hull city","coventry":"coventry city","leeds":"leeds united","newcastle":"newcastle united","ipswich":"ipswich town"}
 def _club_key(value):
  value=norm(value).replace(" fc "," ").removesuffix(" fc")
  return SOCCER_ALIASES.get(value,value)
 def _fixture_parts(event):
- parts=re.split(r"\\s+(?:vs\\.?|v\\.?|versus)\\s+",event.get("name",""),flags=re.I)
+ parts=re.split(r"\s+(?:vs\.?|v\.?|versus)\s+",event.get("name",""),flags=re.I)
  return [_club_key(p) for p in parts] if len(parts)==2 else []
-def _sky_guide_entries(text):
- """Extract dated, timed match blocks from Sky's competition TV guide."""
+
+def _sky_guide_entries(text, today=None):
+ """Parse separate match blocks; never borrow channels from the next fixture."""
  entries=[];date=None
+ today=today or dt.datetime.now(TZ).date()
  month_names={m.lower():i for i,m in enumerate(("January","February","March","April","May","June","July","August","September","October","November","December"),1)}
- lines=[re.sub(r"\\s+"," ",x).strip() for x in text.splitlines()]
+ lines=[re.sub(r"\s+"," ",x).strip() for x in text.splitlines() if x.strip()]
  for i,line in enumerate(lines):
-  day=re.search(r"\\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\\s+(\\d{1,2})(?:st|nd|rd|th)?\\s+([A-Za-z]+)",line,re.I)
+  day=re.fullmatch(r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\s+(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)(?:\s+(\d{4}))?",line,re.I)
   if day and day.group(2).lower() in month_names:
    month=month_names[day.group(2).lower()]
-   today=dt.datetime.now(TZ).date()
-   year=today.year
-   if month<today.month-6:year+=1
-   elif month>today.month+6:year-=1
+   year=int(day.group(3)) if day.group(3) else today.year+(1 if month<today.month-6 else -1 if month>today.month+6 else 0)
    try:date=dt.date(year,month,int(day.group(1)))
    except ValueError:date=None
    continue
-  if date is None:continue
-  clock=re.fullmatch(r"(\\d{1,2}):(\\d{2})",line)
-  if not clock or i<1 or i+1>=len(lines):continue
-  home=next((x for x in reversed(lines[max(0,i-4):i]) if x and x.lower() not in ("match preview","remote record")),None)
-  away=next((x for x in lines[i+1:i+5] if x and x.lower() not in ("match preview","remote record")),None)
-  if not home or not away:continue
-  segment=" ".join(lines[i+1:i+12])
-  channels=list(dict.fromkeys(re.findall(r"Sky Sports(?: Main Event| Premier League| Football| Action| Arena| Cricket|\\+)",segment,re.I)))
-  if not channels:continue
-  entries.append({"date":date.isoformat(),"time":clock.group(0),"teams":[_club_key(home),_club_key(away)],"channels":channels})
+  if date is None or i<1 or i+2>=len(lines):continue
+  if not re.fullmatch(r"\d{1,2}:\d{2}",line):continue
+  home,away=lines[i-1],lines[i+1]
+  # The channel line must immediately follow this match's metadata, not
+  # another clock/team, and must explicitly identify the Premier League.
+  offset=i+2
+  while offset<len(lines) and lines[offset].casefold() in ("match preview","remote record"):offset+=1
+  if offset>=len(lines) or not lines[offset].casefold().startswith("premier league,"):continue
+  channels=list(dict.fromkeys(re.findall(r"Sky Sports(?: Main Event| Premier League| Football| Action| Arena| Cricket| Tennis| Golf|\+)",lines[offset],re.I)))
+  if channels:entries.append({"date":date.isoformat(),"time":line.zfill(5),"teams":[_club_key(home),_club_key(away)],"channels":channels})
  return entries
+
 def attach_broadcaster_tv(events):
- """Independently verify fixtures against a live broadcaster guide; never infer a channel."""
+ """Use the Sky guide to cross-check kickoff, not assume UK TV = Irish TV."""
  health=[]
  for provider,url,category in BROADCAST_GUIDES:
   try:
-   entries=_sky_guide_entries(_sky_text(url))
-   matched=0
+   entries=_sky_guide_entries(_sky_text(url, separate_blocks=True))
+   matched=0;channel_gaps=[]
    for e in events:
     if e.get("category")!=category:continue
     parts=_fixture_parts(e)
@@ -205,40 +206,58 @@ def attach_broadcaster_tv(events):
     matches=[x for x in entries if x["date"]==start.date().isoformat() and x["time"]==start.strftime("%H:%M") and x["teams"]==parts]
     if len(matches)!=1:continue
     row=matches[0]
-    existing=[x.strip() for x in e.get("channel","").split(" / ") if x.strip() and x.strip()!="Sky Sports"]
-    e["channel"]=" / ".join(dict.fromkeys(existing+row["channels"]))
-    e["tv_source"]=url
-    e["tv_verification"]="broadcaster-fixture-and-time"
-    e.setdefault("sources",[]).append({"provider":provider,"url":url,"field":"channel"})
+    e.setdefault("sources",[]).append({"provider":provider,"url":url,"field":"start_time"})
+    if e.get("verification")=="single-source" and independent_start_evidence(e):e["verification"]="cross-referenced"
+    # This page is Sky UK. Keep territory-specific curated channels unchanged;
+    # record UK-only candidates for a subsequent Irish listings check.
+    if not e.get("channel"):channel_gaps.append({"id":e["id"],"candidate_channels":row["channels"]})
     matched+=1
-   health.append({"provider":provider,"status":"ok","parsed":len(entries),"matched":matched,"url":url})
+   health.append({"provider":provider,"status":"ok" if entries else "empty-unverified","parsed":len(entries),"matched":matched,"irish_tv_gaps":channel_gaps,"url":url})
   except Exception as exc:
    health.append({"provider":provider,"status":"error","message":str(exc)[:160],"url":url})
  return health
 
-def attach_premier_league_tv(events):
- """Apply fixture-specific Irish TV selections without guessing by kickoff slot."""
+def attach_premier_league_tv(events, days=None):
+ """Apply date + both clubs + known kickoff, with separate missing/conflict counts."""
  path=ROOT/"data"/"premier-league-tv-verified.json"
  if not path.exists():return {"verified_listings":0,"matched_fixtures":0,"missing_fixture_ids":[]}
  records=json.loads(path.read_text())
- index={(e.get("id"),dt.datetime.fromisoformat(e["start"]).astimezone(TZ).date().isoformat()):e for e in events if e.get("category")=="soccer-eng.1"}
- matched=0;missing=[]
+ relevant_days={str(day) for day in days} if days is not None else set()
+ index=defaultdict(list)
+ for e in events:
+  if e.get("category")=="soccer-eng.1":
+   date=dt.datetime.fromisoformat(e["start"]).astimezone(TZ).date().isoformat()
+   index[date].append(e)
+   if days is None:relevant_days.add(date)
+ matched=set();missing=[];conflicts=[];active=0
  for row in records:
-  if row.get("territory")!="IE" or not row.get("channels") or not row.get("source","").startswith("https://"):continue
-  e=index.get((row.get("id"),row.get("date")))
-  if e is None:
-   parts=_fixture_parts(row)
-   candidates=[event for (identifier,date),event in index.items() if date==row.get("date") and len(parts)==2 and _fixture_parts(event)==parts]
-   if len(candidates)==1:e=candidates[0]
-  if e is None:
-   missing.append(row.get("id"))
-   continue
+  date=row.get("date")
+  if date not in relevant_days or row.get("territory")!="IE" or not row.get("channels") or not row.get("source","").startswith("https://"):continue
+  active+=1
+  parts=_fixture_parts(row)
+  candidates=[e for e in index[date] if len(parts)==2 and _fixture_parts(e)==parts]
+  if row.get("id"):
+   exact=[e for e in candidates if e.get("id")==row["id"]]
+   if exact:candidates=exact
+  label=row.get("id") or row.get("name")
+  if len(candidates)!=1:
+   missing.append(label);continue
+  e=candidates[0]
+  if row.get("kickoff"):
+   try:
+    kickoff=dt.datetime.fromisoformat(row["kickoff"].replace("Z","+00:00"))
+    event_time=dt.datetime.fromisoformat(e["start"].replace("Z","+00:00"))
+    if kickoff.tzinfo is None or kickoff!=event_time:raise ValueError("kickoff mismatch")
+   except (ValueError,TypeError):
+    conflicts.append({"id":e["id"],"listing":row.get("kickoff"),"fixture":e.get("start")});continue
   e["channel"]=" / ".join(row["channels"])
   e["tv_source"]=row["source"]
   e["tv_verification"]="fixture-specific-irish-listing"
   e.setdefault("sources",[]).append({"provider":"irish-tv-guide","url":row["source"],"field":"channel"})
-  matched+=1
- return {"verified_listings":len(records),"matched_fixtures":matched,"missing_fixture_ids":missing}
+  if row.get("secondary_source","").startswith("https://"):
+   e["sources"].append({"provider":"secondary-tv-reference","url":row["secondary_source"],"field":"channel"})
+  matched.add(e["id"])
+ return {"verified_listings":active,"archived_or_out_of_window_listings":len(records)-active,"matched_fixtures":len(matched),"missing_fixture_ids":missing,"time_conflicts":conflicts}
 
 def attach_tv(events,days):
  """Only exact-name, exact-date matches are safe. Never guess from a broadcast title."""
@@ -284,16 +303,16 @@ class _Text(HTMLParser):
  def __init__(self): super().__init__();self.parts=[];self.skip=0
  def handle_starttag(self,tag,attrs):
   if tag in ("script","style"): self.skip+=1
-  if tag in ("p","h2","h3","li","br"): self.parts.append("\n")
+  if tag in ("p","h2","h3","li","br") or (getattr(self,"separate_blocks",False) and tag in ("div","span","h4","section","article")): self.parts.append("\n")
  def handle_endtag(self,tag):
   if tag in ("script","style") and self.skip:self.skip-=1
-  if tag in ("p","h2","h3","li"):self.parts.append("\n")
+  if tag in ("p","h2","h3","li") or (getattr(self,"separate_blocks",False) and tag in ("div","span","h4","section","article")):self.parts.append("\n")
  def handle_data(self,data):
   if not self.skip:self.parts.append(data)
-def _sky_text(url):
+def _sky_text(url, separate_blocks=False):
  req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; TheSportSheet/1.0)","Accept":"text/html"})
  with urllib.request.urlopen(req,timeout=16) as response:
-  parser=_Text();parser.feed(response.read(2_000_000).decode("utf-8","replace"))
+  parser=_Text();parser.separate_blocks=separate_blocks;parser.feed(response.read(2_000_000).decode("utf-8","replace"))
  return re.sub(r"[ \t]+"," ","".join(parser.parts))
 def _nfl_pair(name):
  parts=re.split(r"\s+(?:@|vs\.?|v\.?|at|versus)\s+",name,flags=re.I)
@@ -331,7 +350,7 @@ def attach_nfl_tv(events):
  if curated_path.exists():
   for row in json.loads(curated_path.read_text()):
    try:
-    listings.append({"day":dt.date.fromisoformat(row["date"]),"pair":frozenset(norm(t) for t in row["teams"]),"channels":row["channels"],"source":row["source"],"coverage_time":row.get("coverage_time")})
+    listings.append({"day":dt.date.fromisoformat(row["date"]),"pair":frozenset(norm(t) for t in row["teams"]),"channels":row["channels"],"source":row["source"],"coverage_time":row.get("coverage_time"),"provider":row.get("provider","verified-tv-listing")})
    except (KeyError,ValueError,TypeError):continue
  updated=0
  for e in events:
@@ -347,7 +366,7 @@ def attach_nfl_tv(events):
   e["tv_source"]=listing["source"]
   e["tv_verification"]="broadcaster-confirmed"
   if listing.get("coverage_time"):e["coverage_time"]=listing["coverage_time"];e["coverage_source"]=listing["source"]
-  e.setdefault("sources",[]).append({"provider":"sky-sports","url":listing["source"],"field":"channel"})
+  e.setdefault("sources",[]).append({"provider":listing.get("provider","sky-sports"),"url":listing["source"],"field":"channel"})
   updated+=1
  health["matched_fixtures"]=updated
  return health
@@ -412,7 +431,7 @@ def curated_fixtures(days):
    entry.setdefault("channel","")
    entry["start"]=start.isoformat()
    entry["start_time"]=start.isoformat()
-   entry["verification"]="estimated" if entry.get("estimated_start") else ("cross-referenced" if len(entry.get("sources",[]))>1 else "official-schedule")
+   entry["verification"]="estimated" if entry.get("estimated_start") else ("cross-referenced" if independent_start_evidence(entry) else "official-schedule")
    entry.setdefault("sources",[{"provider":"verified-schedule","url":entry["start_source"],"field":"start_time"}])
    result.append(entry)
   except (KeyError,ValueError,TypeError,AttributeError) as exc:
@@ -426,10 +445,88 @@ def merge_curated(events, curated):
   pair={norm(t) for t in row["name"].split(" vs ")}
   if len(pair)==2:
    events[:]=[e for e in events if not (
-    e.get("sport")==row["sport"] and
+    e.get("category")==row["category"] and e.get("competition")==row["competition"] and
     dt.datetime.fromisoformat(e["start"]).astimezone(TZ).date()==day and
     {norm(t) for t in e.get("name","").split(" vs ")}==pair)]
   events.append(row)
+
+def independent_start_evidence(event):
+ """Two distinct providers and hosts for the START field, not two TV links."""
+ if event.get("estimated_start") or event.get("time_conflict") or event.get("time_tbc"):return False
+ pairs=set()
+ for source in event.get("sources",[]):
+  if source.get("field") not in ("start_time","session_start"):continue
+  host=(urlparse(source.get("url") or "").hostname or "").removeprefix("www.")
+  provider=source.get("provider")
+  if host and provider:pairs.add((provider,host))
+ return any(a[0]!=b[0] and a[1]!=b[1] for a in pairs for b in pairs)
+
+def expected_reference():
+ path=ROOT/"data"/"expected-fixtures.json"
+ if not path.exists():return {}
+ return json.loads(path.read_text())
+
+def _inventory_name(event):
+ category=event.get("category")
+ if category.startswith("soccer-"):
+  return tuple(_fixture_parts(event)) or (norm(event.get("name","")),)
+ if category=="football-nfl":
+  return tuple(sorted(_nfl_pair(event.get("name","")))) or (norm(event.get("name","")),)
+ return (norm(event.get("name","")),)
+
+def audit_expected(events, days, reference):
+ """Check known independently enumerated windows. No denominator for unchecked dates."""
+ dayset=set(days);reports=[]
+ by_key=defaultdict(list)
+ for event in events:
+  try:
+   date=dt.datetime.fromisoformat(event["start"]).astimezone(TZ).date()
+   by_key[(event.get("category"),date,_inventory_name(event))].append(event)
+  except (KeyError,ValueError,TypeError):continue
+ for group in reference.get("groups",[]):
+  missing=[];mismatches=[];ambiguous=[];matched=0;exact=0;expected=0
+  category=group["category"]
+  start=dt.date.fromisoformat(group["window_start"]);end=dt.date.fromisoformat(group["window_end"])
+  covered=sorted(dayset.intersection(start+dt.timedelta(days=i) for i in range((end-start).days+1)))
+  if not covered:continue
+  for row in group["events"]:
+   when=dt.datetime.fromisoformat(row["start"].replace("Z","+00:00"))
+   if when.tzinfo is None:raise ValueError("Naive independent fixture time")
+   day=when.astimezone(TZ).date()
+   if day not in covered:continue
+   expected+=1
+   key=(category,day,_inventory_name({"category":category,"name":row["name"]}))
+   found=by_key.get(key,[])
+   if not found:missing.append(row);continue
+   if len(found)!=1:ambiguous.append(row);continue
+   matched+=1
+   value=found[0].get("start_time")
+   if value and dt.datetime.fromisoformat(value.replace("Z","+00:00"))==when:
+    exact+=1
+    event=found[0]
+    if event.get("verification")=="single-source" and group.get("source","").startswith("https://"):
+     event.setdefault("sources",[]).append({"provider":"independent-inventory-"+group["id"],"url":group["source"],"field":"start_time","checked_at":group["checked_at"]})
+     if independent_start_evidence(event):event["verification"]="cross-referenced"
+   else:mismatches.append({"name":row["name"],"expected":row["start"],"actual":value})
+  reports.append({"group":group["id"],"category":category,"competition":group["competition"],"source":group["source"],"checked_at":group["checked_at"],"covered_dates":[str(d) for d in covered],"expected":expected,"matched":matched,"exact_start_times":exact,"recall_pct":round(100*matched/expected,1) if expected else None,"missing":missing,"time_mismatches":mismatches,"ambiguous":ambiguous})
+ return reports
+
+def mark_pending_kickoffs(events, reference):
+ """Retain the fixture but suppress a dated, externally verified placeholder time."""
+ pending={row["id"]:row for row in reference.get("pending_kickoffs",[])}
+ marked=[]
+ for event in events:
+  row=pending.get(event.get("id"))
+  if not row or event.get("category")!=row["category"] or event.get("completed"):continue
+  when=event.get("start_time") or event.get("start")
+  if not when or dt.datetime.fromisoformat(when.replace("Z","+00:00"))!=dt.datetime.fromisoformat(row["placeholder"]):continue
+  event["start_time"]=None
+  event["time_tbc"]=True
+  event["verification"]="pending-kickoff"
+  event["data_warning"]=row["reason"]
+  event.setdefault("sources",[]).append({"provider":"nfl-official","url":row["source"],"field":"pending_kickoff"})
+  marked.append(event["id"])
+ return marked
 
 def validate_inventory(events, curated, days):
  """Detect omitted fixtures and coverage gaps without treating empty feeds as proof of no games."""
@@ -456,9 +553,9 @@ def validate_output(events):
   if not identifier or identifier in seen: raise ValueError("Missing/duplicate fixture ID: "+str(identifier))
   seen.add(identifier)
   if not event.get("name") or not event.get("category"): raise ValueError("Incomplete fixture "+identifier)
-  if not event.get("start_time") and not event.get("coverage_time"):
+  if not event.get("start_time") and not event.get("coverage_time") and not (event.get("time_tbc") and event.get("category")=="football-nfl" and event.get("data_warning")):
    raise ValueError("No usable time for "+identifier)
-  value=event.get("start_time") or event.get("coverage_time")
+  value=event.get("start_time") or event.get("coverage_time") or event.get("start")
   if dt.datetime.fromisoformat(value.replace("Z","+00:00")).tzinfo is None:
    raise ValueError("Naive time for "+identifier)
 
@@ -517,15 +614,21 @@ def main():
  carried=preserve_failed_source_fixtures(events,health,days)
  events=list({e["id"]:e for e in events}.values())  # ESPN US/Irish date overlap must not duplicate events
  tv=attach_tv(events,days)
- premier_league_tv_health=attach_premier_league_tv(events)
+ premier_league_tv_health=attach_premier_league_tv(events,days)
  broadcaster_tv_health=attach_broadcaster_tv(events)
  nfl_tv_health=attach_nfl_tv(events)
  events.extend(tv)
  gaa_crest_health=attach_gaa_crests(events)
  unique={e["id"]:e for e in events}
  events=sorted(unique.values(),key=lambda e:e.get("start_time") or e.get("coverage_time") or e["start"])
+ reference=expected_reference()
+ pending=mark_pending_kickoffs(events,reference)
  validate_output(events)
  inventory=validate_inventory(events,curated,days)
+ expected_reports=audit_expected(events,days,reference)
+ inventory["independent_expected_groups"]=expected_reports
+ inventory["pending_kickoff_ids"]=pending
+ inventory["tv_conflicts"]=[r for r in reference.get("tv_conflicts",[]) if dt.date.fromisoformat(r["date"]) in days]
  if inventory["missing_curated"] or inventory["missing_curated_channels"]:
   raise SystemExit("Curated fixtures or broadcasters lost; refusing to overwrite published feed: "+str(inventory))
  counts=dict(Counter(e["category"] for e in events))
@@ -538,8 +641,11 @@ def main():
   "gaa_crest_source":gaa_crest_health,
   "source_requests":health,"successful_requests":sum(x["status"]=="ok" for x in health),
   "failed_requests":sum(x["status"]=="error" for x in health),
-  "verified_start_times":sum(bool(e.get("start_time")) for e in events),
-  "coverage_only":sum(not e.get("start_time") for e in events),
+  "empty_successful_requests":sum(x["status"]=="ok" and not x["count"] for x in health),
+  "timestamped_start_times":sum(bool(e.get("start_time")) for e in events),
+  "verified_start_times":sum(bool(e.get("start_time")) and e.get("verification") in ("cross-referenced","official-schedule") for e in events),
+  "coverage_only":sum(not e.get("start_time") and bool(e.get("coverage_time")) for e in events),
+  "pending_kickoffs":len(pending),
   "cross_referenced":sum(e.get("verification")=="cross-referenced" for e in events),
   "official_schedule_issues":official_issues+curated_issues,
   "curated_fixtures":len(curated),
@@ -559,11 +665,14 @@ def main():
   "Official F1 timetable must be refreshed as each new Grand Prix approaches.",
   "Single-source ESPN fixture times are provisional, not independently confirmed.",
   "NFL Sky Sports broadcast selections are refreshed from the dated weekly Sky guide with verified fallback records; unlisted games are not assumed to be on Sky.",
-  "Coverage percentage cannot be calculated without independent expected-event inventory.",
+  "Coverage is measured only for dated independent inventory windows; all other competition/date coverage is unknown.",
   "TV channels are only confirmed when supplied by a verified, dated source; blank means unconfirmed, not unavailable."]}
  out=ROOT/"data";out.mkdir(exist_ok=True)
  (out/"events.json").write_text(json.dumps({"updated":now,"events":events},indent=2)+"\n")
  (out/"source-health.json").write_text(json.dumps(audit,indent=2)+"\n")
+ for report in expected_reports:
+  if report["missing"] or report["time_mismatches"] or report["ambiguous"]:
+   print("::warning::Independent inventory gap: %s (%d/%d matched, %d exact kickoff)" % (report["group"],report["matched"],report["expected"],report["exact_start_times"]))
  if audit["failed_requests"]:
   print("::warning::Fixture retrieval degraded: %d/%d source requests failed; %d future fixtures retained from previous data" % (audit["failed_requests"],len(health),len(carried)))
   for source,count in sorted(audit["failed_sources"].items(),key=lambda item:-item[1]):
