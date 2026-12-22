@@ -253,30 +253,36 @@ main{max-width:1560px;padding:0 20px 80px}
 
 .gaa-team{background:linear-gradient(110deg,#204c40,#101a2d)}.gaa-team:last-child{background:linear-gradient(250deg,#204c40,#101a2d)}.gaa-crest-fallback{width:43px;height:43px;flex-shrink:0;display:grid;place-items:center;border:2px solid #78c9a4;border-radius:50%;font-size:10px;font-weight:900;color:#b9f2d8;background:#183d32}@media(max-width:650px){.gaa-crest-fallback{width:35px;height:35px}}
 
-/* Desktop fixture sheet: keep the actual matchup and viewing details in a
-   compact reading column, while the two teams face in towards the VS marker.
-   The small-screen layout and the competition tables/draw are unchanged. */
+/* Desktop fixture sheet: full available width for TV information; fixed
+   matchup columns keep all team names and crests aligned across fixtures.
+   Only the desktop fixture/results layout is affected. */
 @media(min-width:800px){
- #events > .compact-group,#events > .dayheading:has(+.compact-group){max-width:1040px;margin-inline:auto}
  #events .compact-group > summary{min-height:60px;padding-top:8px;padding-bottom:8px}
  #events .compact-group > summary .compact-sport{width:37px;height:37px}
  #events .compact-group > summary .compact-sport img{width:35px;height:35px}
- #events .compact-fixture{display:grid;grid-template-columns:minmax(0,1fr) 84px minmax(150px,190px) 42px;align-items:center;gap:12px;padding:8px 12px}
+ #events .compact-fixture{display:grid;grid-template-columns:minmax(0,570px) 84px minmax(180px,1fr) 42px;align-items:center;gap:12px;padding:8px 12px}
+ #events .compact-single{border-left-width:1px}
+ #events .compact-single-label{position:relative;padding-left:17px}
+ #events .compact-single-label::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--sport-accent,#4bc6bd);pointer-events:none}
  #events .compact-fixture > .name{font-size:15px;line-height:1.35;font-weight:700;min-width:0;overflow-wrap:anywhere}
  #events .compact-fixture .nfl-match{display:grid;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);align-items:stretch;width:100%;min-width:0}
- #events .compact-fixture .nfl-team{justify-content:flex-end;text-align:right;font-size:15px;font-weight:700;line-height:1.25;color:#f0f5fb;padding:6px 10px;gap:9px}
- #events .compact-fixture .nfl-team:last-child{justify-content:flex-end;text-align:left}
- #events .compact-fixture .nfl-team img{width:37px;height:37px}
- #events .compact-fixture .epl-fallback,#events .compact-fixture .gaa-crest-fallback{width:37px;flex-shrink:0}
- #events .compact-fixture .gaa-crest-fallback{height:37px}
+ #events .compact-fixture .nfl-team,#events .compact-fixture .nfl-team:last-child{display:grid;grid-template-columns:37px minmax(0,1fr);align-items:center;justify-content:stretch;text-align:left;font-size:15px;font-weight:700;line-height:1.25;color:#f0f5fb;padding:6px 10px;gap:9px}
+ #events .compact-fixture .nfl-team > span:last-child{grid-column:2;grid-row:1;min-width:0;overflow-wrap:anywhere}
+ #events .compact-fixture .nfl-team img,#events .compact-fixture .epl-fallback,#events .compact-fixture .gaa-crest-fallback{grid-column:1;grid-row:1;width:37px;height:37px}
+ #events .compact-fixture .epl-fallback{display:grid;place-items:center}
  #events .compact-fixture .nfl-versus{justify-self:center;align-self:center;font-size:11px;padding:0}
  #events .compact-fixture .compact-meta{min-width:0;line-height:1.25}
  #events .compact-fixture .compact-meta strong{font-size:18px;font-variant-numeric:tabular-nums}
  #events .compact-fixture .compact-meta span{font-size:12px}
- #events .compact-fixture .compact-broadcast{min-width:0;gap:5px}
+ #events .compact-fixture .compact-broadcast{min-width:0;gap:6px}
  #events .compact-fixture .compact-broadcast .broadcaster{max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
  #events .compact-fixture .compact-broadcast .broadcast-time{white-space:normal}
  #events .compact-fixture > .favourite-toggle{justify-self:end}
+}
+@media(min-width:800px) and (max-width:1000px){
+ #events .compact-fixture{grid-template-columns:minmax(0,1fr) 74px minmax(145px,26%) 40px;gap:9px}
+ #events .compact-fixture .nfl-team,#events .compact-fixture .nfl-team:last-child{grid-template-columns:30px minmax(0,1fr);padding:6px 7px;gap:6px;font-size:14px}
+ #events .compact-fixture .nfl-team img,#events .compact-fixture .epl-fallback,#events .compact-fixture .gaa-crest-fallback{width:30px;height:30px}
 }
 </style><link rel="stylesheet" href="./app/competition-links.css?v=7"></head><body><main><header class="site-header"><div class="brand"><div class="brand-wordmark" aria-label="TheSportSheet">TheSport<span>Sheet</span></div><div class="brand-underline"></div></div><div class="header-actions"><nav class="view-nav" aria-label="Site sections"><button data-view="fixtures" aria-pressed="true">▣ Fixtures</button><button data-view="results" aria-pressed="false">▥ Results</button><button data-view="favourites" aria-pressed="false">☆ Favourites</button><button data-view="competitions" aria-pressed="false">Tables &amp; draws</button></nav><div class="header-settings-stack"><button class="header-settings" id="headerSettings" aria-controls="filters" aria-expanded="false">⚙ Settings</button><span id="headerTimezone" class="header-timezone" aria-live="polite">Ireland / Dublin</span></div></div></header><nav id="sportChips" class="sport-chips" aria-label="Filter by sport"></nav><nav class="tabs week-tabs" id="weekNavigation" aria-label="Choose week" id="weeks"><button id="currentWeek" aria-pressed="true">This week · Mon–Sun</button><button id="nextWeek" aria-pressed="false">Next week · Mon–Sun</button></nav><nav class="tabs day-tabs" aria-label="Choose day" id="days"></nav><div class="view-description" id="viewDescription"></div><div class="tools" hidden><div class="quickfilter"><label for="sportFilter">Sport</label><select id="sportFilter" aria-label="Filter selected day by sport"><option value="">All sports</option></select><button id="clearSportFilter" hidden title="Clear sport filter">✕ Clear filter</button></div><button id="filterButton" aria-expanded="false" aria-controls="filters" title="Sport display settings" hidden>⚙ Settings</button></div><section class="filters" id="filters" hidden><h2>Settings</h2><div class="timezone-control" style="display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:12px 0"><label for="timezoneSelect">🌍 Display times in</label><select id="timezoneSelect" aria-label="Display fixture time zone"><option value="Europe/Dublin">Ireland / Dublin</option><option value="America/Los_Angeles">Las Vegas / Pacific</option><option value="America/New_York">New York / Eastern</option><option value="Europe/London">London</option><option value="Europe/Paris">Central Europe</option><option value="Australia/Sydney">Sydney</option><option value="Asia/Tokyo">Tokyo</option><option value="UTC">UTC</option></select><span id="timezoneHint" style="font-size:12px;opacity:.75"></span></div><h2>Show or hide sports</h2><div class="checks" id="checks"></div><p style="font-size:12px">Saved on this device. Women’s football and horse racing are off by default. You can opt in to either.</p><button id="galleryButton" aria-expanded="false" aria-controls="iconGallery" type="button" style="margin-top:12px">◈ Icon gallery</button><section class="gallery" id="iconGallery" hidden><h2>Choose your sport icons</h2><p class="gallery-intro">See the actual icons at fixture size. The selected Rugby D, Snooker A, Gaelic football C and Hurling/Camogie D designs are now the site defaults. You can still try alternatives in this browser.</p><div class="gallery-grid" id="galleryGrid"></div><div class="gallery-actions"><button id="closeGallery">Done</button></div><p class="gallery-note">Selections are saved in this browser. They do not change the site for other visitors.</p></section></section><div id="status" role="status"></div><section id="events" aria-live="polite"></section></main><script src="./app/competition-links.js?v=7"></script><script>
 const categories=[['golf-pga','⛳ PGA Tour'],['golf-euro','⛳ DP World Tour'],['golf-lpga','⛳ LPGA'],['soccer-eng.1','⚽ Men’s Premier League'],['soccer-uefa.champions','⚽ Men’s Champions League'],['soccer-fifa.world','⚽ Men’s international football'],['soccer-nations','⚽ Men’s UEFA Nations League'],['soccer-esp.1','⚽ La Liga'],['soccer-ger.1','⚽ Bundesliga'],['soccer-ita.1','⚽ Serie A'],['soccer-fra.1','⚽ Ligue 1'],['soccer-por.1','⚽ Portugal'],['soccer-ned.1','⚽ Eredivisie'],['soccer-bel.1','⚽ Belgium'],['soccer-eng.2','⚽ Championship'],['soccer-uefa.europa','⚽ Europa League'],['soccer-wsl','⚽ Women’s football · WSL'],['football-nfl','🏈 NFL'],['rugby','🏉 Six Nations'],['rugby-urc','🏉 URC'],['rugby-autumn','🏉 Rugby internationals'],['rugby-nations','🏉 Nations Championship'],['rugby-premiership','🏉 Premiership Rugby'],['rugby-top14','🏉 Top 14'],['rugby-champions','🏉 Champions Cup'],['gaa','🥎 GAA'],['darts','🎯 Darts'],['snooker','🎱 Snooker'],['racing-f1','🏎️ Formula 1'],['horse-racing','🏇 Horse racing']];
