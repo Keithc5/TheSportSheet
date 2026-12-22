@@ -16,8 +16,8 @@ class CompetitionTests(unittest.TestCase):
  def test_both_views_use_native_shared_view(self):
   for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
    text=page.read_text()
-   self.assertIn('href="'+prefix+'competition-links.css?v=4"',text)
-   self.assertIn('src="'+prefix+'competition-links.js?v=4"',text)
+   self.assertIn('href="'+prefix+'competition-links.css?v=5"',text)
+   self.assertIn('src="'+prefix+'competition-links.js?v=5"',text)
    self.assertIn('data-view="competitions"',text)
    self.assertIn('SportSheetCompetitionLinks?.mount(',text)
    self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
@@ -93,6 +93,46 @@ assert.ok(api.eventLink({category:'darts',competition:'PDC World Championship'})
 assert.equal(api.eventLink({category:'darts',competition:'Premier League Darts'}),'');
 assert.equal(api.eventLink({category:'soccer-fifa.world',competition:'International friendly'}),'');
 assert.equal(api.eventLink({category:'__proto__'}),'');
+"""
+  subprocess.run(['node','-e',script],cwd=ROOT,check=True)
+ @unittest.skipUnless(shutil.which('node'),'Node not installed')
+ def test_contextual_back_and_browser_history(self):
+  script="""
+const assert=require('node:assert/strict');
+const api=require('./app/competition-links.js');
+let screen={view:'fixtures',competition:'',drawState:{},chosen:4,nextWeekSelected:true,activeSport:'Football',scrollY:540,groups:[['football',true]]};
+const saved=structuredClone(screen);
+let entries=[null],index=0,listener;
+const history={get state(){return entries[index]},replaceState(s){entries[index]=structuredClone(s)},pushState(s){entries=entries.slice(0,index+1);entries.push(structuredClone(s));index++},back(){if(index){index--;listener({state:entries[index]})}},forward(){if(index+1<entries.length){index++;listener({state:entries[index]})}}};
+const browser={history,addEventListener(type,fn){assert.equal(type,'popstate');listener=fn}};
+const nav=api.createNavigation(browser,()=>({...screen}),s=>{screen={...s}});
+nav.open('soccer-eng.1');
+assert.equal(screen.view,'competitions');
+assert.equal(nav.backLabel(),'Back to Fixtures');
+nav.open('soccer-esp.1');
+assert.equal(index,1);
+assert.equal(screen.competition,'soccer-esp.1');
+nav.back();
+assert.equal(index,0);
+for(const [k,v] of Object.entries(saved))assert.deepEqual(screen[k],v);
+history.forward();
+assert.equal(screen.competition,'soccer-esp.1');
+history.back();
+assert.equal(screen.view,'fixtures');
+nav.goView('competitions');
+nav.open('darts-world');
+assert.equal(nav.backLabel(),'Back to Tables & draws');
+nav.back();
+assert.equal(screen.competition,'');
+assert.equal(screen.view,'competitions');
+nav.goView('results');
+nav.open('soccer-eng.1');
+assert.equal(nav.backLabel(),'Back to Results');
+history.back();
+assert.equal(screen.view,'results');
+const html=api.renderDetail('soccer-eng.1',null,{},'Back to Fixtures');
+assert.equal((html.match(/data-competition-back/g)||[]).length,2);
+assert.equal((html.match(/Back to Fixtures/g)||[]).length,2);
 """
   subprocess.run(['node','-e',script],cwd=ROOT,check=True)
 if __name__=='__main__':unittest.main()

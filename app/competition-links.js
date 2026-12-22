@@ -73,10 +73,69 @@
   const displayed=visible.map(i=>{let ms=rounds[i];if(i<6)ms=half==='top'?ms.slice(0,ms.length/2):ms.slice(ms.length/2);return '<section class="draw-round"><h3>'+h(roundNames[i])+' <small>First to '+roundWins[i]+' sets</small></h3><div class="draw-matches">'+ms.map(card).join('')+'</div></section>'}).join('');
   return meta(draw)+'<div class="draw-toolbar"><div class="draw-summary"><strong>'+total+' / 127</strong> matches completed <span>·</span> 128 players</div><div class="draw-halves" aria-label="Draw half">'+['top','bottom'].map(v=>'<button type="button" class="competition-tab" data-half="'+v+'" aria-pressed="'+(half===v)+'">'+(v==='top'?'Top half':'Bottom half')+'</button>').join('')+'</div></div><div class="draw-round-picker" aria-label="Select round">'+options+'</div><p class="competition-footnote">Scroll across to follow the bracket. Match references connect winners to their next opponent; unconfirmed slots show possible players, not predictions.</p><div class="draw-board" style="grid-template-columns:repeat('+visible.length+',minmax(240px,1fr))" role="region" aria-label="Tournament draw" tabindex="0">'+displayed+'</div>';
  }
- function renderDetail(key,data,state={}){
+ // Keep navigation and the originating fixture context in browser history.
+ // Both desktop and mobile supply their own screen capture/restore functions.
+ function createNavigation(browser,capture,restore){
+  const slot='sportSheetScreenV1';
+  let origin=null,hasBackEntry=false,returning=false;
+  const snapshot=()=>({...capture(),origin,hasBackEntry});
+  function replace(screen){
+   try{browser.history.replaceState({...browser.history.state,[slot]:screen},'');return true}catch{return false}
+  }
+  function apply(screen){
+   origin=screen.origin||null;
+   hasBackEntry=!!screen.hasBackEntry;
+   restore(screen);
+  }
+  function push(next){
+   const before=snapshot();
+   let tracked=false;
+   if(replace(before)){
+    try{browser.history.pushState({[slot]:next},'');tracked=true}catch{}
+   }
+   if(!tracked){next={...next,hasBackEntry:false};replace(next)}
+   apply(next);
+  }
+  const labels={fixtures:'Fixtures',results:'Results',favourites:'Favourites',competitions:'Tables & draws',settings:'Settings'};
+  function backLabel(){return 'Back to '+(labels[origin?.view]||'Tables & draws')}
+  function goView(view){
+   const before=snapshot();
+   if(before.view===view&&!before.competition)return;
+   push({...before,view,competition:'',drawState:{},scrollY:0,origin:null,hasBackEntry:false});
+  }
+  function open(competition){
+   if(!Object.prototype.hasOwnProperty.call(catalog,competition))return;
+   const before=snapshot();
+   if(before.view==='competitions'&&before.competition){
+    // Changing the dropdown/navigating to another table retains the original
+    // return destination, rather than producing a stack of tables.
+    const next={...before,competition,drawState:{},scrollY:0};
+    replace(next);apply(next);return;
+   }
+   push({...before,view:'competitions',competition,drawState:{},scrollY:0,
+    origin:{...before,origin:null,hasBackEntry:false},hasBackEntry:true});
+  }
+  function back(){
+   if(origin&&hasBackEntry){if(returning)return;returning=true;replace(snapshot());browser.history.back();return}
+   const previous=origin||{...snapshot(),view:'competitions',competition:'',drawState:{},scrollY:0,origin:null,hasBackEntry:false};
+   replace(previous);apply(previous);
+  }
+  browser.addEventListener('popstate',event=>{
+   returning=false;
+   const screen=event.state?.[slot];
+   if(screen)apply(screen);
+  });
+  // This is a new document: start with the actual current screen, not an
+  // obsolete state from a previous page load.
+  replace(snapshot());
+  try{browser.history.scrollRestoration='manual'}catch{}
+  return Object.freeze({open,goView,back,backLabel});
+ }
+ function backButton(label){return '<button type="button" class="competition-back" data-competition-back><span aria-hidden="true">←</span> '+h(label)+'</button>'}
+ function renderDetail(key,data,state={},backLabel='Back to Tables & draws'){
   const item=catalog[key],info=key==='darts-world'?data?.darts:data?.tables?.[key];
   if(!item)return renderDirectory();
-  return '<div class="competition-detail"><div class="competition-detail-nav">'+button('','‹ All tables & draws')+'<label>Competition <select data-competition-select aria-label="Choose competition">'+Object.entries(catalog).map(([k,v])=>'<option value="'+h(k)+'"'+(k===key?' selected':'')+'>'+h(v.name)+'</option>').join('')+'</select></label></div><h2>'+h(item.name)+'</h2>'+(!info?'<div class="competition-empty">No verified data available yet. Please try again after the next refresh.</div>':key==='darts-world'?drawView(info,state):table(info))+'</div>';
+  return '<div class="competition-detail"><div class="competition-detail-nav">'+backButton(backLabel)+'<label>Competition <select data-competition-select aria-label="Choose competition">'+Object.entries(catalog).map(([k,v])=>'<option value="'+h(k)+'"'+(k===key?' selected':'')+'>'+h(v.name)+'</option>').join('')+'</select></label></div><h2>'+h(item.name)+'</h2>'+(!info?'<div class="competition-empty">No verified data available yet. Please try again after the next refresh.</div>':key==='darts-world'?drawView(info,state):table(info))+'<div class="competition-back-footer">'+backButton(backLabel)+'</div></div>';
  }
  let cached=null,cachedAt=0,pending=null;
  function loadData(url){
@@ -85,12 +144,12 @@
   return pending;
  }
  // Mount after the host switches its normal navigation to the competitions view.
- function mount(element,key,url,state={}){
+ function mount(element,key,url,state={},backLabel='Back to Tables & draws'){
   const token=String(Math.random());element.dataset.competitionRender=token;
   if(!key){element.innerHTML=renderDirectory();return}
-  element.innerHTML=renderDetail(key,cached,state);
+  element.innerHTML=renderDetail(key,cached,state,backLabel);
   if(!cached)element.innerHTML=element.innerHTML.replace('No verified data available yet. Please try again after the next refresh.','Loading latest verified competition data…');
-  loadData(url).then(data=>{if(element.dataset.competitionRender===token)element.innerHTML=renderDetail(key,data,state)}).catch(()=>{if(element.dataset.competitionRender===token)element.innerHTML=renderDetail(key,cached,state)});
+  loadData(url).then(data=>{if(element.dataset.competitionRender===token)element.innerHTML=renderDetail(key,data,state,backLabel)}).catch(()=>{if(element.dataset.competitionRender===token)element.innerHTML=renderDetail(key,cached,state,backLabel)});
  }
- return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount});
+ return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation});
 });
