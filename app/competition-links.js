@@ -70,8 +70,19 @@
    return '<article class="draw-match"><div class="draw-match-heading"><span>'+h(m.id)+'</span><span>'+h(m.winner?'Final':m.slots.every(s=>s.name)?'Scheduled / pending':'To be decided')+'</span></div>'+m.slots.map((s,j)=>'<div class="draw-player '+(m.winner?.name===s.name?'draw-winner':'')+'"><div>'+(s.name?(s.seed?'<small class="draw-seed">'+h(s.seed)+'</small> ':'')+h(s.name):'<span class="draw-tbd">'+h('Winner '+s.from)+'</span>'+(s.possible.length<=4?'<small class="draw-possible">'+s.possible.map(h).join(' / ')+'</small>':''))+'</div><b>'+h(m.scores?.[j]??'–')+'</b></div>').join('')+'<small class="draw-path">'+(m.round<6?'Winner advances to '+next:'Tournament final')+'</small></article>';
   }
   const visible=r===6?[6]:[r,r+1,...(r<5?[r+2]:[])];
-  const displayed=visible.map(i=>{let ms=rounds[i];if(i<6)ms=half==='top'?ms.slice(0,ms.length/2):ms.slice(ms.length/2);return '<section class="draw-round"><h3>'+h(roundNames[i])+' <small>First to '+roundWins[i]+' sets</small></h3><div class="draw-matches">'+ms.map(card).join('')+'</div></section>'}).join('');
-  return meta(draw)+'<div class="draw-toolbar"><div class="draw-summary"><strong>'+total+' / 127</strong> matches completed <span>·</span> 128 players</div><div class="draw-halves" aria-label="Draw half">'+['top','bottom'].map(v=>'<button type="button" class="competition-tab" data-half="'+v+'" aria-pressed="'+(half===v)+'">'+(v==='top'?'Top half':'Bottom half')+'</button>').join('')+'</div></div><div class="draw-round-picker" aria-label="Select round">'+options+'</div><p class="competition-footnote">Scroll across to follow the bracket. Match references connect winners to their next opponent; unconfirmed slots show possible players, not predictions.</p><div class="draw-board" style="grid-template-columns:repeat('+visible.length+',minmax(240px,1fr))" role="region" aria-label="Tournament draw" tabindex="0">'+displayed+'</div>';
+  // Every visible match in the first column owns one shared grid row.
+  // A later match spans precisely the rows of its two feeder matches.
+  // The final spans the visible half only; its other feeder is on the other half.
+  const rowCount=Math.max(1,rounds[r].length/2);
+  const displayed=visible.map((i,column)=>{
+   let ms=rounds[i];if(i<6)ms=half==='top'?ms.slice(0,ms.length/2):ms.slice(ms.length/2);
+   const span=Math.min(rowCount,2**(i-r));
+   return '<section class="draw-round" style="--draw-column:'+(column+1)+'"><h3>'+h(roundNames[i])+' <small>First to '+roundWins[i]+' sets</small></h3><div class="draw-matches">'+ms.map((m,j)=>{
+    const row=j*span+1,feed=column===visible.length-1?'none':i===5?'direct':j%2===0?'upper':'lower';
+    return '<div class="draw-slot" data-match="'+h(m.id)+'" data-feed="'+feed+'"'+(column?' data-incoming':'')+' style="--draw-row:'+row+';--draw-span:'+span+'">'+card(m)+(feed==='none'?'':'<span class="draw-connector" aria-hidden="true"></span>')+'</div>';
+   }).join('')+'</div></section>';
+  }).join('');
+  return meta(draw)+'<div class="draw-toolbar"><div class="draw-summary"><strong>'+total+' / 127</strong> matches completed <span>·</span> 128 players</div><div class="draw-halves" aria-label="Draw half">'+['top','bottom'].map(v=>'<button type="button" class="competition-tab" data-half="'+v+'" aria-pressed="'+(half===v)+'">'+(v==='top'?'Top half':'Bottom half')+'</button>').join('')+'</div></div><div class="draw-round-picker" aria-label="Select round">'+options+'</div><p class="competition-footnote">Scroll across to follow the bracket. Match references connect winners to their next opponent; unconfirmed slots show possible players, not predictions.</p><div class="draw-board" style="--draw-columns:'+visible.length+';--draw-rows:'+rowCount+'" role="region" aria-label="Tournament draw" tabindex="0">'+displayed+'</div>';
  }
  // Keep navigation and the originating fixture context in browser history.
  // Both desktop and mobile supply their own screen capture/restore functions.

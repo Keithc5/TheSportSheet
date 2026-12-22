@@ -16,8 +16,8 @@ class CompetitionTests(unittest.TestCase):
  def test_both_views_use_native_shared_view(self):
   for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
    text=page.read_text()
-   self.assertIn('href="'+prefix+'competition-links.css?v=6"',text)
-   self.assertIn('src="'+prefix+'competition-links.js?v=6"',text)
+   self.assertIn('href="'+prefix+'competition-links.css?v=7"',text)
+   self.assertIn('src="'+prefix+'competition-links.js?v=7"',text)
    self.assertIn('data-view="competitions"',text)
    self.assertIn('SportSheetCompetitionLinks?.mount(',text)
    self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
@@ -157,4 +157,46 @@ global.fetch=()=>new Promise(r=>resolve=r);
 })().catch(err=>{console.error(err);process.exitCode=1});
 """
   subprocess.run(['node','-e',script],cwd=ROOT,check=True)
+ @unittest.skipUnless(shutil.which('node'),'Node not installed')
+ def test_draw_grid_alignment_all_rounds_and_halves(self):
+  script="""
+const assert=require('node:assert/strict');
+const api=require('./app/competition-links.js');
+const data=require('./data/competitions.json');
+for(const half of ['top','bottom']){
+ for(let round=0;round<7;round++){
+  const html=api.renderDetail('darts-world',data,{round,half});
+  const rows=Math.max(1,32/(2**round));
+  assert.ok(html.includes('--draw-rows:'+rows+'"'));
+  const slots=[...html.matchAll(/class="draw-slot" data-match="R(\\d+) · (\\d+)" data-feed="([^"]+)"( data-incoming)? style="--draw-row:(\\d+);--draw-span:(\\d+)"/g)].map(m=>({round:+m[1],id:+m[2],feed:m[3],incoming:!!m[4],row:+m[5],span:+m[6]}));
+  const columns=Math.min(3,7-round);
+  assert.ok(html.includes('--draw-columns:'+columns+';'));
+  const group=i=>slots.filter(s=>s.round===i+1);
+  for(let col=0;col<columns;col++){
+   const current=group(round+col);
+   assert.equal(current.length,Math.max(1,rows/(2**col)));
+   assert.equal(current.reduce((n,s)=>n+s.span,0),rows);
+   assert.ok(current.every((s,j)=>s.row===1+j*s.span));
+   for(const s of current){
+    assert.equal(s.incoming,col>0);
+    if(col===columns-1){assert.equal(s.feed,'none');continue;}
+    const parent=group(round+col+1).find(p=>p.id===Math.ceil(s.id/2));
+    assert.ok(parent,'actual parent match exists in the visible next column');
+    assert.ok(s.row>=parent.row&&s.row+s.span<=parent.row+parent.span);
+    if(round+col===5){
+     assert.equal(s.feed,'direct');assert.equal(s.row,parent.row);assert.equal(s.span,parent.span);
+    }else{
+     assert.equal(s.feed,s.id%2===1?'upper':'lower');
+     assert.equal(parent.span,2*s.span);
+     assert.equal(s.row,parent.row+(s.id%2===1?0:s.span));
+    }
+   }
+  }
+ }
+}
+"""
+  subprocess.run(['node','-e',script],cwd=ROOT,check=True)
+  css=(ROOT/'app/competition-links.css').read_text()
+  self.assertIn('grid-template-rows:subgrid',css)
+  self.assertNotIn('.draw-round:nth-child(2) .draw-matches',css)
 if __name__=='__main__':unittest.main()

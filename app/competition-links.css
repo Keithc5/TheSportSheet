@@ -86,9 +86,25 @@
 .draw-halves,.draw-round-picker{display:flex;gap:5px;flex-wrap:wrap}
 .competition-tab{border:1px solid #405e73;color:#c7d9e5;background:#142637;border-radius:8px;padding:8px 11px;cursor:pointer;font:inherit;font-size:12px;font-weight:650}
 .competition-tab[aria-pressed=true]{background:#24483c;color:#c0f89d;border-color:#76b98c}
-.draw-board{display:grid;grid-template-columns:repeat(3,minmax(240px,1fr));gap:16px;overflow-x:auto;max-width:100%;align-items:start;padding:4px 2px 14px}
-.draw-round{min-width:240px}.draw-round h3{font-size:15px;margin:9px 0 12px;color:#e0edf5;display:flex;justify-content:space-between;align-items:baseline;gap:5px}.draw-round h3 small{font-size:10px;color:#9eb4c3;white-space:nowrap;font-weight:500}
-.draw-matches{display:grid;gap:10px}
+/* Shared equal-height grid tracks keep every parent centered between its
+   actual feeder matches, regardless of card content or viewport width. */
+.draw-board{--draw-column-gap:30px;--draw-row-gap:12px;--draw-line:#63849a;display:grid;grid-template-columns:repeat(var(--draw-columns,3),minmax(240px,1fr));grid-template-rows:auto repeat(var(--draw-rows,1),minmax(0,1fr));column-gap:var(--draw-column-gap);row-gap:var(--draw-row-gap);overflow-x:auto;max-width:100%;padding:4px 2px 14px;align-items:stretch}
+.draw-round{grid-column:var(--draw-column);grid-row:1/-1;display:grid;grid-template-rows:subgrid;min-width:0}
+.draw-round h3{grid-row:1;font-size:15px;margin:9px 0 0;color:#e0edf5;display:flex;justify-content:space-between;align-items:baseline;gap:5px}.draw-round h3 small{font-size:10px;color:#9eb4c3;white-space:nowrap;font-weight:500}
+.draw-matches{grid-row:2/-1;display:grid;grid-template-rows:subgrid;min-width:0}
+.draw-slot{grid-row:var(--draw-row)/span var(--draw-span);position:relative;display:flex;align-items:center;min-width:0}
+.draw-slot .draw-match{width:100%;box-sizing:border-box}
+.draw-slot[data-incoming]::before{content:"";position:absolute;right:100%;top:50%;width:calc(var(--draw-column-gap)/2);border-top:1px solid var(--draw-line);pointer-events:none}
+.draw-connector{position:absolute;left:100%;width:calc(var(--draw-column-gap)/2);box-sizing:border-box;pointer-events:none}
+.draw-slot[data-feed="upper"] .draw-connector{top:50%;bottom:calc(-1 * var(--draw-row-gap)/2);border-top:1px solid var(--draw-line);border-right:1px solid var(--draw-line)}
+.draw-slot[data-feed="lower"] .draw-connector{bottom:50%;top:calc(-1 * var(--draw-row-gap)/2);border-bottom:1px solid var(--draw-line);border-right:1px solid var(--draw-line)}
+.draw-slot[data-feed="direct"] .draw-connector{top:50%;border-top:1px solid var(--draw-line)}
+/* Older browsers without subgrid still share the same board tracks. */
+@supports not (grid-template-rows:subgrid){
+ .draw-round,.draw-matches{display:contents}
+ .draw-round h3{grid-column:var(--draw-column)}
+ .draw-slot{grid-column:var(--draw-column);grid-row:calc(var(--draw-row) + 1)/span var(--draw-span)}
+}
 .draw-match{border:1px solid #345266;border-radius:10px;overflow:hidden;background:#142637;margin:0;min-width:0}
 .draw-match-heading{display:flex;justify-content:space-between;gap:8px;padding:7px 9px;background:#1b3446;color:#adc2d0;font-size:10px;font-weight:700}
 .draw-player{display:flex;justify-content:space-between;align-items:center;gap:7px;padding:8px 10px;font-size:13px;border-top:1px solid #2b4353;min-height:37px;color:#ddeaf3}
@@ -97,8 +113,7 @@
 .draw-seed{display:inline-block;font-size:10px;color:#a7becd;font-weight:700;min-width:14px}
 .draw-tbd{color:#aabed0;font-size:12px}.draw-possible{display:block;color:#cadde7;font-size:11px;line-height:1.4;margin-top:3px}
 .draw-path{display:block;padding:7px 10px;color:#9fb7c8;font-size:10px;border-top:1px solid #2b4353}
-.draw-round:nth-child(2) .draw-matches{padding-top:38px;gap:84px}.draw-round:nth-child(3) .draw-matches{padding-top:115px;gap:230px}
-@media(max-width:650px){.competition-detail-nav label{width:100%;justify-content:space-between}.competition-detail-nav select{flex:1;min-width:0}.draw-board{grid-template-columns:repeat(3,240px)}.competition-tab{padding:8px 9px}}
+@media(max-width:650px){.competition-detail-nav label{width:100%;justify-content:space-between}.competition-detail-nav select{flex:1;min-width:0}.draw-board{grid-template-columns:repeat(var(--draw-columns,3),240px);--draw-column-gap:24px}.competition-tab{padding:8px 9px}}
 
 /* Keep the return action in reach even after scrolling a long table or draw. */
 .competition-detail-nav{position:sticky;top:0;z-index:5;padding:10px 0;background:#0c1d30;box-shadow:0 6px 12px -10px #020a15}
