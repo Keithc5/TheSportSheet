@@ -36,9 +36,8 @@ jobs:
           assert '../data/events.json' in (root/'app/index.html').read_text()
           events=json.loads((root/'data/events.json').read_text())['events']
           assert events, 'Refusing empty fixture feed'
-          ids=[e['id'] for e in events]
-          assert len(ids)==len(set(ids)), 'Duplicate fixture IDs'
-          assert all(e.get('start_time') or e.get('coverage_time') for e in events)
+          from fetch import validate_output
+          validate_output(events)
           print('Deploying',len(events),'validated fixture entries')
           PY
       - uses: actions/configure-pages@v5
