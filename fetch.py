@@ -484,7 +484,7 @@ def audit_expected(events, days, reference):
    by_key[(event.get("category"),date,_inventory_name(event))].append(event)
   except (KeyError,ValueError,TypeError):continue
  for group in reference.get("groups",[]):
-  missing=[];mismatches=[];ambiguous=[];matched=0;exact=0;expected=0
+  missing=[];mismatches=[];ambiguous=[];matched=0;exact=0;estimated=0;expected=0
   category=group["category"]
   start=dt.date.fromisoformat(group["window_start"]);end=dt.date.fromisoformat(group["window_end"])
   covered=sorted(dayset.intersection(start+dt.timedelta(days=i) for i in range((end-start).days+1)))
@@ -500,15 +500,24 @@ def audit_expected(events, days, reference):
    if not found:missing.append(row);continue
    if len(found)!=1:ambiguous.append(row);continue
    matched+=1
-   value=found[0].get("start_time")
-   if value and dt.datetime.fromisoformat(value.replace("Z","+00:00"))==when:
+   event=found[0]
+   value=event.get("start_time")
+   if row.get("estimated_start"):
+    # A match order and estimated slot are not an independently verified kickoff.
+    if (event.get("estimated_start") is True and event.get("match_order")==row.get("match_order")
+        and event.get("session_start")==row.get("session_start") and value
+        and dt.datetime.fromisoformat(value.replace("Z","+00:00"))==when):
+     estimated+=1
+    else:mismatches.append({"name":row["name"],"expected":row["start"],"actual":value,"reason":"Estimated slot, session or match order mismatch"})
+    continue
+   if value and not event.get("estimated_start") and dt.datetime.fromisoformat(value.replace("Z","+00:00"))==when:
     exact+=1
     event=found[0]
     if event.get("verification")=="single-source" and group.get("source","").startswith("https://"):
      event.setdefault("sources",[]).append({"provider":"independent-inventory-"+group["id"],"url":group["source"],"field":"start_time","checked_at":group["checked_at"]})
      if independent_start_evidence(event):event["verification"]="cross-referenced"
    else:mismatches.append({"name":row["name"],"expected":row["start"],"actual":value})
-  reports.append({"group":group["id"],"category":category,"competition":group["competition"],"source":group["source"],"checked_at":group["checked_at"],"covered_dates":[str(d) for d in covered],"expected":expected,"matched":matched,"exact_start_times":exact,"recall_pct":round(100*matched/expected,1) if expected else None,"missing":missing,"time_mismatches":mismatches,"ambiguous":ambiguous})
+  reports.append({"group":group["id"],"category":category,"competition":group["competition"],"source":group["source"],"checked_at":group["checked_at"],"covered_dates":[str(d) for d in covered],"expected":expected,"matched":matched,"exact_start_times":exact,"matched_estimated_slots":estimated,"recall_pct":round(100*matched/expected,1) if expected else None,"missing":missing,"time_mismatches":mismatches,"ambiguous":ambiguous})
  return reports
 
 def mark_pending_kickoffs(events, reference):
@@ -646,6 +655,8 @@ def main():
   "verified_start_times":sum(bool(e.get("start_time")) and e.get("verification") in ("cross-referenced","official-schedule") for e in events),
   "coverage_only":sum(not e.get("start_time") and bool(e.get("coverage_time")) for e in events),
   "pending_kickoffs":len(pending),
+  "estimated_match_starts":sum(e.get("estimated_start") is True for e in events),
+  "darts_sessions_awaiting_order_of_play":[{"name":e["name"],"start":e["start"]} for e in events if e.get("category")=="darts" and e.get("session")],
   "cross_referenced":sum(e.get("verification")=="cross-referenced" for e in events),
   "official_schedule_issues":official_issues+curated_issues,
   "curated_fixtures":len(curated),
@@ -666,6 +677,7 @@ def main():
   "Single-source ESPN fixture times are provisional, not independently confirmed.",
   "NFL Sky Sports broadcast selections are refreshed from the dated weekly Sky guide with verified fallback records; unlisted games are not assumed to be on Sky.",
   "Coverage is measured only for dated independent inventory windows; all other competition/date coverage is unknown.",
+  "Darts individual match starts are estimates unless explicitly confirmed; sessions without announced order of play remain placeholders.",
   "TV channels are only confirmed when supplied by a verified, dated source; blank means unconfirmed, not unavailable."]}
  out=ROOT/"data";out.mkdir(exist_ok=True)
  (out/"events.json").write_text(json.dumps({"updated":now,"events":events},indent=2)+"\n")

@@ -64,9 +64,15 @@ Sky Sports NFL and Sky Sports+ assignments are matched by both teams and Irish f
 ## Festive coverage audit (22 December 2026)
 
 - `data/expected-fixtures.json` contains dated, independently enumerated fixture groups for URC, Premiership Rugby, Top 14, PDC sessions, senior GAA club football, Premier League and NFL Week 16. The collector reports matched versus expected, exact kickoff agreement, missing and ambiguous entries. Coverage outside these windows is still unknown; this inventory is **not** an automatically refreshed source.
-- Dated corrections are merged from `data/verified-fixtures.json`, with official or cross-checked timestamps and Irish broadcaster provenance. Individual darts match times are not guessed; confirmed session starts are labelled as such.
+- Dated corrections are merged from `data/verified-fixtures.json`, with official or cross-checked timestamps and Irish broadcaster provenance. Individual darts matches are listed when PDC publishes the order of play. Match timestamps from independent schedule providers are marked estimated, not verified start times; session starts remain available when individual pairings or order are unconfirmed.
 - Irish Premier League TV matches require both clubs, date and kickoff when available. The Sky UK watch guide can independently support kickoff, but cannot alone confirm Irish broadcast rights. Conflicting December 30 listings are queued in the audit instead of guessed.
 - Four NFL Week 17 midnight-US placeholder kickoffs are shown as date/time TBC until their schedule changes. The official pending-kickoff reference does not remove a fixture. Source health distinguishes timestamped from verified starts and field-specific cross-references.
 - Read-only PR validation runs offline unit tests and JSON syntax checks. The main refresh workflow still owns publishing the generated snapshot.
 
 Remaining work: live permissioned rugby adapters are not yet validated. The current source supplement only covers the documented festive window; continue daily discovery and independent inventory maintenance.
+
+### Darts order-of-play maintenance
+
+- At every daily fixture audit, check the official PDC tournament order of play and a separate match schedule or live score source. Where the PDC announces individual matches, replace the corresponding generic session rows with all named player pairings, preserving the published match order, session start, broadcaster and source links. Do not retain duplicate session-only rows for complete match lists.
+- Check published match counts (e.g. four matches per Round Two session). Use source-attributed approximate match times with `estimated_start: true` if the precise times depend on earlier matches; do not claim exact kickoff confirmation. The independent audit reports `matched_estimated_slots` separately from `exact_start_times` and flags missing matches, session/order mismatches and estimates presented as confirmed times.
+- The 22–23 December Round Two lineup has 16 individual matches; the 27 December onward order still needs official confirmation. On every audit revisit `darts_sessions_awaiting_order_of_play` in `data/source-health.json`, including future sessions. Avoid speculative winner or session assignments when sources disagree.
