@@ -53,10 +53,12 @@ def weekend():
  if today.weekday() in (5,6): friday = today-dt.timedelta(days=today.weekday()-4)
  return [friday+dt.timedelta(days=i) for i in range(3)]
 
-def collection_days():
- today = dt.datetime.now(TZ).date()
- next_monday = today + dt.timedelta(days=7-today.weekday())
- return sorted(set([today-dt.timedelta(days=i) for i in range(7)] + [today+dt.timedelta(days=i) for i in range(9)] + weekend() + [next_monday + dt.timedelta(days=i) for i in range(7)]))
+def collection_days(today=None):
+ # Current and previous Monday–Sunday weeks for results; retain the next-week fixture horizon.
+ today = today or dt.datetime.now(TZ).date()
+ monday = today - dt.timedelta(days=today.weekday())
+ first = monday - dt.timedelta(days=7)
+ return [first + dt.timedelta(days=i) for i in range(21)]
 
 def valid_start(value, day):
  """Require a timezone-aware, plausible kickoff/session time on the Irish display day."""
@@ -609,6 +611,8 @@ def preserve_failed_source_fixtures(events, health, days):
 def main():
  days=collection_days()
  jobs=[(cat,day) for cat in LEAGUES for day in days]
+ # Earliest Irish Monday can contain a Sunday-night US kickoff.
+ jobs.append(("football-nfl",days[0]-dt.timedelta(days=1)))
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
   batches=list(pool.map(fetch_one,jobs))
  events=[e for batch,_ in batches for e in batch]

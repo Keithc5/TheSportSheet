@@ -29,6 +29,13 @@ const sample=[
  {id:'mon',category:'darts',sport:'Darts',competition:'PDC World Championship',name:'Monday A v Monday B',start:'2026-12-21T15:00:00Z',completed:true,result:'3-2'},
  {id:'future',category:'darts',sport:'Darts',competition:'PDC World Championship',name:'Future A v Future B',start:'2026-12-24T15:00:00Z'}
 ];
+const nfl={id:'nfl',category:'football-nfl',sport:'NFL',competition:'NFL',name:'Buffalo Bills vs Chicago Bears',start:'2026-12-20T15:00:00Z',completed:true,result:'34 – 28'};
+const soccer={id:'football',category:'soccer-eng.1',sport:'Football',competition:'Premier League',name:'Liverpool vs Tottenham Hotspur',start:'2026-12-20T17:00:00Z',completed:true,result:'2 – 1'};
+function assertCentred(html,first,score,second){
+ assert.ok(html.indexOf(first)>=0&&html.indexOf(first)<html.indexOf('>'+score+'</span>')&&html.indexOf('>'+score+'</span>')<html.indexOf(second),html);
+ assert.equal((html.match(/class="fixture-final-score"/g)||[]).length,1);
+ assert.doesNotMatch(html,/Final [0-9]/);
+}
 let desktop=harness('index.html');
 desktop.run('events='+JSON.stringify(sample)+'; selectWeek(true); competitionNavigation.goView("results")');
 assert.equal(desktop.el('days').hidden,false);
@@ -48,7 +55,13 @@ assert.equal(desktop.run('nextWeekSelected'),true);
 assert.equal(desktop.el('resultsWeekNavigation').hidden,true);
 desktop.run('competitionNavigation.goView("results");displayZone="Australia/Sydney";selectResultsWeek(0)');
 assert.match(desktop.el('days').innerHTML,/Wed,? 23 Dec/);
-assert.equal(desktop.el('nextResultsWeek').disabled,true);
+assert.equal(desktop.run('resultWeekOffset'),0);
+desktop.run('selectResultsWeek(-4)');assert.equal(desktop.run('resultWeekOffset'),-1);
+for(const [e,first,second] of [[nfl,'Buffalo Bills','Chicago Bears'],[soccer,'Liverpool','Tottenham Hotspur']]){
+ const html=desktop.run('renderCompactEvent('+JSON.stringify(e)+',Date.now())');assertCentred(html,first,e.result,second);
+ const upcoming=desktop.run('renderCompactEvent('+JSON.stringify({...e,completed:false})+',Date.now())');assert.match(upcoming,/>VS<\/span>/);assert.doesNotMatch(upcoming,/fixture-final-score/);
+ const unknown=desktop.run('renderCompactEvent('+JSON.stringify({...e,result:null})+',Date.now())');assert.match(unknown,/score not confirmed/);
+}
 
 let mobile=harness('app/index.html');
 mobile.run('events='+JSON.stringify(sample)+'; view="results";dayOffset=1;selectedDay="2026-12-28";render()');
@@ -60,5 +73,10 @@ assert.doesNotMatch(mobile.el('fixtures').innerHTML,/Sunday A|Future A/);
 mobile.run('dayOffset=-1;selectedDay="2026-12-20";render()');
 assert.match(mobile.el('fixtures').innerHTML,/Sunday A/);
 assert.doesNotMatch(mobile.el('fixtures').innerHTML,/Monday A/);
+assert.match(mobile.el('days').innerHTML,/data-week="-1" aria-label="Previous week" disabled/);
+mobile.run('dayOffset=-3;selectedDay="2026-12-06";render()');assert.equal(mobile.run('dayOffset'),-1);
+for(const [e,first,second] of [[nfl,"Buffalo Bills","Chicago Bears"],[soccer,"Liverpool","Tottenham Hotspur"]]){
+ mobile.run("events="+JSON.stringify([e])+";dayOffset=-1;selectedDay=\"2026-12-20\";render()");assertCentred(mobile.el("fixtures").innerHTML,first,e.result,second);
+}
 """
   subprocess.run(['node','-e',script],cwd=ROOT,check=True)

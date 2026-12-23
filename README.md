@@ -86,5 +86,5 @@ Remaining work: live permissioned rugby adapters are not yet validated. The curr
 
 ### Results in the fixture sheet
 
-- Today’s selected local day retains completed fixtures. Confirmed scores appear with the match; the Results tab remains useful for earlier days. A past estimated start is not evidence that a darts match has finished.
+- Today’s selected local day retains completed fixtures. Confirmed NFL, football and darts scores appear between the participants; the Results tab offers this calendar week and the previous week only (Monday–Sunday, at most 14 dates). The collector requests that history and the next-week fixture horizon; older dates roll out each Monday. Historical coverage depends on the provider and verified supplements. A past estimated start is not evidence that a darts match has finished.
 - `darts_results.py` joins exact participant pairs in the same World Championship season to the final, bracket-validated set scores in `data/competitions.json`. It preserves fixture IDs, times, TV channels and the overall fixture refresh timestamp. A lightweight GitHub Actions refresh checks started, unresolved World Championship matches every 30 minutes; it skips external requests when none are active. The browser/app checks for updated fixture data every five minutes while visible. This is verified final-score coverage, not live set-by-set scoring.
