@@ -3083,7 +3083,17 @@
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
       "tv_verification": "dated-irish-listing",
       "start_time": "2026-12-23T13:40:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Ryan Joyce",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T16:29:00+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-am-3",
@@ -3130,7 +3140,17 @@
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
       "tv_verification": "dated-irish-listing",
       "start_time": "2026-12-23T14:40:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "2 \u2013 3",
+      "result_scores": [
+        2,
+        3
+      ],
+      "result_winner": "Alan Soutar",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T16:29:00+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-am-4",
@@ -9407,5 +9427,6 @@
       "completed": false,
       "result": null
     }
-  ]
+  ],
+  "dartsResultsUpdated": "2026-12-23T16:29:00.015534+00:00"
 }
