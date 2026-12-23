@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:01:12.443731+00:00",
+  "updated": "2026-12-23T14:54:57.653226+00:00",
   "collection_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -443,17 +443,17 @@
     {
       "source": "rugby-nations",
       "date": "2026-12-27",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-nations",
       "date": "2026-12-28",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-nations",
       "date": "2026-12-29",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-nations",
@@ -473,17 +473,17 @@
     {
       "source": "rugby-nations",
       "date": "2027-01-02",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-nations",
       "date": "2027-01-03",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-14",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-premiership",
@@ -513,7 +513,7 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-20",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
@@ -523,12 +523,12 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-22",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-23",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-premiership",
@@ -543,12 +543,12 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-26",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-27",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
@@ -568,12 +568,12 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-31",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "HTTP Error 400: Bad Request"
     },
     {
       "source": "rugby-premiership",
       "date": "2027-01-01",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
@@ -583,32 +583,32 @@
     {
       "source": "rugby-premiership",
       "date": "2027-01-03",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-14",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-15",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-16",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-17",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-18",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
@@ -643,7 +643,7 @@
     {
       "source": "rugby-top14",
       "date": "2026-12-25",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
@@ -663,7 +663,7 @@
     {
       "source": "rugby-top14",
       "date": "2026-12-29",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
@@ -683,7 +683,7 @@
     {
       "source": "rugby-top14",
       "date": "2027-01-02",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
@@ -703,7 +703,7 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-16",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
@@ -713,12 +713,12 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-18",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-19",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
@@ -733,7 +733,7 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-22",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
@@ -3662,21 +3662,21 @@
       "source": "rugby-nations",
       "date": "2026-12-27",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
       "source": "rugby-nations",
       "date": "2026-12-28",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
       "source": "rugby-nations",
       "date": "2026-12-29",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
@@ -3704,21 +3704,21 @@
       "source": "rugby-nations",
       "date": "2027-01-02",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
       "source": "rugby-nations",
       "date": "2027-01-03",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-14",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
@@ -3760,7 +3760,7 @@
       "source": "rugby-premiership",
       "date": "2026-12-20",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3774,14 +3774,14 @@
       "source": "rugby-premiership",
       "date": "2026-12-22",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-23",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
@@ -3802,14 +3802,14 @@
       "source": "rugby-premiership",
       "date": "2026-12-26",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-27",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3837,14 +3837,14 @@
       "source": "rugby-premiership",
       "date": "2026-12-31",
       "status": "error",
-      "message": "HTTP Error 403: Forbidden",
+      "message": "HTTP Error 400: Bad Request",
       "count": 0
     },
     {
       "source": "rugby-premiership",
       "date": "2027-01-01",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3858,42 +3858,42 @@
       "source": "rugby-premiership",
       "date": "2027-01-03",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-14",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-15",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-16",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-17",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-18",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3942,7 +3942,7 @@
       "source": "rugby-top14",
       "date": "2026-12-25",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3970,7 +3970,7 @@
       "source": "rugby-top14",
       "date": "2026-12-29",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3998,7 +3998,7 @@
       "source": "rugby-top14",
       "date": "2027-01-02",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -4026,7 +4026,7 @@
       "source": "rugby-champions",
       "date": "2026-12-16",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -4040,14 +4040,14 @@
       "source": "rugby-champions",
       "date": "2026-12-18",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-19",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -4068,7 +4068,7 @@
       "source": "rugby-champions",
       "date": "2026-12-22",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -5641,7 +5641,7 @@
   "coverage_only": 0,
   "pending_kickoffs": 0,
   "estimated_match_starts": 49,
-  "darts_verified_results_attached": 52,
+  "darts_verified_results_attached": 53,
   "darts_sessions_awaiting_order_of_play": [
     {
       "name": "World Championship \u2014 Round 3 afternoon",
