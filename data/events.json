@@ -1,6 +1,882 @@
 {
-  "updated": "2026-12-23T09:55:16.569171+00:00",
+  "updated": "2026-12-23T10:01:12.443731+00:00",
   "events": [
+    {
+      "id": "verified-darts-20261214-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Kim Huybrechts vs Haruki Muramatsu",
+      "start": "2026-12-14T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-14T19:00:00+00:00",
+      "verification": "official-schedule",
+      "completed": true,
+      "result": "0 \u2013 3",
+      "result_scores": [
+        0,
+        3
+      ],
+      "result_winner": "Haruki Muramatsu",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "soccer-eng.1-401879205",
+      "category": "soccer-eng.1",
+      "sport": "Football",
+      "competition": "Premier League",
+      "name": "Hull City vs Tottenham Hotspur",
+      "start": "2026-12-14T20:00:00+00:00",
+      "start_time": "2026-12-14T20:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261214&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261214&limit=250",
+          "field": "start_time"
+        },
+        {
+          "provider": "irish-tv-guide",
+          "url": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+          "field": "channel"
+        }
+      ],
+      "verification": "single-source",
+      "detail": "",
+      "channel": "Sky Sports Main Event / Sky Sports Premier League",
+      "completed": true,
+      "result": "2 \u2013 0",
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+      "tv_source": "https://www.radiotimes.com/tv/sport/football/premier-league-2026-27-tv/",
+      "tv_verification": "fixture-specific-irish-listing"
+    },
+    {
+      "id": "verified-darts-20261214-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Rob Cross vs Derek Coulson",
+      "start": "2026-12-14T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-14T20:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Rob Cross",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261214-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ross Smith vs Rusty-Jake Rodriguez",
+      "start": "2026-12-14T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-14T21:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 1",
+      "result_scores": [
+        3,
+        1
+      ],
+      "result_winner": "Ross Smith",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261214-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Michael Smith vs Brody Klinge",
+      "start": "2026-12-14T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-14T22:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Michael Smith",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "football-nfl-401873123",
+      "category": "football-nfl",
+      "sport": "NFL",
+      "competition": "NFL",
+      "name": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "start": "2026-12-15T01:15:00+00:00",
+      "start_time": "2026-12-15T01:15:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261214&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261214&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "single-source",
+      "detail": "",
+      "channel": "",
+      "completed": true,
+      "result": "27 \u2013 9"
+    },
+    {
+      "id": "verified-darts-20261215-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Justin Hood vs Daniel Larsson",
+      "start": "2026-12-15T12:30:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-15T12:30:00+00:00",
+      "verification": "official-schedule",
+      "completed": true,
+      "result": "3 \u2013 1",
+      "result_scores": [
+        3,
+        1
+      ],
+      "result_winner": "Justin Hood",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261215-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Daryl Gurney vs Andras Borbely",
+      "start": "2026-12-15T13:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T13:30:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Daryl Gurney",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261215-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Alan Soutar vs Alexander Merkx",
+      "start": "2026-12-15T14:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T14:30:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Alan Soutar",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261215-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ryan Searle vs Tom Sykes",
+      "start": "2026-12-15T15:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T15:30:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 2",
+      "result_scores": [
+        3,
+        2
+      ],
+      "result_winner": "Ryan Searle",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261215-5",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Cristo Reyes vs Archie Self",
+      "start": "2026-12-15T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-15T19:00:00+00:00",
+      "verification": "official-schedule",
+      "completed": true,
+      "result": "1 \u2013 3",
+      "result_scores": [
+        1,
+        3
+      ],
+      "result_winner": "Archie Self",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261215-6",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "James Hurrell vs Charlie Manby",
+      "start": "2026-12-15T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T20:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "2 \u2013 3",
+      "result_scores": [
+        2,
+        3
+      ],
+      "result_winner": "Charlie Manby",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261215-7",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Jonny Clayton vs Joe Hunt",
+      "start": "2026-12-15T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T21:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "2 \u2013 3",
+      "result_scores": [
+        2,
+        3
+      ],
+      "result_winner": "Joe Hunt",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261215-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Damon Heta vs Anton Ostlund",
+      "start": "2026-12-15T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-15T22:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 2",
+      "result_scores": [
+        3,
+        2
+      ],
+      "result_winner": "Damon Heta",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261216-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Sebastian Bialecki vs Christian Perez",
+      "start": "2026-12-16T12:30:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-16T12:30:00+00:00",
+      "verification": "official-schedule",
+      "completed": true,
+      "result": "1 \u2013 3",
+      "result_scores": [
+        1,
+        3
+      ],
+      "result_winner": "Christian Perez",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261216-2",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Rob Owen vs David Cameron",
+      "start": "2026-12-16T13:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T13:30:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Rob Owen",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261216-3",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Kevin Doets vs Dawid Herberg",
+      "start": "2026-12-16T14:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T14:30:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Kevin Doets",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261216-4",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Josh Rock vs Adam Gawlas",
+      "start": "2026-12-16T15:30:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T15:30:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "1 \u2013 3",
+      "result_scores": [
+        1,
+        3
+      ],
+      "result_winner": "Adam Gawlas",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261216-5",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Karel Sedlacek vs David Munyua",
+      "start": "2026-12-16T19:00:00+00:00",
+      "detail": "Round One \u00b7 Scheduled session opener",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": false,
+      "start_time": "2026-12-16T19:00:00+00:00",
+      "verification": "official-schedule",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Karel Sedlacek",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261216-6",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Raymond van Barneveld vs Gemma Hayter",
+      "start": "2026-12-16T20:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T20:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 1",
+      "result_scores": [
+        3,
+        1
+      ],
+      "result_winner": "Raymond van Barneveld",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261216-7",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Luke Humphries vs Owen Bates",
+      "start": "2026-12-16T21:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T21:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 0",
+      "result_scores": [
+        3,
+        0
+      ],
+      "result_winner": "Luke Humphries",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
+    {
+      "id": "verified-darts-20261216-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Niko Springer vs Tom Bissell",
+      "start": "2026-12-16T22:00:00+00:00",
+      "detail": "Round One \u00b7 Estimated match time (one-hour slots; subject to earlier matches)",
+      "start_source": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+      "channel": "Sky Sports Darts",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://shop.pdc.tv/news/2026/december/01/2026-27-paddy-power-world-darts-championship-round-one-schedule/",
+          "field": "fixture_order"
+        },
+        {
+          "provider": "darts-scores",
+          "url": "https://dartsscores.co.uk/fixtures",
+          "field": "estimated_time"
+        },
+        {
+          "provider": "flashscore",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/",
+          "field": "channel"
+        }
+      ],
+      "estimated_start": true,
+      "start_time": "2026-12-16T22:00:00+00:00",
+      "verification": "estimated",
+      "completed": true,
+      "result": "3 \u2013 2",
+      "result_scores": [
+        3,
+        2
+      ],
+      "result_winner": "Niko Springer",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
+    },
     {
       "id": "verified-darts-20261217-1",
       "category": "darts",
@@ -40,7 +916,7 @@
       "result_winner": "Mensur Suljovic",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261217-2",
@@ -81,7 +957,7 @@
       "result_winner": "Ritchie Edhouse",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261217-3",
@@ -122,7 +998,7 @@
       "result_winner": "Dirk van Duijvenbode",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261217-4",
@@ -163,7 +1039,7 @@
       "result_winner": "Stephen Bunting",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261217-5",
@@ -204,7 +1080,7 @@
       "result_winner": "Bradley Brooks",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261217-6",
@@ -245,7 +1121,7 @@
       "result_winner": "Jermaine Wattimena",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261217-7",
@@ -286,7 +1162,7 @@
       "result_winner": "Raymond Smith",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261217-8",
@@ -327,7 +1203,7 @@
       "result_winner": "Ricky Evans",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "football-nfl-401873124",
@@ -390,7 +1266,7 @@
       "result_winner": "Ryuta Arihara",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261218-2",
@@ -431,7 +1307,7 @@
       "result_winner": "Ryan Joyce",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261218-3",
@@ -472,7 +1348,7 @@
       "result_winner": "Henry Coates",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261218-4",
@@ -513,7 +1389,7 @@
       "result_winner": "Martin Schindler",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261218-5",
@@ -554,7 +1430,7 @@
       "result_winner": "Cam Crabtree",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261218-6",
@@ -595,7 +1471,7 @@
       "result_winner": "Keane Barry",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261218-7",
@@ -636,7 +1512,7 @@
       "result_winner": "Michael van Gerwen",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261218-8",
@@ -677,7 +1553,7 @@
       "result_winner": "William O\u2019Connor",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "soccer-eng.1-401879203",
@@ -752,7 +1628,7 @@
       "result_winner": "Man Lok Leung",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261219-2",
@@ -793,7 +1669,7 @@
       "result_winner": "Dave Chisnall",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261219-3",
@@ -834,7 +1710,7 @@
       "result_winner": "Krzysztof Ratajski",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "soccer-eng.1-401878740",
@@ -956,7 +1832,7 @@
       "result_winner": "Danny Noppert",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "soccer-eng.1-401879200",
@@ -1031,7 +1907,7 @@
       "result_winner": "Nitin Kumar",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261219-6",
@@ -1072,7 +1948,7 @@
       "result_winner": "Ricardo Pietreczko",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261219-7",
@@ -1113,7 +1989,7 @@
       "result_winner": "Nathan Aspinall",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "football-nfl-401873125",
@@ -1176,7 +2052,7 @@
       "result_winner": "Luke Woodhouse",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "football-nfl-401873126",
@@ -1704,7 +2580,7 @@
       "result_winner": "Daryl Gurney",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-am-2",
@@ -1761,7 +2637,7 @@
       "result_winner": "Niels Zonneveld",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-am-3",
@@ -1818,7 +2694,7 @@
       "result_winner": "Justin Hood",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-am-4",
@@ -1875,7 +2751,7 @@
       "result_winner": "Stephen Bunting",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-pm-1",
@@ -1932,7 +2808,7 @@
       "result_winner": "Raymond van Barneveld",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-pm-2",
@@ -1989,7 +2865,7 @@
       "result_winner": "Gary Anderson",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-pm-3",
@@ -2046,7 +2922,7 @@
       "result_winner": "Gian van Veen",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-pm-4",
@@ -2103,7 +2979,7 @@
       "result_winner": "Ross Smith",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-23T09:55:10+00:00"
+      "result_checked_at": "2026-12-23T10:01:06+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-am-1",
@@ -7565,11 +8441,11 @@
       "name": "Los Angeles Chargers vs Kansas City Chiefs",
       "start": "2027-01-03T01:00:00+00:00",
       "start_time": "2027-01-03T01:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270102&limit=250",
       "sources": [
         {
           "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=250",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270102&limit=250",
           "field": "start_time"
         }
       ],
