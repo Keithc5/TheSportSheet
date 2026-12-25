@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:48:24.433413+00:00",
+  "updated": "2026-12-25T23:26:49.136837+00:00",
   "events": [
     {
       "id": "football-nfl-401873122",
@@ -22,33 +22,6 @@
       "channel": "",
       "completed": true,
       "result": "37 \u2013 40"
-    },
-    {
-      "id": "soccer-ita.1-401875032",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Atalanta vs Genoa",
-      "start": "2026-12-14T17:30:00+00:00",
-      "start_time": "2026-12-14T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261214&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261214&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
       "id": "verified-darts-20261214-1",
@@ -89,34 +62,7 @@
       "result_winner": "Haruki Muramatsu",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
-    },
-    {
-      "id": "soccer-ita.1-401874783",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Juventus vs Monza",
-      "start": "2026-12-14T19:45:00+00:00",
-      "start_time": "2026-12-14T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261214&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261214&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-eng.1-401879205",
@@ -218,7 +164,7 @@
       "result_winner": "Rob Cross",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-por.1-401885368",
@@ -286,7 +232,7 @@
       "result_winner": "Ross Smith",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261214-4",
@@ -327,7 +273,7 @@
       "result_winner": "Michael Smith",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "football-nfl-401873123",
@@ -390,7 +336,7 @@
       "result_winner": "Justin Hood",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261215-2",
@@ -431,7 +377,7 @@
       "result_winner": "Daryl Gurney",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261215-3",
@@ -472,7 +418,7 @@
       "result_winner": "Alan Soutar",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261215-4",
@@ -513,7 +459,7 @@
       "result_winner": "Ryan Searle",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261215-5",
@@ -554,7 +500,7 @@
       "result_winner": "Archie Self",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261215-6",
@@ -595,7 +541,7 @@
       "result_winner": "Charlie Manby",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261215-7",
@@ -636,7 +582,7 @@
       "result_winner": "Joe Hunt",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261215-8",
@@ -677,7 +623,7 @@
       "result_winner": "Damon Heta",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261216-1",
@@ -718,7 +664,7 @@
       "result_winner": "Christian Perez",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261216-2",
@@ -759,7 +705,7 @@
       "result_winner": "Rob Owen",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261216-3",
@@ -800,7 +746,7 @@
       "result_winner": "Kevin Doets",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261216-4",
@@ -841,7 +787,7 @@
       "result_winner": "Adam Gawlas",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261216-5",
@@ -882,7 +828,7 @@
       "result_winner": "Karel Sedlacek",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261216-6",
@@ -923,7 +869,7 @@
       "result_winner": "Raymond van Barneveld",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261216-7",
@@ -964,7 +910,7 @@
       "result_winner": "Luke Humphries",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261216-8",
@@ -1005,7 +951,7 @@
       "result_winner": "Niko Springer",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261217-1",
@@ -1046,7 +992,7 @@
       "result_winner": "Mensur Suljovic",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261217-2",
@@ -1087,7 +1033,7 @@
       "result_winner": "Ritchie Edhouse",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261217-3",
@@ -1128,7 +1074,7 @@
       "result_winner": "Dirk van Duijvenbode",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261217-4",
@@ -1169,7 +1115,7 @@
       "result_winner": "Stephen Bunting",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261217-5",
@@ -1210,7 +1156,7 @@
       "result_winner": "Bradley Brooks",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261217-6",
@@ -1251,7 +1197,7 @@
       "result_winner": "Jermaine Wattimena",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261217-7",
@@ -1292,7 +1238,7 @@
       "result_winner": "Raymond Smith",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261217-8",
@@ -1333,7 +1279,7 @@
       "result_winner": "Ricky Evans",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "football-nfl-401873124",
@@ -1396,7 +1342,7 @@
       "result_winner": "Ryuta Arihara",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261218-2",
@@ -1437,7 +1383,7 @@
       "result_winner": "Ryan Joyce",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261218-3",
@@ -1478,7 +1424,7 @@
       "result_winner": "Henry Coates",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261218-4",
@@ -1519,61 +1465,7 @@
       "result_winner": "Martin Schindler",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
-    },
-    {
-      "id": "soccer-ita.1-401875016",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Frosinone vs Lazio",
-      "start": "2026-12-18T17:30:00+00:00",
-      "start_time": "2026-12-18T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 6",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-ned.1-401875503",
-      "category": "soccer-ned.1",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "name": "Telstar vs Willem II",
-      "start": "2026-12-18T19:00:00+00:00",
-      "start_time": "2026-12-18T19:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261218&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261218&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/156.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261218-5",
@@ -1614,88 +1506,7 @@
       "result_winner": "Cam Crabtree",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
-    },
-    {
-      "id": "soccer-ger.1-401884700",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Bayern Munich vs Werder Bremen",
-      "start": "2026-12-18T19:30:00+00:00",
-      "start_time": "2026-12-18T19:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261218&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261218&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/137.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ita.1-401874996",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Lecce vs Internazionale",
-      "start": "2026-12-18T19:45:00+00:00",
-      "start_time": "2026-12-18T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 5",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-bel.1-401878914",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "Antwerp vs OH Leuven",
-      "start": "2026-12-18T19:45:00+00:00",
-      "start_time": "2026-12-18T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261218&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261218&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5579.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-eng.2-401880078",
@@ -1763,7 +1574,7 @@
       "result_winner": "Keane Barry",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261218-7",
@@ -1804,7 +1615,7 @@
       "result_winner": "Michael van Gerwen",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261218-8",
@@ -1845,7 +1656,7 @@
       "result_winner": "William O\u2019Connor",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-eng.1-401879203",
@@ -2055,7 +1866,7 @@
       "result_winner": "Man Lok Leung",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-esp.1-401882758",
@@ -2123,7 +1934,7 @@
       "result_winner": "Dave Chisnall",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-ita.1-401874973",
@@ -2299,7 +2110,7 @@
       "result_winner": "Krzysztof Ratajski",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-eng.1-401878740",
@@ -2664,7 +2475,7 @@
       "result_winner": "Danny Noppert",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-ita.1-401875044",
@@ -2836,33 +2647,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
     },
     {
-      "id": "soccer-por.1-401885366",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Alverca vs Gil Vicente",
-      "start": "2026-12-19T18:00:00+00:00",
-      "start_time": "2026-12-19T18:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261219&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261219&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
       "id": "verified-darts-20261219-5",
       "category": "darts",
       "sport": "Darts",
@@ -2901,7 +2685,7 @@
       "result_winner": "Nitin Kumar",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-ita.1-401874813",
@@ -3077,34 +2861,7 @@
       "result_winner": "Ricardo Pietreczko",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
-    },
-    {
-      "id": "soccer-por.1-401885364",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Arouca vs Casa Pia",
-      "start": "2026-12-19T20:30:00+00:00",
-      "start_time": "2026-12-19T20:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261219&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261219&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261219-7",
@@ -3145,7 +2902,7 @@
       "result_winner": "Nathan Aspinall",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "football-nfl-401873125",
@@ -3208,7 +2965,7 @@
       "result_winner": "Luke Woodhouse",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "football-nfl-401873126",
@@ -3258,60 +3015,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-ita.1-401874836",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Fiorentina vs Bologna",
-      "start": "2026-12-20T11:30:00+00:00",
-      "start_time": "2026-12-20T11:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 3",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-bel.1-401878910",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "Standard Liege vs Anderlecht",
-      "start": "2026-12-20T12:30:00+00:00",
-      "start_time": "2026-12-20T12:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/559.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/441.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
       "id": "soccer-esp.1-401882759",
@@ -3490,114 +3193,6 @@
       "tv_verification": "fixture-specific-irish-listing"
     },
     {
-      "id": "soccer-ita.1-401874785",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Torino vs Cagliari",
-      "start": "2026-12-20T14:00:00+00:00",
-      "start_time": "2026-12-20T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 0",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-ita.1-401875118",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Venezia vs Monza",
-      "start": "2026-12-20T14:00:00+00:00",
-      "start_time": "2026-12-20T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-ger.1-401884697",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "SC Freiburg vs VfB Stuttgart",
-      "start": "2026-12-20T14:30:00+00:00",
-      "start_time": "2026-12-20T14:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-bel.1-401878909",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "Sint-Truidense vs KV Kortrijk",
-      "start": "2026-12-20T15:00:00+00:00",
-      "start_time": "2026-12-20T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "5 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5786.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
-    },
-    {
       "id": "soccer-esp.1-401882764",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -3713,60 +3308,6 @@
       "tv_verification": "fixture-specific-irish-listing"
     },
     {
-      "id": "soccer-ger.1-401884694",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "1. FC Union Berlin vs TSG Hoffenheim",
-      "start": "2026-12-20T16:30:00+00:00",
-      "start_time": "2026-12-20T16:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "1 \u2013 5",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
-      "id": "soccer-ita.1-401875045",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Genoa vs Udinese",
-      "start": "2026-12-20T17:00:00+00:00",
-      "start_time": "2026-12-20T17:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "0 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
       "id": "soccer-esp.1-401882766",
       "category": "soccer-esp.1",
       "sport": "Football",
@@ -3819,33 +3360,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-bel.1-401878908",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "Union St.-Gilloise vs Club Brugge",
-      "start": "2026-12-20T17:30:00+00:00",
-      "start_time": "2026-12-20T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
       "id": "football-nfl-401873133",
@@ -4051,60 +3565,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
-      "id": "soccer-bel.1-401878907",
-      "category": "soccer-bel.1",
-      "sport": "Football",
-      "competition": "Belgian Pro League",
-      "name": "KVC Westerlo vs KAA Gent",
-      "start": "2026-12-20T18:15:00+00:00",
-      "start_time": "2026-12-20T18:15:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/606.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
-    },
-    {
-      "id": "soccer-ger.1-401884693",
-      "category": "soccer-ger.1",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "name": "Schalke 04 vs Borussia M\u00f6nchengladbach",
-      "start": "2026-12-20T18:30:00+00:00",
-      "start_time": "2026-12-20T18:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 1",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png"
-    },
-    {
       "id": "soccer-ned.1-401875505",
       "category": "soccer-ned.1",
       "sport": "Football",
@@ -4130,33 +3590,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png"
-    },
-    {
-      "id": "soccer-ita.1-401874777",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Atalanta vs Napoli",
-      "start": "2026-12-20T19:45:00+00:00",
-      "start_time": "2026-12-20T19:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 2",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
       "id": "soccer-esp.1-401882763",
@@ -4301,33 +3734,6 @@
       "result": "24 \u2013 27"
     },
     {
-      "id": "soccer-por.1-401885360",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Rio Ave vs Benfica",
-      "start": "2026-12-21T18:45:00+00:00",
-      "start_time": "2026-12-21T18:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "2 \u2013 5",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
       "id": "soccer-eng.1-401879202",
       "category": "soccer-eng.1",
       "sport": "Football",
@@ -4387,33 +3793,6 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
-      "id": "soccer-por.1-401885362",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "FC Famalicao vs FC Porto",
-      "start": "2026-12-21T20:45:00+00:00",
-      "start_time": "2026-12-21T20:45:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": true,
-      "result": "3 \u2013 4",
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     },
     {
       "id": "football-nfl-401873139",
@@ -4492,7 +3871,7 @@
       "result_winner": "Daryl Gurney",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-am-2",
@@ -4549,7 +3928,7 @@
       "result_winner": "Niels Zonneveld",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-am-3",
@@ -4606,7 +3985,7 @@
       "result_winner": "Justin Hood",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-am-4",
@@ -4663,7 +4042,7 @@
       "result_winner": "Stephen Bunting",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-por.1-401885363",
@@ -4747,7 +4126,7 @@
       "result_winner": "Raymond van Barneveld",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-pm-2",
@@ -4804,7 +4183,7 @@
       "result_winner": "Gary Anderson",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "soccer-por.1-401885358",
@@ -4888,7 +4267,7 @@
       "result_winner": "Gian van Veen",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261222-r2-pm-4",
@@ -4945,7 +4324,7 @@
       "result_winner": "Ross Smith",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-am-1",
@@ -5002,7 +4381,7 @@
       "result_winner": "Niko Springer",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-am-2",
@@ -5059,7 +4438,7 @@
       "result_winner": "Ryan Joyce",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-am-3",
@@ -5116,7 +4495,7 @@
       "result_winner": "Alan Soutar",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-am-4",
@@ -5173,7 +4552,7 @@
       "result_winner": "Man Lok Leung",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-pm-1",
@@ -5230,7 +4609,7 @@
       "result_winner": "Max Hopp",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-pm-2",
@@ -5287,7 +4666,7 @@
       "result_winner": "Cam Crabtree",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-pm-3",
@@ -5344,7 +4723,7 @@
       "result_winner": "Michael van Gerwen",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "verified-darts-20261223-r2-pm-4",
@@ -5401,7 +4780,7 @@
       "result_winner": "Dave Chisnall",
       "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-25T17:48:17+00:00"
+      "result_checked_at": "2026-12-25T23:26:41+00:00"
     },
     {
       "id": "football-nfl-401873140",
@@ -5468,8 +4847,8 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Netflix",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "21 \u2013 19",
       "tv_source": "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule?inapp=true-65",
       "tv_verification": "broadcaster-confirmed"
     },
@@ -5631,7 +5010,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5640,7 +5019,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879681",
@@ -5658,7 +5038,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -5667,7 +5047,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/369.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879197",
@@ -5841,276 +5222,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/6.png"
     },
     {
-      "id": "soccer-eng.2-401880076",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Blackburn Rovers vs Birmingham City",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880074",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Cardiff City vs Millwall",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880073",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Charlton Athletic vs Southampton",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880072",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Lincoln City vs West Bromwich Albion",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/383.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880071",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Portsmouth vs Watford",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/395.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880070",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Preston North End vs Derby County",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401880069",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Queens Park Rangers vs Bristol City",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401879680",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Stoke City vs Wrexham",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401879679",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "West Ham United vs Norwich City",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
-      "id": "soccer-eng.2-401879678",
-      "category": "soccer-eng.2",
-      "sport": "Football",
-      "competition": "Championship",
-      "name": "Wolverhampton Wanderers vs Swansea City",
-      "start": "2026-12-26T15:00:00+00:00",
-      "start_time": "2026-12-26T15:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
-    },
-    {
       "id": "verified-rugby-urc-20261226-dragons-vs-cardiff-rugby",
       "category": "rugby-urc",
       "sport": "Rugby",
@@ -6142,6 +5253,286 @@
       "tv_verification": "dated-irish-listing",
       "start_time": "2026-12-26T15:00:00+00:00",
       "verification": "cross-referenced"
+    },
+    {
+      "id": "soccer-eng.2-401880076",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Blackburn Rovers vs Birmingham City",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401880074",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Cardiff City vs Millwall",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401880073",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Charlton Athletic vs Southampton",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401880072",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Lincoln City vs West Bromwich Albion",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/383.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401880071",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Portsmouth vs Watford",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/395.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401880070",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Preston North End vs Derby County",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401880069",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Queens Park Rangers vs Bristol City",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401879680",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Stoke City vs Wrexham",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401879679",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "West Ham United vs Norwich City",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-eng.2-401879678",
+      "category": "soccer-eng.2",
+      "sport": "Football",
+      "competition": "Championship",
+      "name": "Wolverhampton Wanderers vs Swansea City",
+      "start": "2026-12-26T15:00:00+00:00",
+      "start_time": "2026-12-26T15:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "verified-rugby-premiership-20261226-bristol-bears-vs-newcastle-red-bulls",
@@ -6863,7 +6254,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -6872,7 +6263,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879195",
@@ -7794,7 +7186,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7803,7 +7195,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885357",
@@ -7975,7 +7368,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -7984,7 +7377,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/336.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879675",
@@ -8002,7 +7396,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8011,7 +7405,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879674",
@@ -8029,7 +7424,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8038,7 +7433,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879673",
@@ -8056,7 +7452,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8065,7 +7461,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/358.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879672",
@@ -8083,7 +7480,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8092,7 +7489,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879671",
@@ -8110,7 +7508,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8119,7 +7517,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/372.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879669",
@@ -8137,7 +7536,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8146,7 +7545,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879668",
@@ -8164,7 +7564,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8173,7 +7573,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879667",
@@ -8191,7 +7592,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8200,7 +7601,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.2-401879677",
@@ -8218,7 +7620,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8227,7 +7629,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879192",
@@ -8289,7 +7692,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -8298,7 +7701,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-por.1-401885350",
@@ -9277,7 +8681,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -9286,7 +8690,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "verified-rugby-top14-20270102-la-rochelle-vs-pau",
@@ -9739,7 +9144,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -9748,7 +9153,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "verified-rugby-top14-20270102-bordeaux-begles-vs-perpignan",
@@ -9980,33 +9386,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
-      "id": "soccer-esp.1-401882748",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Real Sociedad vs Osasuna",
-      "start": "2027-01-02T17:30:00+00:00",
-      "start_time": "2027-01-02T17:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
-    },
-    {
       "id": "verified-rugby-urc-20270102-edinburgh-vs-benetton",
       "category": "rugby-urc",
       "sport": "Rugby",
@@ -10111,6 +9490,34 @@
       "verification": "cross-referenced"
     },
     {
+      "id": "soccer-esp.1-401882748",
+      "category": "soccer-esp.1",
+      "sport": "Football",
+      "competition": "La Liga",
+      "name": "Real Sociedad vs Osasuna",
+      "start": "2027-01-02T17:30:00+00:00",
+      "start_time": "2027-01-02T17:30:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
       "id": "verified-darts-20270102-world-championship-semi-finals",
       "category": "darts",
       "sport": "Darts",
@@ -10201,33 +9608,6 @@
       "checked_at": "2026-12-22",
       "start_time": "2027-01-02T19:45:00+00:00",
       "verification": "cross-referenced"
-    },
-    {
-      "id": "soccer-esp.1-401882754",
-      "category": "soccer-esp.1",
-      "sport": "Football",
-      "competition": "La Liga",
-      "name": "Espanyol vs Barcelona",
-      "start": "2027-01-02T20:00:00+00:00",
-      "start_time": "2027-01-02T20:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
       "id": "soccer-fra.1-401876363",
@@ -10364,6 +9744,34 @@
       "verification": "cross-referenced"
     },
     {
+      "id": "soccer-esp.1-401882754",
+      "category": "soccer-esp.1",
+      "sport": "Football",
+      "competition": "La Liga",
+      "name": "Espanyol vs Barcelona",
+      "start": "2027-01-02T20:00:00+00:00",
+      "start_time": "2027-01-02T20:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
       "id": "soccer-por.1-401885340",
       "category": "soccer-por.1",
       "sport": "Football",
@@ -10379,7 +9787,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -10388,7 +9796,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "football-nfl-401873160",
@@ -10450,7 +9859,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -10459,7 +9868,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882747",
@@ -10559,87 +9969,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png"
     },
     {
-      "id": "soccer-ita.1-401874830",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Como vs Lecce",
-      "start": "2027-01-03T14:00:00+00:00",
-      "start_time": "2027-01-03T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-ita.1-401874770",
-      "category": "soccer-ita.1",
-      "sport": "Football",
-      "competition": "Serie A",
-      "name": "Udinese vs Atalanta",
-      "start": "2027-01-03T14:00:00+00:00",
-      "start_time": "2027-01-03T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
-    },
-    {
-      "id": "soccer-fra.1-401876366",
-      "category": "soccer-fra.1",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "name": "Le Mans vs Lyon",
-      "start": "2027-01-03T14:00:00+00:00",
-      "start_time": "2027-01-03T14:00:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270103&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270103&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
-    },
-    {
       "id": "verified-rugby-urc-20270103-stormers-vs-bulls",
       "category": "rugby-urc",
       "sport": "Rugby",
@@ -10664,6 +9993,90 @@
       "checked_at": "2026-12-22",
       "start_time": "2027-01-03T14:00:00+00:00",
       "verification": "cross-referenced"
+    },
+    {
+      "id": "soccer-ita.1-401874830",
+      "category": "soccer-ita.1",
+      "sport": "Football",
+      "competition": "Serie A",
+      "name": "Como vs Lecce",
+      "start": "2027-01-03T14:00:00+00:00",
+      "start_time": "2027-01-03T14:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-ita.1-401874770",
+      "category": "soccer-ita.1",
+      "sport": "Football",
+      "competition": "Serie A",
+      "name": "Udinese vs Atalanta",
+      "start": "2027-01-03T14:00:00+00:00",
+      "start_time": "2027-01-03T14:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
+      "id": "soccer-fra.1-401876366",
+      "category": "soccer-fra.1",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "name": "Le Mans vs Lyon",
+      "start": "2027-01-03T14:00:00+00:00",
+      "start_time": "2027-01-03T14:00:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270103&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270103&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "verified-rugby-premiership-20270103-northampton-saints-vs-sale-sharks",
@@ -10719,33 +10132,6 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png"
     },
     {
-      "id": "soccer-por.1-401885353",
-      "category": "soccer-por.1",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "name": "Moreirense vs Acad\u00e9mico de Viseu",
-      "start": "2027-01-03T15:30:00+00:00",
-      "start_time": "2027-01-03T15:30:00+00:00",
-      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20270103&limit=250",
-      "sources": [
-        {
-          "provider": "espn",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20270103&limit=250",
-          "field": "start_time"
-        }
-      ],
-      "verification": "single-source",
-      "detail": "",
-      "channel": "",
-      "completed": false,
-      "result": null,
-      "team_logos": [
-        "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
-        "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
-      ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
-    },
-    {
       "id": "verified-gaa-20270103-crossmaglen-rangers-vs-cuala",
       "category": "gaa",
       "sport": "GAA",
@@ -10778,6 +10164,34 @@
       ]
     },
     {
+      "id": "soccer-por.1-401885353",
+      "category": "soccer-por.1",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "name": "Moreirense vs Acad\u00e9mico de Viseu",
+      "start": "2027-01-03T15:30:00+00:00",
+      "start_time": "2027-01-03T15:30:00+00:00",
+      "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20270103&limit=250",
+      "sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20270103&limit=250",
+          "field": "start_time"
+        }
+      ],
+      "verification": "stale-source-fallback",
+      "detail": "",
+      "channel": "",
+      "completed": false,
+      "result": null,
+      "team_logos": [
+        "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
+        "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+      ],
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
+    },
+    {
       "id": "soccer-fra.1-401876365",
       "category": "soccer-fra.1",
       "sport": "Football",
@@ -10793,7 +10207,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -10802,7 +10216,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-fra.1-401876362",
@@ -10820,7 +10235,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -10829,7 +10244,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-eng.1-401879180",
@@ -10880,7 +10296,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -10889,7 +10305,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882752",
@@ -11137,7 +10554,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -11146,7 +10563,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-fra.1-401876359",
@@ -11164,7 +10582,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -11173,7 +10591,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "soccer-esp.1-401882755",
@@ -11283,7 +10702,7 @@
           "field": "start_time"
         }
       ],
-      "verification": "single-source",
+      "verification": "stale-source-fallback",
       "detail": "",
       "channel": "",
       "completed": false,
@@ -11292,7 +10711,8 @@
         "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "data_warning": "Retained from last successful refresh; source request failed"
     },
     {
       "id": "football-nfl-401873168",
