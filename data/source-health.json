@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:26:49.136837+00:00",
+  "updated": "2026-12-26T10:04:39.471100+00:00",
   "collection_dates": [
     "2026-12-14",
     "2026-12-15",
@@ -23,21 +23,19 @@
     "2027-01-02",
     "2027-01-03"
   ],
-  "total_events": 335,
+  "total_events": 285,
   "by_category": {
-    "football-nfl": 48,
     "darts": 72,
     "soccer-eng.1": 41,
-    "soccer-esp.1": 20,
-    "soccer-por.1": 16,
-    "soccer-eng.2": 48,
-    "soccer-ita.1": 13,
-    "soccer-ger.1": 5,
-    "soccer-bel.1": 13,
-    "soccer-ned.1": 8,
+    "football-nfl": 47,
+    "soccer-bel.1": 9,
+    "soccer-eng.2": 36,
     "rugby-urc": 14,
     "rugby-premiership": 10,
     "rugby-top14": 14,
+    "soccer-por.1": 10,
+    "soccer-ita.1": 10,
+    "soccer-esp.1": 9,
     "gaa": 4,
     "soccer-fra.1": 9
   },
@@ -49,16 +47,17 @@
     "rugby-premiership": 21,
     "rugby-top14": 21,
     "rugby-champions": 21,
-    "soccer-esp.1": 8,
-    "soccer-ger.1": 9,
-    "soccer-ita.1": 9,
-    "soccer-fra.1": 10,
-    "soccer-por.1": 8,
-    "soccer-ned.1": 9,
-    "soccer-bel.1": 10,
-    "soccer-eng.2": 12,
-    "soccer-uefa.europa": 7,
-    "racing-f1": 11
+    "soccer-esp.1": 21,
+    "soccer-ger.1": 21,
+    "soccer-ita.1": 21,
+    "soccer-fra.1": 21,
+    "soccer-por.1": 21,
+    "soccer-ned.1": 21,
+    "soccer-bel.1": 21,
+    "soccer-eng.2": 21,
+    "soccer-uefa.europa": 21,
+    "racing-f1": 21,
+    "football-nfl": 1
   },
   "failed_source_dates": [
     {
@@ -494,7 +493,7 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-16",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
@@ -504,7 +503,7 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-18",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
@@ -514,12 +513,12 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-20",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-21",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
@@ -534,7 +533,7 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-24",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
@@ -554,12 +553,12 @@
     {
       "source": "rugby-premiership",
       "date": "2026-12-28",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-29",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
@@ -579,92 +578,92 @@
     {
       "source": "rugby-premiership",
       "date": "2027-01-02",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-premiership",
       "date": "2027-01-03",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-14",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-15",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-16",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-17",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-18",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-19",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-20",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-21",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-22",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-23",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-24",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-25",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-26",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-27",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-28",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-29",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
@@ -674,12 +673,12 @@
     {
       "source": "rugby-top14",
       "date": "2026-12-31",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
       "date": "2027-01-01",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-top14",
@@ -689,22 +688,22 @@
     {
       "source": "rugby-top14",
       "date": "2027-01-03",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-14",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-15",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-16",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
@@ -719,7 +718,7 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-19",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
@@ -729,27 +728,27 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-21",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-22",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-23",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-24",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-25",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
@@ -764,22 +763,22 @@
     {
       "source": "rugby-champions",
       "date": "2026-12-28",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-29",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-30",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-31",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
@@ -789,11 +788,26 @@
     {
       "source": "rugby-champions",
       "date": "2027-01-02",
-      "message": "HTTP Error 400: Bad Request"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "rugby-champions",
       "date": "2027-01-03",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-14",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-15",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-16",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -803,7 +817,37 @@
     },
     {
       "source": "soccer-esp.1",
+      "date": "2026-12-18",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-19",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-20",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-21",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-22",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
       "date": "2026-12-23",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-24",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -823,6 +867,21 @@
     },
     {
       "source": "soccer-esp.1",
+      "date": "2026-12-28",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-29",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2026-12-30",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
       "date": "2026-12-31",
       "message": "HTTP Error 403: Forbidden"
     },
@@ -834,6 +893,11 @@
     {
       "source": "soccer-esp.1",
       "date": "2027-01-02",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-esp.1",
+      "date": "2027-01-03",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -848,7 +912,22 @@
     },
     {
       "source": "soccer-ger.1",
+      "date": "2026-12-16",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-17",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
       "date": "2026-12-18",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-19",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -863,12 +942,47 @@
     },
     {
       "source": "soccer-ger.1",
+      "date": "2026-12-22",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
       "date": "2026-12-23",
       "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "soccer-ger.1",
+      "date": "2026-12-24",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-25",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-26",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-27",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
       "date": "2026-12-28",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-29",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2026-12-30",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -882,8 +996,28 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "soccer-ger.1",
+      "date": "2027-01-02",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ger.1",
+      "date": "2027-01-03",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
       "source": "soccer-ita.1",
       "date": "2026-12-14",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-15",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-16",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -894,6 +1028,11 @@
     {
       "source": "soccer-ita.1",
       "date": "2026-12-18",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-19",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -913,7 +1052,32 @@
     },
     {
       "source": "soccer-ita.1",
+      "date": "2026-12-23",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-24",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-25",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
       "date": "2026-12-26",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-27",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-28",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -923,7 +1087,32 @@
     },
     {
       "source": "soccer-ita.1",
+      "date": "2026-12-30",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-31",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2027-01-01",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2027-01-02",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ita.1",
       "date": "2027-01-03",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-14",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -948,6 +1137,21 @@
     },
     {
       "source": "soccer-fra.1",
+      "date": "2026-12-19",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-20",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-21",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
       "date": "2026-12-22",
       "message": "HTTP Error 403: Forbidden"
     },
@@ -963,7 +1167,27 @@
     },
     {
       "source": "soccer-fra.1",
+      "date": "2026-12-25",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
       "date": "2026-12-26",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-27",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-28",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2026-12-29",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -973,12 +1197,47 @@
     },
     {
       "source": "soccer-fra.1",
+      "date": "2026-12-31",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2027-01-01",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
+      "date": "2027-01-02",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-fra.1",
       "date": "2027-01-03",
       "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "soccer-por.1",
+      "date": "2026-12-14",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
       "date": "2026-12-15",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-16",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-17",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-18",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -988,12 +1247,32 @@
     },
     {
       "source": "soccer-por.1",
+      "date": "2026-12-20",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
       "date": "2026-12-21",
       "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "soccer-por.1",
+      "date": "2026-12-22",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
       "date": "2026-12-23",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-24",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-25",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1008,12 +1287,42 @@
     },
     {
       "source": "soccer-por.1",
+      "date": "2026-12-28",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-29",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-30",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2026-12-31",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
+      "date": "2027-01-01",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-por.1",
       "date": "2027-01-02",
       "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "soccer-por.1",
       "date": "2027-01-03",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-14",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1028,7 +1337,42 @@
     },
     {
       "source": "soccer-ned.1",
+      "date": "2026-12-17",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
       "date": "2026-12-18",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-19",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-20",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-21",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-22",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-23",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-24",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1038,7 +1382,17 @@
     },
     {
       "source": "soccer-ned.1",
+      "date": "2026-12-26",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
       "date": "2026-12-27",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2026-12-28",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1062,6 +1416,21 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "soccer-ned.1",
+      "date": "2027-01-02",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-ned.1",
+      "date": "2027-01-03",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-14",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
       "source": "soccer-bel.1",
       "date": "2026-12-15",
       "message": "HTTP Error 403: Forbidden"
@@ -1073,7 +1442,17 @@
     },
     {
       "source": "soccer-bel.1",
+      "date": "2026-12-17",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
       "date": "2026-12-18",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-19",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1083,7 +1462,17 @@
     },
     {
       "source": "soccer-bel.1",
+      "date": "2026-12-21",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
       "date": "2026-12-22",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-23",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1093,7 +1482,32 @@
     },
     {
       "source": "soccer-bel.1",
+      "date": "2026-12-25",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-26",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-27",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
       "date": "2026-12-28",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-29",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-30",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1109,6 +1523,16 @@
     {
       "source": "soccer-bel.1",
       "date": "2027-01-02",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2027-01-03",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-14",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1128,6 +1552,16 @@
     },
     {
       "source": "soccer-eng.2",
+      "date": "2026-12-18",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-19",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
       "date": "2026-12-20",
       "message": "HTTP Error 403: Forbidden"
     },
@@ -1138,12 +1572,32 @@
     },
     {
       "source": "soccer-eng.2",
+      "date": "2026-12-22",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-23",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-24",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
       "date": "2026-12-25",
       "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "soccer-eng.2",
       "date": "2026-12-26",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-27",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1163,6 +1617,16 @@
     },
     {
       "source": "soccer-eng.2",
+      "date": "2026-12-31",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2027-01-01",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-eng.2",
       "date": "2027-01-02",
       "message": "HTTP Error 403: Forbidden"
     },
@@ -1173,7 +1637,22 @@
     },
     {
       "source": "soccer-uefa.europa",
+      "date": "2026-12-14",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
       "date": "2026-12-15",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-16",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-17",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1183,7 +1662,37 @@
     },
     {
       "source": "soccer-uefa.europa",
+      "date": "2026-12-19",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-20",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-21",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
       "date": "2026-12-22",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-23",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-24",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-25",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1193,12 +1702,37 @@
     },
     {
       "source": "soccer-uefa.europa",
+      "date": "2026-12-27",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2026-12-28",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
       "date": "2026-12-29",
       "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "soccer-uefa.europa",
+      "date": "2026-12-30",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
       "date": "2026-12-31",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2027-01-01",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "soccer-uefa.europa",
+      "date": "2027-01-02",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1223,6 +1757,11 @@
     },
     {
       "source": "racing-f1",
+      "date": "2026-12-17",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
       "date": "2026-12-18",
       "message": "HTTP Error 403: Forbidden"
     },
@@ -1243,7 +1782,37 @@
     },
     {
       "source": "racing-f1",
+      "date": "2026-12-22",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-23",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-24",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-25",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-26",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
       "date": "2026-12-27",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2026-12-28",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -1253,18 +1822,40 @@
     },
     {
       "source": "racing-f1",
+      "date": "2026-12-30",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
       "date": "2026-12-31",
       "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "racing-f1",
+      "date": "2027-01-01",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
+      "date": "2027-01-02",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "racing-f1",
       "date": "2027-01-03",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "football-nfl",
+      "date": "2026-12-13",
       "message": "HTTP Error 403: Forbidden"
     }
   ],
   "carried_forward_fixtures": [
+    "soccer-bel.1-401878906",
     "soccer-eng.2-401880075",
     "soccer-eng.2-401879681",
+    "soccer-bel.1-401878903",
     "soccer-eng.2-401880076",
     "soccer-eng.2-401880074",
     "soccer-eng.2-401880073",
@@ -1275,8 +1866,19 @@
     "soccer-eng.2-401879680",
     "soccer-eng.2-401879679",
     "soccer-eng.2-401879678",
+    "soccer-bel.1-401878902",
+    "soccer-bel.1-401878899",
+    "soccer-bel.1-401878898",
+    "soccer-bel.1-401878901",
+    "soccer-bel.1-401878905",
     "soccer-por.1-401885351",
+    "soccer-bel.1-401878904",
+    "soccer-bel.1-401878900",
+    "soccer-por.1-401885354",
+    "soccer-por.1-401885355",
+    "soccer-por.1-401885352",
     "soccer-eng.2-401879666",
+    "soccer-por.1-401885357",
     "soccer-eng.2-401879676",
     "soccer-eng.2-401879675",
     "soccer-eng.2-401879674",
@@ -1288,21 +1890,50 @@
     "soccer-eng.2-401879667",
     "soccer-eng.2-401879677",
     "soccer-eng.2-401879670",
+    "soccer-por.1-401885350",
+    "soccer-por.1-401885356",
+    "soccer-eng.2-401879660",
+    "soccer-eng.2-401879665",
+    "soccer-eng.2-401879664",
+    "soccer-eng.2-401879662",
+    "soccer-eng.2-401879661",
+    "soccer-eng.2-401879659",
+    "soccer-eng.2-401879658",
+    "soccer-eng.2-401879657",
+    "soccer-eng.2-401880562",
+    "soccer-eng.2-401880563",
+    "soccer-eng.2-401880564",
+    "soccer-eng.2-401879663",
+    "soccer-ita.1-401875057",
     "soccer-esp.1-401882750",
+    "soccer-ita.1-401875014",
+    "soccer-ita.1-401875042",
     "soccer-esp.1-401882753",
+    "soccer-fra.1-401876367",
+    "soccer-ita.1-401875076",
     "soccer-esp.1-401882748",
+    "soccer-ita.1-401874986",
+    "soccer-fra.1-401876363",
+    "soccer-fra.1-401876364",
+    "soccer-fra.1-401876361",
+    "soccer-fra.1-401876360",
     "soccer-esp.1-401882754",
     "soccer-por.1-401885340",
     "soccer-ita.1-401874793",
+    "soccer-esp.1-401882747",
     "soccer-ita.1-401874830",
     "soccer-ita.1-401874770",
     "soccer-fra.1-401876366",
+    "soccer-esp.1-401882749",
     "soccer-por.1-401885353",
     "soccer-fra.1-401876365",
     "soccer-fra.1-401876362",
     "soccer-ita.1-401875020",
+    "soccer-esp.1-401882752",
+    "soccer-esp.1-401882751",
     "soccer-ita.1-401875000",
     "soccer-fra.1-401876359",
+    "soccer-esp.1-401882755",
     "soccer-por.1-401885349"
   ],
   "gaa_crest_source": {
@@ -3101,7 +3732,7 @@
       "source": "rugby-premiership",
       "date": "2026-12-16",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3115,7 +3746,7 @@
       "source": "rugby-premiership",
       "date": "2026-12-18",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3129,14 +3760,14 @@
       "source": "rugby-premiership",
       "date": "2026-12-20",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-21",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3157,7 +3788,7 @@
       "source": "rugby-premiership",
       "date": "2026-12-24",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3185,14 +3816,14 @@
       "source": "rugby-premiership",
       "date": "2026-12-28",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-premiership",
       "date": "2026-12-29",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3220,126 +3851,126 @@
       "source": "rugby-premiership",
       "date": "2027-01-02",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-premiership",
       "date": "2027-01-03",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-14",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-15",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-16",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-17",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-18",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-19",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-20",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-21",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-22",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-23",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-24",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-25",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-26",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-27",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-28",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2026-12-29",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3353,14 +3984,14 @@
       "source": "rugby-top14",
       "date": "2026-12-31",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-top14",
       "date": "2027-01-01",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3374,28 +4005,28 @@
       "source": "rugby-top14",
       "date": "2027-01-03",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-14",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-15",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-16",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3416,7 +4047,7 @@
       "source": "rugby-champions",
       "date": "2026-12-19",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3430,35 +4061,35 @@
       "source": "rugby-champions",
       "date": "2026-12-21",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-22",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-23",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-24",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-25",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3479,28 +4110,28 @@
       "source": "rugby-champions",
       "date": "2026-12-28",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-29",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-30",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
       "source": "rugby-champions",
       "date": "2026-12-31",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3514,7 +4145,7 @@
       "source": "rugby-champions",
       "date": "2027-01-02",
       "status": "error",
-      "message": "HTTP Error 400: Bad Request",
+      "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -3527,23 +4158,23 @@
     {
       "source": "soccer-esp.1",
       "date": "2026-12-14",
-      "status": "ok",
-      "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261214&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-15",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261215&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-16",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261216&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
@@ -3555,37 +4186,37 @@
     {
       "source": "soccer-esp.1",
       "date": "2026-12-18",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261218&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-19",
-      "status": "ok",
-      "count": 4,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-20",
-      "status": "ok",
-      "count": 5,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-21",
-      "status": "ok",
-      "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261221&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261222&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
@@ -3597,9 +4228,9 @@
     {
       "source": "soccer-esp.1",
       "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261224&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
@@ -3625,23 +4256,23 @@
     {
       "source": "soccer-esp.1",
       "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261228&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-29",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261229&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
       "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261230&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-esp.1",
@@ -3667,9 +4298,9 @@
     {
       "source": "soccer-esp.1",
       "date": "2027-01-03",
-      "status": "ok",
-      "count": 5,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270103&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
@@ -3688,16 +4319,16 @@
     {
       "source": "soccer-ger.1",
       "date": "2026-12-16",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261216&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-17",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261217&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
@@ -3709,9 +4340,9 @@
     {
       "source": "soccer-ger.1",
       "date": "2026-12-19",
-      "status": "ok",
-      "count": 5,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
@@ -3730,9 +4361,9 @@
     {
       "source": "soccer-ger.1",
       "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261222&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
@@ -3744,30 +4375,30 @@
     {
       "source": "soccer-ger.1",
       "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261224&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261225&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-26",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261226&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261227&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
@@ -3779,16 +4410,16 @@
     {
       "source": "soccer-ger.1",
       "date": "2026-12-29",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261229&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
       "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261230&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
@@ -3807,170 +4438,170 @@
     {
       "source": "soccer-ger.1",
       "date": "2027-01-02",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270102&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ger.1",
-      "date": "2027-01-03",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270103&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-14",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-15",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261215&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-16",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261216&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-19",
-      "status": "ok",
-      "count": 3,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-22",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261223&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261224&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261225&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-26",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261227&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261228&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-29",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261230&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2026-12-31",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261231&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270101&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
-      "date": "2027-01-02",
-      "status": "ok",
-      "count": 5,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=250"
-    },
-    {
-      "source": "soccer-ita.1",
       "date": "2027-01-03",
       "status": "error",
       "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
+      "source": "soccer-ita.1",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-28",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-29",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-30",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2026-12-31",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2027-01-01",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2027-01-02",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-ita.1",
+      "date": "2027-01-03",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
       "source": "soccer-fra.1",
       "date": "2026-12-14",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261214&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
@@ -4003,23 +4634,23 @@
     {
       "source": "soccer-fra.1",
       "date": "2026-12-19",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261219&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-20",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261220&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-21",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261221&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
@@ -4045,9 +4676,9 @@
     {
       "source": "soccer-fra.1",
       "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261225&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
@@ -4059,23 +4690,23 @@
     {
       "source": "soccer-fra.1",
       "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261227&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261228&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
       "date": "2026-12-29",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261229&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
@@ -4087,23 +4718,23 @@
     {
       "source": "soccer-fra.1",
       "date": "2026-12-31",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261231&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
       "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270101&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
       "date": "2027-01-02",
-      "status": "ok",
-      "count": 5,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270102&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-fra.1",
@@ -4115,9 +4746,9 @@
     {
       "source": "soccer-por.1",
       "date": "2026-12-14",
-      "status": "ok",
-      "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261214&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
@@ -4129,23 +4760,23 @@
     {
       "source": "soccer-por.1",
       "date": "2026-12-16",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261216&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-17",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261217&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-18",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261218&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
@@ -4157,9 +4788,9 @@
     {
       "source": "soccer-por.1",
       "date": "2026-12-20",
-      "status": "ok",
-      "count": 3,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261220&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
@@ -4171,9 +4802,9 @@
     {
       "source": "soccer-por.1",
       "date": "2026-12-22",
-      "status": "ok",
-      "count": 2,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
@@ -4185,16 +4816,16 @@
     {
       "source": "soccer-por.1",
       "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261224&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261225&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
@@ -4213,37 +4844,37 @@
     {
       "source": "soccer-por.1",
       "date": "2026-12-28",
-      "status": "ok",
-      "count": 3,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-29",
-      "status": "ok",
-      "count": 2,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-30",
-      "status": "ok",
-      "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261230&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
       "date": "2026-12-31",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261231&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
       "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20270101&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-por.1",
@@ -4262,9 +4893,9 @@
     {
       "source": "soccer-ned.1",
       "date": "2026-12-14",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261214&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
@@ -4283,9 +4914,9 @@
     {
       "source": "soccer-ned.1",
       "date": "2026-12-17",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261217&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
@@ -4297,44 +4928,44 @@
     {
       "source": "soccer-ned.1",
       "date": "2026-12-19",
-      "status": "ok",
-      "count": 3,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261219&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
       "date": "2026-12-20",
-      "status": "ok",
-      "count": 5,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261220&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
       "date": "2026-12-21",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261221&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
       "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261222&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
       "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261223&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
       "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261224&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
@@ -4346,9 +4977,9 @@
     {
       "source": "soccer-ned.1",
       "date": "2026-12-26",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261226&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
@@ -4360,9 +4991,9 @@
     {
       "source": "soccer-ned.1",
       "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261228&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
@@ -4395,317 +5026,317 @@
     {
       "source": "soccer-ned.1",
       "date": "2027-01-02",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20270102&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-ned.1",
-      "date": "2027-01-03",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20270103&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-14",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261214&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-17",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261217&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-18",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-19",
-      "status": "ok",
-      "count": 4,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261219&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-21",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261221&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-22",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261223&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-24",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261225&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-26",
-      "status": "ok",
-      "count": 5,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-27",
-      "status": "ok",
-      "count": 4,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-28",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-29",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261229&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261230&limit=250"
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2026-12-31",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2027-01-01",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2027-01-02",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-bel.1",
-      "date": "2027-01-03",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20270103&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-14",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261214&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-15",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-16",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-17",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-18",
-      "status": "ok",
-      "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261218&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-19",
-      "status": "ok",
-      "count": 11,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261219&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-20",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261222&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261223&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261224&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-25",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-26",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261227&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-28",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-29",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-30",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2026-12-31",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261231&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2027-01-01",
-      "status": "ok",
-      "count": 12,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101&limit=250"
-    },
-    {
-      "source": "soccer-eng.2",
-      "date": "2027-01-02",
-      "status": "error",
-      "message": "HTTP Error 403: Forbidden",
-      "count": 0
-    },
-    {
-      "source": "soccer-eng.2",
       "date": "2027-01-03",
       "status": "error",
       "message": "HTTP Error 403: Forbidden",
       "count": 0
     },
     {
+      "source": "soccer-bel.1",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-28",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-29",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-30",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2026-12-31",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2027-01-01",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2027-01-02",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-bel.1",
+      "date": "2027-01-03",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-14",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-15",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-16",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-17",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-18",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-19",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-20",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-21",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-22",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-23",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-24",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-25",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-26",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-27",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-28",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-29",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-30",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2026-12-31",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2027-01-01",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2027-01-02",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
+      "source": "soccer-eng.2",
+      "date": "2027-01-03",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
+    },
+    {
       "source": "soccer-uefa.europa",
       "date": "2026-12-14",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261214&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
@@ -4717,16 +5348,16 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-16",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261216&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-17",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261217&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
@@ -4738,23 +5369,23 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-19",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261219&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-20",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261220&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-21",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261221&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
@@ -4766,23 +5397,23 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261223&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261224&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261225&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
@@ -4794,16 +5425,16 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261227&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261228&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
@@ -4815,9 +5446,9 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261230&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
@@ -4829,16 +5460,16 @@
     {
       "source": "soccer-uefa.europa",
       "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20270101&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
       "date": "2027-01-02",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20270102&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "soccer-uefa.europa",
@@ -4871,9 +5502,9 @@
     {
       "source": "racing-f1",
       "date": "2026-12-17",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261217&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
@@ -4906,37 +5537,37 @@
     {
       "source": "racing-f1",
       "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261222&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
       "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261223&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
       "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261224&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
       "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261225&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
       "date": "2026-12-26",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261226&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
@@ -4948,9 +5579,9 @@
     {
       "source": "racing-f1",
       "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261228&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
@@ -4962,9 +5593,9 @@
     {
       "source": "racing-f1",
       "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261230&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
@@ -4976,16 +5607,16 @@
     {
       "source": "racing-f1",
       "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270101&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
       "date": "2027-01-02",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270102&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "racing-f1",
@@ -4997,15 +5628,15 @@
     {
       "source": "football-nfl",
       "date": "2026-12-13",
-      "status": "ok",
-      "count": 1,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=250"
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden",
+      "count": 0
     }
   ],
-  "successful_requests": 286,
-  "failed_requests": 240,
-  "empty_successful_requests": 238,
-  "timestamped_start_times": 335,
+  "successful_requests": 168,
+  "failed_requests": 358,
+  "empty_successful_requests": 144,
+  "timestamped_start_times": 285,
   "verified_start_times": 111,
   "coverage_only": 0,
   "pending_kickoffs": 0,
@@ -5493,10 +6124,10 @@
       "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
     }
   ],
-  "tv_unconfirmed": 209,
+  "tv_unconfirmed": 159,
   "f1_official_sessions": 0,
   "golf_verified_coverage_sessions": 0,
-  "unverified_start_times": 134,
+  "unverified_start_times": 42,
   "conflicts": [],
   "limitations": [
     "Empty API results do not prove no events are scheduled.",
