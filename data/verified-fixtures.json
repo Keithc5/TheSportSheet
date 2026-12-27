@@ -3087,28 +3087,38 @@
     "checked_at": "2026-12-22"
   },
   {
-    "id": "verified-darts-20261227-world-championship-round-3-afternoon",
+    "id": "verified-darts-20261227-r3-am-1",
     "category": "darts",
     "sport": "Darts",
     "competition": "PDC World Championship",
-    "name": "World Championship — Round 3 afternoon",
-    "start": "2026-12-27T12:30:00+00:00",
-    "start_source": "https://developer.pdc.tv/wcfaq",
+    "name": "Adam Gawlas vs Jermaine Wattimena",
+    "start": "2026-12-27T12:45:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
     "channel": "Sky Sports Darts",
     "sources": [
       {
         "provider": "pdc-official",
-        "url": "https://developer.pdc.tv/wcfaq",
-        "field": "start_time"
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
       },
       {
-        "provider": "venue-schedule",
-        "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
-        "field": "start_time"
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
       },
       {
         "provider": "broadcaster",
-        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
         "field": "channel"
       },
       {
@@ -3117,35 +3127,48 @@
         "field": "channel"
       }
     ],
-    "detail": "Session start; 3 matches",
-    "checked_at": "2026-12-22",
-    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+    "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
     "tv_verification": "dated-irish-listing",
-    "session": "Round 3 afternoon"
+    "estimated_start": true,
+    "session_start": "2026-12-27T12:30:00+00:00",
+    "match_order": 1,
+    "session_match_count": 3
   },
   {
-    "id": "verified-darts-20261227-world-championship-round-3-evening",
+    "id": "verified-darts-20261227-r3-am-2",
     "category": "darts",
     "sport": "Darts",
     "competition": "PDC World Championship",
-    "name": "World Championship — Round 3 evening",
-    "start": "2026-12-27T19:00:00+00:00",
-    "start_source": "https://developer.pdc.tv/wcfaq",
+    "name": "Cor Dekker vs Kevin Doets",
+    "start": "2026-12-27T14:15:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
     "channel": "Sky Sports Darts",
     "sources": [
       {
         "provider": "pdc-official",
-        "url": "https://developer.pdc.tv/wcfaq",
-        "field": "start_time"
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
       },
       {
-        "provider": "venue-schedule",
-        "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
-        "field": "start_time"
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
       },
       {
         "provider": "broadcaster",
-        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
         "field": "channel"
       },
       {
@@ -3154,35 +3177,48 @@
         "field": "channel"
       }
     ],
-    "detail": "Session start; 3 matches",
-    "checked_at": "2026-12-22",
-    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+    "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
     "tv_verification": "dated-irish-listing",
-    "session": "Round 3 evening"
+    "estimated_start": true,
+    "session_start": "2026-12-27T12:30:00+00:00",
+    "match_order": 2,
+    "session_match_count": 3
   },
   {
-    "id": "verified-darts-20261228-world-championship-round-3-afternoon",
+    "id": "verified-darts-20261227-r3-am-3",
     "category": "darts",
     "sport": "Darts",
     "competition": "PDC World Championship",
-    "name": "World Championship — Round 3 afternoon",
-    "start": "2026-12-28T12:30:00+00:00",
-    "start_source": "https://developer.pdc.tv/wcfaq",
+    "name": "Callan Rydz vs Rob Cross",
+    "start": "2026-12-27T15:45:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
     "channel": "Sky Sports Darts",
     "sources": [
       {
         "provider": "pdc-official",
-        "url": "https://developer.pdc.tv/wcfaq",
-        "field": "start_time"
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
       },
       {
-        "provider": "venue-schedule",
-        "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
-        "field": "start_time"
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
       },
       {
         "provider": "broadcaster",
-        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
         "field": "channel"
       },
       {
@@ -3191,35 +3227,48 @@
         "field": "channel"
       }
     ],
-    "detail": "Session start; 3 matches",
-    "checked_at": "2026-12-22",
-    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+    "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
     "tv_verification": "dated-irish-listing",
-    "session": "Round 3 afternoon"
+    "estimated_start": true,
+    "session_start": "2026-12-27T12:30:00+00:00",
+    "match_order": 3,
+    "session_match_count": 3
   },
   {
-    "id": "verified-darts-20261228-world-championship-round-3-evening",
+    "id": "verified-darts-20261227-r3-pm-1",
     "category": "darts",
     "sport": "Darts",
     "competition": "PDC World Championship",
-    "name": "World Championship — Round 3 evening",
-    "start": "2026-12-28T19:00:00+00:00",
-    "start_source": "https://developer.pdc.tv/wcfaq",
+    "name": "Martin Schindler vs Krzysztof Ratajski",
+    "start": "2026-12-27T19:15:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
     "channel": "Sky Sports Darts",
     "sources": [
       {
         "provider": "pdc-official",
-        "url": "https://developer.pdc.tv/wcfaq",
-        "field": "start_time"
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
       },
       {
-        "provider": "venue-schedule",
-        "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
-        "field": "start_time"
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
       },
       {
         "provider": "broadcaster",
-        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
         "field": "channel"
       },
       {
@@ -3228,35 +3277,48 @@
         "field": "channel"
       }
     ],
-    "detail": "Session start; 3 matches",
-    "checked_at": "2026-12-22",
-    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+    "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
     "tv_verification": "dated-irish-listing",
-    "session": "Round 3 evening"
+    "estimated_start": true,
+    "session_start": "2026-12-27T19:00:00+00:00",
+    "match_order": 1,
+    "session_match_count": 3
   },
   {
-    "id": "verified-darts-20261229-world-championship-round-3-afternoon",
+    "id": "verified-darts-20261227-r3-pm-2",
     "category": "darts",
     "sport": "Darts",
     "competition": "PDC World Championship",
-    "name": "World Championship — Round 3 afternoon",
-    "start": "2026-12-29T12:30:00+00:00",
-    "start_source": "https://developer.pdc.tv/wcfaq",
+    "name": "Beau Greaves vs Jack Drayton",
+    "start": "2026-12-27T20:45:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
     "channel": "Sky Sports Darts",
     "sources": [
       {
         "provider": "pdc-official",
-        "url": "https://developer.pdc.tv/wcfaq",
-        "field": "start_time"
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
       },
       {
-        "provider": "venue-schedule",
-        "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
-        "field": "start_time"
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
       },
       {
         "provider": "broadcaster",
-        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
         "field": "channel"
       },
       {
@@ -3265,18 +3327,571 @@
         "field": "channel"
       }
     ],
-    "detail": "Session start; 3 matches",
-    "checked_at": "2026-12-22",
-    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+    "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
     "tv_verification": "dated-irish-listing",
-    "session": "Round 3 afternoon"
+    "estimated_start": true,
+    "session_start": "2026-12-27T19:00:00+00:00",
+    "match_order": 2,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261227-r3-pm-3",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Luke Littler vs Scott Williams",
+    "start": "2026-12-27T22:15:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-27T19:00:00+00:00",
+    "match_order": 3,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261228-r3-am-1",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Alan Soutar vs Niko Springer",
+    "start": "2026-12-28T12:45:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-28T12:30:00+00:00",
+    "match_order": 1,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261228-r3-am-2",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Archie Self vs Andrew Gilding",
+    "start": "2026-12-28T14:15:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-28T12:30:00+00:00",
+    "match_order": 2,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261228-r3-am-3",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Justin Hood vs Gary Anderson",
+    "start": "2026-12-28T15:45:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-28T12:30:00+00:00",
+    "match_order": 3,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261228-r3-pm-1",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Ross Smith vs Niels Zonneveld",
+    "start": "2026-12-28T19:15:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-28T19:00:00+00:00",
+    "match_order": 1,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261228-r3-pm-2",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Luke Humphries vs Ritchie Edhouse",
+    "start": "2026-12-28T20:45:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-28T19:00:00+00:00",
+    "match_order": 2,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261228-r3-pm-3",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Gian van Veen vs Daryl Gurney",
+    "start": "2026-12-28T22:15:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-28T19:00:00+00:00",
+    "match_order": 3,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261229-r3-am-1",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Cam Crabtree vs Man Lok Leung",
+    "start": "2026-12-29T12:45:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-29T12:30:00+00:00",
+    "match_order": 1,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261229-r3-am-2",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Max Hopp vs Dave Chisnall",
+    "start": "2026-12-29T14:15:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-29T12:30:00+00:00",
+    "match_order": 2,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261229-r3-am-3",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Stephen Bunting vs Raymond van Barneveld",
+    "start": "2026-12-29T15:45:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-29T12:30:00+00:00",
+    "match_order": 3,
+    "session_match_count": 3
+  },
+  {
+    "id": "verified-darts-20261229-r3-pm-1",
+    "category": "darts",
+    "sport": "Darts",
+    "competition": "PDC World Championship",
+    "name": "Michael van Gerwen vs Ryan Joyce",
+    "start": "2026-12-29T19:15:00+00:00",
+    "start_source": "https://www.live-darts.com/matches/?sort=upcoming",
+    "channel": "Sky Sports Darts",
+    "sources": [
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab=2026-event-info",
+        "field": "session_start"
+      },
+      {
+        "provider": "dartscores",
+        "url": "https://dartscores.eu/schedule/",
+        "field": "fixture_order"
+      },
+      {
+        "provider": "livedarts",
+        "url": "https://www.live-darts.com/matches/?sort=upcoming",
+        "field": "estimated_time"
+      },
+      {
+        "provider": "broadcaster",
+        "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+        "field": "channel"
+      },
+      {
+        "provider": "pdc-official",
+        "url": "https://developer.pdc.tv/news/2026/december/11/where-to-watch-the-2026-27-paddy-power-world-darts-championship/",
+        "field": "channel"
+      }
+    ],
+    "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+    "checked_at": "2026-12-27",
+    "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+    "tv_verification": "dated-irish-listing",
+    "estimated_start": true,
+    "session_start": "2026-12-29T19:00:00+00:00",
+    "match_order": 1,
+    "session_match_count": 3
   },
   {
     "id": "verified-darts-20261229-world-championship-rounds-3-and-4-evening",
     "category": "darts",
     "sport": "Darts",
     "competition": "PDC World Championship",
-    "name": "World Championship — Rounds 3 and 4 evening",
+    "name": "World Championship — Round 4 evening (2 matches TBC)",
     "start": "2026-12-29T19:00:00+00:00",
     "start_source": "https://developer.pdc.tv/wcfaq",
     "channel": "Sky Sports Darts",
@@ -3302,11 +3917,11 @@
         "field": "channel"
       }
     ],
-    "detail": "Session start; 1 round 3 and 2 round 4 matches",
-    "checked_at": "2026-12-22",
+    "detail": "Two fourth-round matches follow the opening third-round match; actual start and players TBC",
+    "checked_at": "2026-12-27",
     "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
     "tv_verification": "dated-irish-listing",
-    "session": "Rounds 3 and 4 evening"
+    "session": "Round 4 evening (2 matches TBC)"
   },
   {
     "id": "verified-darts-20261230-world-championship-round-4-afternoon",
