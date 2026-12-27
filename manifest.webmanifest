@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "The Sport Sheet",
+  "short_name": "Sport Sheet",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1019",
+  "theme_color": "#0b1019",
+  "icons": [
+    {
+      "src": "./app/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
