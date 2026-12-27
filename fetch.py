@@ -572,10 +572,11 @@ def validate_output(events):
    raise ValueError("Naive time for "+identifier)
 
 def preserve_failed_source_fixtures(events, health, days):
- """Carry forward only future, previously published fixtures for failed source/date pairs.
+ """Retain previously published future fixtures and completed scores on failed dates.
 
- A broken upstream feed must not erase a known kickoff. Never preserve past
- fixtures or replace newly retrieved records; flag every carried record.
+ A source outage is not a cancellation or a correction. Keep final scores
+ inside the collection window; do not infer results for unfinished past games.
+ Never replace freshly retrieved records.
  """
  failed={(h["source"],h["date"]) for h in health if h["status"]=="error"}
  previous=ROOT/"data"/"events.json"
@@ -592,16 +593,19 @@ def preserve_failed_source_fixtures(events, health, days):
   start=row.get("start_time") or row.get("start")
   try:
    instant=dt.datetime.fromisoformat(start.replace("Z","+00:00"))
-   if instant.tzinfo is None or instant<=now: continue
+   if instant.tzinfo is None: continue
+   if instant<=now and not (row.get("completed") is True and isinstance(row.get("result"),str) and row["result"].strip()): continue
   except (ValueError,AttributeError,TypeError): continue
   # Match both the ESPN query date and Irish-local day; NFL can cross midnight.
   local_day=instant.astimezone(TZ).date()
+  if local_day not in days: continue
   query_days={str(local_day)}
   if row.get("category")=="football-nfl":
    query_days.add(str(instant.astimezone(ZoneInfo("America/New_York")).date()))
   if not any((row["category"],d) in failed for d in query_days): continue
   copy=dict(row)
   copy["data_warning"]="Retained from last successful refresh; source request failed"
+  copy.setdefault("previous_verification",row.get("verification"))
   copy["verification"]="stale-source-fallback"
   events.append(copy)
   known.add(copy["id"])
@@ -693,7 +697,7 @@ def main():
   if report["missing"] or report["time_mismatches"] or report["ambiguous"]:
    print("::warning::Independent inventory gap: %s (%d/%d matched, %d exact kickoff)" % (report["group"],report["matched"],report["expected"],report["exact_start_times"]))
  if audit["failed_requests"]:
-  print("::warning::Fixture retrieval degraded: %d/%d source requests failed; %d future fixtures retained from previous data" % (audit["failed_requests"],len(health),len(carried)))
+  print("::warning::Fixture retrieval degraded: %d/%d source requests failed; %d fixtures/results retained from previous data" % (audit["failed_requests"],len(health),len(carried)))
   for source,count in sorted(audit["failed_sources"].items(),key=lambda item:-item[1]):
    print("::warning::%s: %d failed requests" % (source,count))
  print("Fixtures",len(events),"verified starts",audit["verified_start_times"],

@@ -62,6 +62,7 @@ for(const [e,first,second] of [[nfl,'Buffalo Bills','Chicago Bears'],[soccer,'Li
  const upcoming=desktop.run('renderCompactEvent('+JSON.stringify({...e,completed:false})+',Date.now())');assert.match(upcoming,/>VS<\/span>/);assert.doesNotMatch(upcoming,/fixture-final-score/);assert.match(upcoming,/Score not yet confirmed/);
  const future=desktop.run('renderCompactEvent('+JSON.stringify({...e,start:'2026-12-24T15:00:00Z',completed:false})+',Date.now())');assert.doesNotMatch(future,/Score not yet confirmed/);
  const unknown=desktop.run('renderCompactEvent('+JSON.stringify({...e,result:null})+',Date.now())');assert.match(unknown,/score not confirmed/);
+ const cached=desktop.run('renderCompactEvent('+JSON.stringify({...e,verification:'stale-source-fallback',data_warning:'Source request failed'})+',Date.now())');assertCentred(cached,first,e.result,second);assert.match(cached,/Last known data/);
 }
 
 let mobile=harness('app/index.html');
@@ -79,6 +80,7 @@ mobile.run('dayOffset=-3;selectedDay="2026-12-06";render()');assert.equal(mobile
 for(const [e,first,second] of [[nfl,"Buffalo Bills","Chicago Bears"],[soccer,"Liverpool","Tottenham Hotspur"]]){
  mobile.run("events="+JSON.stringify([e])+";dayOffset=-1;selectedDay=\"2026-12-20\";render()");assertCentred(mobile.el("fixtures").innerHTML,first,e.result,second);
  mobile.run('events='+JSON.stringify([{...e,completed:false}])+';render()');assert.match(mobile.el('fixtures').innerHTML,/Score not yet confirmed/);assert.doesNotMatch(mobile.el('fixtures').innerHTML,/fixture-final-score/);
+ mobile.run('events='+JSON.stringify([{...e,verification:'stale-source-fallback',data_warning:'Source request failed'}])+';render()');assertCentred(mobile.el('fixtures').innerHTML,first,e.result,second);assert.match(mobile.el('fixtures').innerHTML,/Last known data/);
 }
 """
   subprocess.run(['node','-e',script],cwd=ROOT,check=True)
