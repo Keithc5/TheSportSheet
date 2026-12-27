@@ -59,7 +59,8 @@ assert.equal(desktop.run('resultWeekOffset'),0);
 desktop.run('selectResultsWeek(-4)');assert.equal(desktop.run('resultWeekOffset'),-1);
 for(const [e,first,second] of [[nfl,'Buffalo Bills','Chicago Bears'],[soccer,'Liverpool','Tottenham Hotspur']]){
  const html=desktop.run('renderCompactEvent('+JSON.stringify(e)+',Date.now())');assertCentred(html,first,e.result,second);
- const upcoming=desktop.run('renderCompactEvent('+JSON.stringify({...e,completed:false})+',Date.now())');assert.match(upcoming,/>VS<\/span>/);assert.doesNotMatch(upcoming,/fixture-final-score/);
+ const upcoming=desktop.run('renderCompactEvent('+JSON.stringify({...e,completed:false})+',Date.now())');assert.match(upcoming,/>VS<\/span>/);assert.doesNotMatch(upcoming,/fixture-final-score/);assert.match(upcoming,/Score not yet confirmed/);
+ const future=desktop.run('renderCompactEvent('+JSON.stringify({...e,start:'2026-12-24T15:00:00Z',completed:false})+',Date.now())');assert.doesNotMatch(future,/Score not yet confirmed/);
  const unknown=desktop.run('renderCompactEvent('+JSON.stringify({...e,result:null})+',Date.now())');assert.match(unknown,/score not confirmed/);
 }
 
@@ -77,6 +78,7 @@ assert.match(mobile.el('days').innerHTML,/data-week="-1" aria-label="Previous we
 mobile.run('dayOffset=-3;selectedDay="2026-12-06";render()');assert.equal(mobile.run('dayOffset'),-1);
 for(const [e,first,second] of [[nfl,"Buffalo Bills","Chicago Bears"],[soccer,"Liverpool","Tottenham Hotspur"]]){
  mobile.run("events="+JSON.stringify([e])+";dayOffset=-1;selectedDay=\"2026-12-20\";render()");assertCentred(mobile.el("fixtures").innerHTML,first,e.result,second);
+ mobile.run('events='+JSON.stringify([{...e,completed:false}])+';render()');assert.match(mobile.el('fixtures').innerHTML,/Score not yet confirmed/);assert.doesNotMatch(mobile.el('fixtures').innerHTML,/fixture-final-score/);
 }
 """
   subprocess.run(['node','-e',script],cwd=ROOT,check=True)

@@ -516,7 +516,7 @@ async function loadEvents(){
  finally{fixtureLoading=false}
 }
 render();loadEvents();
-window.addEventListener('focus',loadEvents);
+window.addEventListener('focus',()=>{if(document.visibilityState==='visible'&&(typeof navigator==='undefined'||navigator.onLine!==false))loadEvents()});
 setInterval(()=>{if(document.visibilityState==='visible'&&(typeof navigator==='undefined'||navigator.onLine!==false))loadEvents()},300000);
 if(typeof navigator!=='undefined')document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&navigator.onLine!==false)loadEvents()});
 
