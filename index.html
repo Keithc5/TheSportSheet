@@ -518,4 +518,5 @@ async function loadEvents(){
 render();loadEvents();
 window.addEventListener('focus',loadEvents);
 setInterval(()=>{if(document.visibilityState==='visible')loadEvents()},300000);
-</script><script>(()=>{if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(console.warn));const update=()=>{document.getElementById('offlineNotice').hidden=navigator.onLine;};window.addEventListener('online',()=>{update();loadEvents();});window.addEventListener('offline',update);update();})();</script></body></html>
+
+(()=>{if(typeof navigator==='undefined')return;if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(console.warn));const update=()=>{document.getElementById('offlineNotice').hidden=navigator.onLine;};window.addEventListener('online',()=>{update();loadEvents();});window.addEventListener('offline',update);update();})();</script></body></html>
