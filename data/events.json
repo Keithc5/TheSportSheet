@@ -6706,7 +6706,17 @@
       "match_order": 1,
       "session_match_count": 3,
       "start_time": "2026-12-27T12:45:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "2 \u2013 4",
+      "result_scores": [
+        2,
+        4
+      ],
+      "result_winner": "Jermaine Wattimena",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-27T16:54:08+00:00"
     },
     {
       "id": "verified-rugby-top14-20261227-pau-vs-clermont-auvergne",
@@ -6861,7 +6871,17 @@
       "match_order": 2,
       "session_match_count": 3,
       "start_time": "2026-12-27T14:15:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "4 \u2013 1",
+      "result_scores": [
+        4,
+        1
+      ],
+      "result_winner": "Cor Dekker",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-27T16:54:08+00:00"
     },
     {
       "id": "verified-rugby-urc-20261227-edinburgh-vs-glasgow-warriors",
@@ -7148,7 +7168,17 @@
       "match_order": 3,
       "session_match_count": 3,
       "start_time": "2026-12-27T15:45:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "0 \u2013 4",
+      "result_scores": [
+        0,
+        4
+      ],
+      "result_winner": "Rob Cross",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-27T16:54:08+00:00"
     },
     {
       "id": "soccer-eng.1-401879195",
@@ -12282,5 +12312,6 @@
       "completed": false,
       "result": null
     }
-  ]
+  ],
+  "dartsResultsUpdated": "2026-12-27T16:54:08.024895+00:00"
 }
