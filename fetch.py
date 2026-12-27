@@ -612,6 +612,49 @@ def preserve_failed_source_fixtures(events, health, days):
   carried.append(copy["id"])
  return carried
 
+def update_source_reliability(health, today, previous=None):
+ """Track calendar-day availability, not consecutive individual requests.
+
+ A day with any successful response is not a full-day failure; empty 2xx
+ responses are not proof of fixture completeness. Missing days break a streak.
+ Ten consecutive fully failed days flag a retirement candidate, not an
+ automatic deletion of a competition or source.
+ """
+ previous=previous or {}
+ groups=defaultdict(list)
+ for row in health: groups[row["source"]].append(row)
+ records={}
+ cutoff=today-dt.timedelta(days=29)
+ for source, rows in groups.items():
+  history={}
+  for day in previous.get(source,{}).get("daily",[]):
+   try:
+    date=dt.date.fromisoformat(day["date"])
+    if cutoff<=date<=today: history[date]=dict(day)
+   except (ValueError,TypeError,KeyError): continue
+  current=history.get(today,{"date":str(today),"requests":0,"errors":0,"nonempty_responses":0})
+  current["requests"]+=len(rows)
+  current["errors"]+=sum(r["status"]=="error" for r in rows)
+  current["nonempty_responses"]+=sum(r["status"]=="ok" and r.get("count",0)>0 for r in rows)
+  if current["errors"]==current["requests"]: current["status"]="failed"
+  elif current["errors"]: current["status"]="partial"
+  elif current["nonempty_responses"]: current["status"]="available"
+  else: current["status"]="empty"
+  history[today]=current
+  streak=0; cursor=today
+  while history.get(cursor,{}).get("status")=="failed":
+   streak+=1; cursor-=dt.timedelta(days=1)
+  records[source]={"daily":[history[k] for k in sorted(history)],
+                   "consecutive_failed_days":streak,
+                   "retirement_candidate":streak>=10}
+ return records
+
+def load_source_reliability():
+ try:
+  previous=json.loads((ROOT/"data"/"source-health.json").read_text())
+  return previous.get("source_reliability",{})
+ except (OSError,ValueError,TypeError,AttributeError): return {}
+
 def main():
  days=collection_days()
  jobs=[(cat,day) for cat in LEAGUES for day in days]
@@ -627,6 +670,7 @@ def main():
  curated,curated_issues=curated_fixtures(days)
  merge_curated(events,curated)
  health=[h for _,h in batches]
+ source_reliability=update_source_reliability(health,dt.datetime.now(TZ).date(),load_source_reliability())
  if not any(x["status"]=="ok" for x in health):
   raise SystemExit("All sources failed; preserving previously published fixtures")
  carried=preserve_failed_source_fixtures(events,health,days)
@@ -657,6 +701,8 @@ def main():
   "failed_sources":dict(Counter(h["source"] for h in health if h["status"]=="error")),
   "failed_source_dates":[{"source":h["source"],"date":h["date"],"message":h.get("message","")} for h in health if h["status"]=="error"],
   "carried_forward_fixtures":carried,
+  "source_reliability":source_reliability,
+  "retirement_candidates":[name for name,record in source_reliability.items() if record["retirement_candidate"]],
   "gaa_crest_source":gaa_crest_health,
   "source_requests":health,"successful_requests":sum(x["status"]=="ok" for x in health),
   "failed_requests":sum(x["status"]=="error" for x in health),
@@ -700,6 +746,8 @@ def main():
   print("::warning::Fixture retrieval degraded: %d/%d source requests failed; %d fixtures/results retained from previous data" % (audit["failed_requests"],len(health),len(carried)))
   for source,count in sorted(audit["failed_sources"].items(),key=lambda item:-item[1]):
    print("::warning::%s: %d failed requests" % (source,count))
+ for name,record in source_reliability.items():
+  if record["retirement_candidate"]: print("::warning::Review source %s: %d consecutive fully failed days; retain until replacement or validated retirement" % (name,record["consecutive_failed_days"]))
  print("Fixtures",len(events),"verified starts",audit["verified_start_times"],
        "coverage only",audit["coverage_only"],"failed requests",audit["failed_requests"])
 if __name__=="__main__":main()
