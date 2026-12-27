@@ -4,20 +4,20 @@
     "soccer-eng.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "2026-27 English Premier League",
           "rows": [
             {
-              "p": 16,
+              "p": 17,
               "w": 11,
-              "d": 4,
+              "d": 5,
               "l": 1,
-              "gf": 28,
-              "ga": 14,
+              "gf": 29,
+              "ga": 15,
               "gd": 14,
-              "pts": 37,
+              "pts": 38,
               "rank": 1,
               "team": "Arsenal"
             },
@@ -154,13 +154,13 @@
               "team": "AFC Bournemouth"
             },
             {
-              "p": 16,
+              "p": 17,
               "w": 4,
               "d": 6,
-              "l": 6,
+              "l": 7,
               "gf": 17,
-              "ga": 21,
-              "gd": -4,
+              "ga": 23,
+              "gd": -6,
               "pts": 18,
               "rank": 13,
               "team": "Nottingham Forest"
@@ -203,6 +203,18 @@
             },
             {
               "p": 17,
+              "w": 3,
+              "d": 5,
+              "l": 9,
+              "gf": 23,
+              "ga": 35,
+              "gd": -12,
+              "pts": 14,
+              "rank": 17,
+              "team": "Manchester United"
+            },
+            {
+              "p": 17,
               "w": 2,
               "d": 7,
               "l": 8,
@@ -210,8 +222,20 @@
               "ga": 27,
               "gd": -12,
               "pts": 13,
-              "rank": 17,
+              "rank": 18,
               "team": "Fulham"
+            },
+            {
+              "p": 17,
+              "w": 3,
+              "d": 4,
+              "l": 10,
+              "gf": 23,
+              "ga": 39,
+              "gd": -16,
+              "pts": 13,
+              "rank": 19,
+              "team": "Crystal Palace"
             },
             {
               "p": 17,
@@ -222,32 +246,8 @@
               "ga": 35,
               "gd": -17,
               "pts": 13,
-              "rank": 18,
-              "team": "Ipswich Town"
-            },
-            {
-              "p": 16,
-              "w": 3,
-              "d": 3,
-              "l": 10,
-              "gf": 22,
-              "ga": 38,
-              "gd": -16,
-              "pts": 12,
-              "rank": 19,
-              "team": "Crystal Palace"
-            },
-            {
-              "p": 16,
-              "w": 2,
-              "d": 5,
-              "l": 9,
-              "gf": 21,
-              "ga": 35,
-              "gd": -14,
-              "pts": 11,
               "rank": 20,
-              "team": "Manchester United"
+              "team": "Ipswich Town"
             }
           ]
         }
@@ -256,7 +256,7 @@
     "soccer-eng.2": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "2026-27 English League Championship",
@@ -556,7 +556,7 @@
     "soccer-esp.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "2026-27 LALIGA",
@@ -808,7 +808,7 @@
     "soccer-ger.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "2026-27 German Bundesliga",
@@ -1036,7 +1036,7 @@
     "soccer-ita.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "2026-2027 Italian Serie A",
@@ -1288,7 +1288,7 @@
     "soccer-fra.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "French Ligue 1 2026-27",
@@ -1516,7 +1516,7 @@
     "soccer-por.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "2026-2027 Portuguese Liga",
@@ -1558,14 +1558,14 @@
               "team": "Sporting CP"
             },
             {
-              "p": 15,
-              "w": 7,
+              "p": 16,
+              "w": 8,
               "d": 5,
               "l": 3,
-              "gf": 21,
+              "gf": 25,
               "ga": 13,
-              "gd": 8,
-              "pts": 26,
+              "gd": 12,
+              "pts": 29,
               "rank": 4,
               "team": "Santa Clara"
             },
@@ -1678,13 +1678,13 @@
               "team": "Vitória de Guimaraes"
             },
             {
-              "p": 15,
+              "p": 16,
               "w": 3,
               "d": 6,
-              "l": 6,
+              "l": 7,
               "gf": 22,
-              "ga": 27,
-              "gd": -5,
+              "ga": 31,
+              "gd": -9,
               "pts": 15,
               "rank": 14,
               "team": "Estrela"
@@ -1744,7 +1744,7 @@
     "soccer-ned.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "2026-2027 Dutch Eredivisie",
@@ -1972,7 +1972,7 @@
     "soccer-bel.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "Pro League",
@@ -2004,13 +2004,25 @@
             {
               "p": 16,
               "w": 10,
+              "d": 2,
+              "l": 4,
+              "gf": 28,
+              "ga": 15,
+              "gd": 13,
+              "pts": 32,
+              "rank": 3,
+              "team": "KAA Gent"
+            },
+            {
+              "p": 16,
+              "w": 10,
               "d": 3,
               "l": 3,
               "gf": 23,
               "ga": 14,
               "gd": 9,
               "pts": 32,
-              "rank": 3,
+              "rank": 4,
               "team": "Anderlecht"
             },
             {
@@ -2022,20 +2034,8 @@
               "ga": 23,
               "gd": 9,
               "pts": 30,
-              "rank": 4,
-              "team": "Royal Charleroi SC"
-            },
-            {
-              "p": 15,
-              "w": 9,
-              "d": 2,
-              "l": 4,
-              "gf": 25,
-              "ga": 15,
-              "gd": 10,
-              "pts": 29,
               "rank": 5,
-              "team": "KAA Gent"
+              "team": "Royal Charleroi SC"
             },
             {
               "p": 16,
@@ -2086,13 +2086,13 @@
               "team": "Lommel SK"
             },
             {
-              "p": 15,
+              "p": 16,
               "w": 5,
               "d": 4,
-              "l": 6,
-              "gf": 23,
-              "ga": 27,
-              "gd": -4,
+              "l": 7,
+              "gf": 24,
+              "ga": 29,
+              "gd": -5,
               "pts": 19,
               "rank": 10,
               "team": "Zulte-Waregem"
@@ -2146,26 +2146,26 @@
               "team": "Oud-Heverlee Leuven"
             },
             {
-              "p": 15,
+              "p": 16,
               "w": 4,
               "d": 4,
-              "l": 7,
+              "l": 8,
               "gf": 23,
-              "ga": 29,
-              "gd": -6,
+              "ga": 32,
+              "gd": -9,
               "pts": 16,
               "rank": 15,
               "team": "Antwerp"
             },
             {
-              "p": 15,
-              "w": 3,
+              "p": 16,
+              "w": 4,
               "d": 4,
               "l": 8,
-              "gf": 16,
-              "ga": 33,
-              "gd": -17,
-              "pts": 13,
+              "gf": 18,
+              "ga": 34,
+              "gd": -16,
+              "pts": 16,
               "rank": 16,
               "team": "KV Mechelen"
             },
@@ -2200,7 +2200,7 @@
     "soccer-uefa.champions": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "League Phase",
@@ -2644,7 +2644,7 @@
     "soccer-uefa.europa": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "League Phase",
@@ -3088,7 +3088,7 @@
     "soccer-nations": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "Group A1",
@@ -3813,7 +3813,7 @@
     "soccer-fifa.world": {
       "source": "ESPN",
       "season": "2026",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "Group A",
@@ -4456,7 +4456,7 @@
     "soccer-wsl": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-27T17:23:40+00:00",
+      "checkedAt": "2026-12-27T22:53:34+00:00",
       "groups": [
         {
           "name": "2026-27 English Women's Super League",
@@ -4637,7 +4637,7 @@
   "darts": {
     "name": "PDC World Championship",
     "season": "2026/27",
-    "checkedAt": "2026-12-27T21:22:11+00:00",
+    "checkedAt": "2026-12-27T22:53:36+00:00",
     "source": "PDC official draw; Dave.Sport results",
     "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
     "matches": [
@@ -6085,6 +6085,16 @@
         "players": [
           "Martin Schindler",
           "Krzysztof Ratajski"
+        ],
+        "scores": [
+          4,
+          2
+        ]
+      },
+      {
+        "players": [
+          "Beau Greaves",
+          "Jack Drayton"
         ],
         "scores": [
           4,
