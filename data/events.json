@@ -7600,7 +7600,17 @@
       "match_order": 1,
       "session_match_count": 3,
       "start_time": "2026-12-27T19:15:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "4 \u2013 2",
+      "result_scores": [
+        4,
+        2
+      ],
+      "result_winner": "Martin Schindler",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-27T21:22:11+00:00"
     },
     {
       "id": "verified-rugby-urc-20261227-munster-vs-leinster",
@@ -12255,5 +12265,6 @@
       "completed": false,
       "result": null
     }
-  ]
+  ],
+  "dartsResultsUpdated": "2026-12-27T21:22:11.308354+00:00"
 }
