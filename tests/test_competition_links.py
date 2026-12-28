@@ -85,9 +85,19 @@ const bracket=api.buildBracket(data.darts);
 assert.deepEqual(bracket.map(r=>r.length),[64,32,16,8,4,2,1]);
 assert.equal(bracket[2][0].slots[0].name,'Luke Littler');
 assert.equal(bracket[2][0].slots[1].name,'Scott Williams');
-assert.equal(bracket[3][0].slots[0].name,null);
-assert.deepEqual(bracket[3][0].slots[0].possible,['Luke Littler','Scott Williams']);
-assert.ok(api.renderDetail('darts-world',data,{round:2,half:'top'}).includes('Luke Littler / Scott Williams'));
+// The production draw advances during the tournament. Test the live winner
+// against the recorded score, and the pending branch on a deterministic
+// first-two-rounds-only snapshot (those rounds end at three sets).
+const result=data.darts.results.find(r=>r.players.includes('Luke Littler')&&r.players.includes('Scott Williams'));
+if(result){
+ const winner=result.players[result.scores.indexOf(Math.max(...result.scores))];
+ assert.equal(bracket[3][0].slots[0].name,winner);
+}
+const pendingData={...data,darts:{...data.darts,results:data.darts.results.filter(r=>Math.max(...r.scores)===3)}};
+const pending=api.buildBracket(pendingData.darts);
+assert.equal(pending[3][0].slots[0].name,null);
+assert.deepEqual(pending[3][0].slots[0].possible,['Luke Littler','Scott Williams']);
+assert.ok(api.renderDetail('darts-world',pendingData,{round:2,half:'top'}).includes('Luke Littler / Scott Williams'));
 assert.ok(api.renderDetail('darts-world',data,{round:1,half:'bottom'}).includes('Gian van Veen'));
 assert.ok(api.eventLink({category:'darts',competition:'PDC World Championship'}).includes('data-competition="darts-world"'));
 assert.equal(api.eventLink({category:'darts',competition:'Premier League Darts'}),'');
