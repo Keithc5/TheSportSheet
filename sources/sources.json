@@ -704,7 +704,7 @@
       ],
       "status": "used-once",
       "automation": "curated",
-      "notes": "28 Dec 2026 14:50 CET snapshot confirmed Soutar 4–1 Springer; page says results appear after each game, not live ticker. Automated access and cadence not validated.",
+      "notes": "28 Dec 2026 16:40 CET manual check confirmed Soutar 4–1 Springer and Gilding 4–2 Self; results posted after each match. Website terms July 2026 §4 prohibit automated scraping without written consent: https://www.pdc-europe.tv/agb. Manual verification only; no automated access.",
       "last_checked": "2026-12-28",
       "code": "data/darts-draw-seed.json"
     },
@@ -739,7 +739,7 @@
       ],
       "status": "candidate",
       "automation": "not-implemented",
-      "notes": "28 Dec public plan documentation: free key provides yesterday’s results; live access on paid plan. No key or approved spend; not integrated.",
+      "notes": "28 Dec public plan documentation: free key gives yesterday’s results only; same-day results require paid Live plan. No key or approved spend; not integrated.",
       "last_checked": "2026-12-28",
       "code": null
     },
@@ -757,6 +757,40 @@
       "status": "blocked",
       "automation": "not-implemented",
       "notes": "28 Dec widget check: reported Soutar/Springer on stage (estimated) after independently confirmed 4–1 finish; no current score. Not suitable as authoritative source.",
+      "last_checked": "2026-12-28",
+      "code": null
+    },
+    {
+      "id": "dave-sport-world-darts-finals",
+      "name": "Dave.Sport World Championship bracket",
+      "url": "https://dave.sport/darts/world-darts-championship/draw/",
+      "type": "website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "final_scores"
+      ],
+      "status": "working",
+      "automation": "session-gated",
+      "notes": "28 Dec 2026 15:40 UTC observed Gilding 4–2 Self from public bracket, cross-verified official PDC Europe and independent reporting. Existing collector has successfully retrieved draw scores. Terms https://dave.sport/terms/ permit attributed short extracts but prohibit full republication or copying at volume. Limit to newly completed factual score pairs, no page/markup retention, conditional checks no more than once per ten minutes when a named match is unresolved, robots rules checked, crawl-delay/rate and HTTP Retry-After honoured; stop on denials. Actual faster cadence not yet measured.",
+      "last_checked": "2026-12-28",
+      "code": "darts_refresh_source.py; darts_results.py; sources/darts-refresh-state.json"
+    },
+    {
+      "id": "wikimedia-world-darts-results",
+      "name": "Wikipedia World Darts Championship results (candidate)",
+      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+      "type": "documented-open-api",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "final_scores"
+      ],
+      "status": "candidate",
+      "automation": "not-implemented",
+      "notes": "28 Dec audit: match table still blank for the two independently confirmed afternoon finishes in indexed snapshot; cannot rely on prompt results. Wikimedia documented API etiquette https://www.mediawiki.org/wiki/API:Etiquette supports respectful automated reads; do not activate without live validation.",
       "last_checked": "2026-12-28",
       "code": null
     }

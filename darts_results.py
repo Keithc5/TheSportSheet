@@ -1,10 +1,12 @@
 """Attach only bracket-validated PDC final scores to their dated fixture rows."""
 import datetime as dt
 import json
+import os
 import re
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import fetch_competitions as competitions
+import darts_refresh_source as source
 
 ROOT=Path(__file__).resolve().parent
 EVENTS=ROOT/'data'/'events.json'
@@ -90,6 +92,26 @@ def apply_darts_results(events, draw, now=None):
 def load_draw():
     return json.loads(competitions.DATA.read_text()).get('darts') if competitions.DATA.exists() else None
 
+def eligible_pairs(events,draw,now):
+    # Poll only named fixtures following the official session start, with a
+    # six-hour grace period after their estimated start for overruns/outages.
+    eligible=set()
+    for event in events:
+        pair=fixture_pair(event,draw,now)
+        if not pair or event.get('completed') or re.search(r'postpon|cancel|abandon|suspend',str(event.get('match_status','')),re.I):
+            continue
+        start=dt.datetime.fromisoformat((event.get('start_time') or event['start']).replace('Z','+00:00'))
+        if now-start<=dt.timedelta(hours=6):
+            eligible.add(competitions.pair_key(pair[0]))
+    return eligible
+
+def followup_due(events,draw,state,now):
+    # A bounded second attempt covers dropped cron triggers. Do not retry
+    # a denied/long-backoff source or sleep once all named finals are present.
+    next_attempt=source.timestamp(state.get('next_attempt'))
+    return bool(eligible_pairs(events,draw,now)) and (
+        next_attempt is None or next_attempt<=now+dt.timedelta(minutes=12))
+
 def refresh_current_results():
     """Lightweight scheduled refresh only around known, started PDC fixtures."""
     if not EVENTS.exists() or not competitions.DATA.exists():
@@ -104,9 +126,13 @@ def refresh_current_results():
     seed=json.loads(competitions.DRAW.read_text())
     merged=competitions.merge_draw_results(seed,old)
     changed=apply_darts_results(feed['events'],merged,now)
-    active=any(pair and not event.get('completed') and now-pair[1]<=dt.timedelta(hours=18)
-               for event in feed['events'] if (pair:=fixture_pair(event,merged,now)))
-    draw=competitions.refresh_draw(seed,merged) if active else merged
+    eligible=eligible_pairs(feed['events'],merged,now)
+    state=source.load_state()
+    draw,next_state=source.check(seed,merged,eligible,state,now)
+    if next_state!=state:
+        source.save_state(next_state)
+    active=bool(eligible)
+    print(f'Darts source status: {next_state.get("status","idle")}; eligible pairs: {len(eligible)}; next request: {next_state.get("next_attempt","not scheduled")}')
     if draw!=old:
         data['darts']=draw
         competitions.DATA.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
@@ -116,6 +142,11 @@ def refresh_current_results():
         feed['dartsResultsUpdated']=now.isoformat()
         EVENTS.write_text(json.dumps(feed,ensure_ascii=True,indent=2)+'\n')
     print(f'Attached {changed} verified darts results (active match check: {active})')
+    return followup_due(feed['events'],draw,next_state,now)
 
 if __name__=='__main__':
-    refresh_current_results()
+    follow_up=refresh_current_results()
+    # Optional GitHub Actions output; command also works locally.
+    if os.environ.get('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf-8') as output:
+            output.write('follow_up='+('true' if follow_up else 'false')+'\n')

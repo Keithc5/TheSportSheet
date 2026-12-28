@@ -1,7 +1,7 @@
 {
   "name": "PDC World Championship",
   "season": "2026/27",
-  "checkedAt": "2026-12-28T13:50:00+00:00",
+  "checkedAt": "2026-12-28T15:40:00+00:00",
   "source": "PDC official draw; Dave.Sport results",
   "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
   "matches": [
@@ -1326,6 +1326,35 @@
         }
       ],
       "checked_at": "2026-12-28T13:50:00+00:00"
+    },
+    {
+      "players": [
+        "Archie Self",
+        "Andrew Gilding"
+      ],
+      "scores": [
+        2,
+        4
+      ],
+      "source": "https://www.thescottishsun.co.uk/sport/17253624/archie-self-17-crashes-out-of-world-darts-championship/",
+      "sources": [
+        {
+          "provider": "pdc-europe",
+          "url": "https://www.pdc-europe.tv/darts-wm",
+          "field": "final_score"
+        },
+        {
+          "provider": "independent",
+          "url": "https://www.thescottishsun.co.uk/sport/17253624/archie-self-17-crashes-out-of-world-darts-championship/",
+          "field": "final_score"
+        },
+        {
+          "provider": "dave-sport",
+          "url": "https://dave.sport/darts/world-darts-championship/draw/",
+          "field": "final_score"
+        }
+      ],
+      "checked_at": "2026-12-28T15:40:00+00:00"
     }
   ]
 }
