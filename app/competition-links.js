@@ -26,10 +26,60 @@
  function fixtureVisible(e,age,sameDay){return Number.isFinite(age)&&(sameDay||(e.completed!==true&&age<=10800000))}
  function resultVisible(e,age){return e.completed===true||(Number.isFinite(age)&&age>10800000)}
  function fixtureResult(e){
-  if(e.completed!==true)return '';
-  const value=e.result??e.score??e.final_score;
-  return typeof value==='string'?value.trim():typeof value==='number'?String(value):'';
+  const value=e.completed===true?(e.result??e.score??e.final_score):e.live===true?e.live_score:null;
+  const score=typeof value==='string'?value.trim():typeof value==='number'?String(value):'';
+  return score&&e.category==='football-nfl'&&e.completed===true&&e.overtime===true?score+' (OT)':score;
  }
+ // Faster checks of the published feed only; never poll third-party providers from a device.
+ function nextRefreshMs(events,now=Date.now()){
+  let delay=300000;
+  for(const e of events){
+   if(e.completed===true||e.session||e.time_tbc||/postpon|cancel|abandon|suspend/i.test(e.match_status||''))continue;
+   const start=Date.parse(e.start_time||e.start||'');
+   if(!Number.isFinite(start))continue;
+   const age=now-start;
+   if(e.live===true&&age>=-1800000&&age<=21600000)return 15000;
+   if(age>=-1800000&&age<=14400000)delay=30000;
+  }
+  return delay;
+ }
+ function createScoreRefresh({load,events,visible,online,now=Date.now}){
+  let due=0,busy=false,failures=0,lastAttempt=-Infinity;
+  async function check(force=false){
+   if(busy||!visible()||!online()||(!force&&now()<due)||(force&&now()-lastAttempt<2000))return false;
+   busy=true;lastAttempt=now();
+   try{const ok=await load();if(ok===false)throw Error('Refresh failed');failures=0;return true}
+   catch{failures=Math.min(5,failures+1);return false}
+   finally{busy=false;due=now()+(failures?Math.min(300000,30000*2**(failures-1)):nextRefreshMs(events(),now()))}
+  }
+  return {check};
+ }
+ function snapshotVersion(d){return String(d.updated||'')+'|'+String(d.dartsResultsUpdated||'')+'|'+String(d.dataRevision||'')}
+ async function shouldFetchSnapshot(url,version,lastFull,fetcher,now=Date.now()){
+  // Read a ~100B Pages-generated edition marker. Periodically revalidate the
+  // full snapshot even if a stale CDN marker has not caught up.
+  if(!version||now-lastFull>=300000)return true;
+  try{const response=await fetcher(url,{cache:'no-cache'});if(!response.ok)return true;
+   const marker=await response.json();return typeof marker.version!=='string'||marker.version!==version;
+  }catch{return true}
+ }
+ function snapshotTime(d){return Math.max(0,Date.parse(d.updated)||0,Date.parse(d.dartsResultsUpdated)||0)}
+ function gaaMatch(e){
+  if(e.category!=='gaa')return null;
+  const names=String(e.name||'').split(/\s+(?:vs\.?|v\.?|versus)\s+/i);
+  if(names.length!==2)return null;
+  return names.map((name,i)=>({name,logo:e.team_logos?.[i]||'',county:e.team_counties?.[i]||'',colours:e.team_colours?.[i]||[]}));
+ }
+ function gaaMark(team,prefix=''){
+  const url=String(team.logo||'');
+  if(/^assets\/gaa\/[a-z0-9_-]+\.(?:png|webp|svg)$/i.test(url))
+   return '<img src="'+h(prefix+url)+'" alt="" loading="lazy" onerror="this.hidden=true">';
+  const colours=Array.isArray(team.colours)?team.colours.filter(c=>/^#[0-9a-f]{6}$/i.test(c)).slice(0,3):[];
+  if(!colours.length)return '<span class="gaa-crest-fallback" aria-hidden="true">GAA</span>';
+  const bands=colours.map((c,i)=>c+' '+(100*i/colours.length)+'% '+(100*(i+1)/colours.length)+'%').join(',');
+  return '<span class="gaa-crest-fallback gaa-colours" role="img" aria-label="'+h(team.name+' club colours')+'" style="background:linear-gradient(135deg,'+bands+')"></span>';
+ }
+ function gaaName(team){return '<span class="gaa-club-name">'+h(team.name)+(team.county?'<small class="gaa-county">('+h(team.county)+')</small>':'')+'</span>'}
  function dartsFixtureMatchup(e){
   if(e.category!=='darts'||e.session)return '';
   const parts=String(e.name||'').split(/\s+(?:vs\.?|v\.?|versus)\s+/i);
@@ -192,5 +242,5 @@
   const update=data=>{if(element.dataset.competitionRender===token&&(data!==initial||!initial))content.innerHTML=competitionBody(key,data,state)};
   loadData(url).then(update).catch(()=>update(cached));
  }
- return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation,fixtureVisible,resultVisible,fixtureResult,dartsFixtureMatchup,resultBadge});
+ return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation,fixtureVisible,resultVisible,fixtureResult,dartsFixtureMatchup,resultBadge,nextRefreshMs,createScoreRefresh,snapshotVersion,snapshotTime,shouldFetchSnapshot,gaaMatch,gaaMark,gaaName});
 });

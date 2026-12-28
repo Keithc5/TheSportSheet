@@ -86,6 +86,15 @@ def official_f1_sessions(days):
   except (KeyError,ValueError,TypeError,AttributeError) as exc: issues.append({"record":str(row)[:100],"reason":str(exc)})
  return result,issues
 
+def nfl_overtime(status):
+ """Only use explicit final OT metadata or a completed extra period."""
+ state=status.get("type") or {}
+ if state.get("completed") is not True: return False
+ detail=" ".join(str(state.get(k,"")) for k in ("detail","shortDetail","description"))
+ period=status.get("period")
+ return bool(re.search(r"\b(?:[2-9]?OT|overtime)\b",detail,re.I) or
+             (type(period) is int and period>4))
+
 def fetch_one(item):
  category,day = item
  sport,league,label,competition=LEAGUES[category]
@@ -124,10 +133,12 @@ def fetch_one(item):
    teams=[t for t in teams if t]
    name=" vs ".join(teams[:2]) if len(teams)==2 else event.get("name") or event.get("shortName") or competition
    if not name: continue
-   state=(event.get("status") or {}).get("type") or {}
+   status=event.get("status") or match.get("status") or {}
+   state=status.get("type") or {}
    completed=state.get("completed") is True
    scores=[]
-   if completed and len(competitors)==2:
+   live=not completed and state.get("state")=="in"
+   if (completed or live) and len(competitors)==2:
     for team in competitors[:2]:
      value=team.get("score")
      if isinstance(value,dict): value=value.get("displayValue") or value.get("value")
@@ -145,7 +156,11 @@ def fetch_one(item):
     "competition":competition,"name":name,"start":start.isoformat(),"start_time":start.isoformat(),
     "start_source":url,"sources":[{"provider":"espn","url":url,"field":"start_time"}],
     "verification":"single-source","detail":"","channel":"",
-    "completed":completed,"result":result_text,**({"team_logos":team_logos,"competition_logo":league_logo} if category.startswith("soccer-") else {})})
+    "completed":completed,"result":result_text if completed else None,
+    **({"live":True,"live_score":result_text} if live else {}),
+    **({"overtime":True} if category=="football-nfl" and completed and nfl_overtime(status) else {}),
+    **({"match_status":state.get("name")} if state.get("name") else {}),
+    **({"team_logos":team_logos,"competition_logo":league_logo} if category.startswith("soccer-") else {})})
   except (KeyError,TypeError,ValueError,AttributeError): continue
  return result,{"source":category,"date":str(day),"status":"ok","count":len(result),"url":url}
 
@@ -375,26 +390,79 @@ def attach_nfl_tv(events):
  return health
 
 def attach_gaa_crests(events):
- """Use only locally vetted club crests; aliases are exact, never fuzzy."""
+ """Attach verified county/colour metadata for exact club names; never invent crests."""
  path=ROOT/"data"/"gaa-crests.json"
  if not path.exists():return {"matched":0,"missing":[]}
- registry=json.loads(path.read_text())
- clubs=registry.get("clubs",{})
+ clubs=json.loads(path.read_text()).get("clubs",{})
  aliases={alias.casefold():key for key,info in clubs.items() for alias in [key]+info.get("aliases",[])}
- matched=0;missing=set()
+ matched=coloured=counties=0;missing=set()
  for e in events:
-  if e.get("category")!="gaa":continue
+  if e.get("category")!="gaa" or "club" not in e.get("competition","").lower():continue
   names=re.split(r"\s+(?:vs\.?|v\.?|versus)\s+",e.get("name",""),flags=re.I)
   if len(names)!=2:continue
-  logos=[]
+  logos=[];colours=[];county_names=[]
   for name in names:
    info=clubs.get(aliases.get(name.strip().casefold(),"")) or {}
+   # Ambiguous club names are scoped to this verified fixture pair, not every county.
+   if info.get("fixture_ids") and e.get("id") not in info["fixture_ids"]:info={}
    asset=info.get("asset","")
    if asset and re.fullmatch(r"assets/gaa/[a-z0-9_-]+\.(?:png|webp|svg)",asset) and (ROOT/asset).is_file():
     logos.append(asset);matched+=1
    else:logos.append("");missing.add(name)
+   palette=info.get("colours",[])
+   valid=bool(palette and len(palette)<=3 and all(isinstance(c,str) and re.fullmatch(r"#[0-9a-fA-F]{6}",c) for c in palette))
+   colours.append(palette if valid else [])
+   county_names.append(info.get("county",""))
+   coloured+=int(valid);counties+=int(bool(county_names[-1]))
   e["team_logos"]=logos
- return {"matched_team_appearances":matched,"missing_clubs":sorted(missing)}
+  e["team_colours"]=colours
+  e["team_counties"]=county_names
+ return {"matched_team_appearances":matched,"colour_team_appearances":coloured,"county_team_appearances":counties,"missing_clubs":sorted(missing)}
+
+def attach_verified_overtime(events):
+ """Explicit, dated historical OT facts, guarded by exact event identity and score."""
+ path=ROOT/"data"/"nfl-result-overrides.json"
+ if not path.exists():return
+ rows=json.loads(path.read_text())
+ for e in events:
+  row=rows.get(e.get("id"),{})
+  if (e.get("category")=="football-nfl" and e.get("completed") is True
+      and e.get("name")==row.get("name") and e.get("start","")[:10]==row.get("date")
+      and e.get("result")==row.get("result") and row.get("overtime") is True):
+   e["overtime"]=True
+   for url in row["sources"]:
+    source={"provider":"verified-nfl-result","url":url,"field":"overtime","checked_at":row["checked_at"]}
+    if source not in e.setdefault("sources",[]):e["sources"].append(source)
+
+def retain_final_scores(events, previous, days):
+ """An incomplete/empty later response must not erase a last verified final.
+ Explicit cancellation/postponement and new valid final score always take precedence.
+ """
+ by_id={e["id"]:e for e in events}
+ retained=[]
+ for old in previous:
+  if old.get("category") not in LEAGUES or old.get("completed") is not True or not old.get("result"):continue
+  try:
+   if dt.datetime.fromisoformat(old["start"]).astimezone(TZ).date() not in days:continue
+  except (ValueError,TypeError,KeyError):continue
+  cur=by_id.get(old["id"])
+  if cur is not None:
+   if cur.get("name")!=old.get("name") or cur.get("start")!=old.get("start"):continue
+   if re.search(r"postpon|cancel|abandon|suspend",str(cur.get("match_status","")),re.I):continue
+   if cur.get("completed") is True and cur.get("result"):continue
+   for source in old.get("sources",[]):
+    if source not in cur.setdefault("sources",[]):cur["sources"].append(source)
+   for k in ("result","completed","overtime"):
+    if k in old:cur[k]=old[k]
+   cur.pop("live",None);cur.pop("live_score",None)
+  else:
+   if any(e.get("category")==old.get("category") and e.get("name")==old.get("name") and e.get("start")==old.get("start") for e in events):continue
+   cur=dict(old);events.append(cur)
+  cur["data_warning"]="Last confirmed final retained; latest response omitted the result"
+  cur["previous_verification"]=cur.get("verification")
+  cur["verification"]="stale-source-fallback"
+  retained.append(old["id"])
+ return retained
 
 def verified_golf_coverage(days):
  """Dated broadcast sessions; coverage start is NOT a tournament tee time."""
@@ -675,6 +743,10 @@ def main():
   raise SystemExit("All sources failed; preserving previously published fixtures")
  carried=preserve_failed_source_fixtures(events,health,days)
  events=list({e["id"]:e for e in events}.values())  # ESPN US/Irish date overlap must not duplicate events
+ try: previous=json.loads((ROOT/"data"/"events.json").read_text()).get("events",[])
+ except (OSError,ValueError,TypeError):previous=[]
+ retained_scores=retain_final_scores(events,previous,days)
+ attach_verified_overtime(events)
  tv=attach_tv(events,days)
  premier_league_tv_health=attach_premier_league_tv(events,days)
  broadcaster_tv_health=attach_broadcaster_tv(events)
@@ -701,6 +773,7 @@ def main():
   "failed_sources":dict(Counter(h["source"] for h in health if h["status"]=="error")),
   "failed_source_dates":[{"source":h["source"],"date":h["date"],"message":h.get("message","")} for h in health if h["status"]=="error"],
   "carried_forward_fixtures":carried,
+  "retained_final_scores":retained_scores,
   "source_reliability":source_reliability,
   "retirement_candidates":[name for name,record in source_reliability.items() if record["retirement_candidate"]],
   "gaa_crest_source":gaa_crest_health,

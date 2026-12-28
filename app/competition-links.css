@@ -136,3 +136,13 @@
 .fixture-finished .compact-meta span,.fixture-finished .kickoff small{color:#c6f9a9;font-weight:700}
 .fixture-finished .compact-meta strong{color:#d7e3ed}
 @media(max-width:650px){.darts-fixture-matchup{flex-basis:100%;font-size:14px;gap:7px;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr)}.fixture-final-score{font-size:15px;padding:4px 8px}}
+
+/* Club colours are a simple swatch, not an imitation crest. */
+.gaa-club-name{display:flex;flex-direction:column;min-width:0}
+.gaa-county{font-size:.77em;font-weight:600;color:#b5cbd7;line-height:1.2}
+.gaa-colours{border:1px solid #a8b7c3!important;border-radius:50%;box-shadow:0 0 0 1px #0e2330}
+.gaa-mobile-team{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.gaa-mobile-team img,.gaa-mobile-team .gaa-crest-fallback{width:30px;height:30px;object-fit:contain;display:grid;place-items:center;border-radius:50%;font-size:9px}
+.team-score-match .fixture-final-score,.team-fixture-matchup .fixture-final-score{white-space:normal;text-align:center;line-height:1.15}
+
+@media(max-width:650px){.team-fixture-matchup{grid-template-columns:minmax(0,1fr) 76px minmax(0,1fr)}}

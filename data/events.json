@@ -7369,13 +7369,26 @@
           "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "field": "start_time",
           "checked_at": "2026-12-22"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.clevelandbrowns.com/news/ravens-23-browns-20-final-score-stats-game-recap",
+          "field": "overtime",
+          "checked_at": "2026-12-28"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://cmg-cmg-rd-20052-prod.cdn.arcpublishing.com/sports/ravens-blow-another/BES57MS52M2H5L6LCV5FIC5R2U/",
+          "field": "overtime",
+          "checked_at": "2026-12-28"
         }
       ],
       "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "23 \u2013 20"
+      "result": "23 \u2013 20",
+      "overtime": true
     },
     {
       "id": "soccer-bel.1-401878900",
@@ -10071,6 +10084,57 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
+      "id": "verified-gaa-20270102-naomh-padraig-uisce-chaoin-vs-milltown",
+      "category": "gaa",
+      "sport": "GAA",
+      "competition": "All-Ireland Intermediate Club Football",
+      "name": "Naomh P\u00e1draig Uisce Chaoin vs Milltown",
+      "start": "2027-01-02T14:00:00+00:00",
+      "start_source": "https://kildaregaa.ie/clubs/milltown/",
+      "channel": "Sp\u00f3rt TG4 YouTube",
+      "sources": [
+        {
+          "provider": "gaa-county-official",
+          "url": "https://kildaregaa.ie/clubs/milltown/",
+          "field": "start_time"
+        },
+        {
+          "provider": "hoganstand",
+          "url": "https://www.hoganstand.com/County/Wexford/Article/Index/342709",
+          "field": "start_time"
+        },
+        {
+          "provider": "gaa-county-official",
+          "url": "https://kildaregaa.ie/clubs/milltown/",
+          "field": "channel"
+        }
+      ],
+      "detail": "P\u00e1irc Grattan, Inniskeen",
+      "checked_at": "2026-12-28",
+      "tv_source": "https://kildaregaa.ie/clubs/milltown/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-02T14:00:00+00:00",
+      "verification": "cross-referenced",
+      "team_logos": [
+        "",
+        ""
+      ],
+      "team_colours": [
+        [
+          "#13264e",
+          "#ffcb26"
+        ],
+        [
+          "#188041",
+          "#c92435"
+        ]
+      ],
+      "team_counties": [
+        "Donegal",
+        "Kildare"
+      ]
+    },
+    {
       "id": "verified-gaa-20270102-uibh-laoire-vs-caherlistrane",
       "category": "gaa",
       "sport": "GAA",
@@ -10105,6 +10169,20 @@
       "team_logos": [
         "",
         ""
+      ],
+      "team_colours": [
+        [
+          "#c92435",
+          "#ffffff"
+        ],
+        [
+          "#ffffff",
+          "#185ab5"
+        ]
+      ],
+      "team_counties": [
+        "Cork",
+        "Galway"
       ]
     },
     {
@@ -10142,6 +10220,21 @@
       "team_logos": [
         "",
         ""
+      ],
+      "team_colours": [
+        [
+          "#111111",
+          "#ffb900"
+        ],
+        [
+          "#168740",
+          "#eec235",
+          "#111111"
+        ]
+      ],
+      "team_counties": [
+        "Cork",
+        "Mayo"
       ]
     },
     {
@@ -10398,6 +10491,57 @@
       "checked_at": "2026-12-22",
       "start_time": "2027-01-02T15:00:00+00:00",
       "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-gaa-20270102-curraha-vs-drumhowan",
+      "category": "gaa",
+      "sport": "GAA",
+      "competition": "All-Ireland Junior Club Football",
+      "name": "Curraha vs Drumhowan",
+      "start": "2027-01-02T15:00:00+00:00",
+      "start_source": "https://meath.gaa.ie/clubs/curraha/",
+      "channel": "Sp\u00f3rt TG4 YouTube",
+      "sources": [
+        {
+          "provider": "gaa-county-official",
+          "url": "https://meath.gaa.ie/clubs/curraha/",
+          "field": "start_time"
+        },
+        {
+          "provider": "hoganstand",
+          "url": "https://www.hoganstand.com/County/Wexford/Article/Index/342709",
+          "field": "start_time"
+        },
+        {
+          "provider": "gaa-county-official",
+          "url": "https://meath.gaa.ie/clubs/curraha/",
+          "field": "channel"
+        }
+      ],
+      "detail": "P\u00e1irc Esler, Newry",
+      "checked_at": "2026-12-28",
+      "tv_source": "https://meath.gaa.ie/clubs/curraha/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-02T15:00:00+00:00",
+      "verification": "cross-referenced",
+      "team_logos": [
+        "",
+        ""
+      ],
+      "team_colours": [
+        [
+          "#188041",
+          "#ffcb26"
+        ],
+        [
+          "#ffcb26",
+          "#185ab5"
+        ]
+      ],
+      "team_counties": [
+        "Meath",
+        "Monaghan"
+      ]
     },
     {
       "id": "verified-rugby-premiership-20270102-saracens-vs-bath",
@@ -11225,6 +11369,20 @@
       "team_logos": [
         "",
         ""
+      ],
+      "team_colours": [
+        [
+          "#187442",
+          "#111111"
+        ],
+        [
+          "#2164bd",
+          "#13264e"
+        ]
+      ],
+      "team_counties": [
+        "Cork",
+        "Galway"
       ]
     },
     {
@@ -11477,6 +11635,20 @@
       "team_logos": [
         "",
         ""
+      ],
+      "team_colours": [
+        [
+          "#111111",
+          "#ffb900"
+        ],
+        [
+          "#c92435",
+          "#ffffff"
+        ]
+      ],
+      "team_counties": [
+        "Armagh",
+        "Dublin"
       ]
     },
     {
@@ -12063,5 +12235,6 @@
       "result": null
     }
   ],
-  "dartsResultsUpdated": "2026-12-28T01:35:17.848942+00:00"
+  "dartsResultsUpdated": "2026-12-28T01:35:17.848942+00:00",
+  "dataRevision": "2026-12-28-gaa-nfl"
 }
