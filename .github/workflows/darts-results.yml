@@ -20,7 +20,7 @@ on:
         description: 'Remaining bounded checks after this run'
         required: false
         type: number
-        default: 0
+        default: 18
 permissions:
   contents: write
   actions: write
@@ -47,9 +47,9 @@ jobs:
         env:
           REQUESTED: ${{ inputs.followups }}
         run: |
-          budget=2
+          budget=18
           if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
-            case "$REQUESTED" in 1|2) budget="$REQUESTED";; *) budget=0;; esac
+            if [[ "$REQUESTED" =~ ^([0-9]|1[0-8])$ ]]; then budget="$REQUESTED"; else budget=0; fi
           fi
           echo "value=$budget" >> "$GITHUB_OUTPUT"
       - name: Refresh confirmed results for active darts fixtures
@@ -81,7 +81,7 @@ jobs:
           fi
 
   follow-up:
-    # Cron can be delayed/dropped. Two bounded dispatches keep active checks
+    # Cron can be delayed/dropped. Up to 18 bounded dispatches keep active checks
     # going after an initial run. Sleep WITHOUT the shared fixture-write lock.
     needs: refresh
     if: needs.refresh.outputs.follow_up == 'true' && needs.refresh.outputs.budget != '0'
@@ -99,6 +99,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BUDGET: ${{ needs.refresh.outputs.budget }}
         run: |
-          case "$BUDGET" in 1|2) ;; *) exit 0;; esac
+          [[ "$BUDGET" =~ ^([1-9]|1[0-8])$ ]] || exit 0
           sleep 600
           gh workflow run darts-results.yml --repo "$GITHUB_REPOSITORY" --ref main -f followups="$((BUDGET - 1))"

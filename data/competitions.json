@@ -4637,7 +4637,7 @@
   "darts": {
     "name": "PDC World Championship",
     "season": "2026/27",
-    "checkedAt": "2026-12-28T16:21:36.109796+00:00",
+    "checkedAt": "2026-12-28T22:22:33.356Z",
     "source": "PDC official draw; Dave.Sport results",
     "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
     "matches": [
@@ -6210,6 +6210,54 @@
             "field": "final_score"
           }
         ]
+      },
+      {
+        "players": [
+          "Ross Smith",
+          "Niels Zonneveld"
+        ],
+        "scores": [
+          4,
+          1
+        ],
+        "source": "https://nos.nl/liveblog/2645619-humphries-in-actie-tegen-edhouse-straks-van-veen-tegen-gurney-zonneveld-uitgeschakeld",
+        "sources": [
+          {
+            "provider": "nos",
+            "url": "https://nos.nl/liveblog/2645619-humphries-in-actie-tegen-edhouse-straks-van-veen-tegen-gurney-zonneveld-uitgeschakeld",
+            "field": "final_score"
+          },
+          {
+            "provider": "omroep-brabant",
+            "url": "https://www.mediafm.nl/artikel/zonneveld-op-wk-darts-onderuit-tegen-als-zevende-geplaatste-smith-6dba2099",
+            "field": "final_score"
+          }
+        ],
+        "checked_at": "2026-12-28T22:22:33.356Z"
+      },
+      {
+        "players": [
+          "Luke Humphries",
+          "Ritchie Edhouse"
+        ],
+        "scores": [
+          4,
+          0
+        ],
+        "source": "https://www.thesun.co.uk/sport/41497382/world-darts-championship-live-results-self-anderson-humphries-latest/",
+        "sources": [
+          {
+            "provider": "the-sun",
+            "url": "https://www.thesun.co.uk/sport/41497382/world-darts-championship-live-results-self-anderson-humphries-latest/",
+            "field": "final_score"
+          },
+          {
+            "provider": "wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+            "field": "final_score"
+          }
+        ],
+        "checked_at": "2026-12-28T22:22:33.356Z"
       }
     ]
   }

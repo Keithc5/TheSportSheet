@@ -4029,7 +4029,29 @@
       "match_order": 1,
       "session_match_count": 3,
       "start_time": "2026-12-28T19:15:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "4 – 1",
+      "result_scores": [
+        4,
+        1
+      ],
+      "result_winner": "Ross Smith",
+      "result_source": "https://nos.nl/liveblog/2645619-humphries-in-actie-tegen-edhouse-straks-van-veen-tegen-gurney-zonneveld-uitgeschakeld",
+      "result_verification": "bracket-validated-final",
+      "result_sources": [
+        {
+          "provider": "nos",
+          "url": "https://nos.nl/liveblog/2645619-humphries-in-actie-tegen-edhouse-straks-van-veen-tegen-gurney-zonneveld-uitgeschakeld",
+          "field": "final_score"
+        },
+        {
+          "provider": "omroep-brabant",
+          "url": "https://www.mediafm.nl/artikel/zonneveld-op-wk-darts-onderuit-tegen-als-zevende-geplaatste-smith-6dba2099",
+          "field": "final_score"
+        }
+      ],
+      "result_checked_at": "2026-12-28T22:22:33.356Z"
     },
     {
       "id": "soccer-por.1-401885352",
@@ -4109,7 +4131,29 @@
       "match_order": 2,
       "session_match_count": 3,
       "start_time": "2026-12-28T20:45:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "4 – 0",
+      "result_scores": [
+        4,
+        0
+      ],
+      "result_winner": "Luke Humphries",
+      "result_source": "https://www.thesun.co.uk/sport/41497382/world-darts-championship-live-results-self-anderson-humphries-latest/",
+      "result_verification": "bracket-validated-final",
+      "result_sources": [
+        {
+          "provider": "the-sun",
+          "url": "https://www.thesun.co.uk/sport/41497382/world-darts-championship-live-results-self-anderson-humphries-latest/",
+          "field": "final_score"
+        },
+        {
+          "provider": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+          "field": "final_score"
+        }
+      ],
+      "result_checked_at": "2026-12-28T22:22:33.356Z"
     },
     {
       "id": "verified-darts-20261228-r3-pm-3",
@@ -10466,5 +10510,6 @@
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     }
-  ]
+  ],
+  "dartsResultsUpdated": "2026-12-28T22:22:33.356Z"
 }
