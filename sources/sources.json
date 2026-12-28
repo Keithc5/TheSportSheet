@@ -863,6 +863,59 @@
       "automation": "not-implemented",
       "notes": "Key required; check league coverage and terms before enabling.",
       "last_checked": "2026-12-28"
+    },
+    {
+      "id": "alexandra-palace-worlds-order",
+      "name": "Alexandra Palace World Championship venue schedule",
+      "url": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+      "type": "website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "named_session_order"
+      ],
+      "status": "candidate",
+      "automation": "implemented-runtime-unverified",
+      "notes": "28 Dec 2026 manual inspection: explicit three-cell date/time/round tables; Dec 29 PM lists only one named match plus placeholders and Dec 30 sessions have no named lineup. Parser requires full bracket-confirmed session and exact table date; robots checked at runtime. Do not equate complete past sessions with current full coverage.",
+      "last_checked": "2026-12-28",
+      "code": "pdc_order.py"
+    },
+    {
+      "id": "masters-2027-round-one-manual",
+      "name": "Masters first-round verified schedules",
+      "url": "https://www.totallysnookered.com/sport/snooker/tournaments/masters/what-is-the-full-draw-and-round-one-match-schedule-for-the-2027-masters-snooker-9489153",
+      "type": "website",
+      "sports": [
+        "Snooker"
+      ],
+      "data": [
+        "fixtures",
+        "start_times"
+      ],
+      "status": "used-once",
+      "automation": "manual",
+      "notes": "Eight named round-one pairs and exact UTC session times corroborated with https://about.snooker.org/res/index.asp?template=24. WST match centre renders client-side; no automated API permission assumed. TNT rights in Ireland confirmed by official WST announcement but specific channels pending.",
+      "last_checked": "2026-12-28",
+      "code": "data/snooker-verified-fixtures.json"
+    },
+    {
+      "id": "tgl-2027-live-coverage",
+      "name": "Sky Sports TGL live programme listings",
+      "url": "https://www.skysports.com/watch/golf-on-sky",
+      "type": "website",
+      "sports": [
+        "Golf"
+      ],
+      "data": [
+        "coverage_start_times",
+        "irish_tv_channels"
+      ],
+      "status": "used-once",
+      "automation": "manual",
+      "notes": "Jan 3 and Jan 10 live programmes corroborated with Irish schedule https://compound.ie/sport/golf/tgl-2027-prize-money-pay-schedule/ and independent event times. Jan 6 17:00 listing is not live event kickoff (02:00); excluded rather than treat as live. Broader recurring collection still outstanding.",
+      "last_checked": "2026-12-28",
+      "code": "data/golf-tv-sessions.json"
     }
   ]
 }

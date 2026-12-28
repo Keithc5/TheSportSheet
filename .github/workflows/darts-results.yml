@@ -7,6 +7,7 @@ on:
     paths:
       - '*.py'
       - 'data/verified-fixtures.json'
+      - 'data/snooker-verified-fixtures.json'
       - 'data/expected-fixtures.json'
       - 'data/darts-draw-seed.json'
       - 'data/official-f1-sessions.json'

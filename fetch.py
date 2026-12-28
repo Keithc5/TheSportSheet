@@ -504,14 +504,19 @@ def verified_golf_coverage(days):
     "watch_url":item.get("watch_url",""),"streaming_note":item.get("streaming_note",""),
     "sources":[{"provider":"dated-golf-broadcast","url":item["source"],"field":"coverage_time"}],
     "verification":"coverage-only","detail":"TV coverage, not tee time"})
+   if item.get("secondary_source","").startswith("https://"):
+    rows[-1]["sources"].append({"provider":"irish-golf-guide","url":item["secondary_source"],"field":"coverage_time","checked_at":item.get("checked_at")})
+   if item.get("event_time_source","").startswith("https://"):
+    rows[-1]["sources"].append({"provider":"independent-event-time","url":item["event_time_source"],"field":"live_event_time_reference","checked_at":item.get("checked_at")})
   except (KeyError,ValueError,TypeError):continue
  return rows
 
 def curated_fixtures(days):
  """Load dated, source-attributed verified fixtures; never invent future matches."""
- path=ROOT/"data"/"verified-fixtures.json"
- if not path.exists(): return [],[]
- rows=json.loads(path.read_text())
+ rows=[]
+ for filename in ("verified-fixtures.json","snooker-verified-fixtures.json"):
+  path=ROOT/"data"/filename
+  if path.exists():rows.extend(json.loads(path.read_text()))
  result=[];issues=[]
  for row in rows:
   try:
