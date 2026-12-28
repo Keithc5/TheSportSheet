@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T23:32:09.065994+00:00",
+  "checked_at": "2026-12-28T23:34:52.625530+00:00",
   "checks": {
     "football/2026-12-27": {
       "matched": 8,
@@ -116,13 +116,13 @@
       "conflicts": []
     },
     "irish_tv": {
-      "status": "ok",
+      "status": "empty-or-unparsed",
       "source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
       "secondary_source": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
-      "matched": 7,
-      "updated_channels": 1,
+      "matched": 0,
+      "updated_channels": 0,
       "conflicts": [],
-      "irish_rows": 14,
+      "irish_rows": 0,
       "broadcaster_rows": 10
     },
     "gaa": {
@@ -132,6 +132,16 @@
       "targets": 6,
       "date_sections": 3,
       "conflicts": []
+    },
+    "f1": {
+      "status": "empty-or-unparsed",
+      "source": "https://api.jolpi.ca/ergast/f1",
+      "matched": 0,
+      "source_rows": 0,
+      "conflicts": [],
+      "errors": [],
+      "attribution": "Jolpica F1 • CC BY-NC-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
   }
 }
