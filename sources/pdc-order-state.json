@@ -1,6 +1,219 @@
 {
-  "status": "degraded",
-  "message": "No complete named sessions parsed (date headings: 0, session headings: 0); retain verified order",
-  "last_attempt": "2026-12-28T23:28:16.861116+00:00",
-  "parser_version": 2
+  "status": "partial-venue",
+  "last_attempt": "2026-12-28T23:52:04.843326+00:00",
+  "parser_version": 3,
+  "venue_last_attempt": "2026-12-28T23:52:04.843326+00:00",
+  "rows": [
+    {
+      "players": [
+        "Adam Gawlas",
+        "Jermaine Wattimena"
+      ],
+      "round": 3,
+      "slot": 6,
+      "session_start": "2026-12-27T12:30:00+00:00",
+      "match_order": 1,
+      "session_match_count": 3,
+      "start": "2026-12-27T12:45:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Cor Dekker",
+        "Kevin Doets"
+      ],
+      "round": 3,
+      "slot": 2,
+      "session_start": "2026-12-27T12:30:00+00:00",
+      "match_order": 2,
+      "session_match_count": 3,
+      "start": "2026-12-27T14:15:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Callan Rydz",
+        "Rob Cross"
+      ],
+      "round": 3,
+      "slot": 4,
+      "session_start": "2026-12-27T12:30:00+00:00",
+      "match_order": 3,
+      "session_match_count": 3,
+      "start": "2026-12-27T15:45:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Martin Schindler",
+        "Krzysztof Ratajski"
+      ],
+      "round": 3,
+      "slot": 8,
+      "session_start": "2026-12-27T19:00:00+00:00",
+      "match_order": 1,
+      "session_match_count": 3,
+      "start": "2026-12-27T19:15:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Beau Greaves",
+        "Jack Drayton"
+      ],
+      "round": 3,
+      "slot": 3,
+      "session_start": "2026-12-27T19:00:00+00:00",
+      "match_order": 2,
+      "session_match_count": 3,
+      "start": "2026-12-27T20:45:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Luke Littler",
+        "Scott Williams"
+      ],
+      "round": 3,
+      "slot": 1,
+      "session_start": "2026-12-27T19:00:00+00:00",
+      "match_order": 3,
+      "session_match_count": 3,
+      "start": "2026-12-27T22:15:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Alan Soutar",
+        "Niko Springer"
+      ],
+      "round": 3,
+      "slot": 13,
+      "session_start": "2026-12-28T12:30:00+00:00",
+      "match_order": 1,
+      "session_match_count": 3,
+      "start": "2026-12-28T12:45:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Archie Self",
+        "Andrew Gilding"
+      ],
+      "round": 3,
+      "slot": 7,
+      "session_start": "2026-12-28T12:30:00+00:00",
+      "match_order": 2,
+      "session_match_count": 3,
+      "start": "2026-12-28T14:15:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Justin Hood",
+        "Gary Anderson"
+      ],
+      "round": 3,
+      "slot": 10,
+      "session_start": "2026-12-28T12:30:00+00:00",
+      "match_order": 3,
+      "session_match_count": 3,
+      "start": "2026-12-28T15:45:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Ross Smith",
+        "Niels Zonneveld"
+      ],
+      "round": 3,
+      "slot": 11,
+      "session_start": "2026-12-28T19:00:00+00:00",
+      "match_order": 1,
+      "session_match_count": 3,
+      "start": "2026-12-28T19:15:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Luke Humphries",
+        "Ritchie Edhouse"
+      ],
+      "round": 3,
+      "slot": 5,
+      "session_start": "2026-12-28T19:00:00+00:00",
+      "match_order": 2,
+      "session_match_count": 3,
+      "start": "2026-12-28T20:45:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Gian van Veen",
+        "Daryl Gurney"
+      ],
+      "round": 3,
+      "slot": 9,
+      "session_start": "2026-12-28T19:00:00+00:00",
+      "match_order": 3,
+      "session_match_count": 3,
+      "start": "2026-12-28T22:15:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Cam Crabtree",
+        "Man Lok Leung"
+      ],
+      "round": 3,
+      "slot": 14,
+      "session_start": "2026-12-29T12:30:00+00:00",
+      "match_order": 1,
+      "session_match_count": 3,
+      "start": "2026-12-29T12:45:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Max Hopp",
+        "Dave Chisnall"
+      ],
+      "round": 3,
+      "slot": 16,
+      "session_start": "2026-12-29T12:30:00+00:00",
+      "match_order": 2,
+      "session_match_count": 3,
+      "start": "2026-12-29T14:15:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    },
+    {
+      "players": [
+        "Stephen Bunting",
+        "Raymond van Barneveld"
+      ],
+      "round": 3,
+      "slot": 12,
+      "session_start": "2026-12-29T12:30:00+00:00",
+      "match_order": 3,
+      "session_match_count": 3,
+      "start": "2026-12-29T15:45:00+00:00",
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    }
+  ],
+  "last_success": "2026-12-28T23:52:04.843326+00:00",
+  "last_successful_sources": [
+    "venue"
+  ],
+  "attempts": {
+    "pdc": {
+      "status": "empty-or-unparsed",
+      "rows": 0,
+      "source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info"
+    },
+    "venue": {
+      "status": "ok",
+      "rows": 15,
+      "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T23:34:52.625530+00:00",
+  "checked_at": "2026-12-28T23:52:04.826813+00:00",
   "checks": {
     "football/2026-12-27": {
       "matched": 8,
@@ -116,13 +116,13 @@
       "conflicts": []
     },
     "irish_tv": {
-      "status": "empty-or-unparsed",
+      "status": "ok",
       "source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
       "secondary_source": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
-      "matched": 0,
-      "updated_channels": 0,
+      "matched": 7,
+      "updated_channels": 1,
       "conflicts": [],
-      "irish_rows": 0,
+      "irish_rows": 14,
       "broadcaster_rows": 10
     },
     "gaa": {

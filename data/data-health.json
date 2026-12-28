@@ -1,6 +1,6 @@
 {
   "independent_audit": {
-    "checked_at": "2026-12-28T23:34:52.625530+00:00",
+    "checked_at": "2026-12-28T23:52:04.826813+00:00",
     "checks": {
       "football/2026-12-27": {
         "matched": 8,
@@ -117,13 +117,13 @@
         "conflicts": []
       },
       "irish_tv": {
-        "status": "empty-or-unparsed",
+        "status": "ok",
         "source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
         "secondary_source": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
-        "matched": 0,
-        "updated_channels": 0,
+        "matched": 7,
+        "updated_channels": 1,
         "conflicts": [],
-        "irish_rows": 0,
+        "irish_rows": 14,
         "broadcaster_rows": 10
       },
       "gaa": {
@@ -146,10 +146,10 @@
       }
     }
   },
-  "updated": "2026-12-28T23:34:52.625530+00:00",
-  "fixture_snapshot": "2026-12-28T23:35:01.742698+00:00",
-  "last_full_check": "2026-12-28T23:34:52.625530+00:00",
-  "last_full_attempt": "2026-12-28T23:34:52.625530+00:00",
+  "updated": "2026-12-28T23:52:04.826813+00:00",
+  "fixture_snapshot": "2026-12-28T23:52:15.166985+00:00",
+  "last_full_check": "2026-12-28T23:52:04.826813+00:00",
+  "last_full_attempt": "2026-12-28T23:52:04.826813+00:00",
   "last_incremental_check": "2026-12-28T23:15:11.387651+00:00",
   "sports": {
     "Football": {
@@ -235,11 +235,13 @@
       "result_collection": "official public fallback; coverage unverified"
     },
     "Golf": {
-      "fixtures": 0,
+      "fixtures": 2,
       "finals": 0,
       "unresolved": [],
       "tv_unconfirmed": 0,
-      "categories": [],
+      "categories": [
+        "golf-tgl"
+      ],
       "independently_checked_categories": 0,
       "last_score_check": null,
       "failed_sources": [],
@@ -259,11 +261,13 @@
       "result_collection": "automatic classification source; race-window coverage unverified"
     },
     "Snooker": {
-      "fixtures": 0,
+      "fixtures": 2,
       "finals": 0,
       "unresolved": [],
       "tv_unconfirmed": 0,
-      "categories": [],
+      "categories": [
+        "snooker-masters"
+      ],
       "independently_checked_categories": 0,
       "last_score_check": null,
       "failed_sources": [],
@@ -271,7 +275,7 @@
       "result_collection": "manual/verified only"
     }
   },
-  "pdc_order_status": "degraded",
+  "pdc_order_status": "partial-venue",
   "darts_result_status": "ok",
   "rugby_fallback": {},
   "fixture_requests_failed": 0,
