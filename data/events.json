@@ -737,9 +737,21 @@
         1
       ],
       "result_winner": "Niko Springer",
-      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_source": "https://www.pdc.tv/matches/518601",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-28T11:50:56+00:00"
+      "result_checked_at": "2026-12-28T13:50:00+00:00",
+      "result_sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://www.pdc.tv/matches/518601",
+          "field": "final_score"
+        },
+        {
+          "provider": "independent",
+          "url": "https://darters.org/en/news/2026-12-23-springer-beats-arihara",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "verified-darts-20261223-r2-am-2",
@@ -851,9 +863,21 @@
         3
       ],
       "result_winner": "Alan Soutar",
-      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_source": "https://www.pdc.tv/matches/518600",
       "result_verification": "bracket-validated-final",
-      "result_checked_at": "2026-12-28T11:50:56+00:00"
+      "result_checked_at": "2026-12-28T13:50:00+00:00",
+      "result_sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://www.pdc.tv/matches/518600",
+          "field": "final_score"
+        },
+        {
+          "provider": "independent",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "verified-darts-20261223-r2-am-4",
@@ -3722,7 +3746,29 @@
       "match_order": 1,
       "session_match_count": 3,
       "start_time": "2026-12-28T12:45:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "4 \u2013 1",
+      "result_scores": [
+        4,
+        1
+      ],
+      "result_winner": "Alan Soutar",
+      "result_source": "https://www.pdc-europe.tv/darts-wm",
+      "result_verification": "bracket-validated-final",
+      "result_sources": [
+        {
+          "provider": "pdc-europe",
+          "url": "https://www.pdc-europe.tv/darts-wm",
+          "field": "final_score"
+        },
+        {
+          "provider": "independent",
+          "url": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-32/alan-soutar-vs-niko-springer-104659",
+          "field": "final_score"
+        }
+      ],
+      "result_checked_at": "2026-12-28T13:50:00+00:00"
     },
     {
       "id": "verified-darts-20261228-r3-am-2",
@@ -8933,5 +8979,6 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED"
     }
-  ]
+  ],
+  "dartsResultsUpdated": "2026-12-28T13:50:00+00:00"
 }

@@ -157,7 +157,7 @@ def fetch_one(item):
     "start_source":url,"sources":[{"provider":"espn","url":url,"field":"start_time"}],
     "verification":"single-source","detail":"","channel":"",
     "completed":completed,"result":result_text if completed else None,
-    **({"live":True,"live_score":result_text} if live else {}),
+    **({"live":True,"live_score":result_text,"score_checked_at":dt.datetime.now(dt.timezone.utc).isoformat()} if live and result_text else {}),
     **({"overtime":True} if category=="football-nfl" and completed and nfl_overtime(status) else {}),
     **({"match_status":state.get("name")} if state.get("name") else {}),
     **({"team_logos":team_logos,"competition_logo":league_logo} if category.startswith("soccer-") else {})})
@@ -432,7 +432,7 @@ def attach_verified_overtime(events):
   if re.search(r"postpon|cancel|abandon|suspend",str(e.get("match_status","")),re.I):continue
   if row.get("confirmed_final") is True:
    e.update(completed=True,result=row["result"],result_verification="cross-referenced-final",result_checked_at=row["checked_at"])
-   e.pop("live",None);e.pop("live_score",None)
+   e.pop("live",None);e.pop("live_score",None);e.pop("score_checked_at",None)
    if e.get("match_status"):e["match_status"]="STATUS_FINAL"
    for url in row["sources"]:
     source={"provider":"verified-nfl-result","url":url,"field":"result","checked_at":row["checked_at"]}
@@ -463,7 +463,7 @@ def retain_final_scores(events, previous, days):
     if source not in cur.setdefault("sources",[]):cur["sources"].append(source)
    for k in ("result","completed","overtime"):
     if k in old:cur[k]=old[k]
-   cur.pop("live",None);cur.pop("live_score",None)
+   cur.pop("live",None);cur.pop("live_score",None);cur.pop("score_checked_at",None)
   else:
    if any(e.get("category")==old.get("category") and e.get("name")==old.get("name") and e.get("start")==old.get("start") for e in events):continue
    cur=dict(old);events.append(cur)

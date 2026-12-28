@@ -146,3 +146,12 @@
 .team-score-match .fixture-final-score,.team-fixture-matchup .fixture-final-score{white-space:normal;text-align:center;line-height:1.15}
 
 @media(max-width:650px){.team-fixture-matchup{grid-template-columns:minmax(0,1fr) 76px minmax(0,1fr)}}
+
+/* Only explicitly live, recently checked scores pulse; stale scores stay readable. */
+.fixture-live-score{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;justify-self:center;gap:3px;color:#eef6ff;font-size:16px;line-height:1.15;font-variant-numeric:tabular-nums;text-align:center}
+.fixture-live-score strong{white-space:nowrap;font-weight:850}
+.fixture-live-status{font-size:10px;font-weight:800;line-height:1.15;color:#a8bed0}
+.fixture-live-status.is-live{color:#ff8585;letter-spacing:.04em}
+.fixture-live-status.is-live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff6767;margin-right:4px;animation:score-live-pulse 1.8s ease-in-out infinite}
+@keyframes score-live-pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.fixture-live-status.is-live::before{animation:none}}

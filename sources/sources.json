@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "purpose": "Research and operational inventory; candidate does not imply verified access, licensing or accuracy.",
   "status_definitions": {
     "working": "Confirmed successful recurring automated retrieval",
@@ -689,6 +689,76 @@
       "notes": "Round 2 match time estimates from CET converted to GMT; not guaranteed match times or proof of future official session allocation.",
       "last_checked": "2026-12-22",
       "code": "data/verified-fixtures.json; data/expected-fixtures.json"
+    },
+    {
+      "id": "pdc-europe-worlds-results",
+      "name": "PDC Europe World Championship order and results",
+      "url": "https://www.pdc-europe.tv/darts-wm",
+      "type": "official-website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "final_scores",
+        "fixture_order"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "28 Dec 2026 14:50 CET snapshot confirmed Soutar 4–1 Springer; page says results appear after each game, not live ticker. Automated access and cadence not validated.",
+      "last_checked": "2026-12-28",
+      "code": "data/darts-draw-seed.json"
+    },
+    {
+      "id": "dartscores-worlds-results",
+      "name": "Dartscores match reports",
+      "url": "https://dartscores.co.uk/live",
+      "type": "website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "final_scores",
+        "fixture_order"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "28 Dec checked FINISHED Soutar 4–1 Springer, independently cross-confirmed with PDC Europe. No recurring automated access or permission established.",
+      "last_checked": "2026-12-28",
+      "code": "data/darts-draw-seed.json"
+    },
+    {
+      "id": "darts-api-live-candidate",
+      "name": "DartsAPI documented live feed",
+      "url": "https://dartsapi.com",
+      "type": "api",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "live_scores"
+      ],
+      "status": "candidate",
+      "automation": "not-implemented",
+      "notes": "28 Dec public plan documentation: free key provides yesterday’s results; live access on paid plan. No key or approved spend; not integrated.",
+      "last_checked": "2026-12-28",
+      "code": null
+    },
+    {
+      "id": "dartstoday-embed",
+      "name": "DartsToday score widget",
+      "url": "https://dartstoday.eu/widget/",
+      "type": "widget",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "live_scores"
+      ],
+      "status": "blocked",
+      "automation": "not-implemented",
+      "notes": "28 Dec widget check: reported Soutar/Springer on stage (estimated) after independently confirmed 4–1 finish; no current score. Not suitable as authoritative source.",
+      "last_checked": "2026-12-28",
+      "code": null
     }
   ]
 }
