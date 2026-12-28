@@ -17,6 +17,8 @@ jobs:
           python-version: '3.12'
       - name: Run offline collector regression tests
         run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Validate rugby score rendering
+        run: node tests/test_rugby_badges.js
       - name: Validate data files
         run: |
           python -m json.tool data/expected-fixtures.json >/dev/null

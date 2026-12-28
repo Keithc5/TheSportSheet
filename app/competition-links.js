@@ -88,7 +88,7 @@
    const marker=await response.json();return typeof marker.version!=='string'||marker.version!==version;
   }catch{return true}
  }
- function snapshotTime(d){return Math.max(0,Date.parse(d.updated)||0,Date.parse(d.dartsResultsUpdated)||0)}
+ function snapshotTime(d){return Math.max(0,Date.parse(d.updated)||0,Date.parse(d.dartsResultsUpdated)||0,Date.parse(d.dataRevision)||0)}
  function gaaMatch(e){
   if(e.category!=='gaa')return null;
   const names=String(e.name||'').split(/\s+(?:vs\.?|v\.?|versus)\s+/i);

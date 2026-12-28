@@ -1,4 +1,4 @@
-const CACHE='sport-sheet-pwa-v6';
+const CACHE='sport-sheet-pwa-v7';
 const root=new URL('./',self.location.href);
 const shell=['./','./index.html','./app/competition-links.js?v=11','./app/rugby-badges.js?v=1','./app/competition-links.css?v=11','./app/football-clock-180.png','./app/football-clock-192.png','./app/football-clock-512.png','./manifest.webmanifest'];
 const datasets=['data/events.json','data/competitions.json'];

@@ -312,18 +312,19 @@
     {
       "id": "espn-urc",
       "name": "ESPN URC",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/united-rugby-championship/scoreboard?dates={YYYYMMDD}&limit=250",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates={YYYYMMDD}&limit=250",
       "type": "api",
       "sports": [
         "ESPN URC"
       ],
       "data": [
         "fixtures",
-        "start_times"
+        "start_times",
+        "results"
       ],
       "status": "candidate",
       "automation": "implemented",
-      "notes": "Candidate; league identifier unverified",
+      "notes": "Corrected numeric identifier from SportsDataverse community documentation; runtime coverage still to verify.",
       "last_checked": null,
       "code": "fetch.py"
     },
@@ -341,7 +342,7 @@
       ],
       "status": "candidate",
       "automation": "implemented",
-      "notes": "Candidate; league identifier unverified",
+      "notes": "Named slug returns HTTP 400; excluded from fast polling until numeric competition identifier verified.",
       "last_checked": null,
       "code": "fetch.py"
     },
@@ -793,6 +794,75 @@
       "notes": "28 Dec audit: match table still blank for the two independently confirmed afternoon finishes in indexed snapshot; cannot rely on prompt results. Wikimedia documented API etiquette https://www.mediawiki.org/wiki/API:Etiquette supports respectful automated reads; do not activate without live validation.",
       "last_checked": "2026-12-28",
       "code": null
+    },
+    {
+      "id": "espn-rugby-numeric",
+      "name": "ESPN numeric rugby scoreboards",
+      "url": "https://py.sportsdataverse.org/docs/rugby/reference/site",
+      "type": "api",
+      "sports": [
+        "Rugby"
+      ],
+      "data": [
+        "fixtures",
+        "results"
+      ],
+      "status": "candidate",
+      "automation": "implemented",
+      "notes": "Public undocumented ESPN feed: 180659 Six Nations, 270557 URC, 267979 Premiership, 270559 Top 14, 271937 Champions Cup. Verify real responses and scores; no guarantee of coverage.",
+      "code": "fetch.py; score_results.py",
+      "last_checked": "2026-12-28"
+    },
+    {
+      "id": "foireann-open-data",
+      "name": "Foireann Open Data API",
+      "url": "https://gmssupport.zendesk.com/hc/en-gb/articles/14473705878812-Foireann-Open-Data-API-Getting-Started-and-Gaining-Access",
+      "type": "api",
+      "sports": [
+        "GAA"
+      ],
+      "data": [
+        "fixtures",
+        "results"
+      ],
+      "status": "candidate",
+      "automation": "not-implemented",
+      "notes": "Requires club administrator approval, scoped API key and compliance with terms; no credential available.",
+      "last_checked": "2026-12-28"
+    },
+    {
+      "id": "gaelicscore-licensed",
+      "name": "GaelicScore licensed data",
+      "url": "https://gaelicscore.ie/data-for-business",
+      "type": "api",
+      "sports": [
+        "GAA"
+      ],
+      "data": [
+        "fixtures",
+        "results"
+      ],
+      "status": "candidate",
+      "automation": "not-implemented",
+      "notes": "Licence and API key required for product integration; no commitment made.",
+      "last_checked": "2026-12-28"
+    },
+    {
+      "id": "api-sports-rugby",
+      "name": "API-Sports rugby",
+      "url": "https://api-sports.io/documentation/rugby/v1",
+      "type": "api",
+      "sports": [
+        "Rugby"
+      ],
+      "data": [
+        "fixtures",
+        "results"
+      ],
+      "status": "candidate",
+      "automation": "not-implemented",
+      "notes": "Key required; check league coverage and terms before enabling.",
+      "last_checked": "2026-12-28"
     }
   ]
 }

@@ -208,9 +208,9 @@ console.log('PASS: 40 distinct crests, exact aliases, rugby fallback, football i
 const vm=require('node:vm');
 const rootHtml=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
 const mobileHtml=fs.readFileSync(require('node:path').join(__dirname,'../app/index.html'),'utf8');
-const context=vm.createContext({window:{SportSheetRugbyBadges:api,SportSheetCompetitionLinks:{fixtureResult:e=>e.result,dartsFixtureMatchup:()=>'',resultBadge:()=>''}},esc,escapeHtml:esc,primaryTime:e=>e.start,coverageStart:()=>null,eventAge:()=>0,clock:()=> '19:45',primaryLabel:()=> 'Kick-off',broadcasterBadge:()=>'',golfWatchLinks:()=>'',favouriteButton:()=>'',nflMatchTeams:()=>null,nflTeamPanel:()=>'',soccerMatch:()=>null,gaaMatch:()=>null});
-const line=(html,name)=>html.split('\n').find(l=>l.startsWith('function '+name+'('));
-vm.runInContext(line(rootHtml,'rugbyTeamPanel')+'\n'+line(rootHtml,'renderCompactEvent')+'\n'+line(mobileHtml,'teamFixtureMatchup'),context);
+const context=vm.createContext({window:{SportSheetRugbyBadges:api,SportSheetCompetitionLinks:require('../app/competition-links.js')},esc,escapeHtml:esc,primaryTime:e=>e.start,coverageStart:()=>null,eventAge:()=>0,clock:()=> '19:45',primaryLabel:()=> 'Kick-off',broadcasterBadge:()=>'',golfWatchLinks:()=>'',favouriteButton:()=>'',nflMatchTeams:()=>null,nflTeamPanel:()=>'',soccerMatch:()=>null,gaaMatch:()=>null});
+const line=(html,name)=>{const start=html.indexOf('\nfunction '+name+'(');assert.ok(start>=0);const tail=html.slice(start+1);const next=tail.indexOf('\nfunction ');return next>=0?tail.slice(0,next):tail;};
+vm.runInContext(line(rootHtml,'rugbyTeamPanel').split('\n')[0]+'\n'+line(rootHtml,'renderCompactEvent').split('\n')[0]+'\n'+line(mobileHtml,'teamFixtureMatchup'),context);
 const example={category:'rugby-urc',sport:'Rugby',name:'Munster vs Leinster',start:'2026-12-27T19:45:00Z',completed:true,result:'21 – 17'};
 const rootRow=context.renderCompactEvent(example,Date.now()),mobileRow=context.teamFixtureMatchup(example,example.result);
 for(const row of [rootRow,mobileRow]){assert.match(row,/Munster-Rugby.svg/);assert.match(row,/Leinster.svg/);assert.match(row,/Final score 21 – 17/);assert.match(row,/Munster/);assert.match(row,/Leinster/);}

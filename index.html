@@ -546,7 +546,7 @@ async function loadEvents(){
   if(fixtureVersion===version&&events.length)return true;
   newestFixtureSnapshot=stamp;
   fixtureVersion=version;events=data.events;
-  document.getElementById('status').textContent=(data.updated?'Schedule updated: '+new Date(data.updated).toLocaleString('en-IE',{timeZone:'Europe/Dublin'}):'')+(data.dartsResultsUpdated?' · Darts results updated: '+new Date(data.dartsResultsUpdated).toLocaleString('en-IE',{timeZone:'Europe/Dublin'}):'');
+  document.getElementById('status').textContent=(data.updated?'Schedule updated: '+new Date(data.updated).toLocaleString('en-IE',{timeZone:'Europe/Dublin'}):'')+ (data.dataRevision?' · Scores updated: '+new Date(data.dataRevision).toLocaleString('en-IE',{timeZone:'Europe/Dublin'}):'')+(data.dartsResultsUpdated?' · Darts results updated: '+new Date(data.dartsResultsUpdated).toLocaleString('en-IE',{timeZone:'Europe/Dublin'}):'');
   if(activeView!=='competitions'){
    const groups=new Map([...document.querySelectorAll('#events details[data-group-key]')].map(g=>[g.dataset.groupKey,g.open]));
    const y=window.scrollY;render();

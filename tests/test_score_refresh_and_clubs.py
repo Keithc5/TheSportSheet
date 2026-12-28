@@ -85,6 +85,7 @@ const refresh=api.createScoreRefresh({load:async()=>{calls++;return !fail},event
  assert.equal(await api.shouldFetchSnapshot('marker',v,now,marker,now+300000),true);
  assert.equal(await api.shouldFetchSnapshot('marker','old',now,marker,now),true);
  assert.ok(api.snapshotTime({updated:'2026-12-27'})<api.snapshotTime({updated:'2026-12-28'}));
+ assert.equal(api.snapshotTime({updated:'2026-12-28T15:00:00Z',dataRevision:'2026-12-28T21:00:00Z'}),Date.parse('2026-12-28T21:00:00Z'));
  const teams=api.gaaMatch({category:'gaa',name:'A vs B',team_counties:['Galway','Cork'],team_colours:[['#ffffff','#123456'],[]]});
  assert.match(api.gaaMark(teams[0]),/linear-gradient/);
  assert.match(api.gaaName(teams[0]),/\(Galway\)/);

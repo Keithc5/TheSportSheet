@@ -16,6 +16,7 @@ from html.parser import HTMLParser
 from collections import Counter, defaultdict
 from zoneinfo import ZoneInfo
 from darts_results import apply_darts_results, load_draw
+from score_merge import same_match, attach_score
 
 ROOT = pathlib.Path(__file__).parent
 TZ = ZoneInfo("Europe/Dublin")
@@ -29,13 +30,13 @@ LEAGUES = {
  "soccer-fifa.world": ("soccer","fifa.world","Football","International"),
  "soccer-nations": ("soccer","uefa.nations","Football","UEFA Nations League"),
  "football-nfl": ("football","nfl","NFL","NFL"),
- "rugby": ("rugby","six-nations","Rugby","Six Nations"),
- "rugby-urc": ("rugby","united-rugby-championship","Rugby","URC"),
+ "rugby": ("rugby","180659","Rugby","Six Nations"),
+ "rugby-urc": ("rugby","270557","Rugby","URC"),
  "rugby-autumn": ("rugby","international","Rugby","International Rugby"),
  "rugby-nations": ("rugby","nations-championship","Rugby","Nations Championship"),
- "rugby-premiership": ("rugby","english-premiership","Rugby","Premiership Rugby"),
- "rugby-top14": ("rugby","french-top-14","Rugby","Top 14"),
- "rugby-champions": ("rugby","european-rugby-champions-cup","Rugby","Champions Cup"),
+ "rugby-premiership": ("rugby","267979","Rugby","Premiership Rugby"),
+ "rugby-top14": ("rugby","270559","Rugby","Top 14"),
+ "rugby-champions": ("rugby","271937","Rugby","Champions Cup"),
  "soccer-esp.1": ("soccer","esp.1","Football","La Liga"),
  "soccer-ger.1": ("soccer","ger.1","Football","Bundesliga"),
  "soccer-ita.1": ("soccer","ita.1","Football","Serie A"),
@@ -108,11 +109,12 @@ def fetch_one(item):
     break
    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, OSError, ValueError) as error:
     # Retrying a permanent 400/404 wastes requests and can amplify rate limiting.
-    if isinstance(error,urllib.error.HTTPError) and error.code in (400,401,403,404,410): raise
+    if isinstance(error,urllib.error.HTTPError) and error.code in (400,401,403,404,410,429,451): raise
     if attempt==2: raise
     time.sleep((0.5 * (2 ** attempt)) + random.uniform(0,0.25))
  except Exception as exc:
-  return [],{"source":category,"date":str(day),"status":"error","message":str(exc)[:180],"count":0}
+  return [],{"source":category,"date":str(day),"status":"error","message":str(exc)[:180],"count":0,
+             **({"retry_after":exc.headers.get("Retry-After")} if isinstance(exc,urllib.error.HTTPError) and exc.headers and exc.headers.get("Retry-After") else {})}
  result=[]
  for event in payload["events"]:
   try:
@@ -450,7 +452,7 @@ def retain_final_scores(events, previous, days):
  by_id={e["id"]:e for e in events}
  retained=[]
  for old in previous:
-  if old.get("category") not in LEAGUES or old.get("completed") is not True or not old.get("result"):continue
+  if old.get("category") not in set(LEAGUES)|{"gaa"} or old.get("completed") is not True or not old.get("result"):continue
   try:
    if dt.datetime.fromisoformat(old["start"]).astimezone(TZ).date() not in days:continue
   except (ValueError,TypeError,KeyError):continue
@@ -461,7 +463,7 @@ def retain_final_scores(events, previous, days):
    if cur.get("completed") is True and cur.get("result"):continue
    for source in old.get("sources",[]):
     if source not in cur.setdefault("sources",[]):cur["sources"].append(source)
-   for k in ("result","completed","overtime"):
+   for k in ("result","completed","overtime","result_source","result_sources","result_checked_at","result_verification","match_status"):
     if k in old:cur[k]=old[k]
    cur.pop("live",None);cur.pop("live_score",None);cur.pop("score_checked_at",None)
   else:
@@ -518,16 +520,13 @@ def curated_fixtures(days):
    issues.append({"record":str(row)[:100],"reason":str(exc)})
  return result,issues
 
-def merge_curated(events, curated):
+def merge_curated(events, curated, now=None):
  """Curated fixture takes precedence; remove same-day duplicate provider entries."""
  for row in curated:
-  day=dt.datetime.fromisoformat(row["start"]).astimezone(TZ).date()
-  pair={norm(t) for t in row["name"].split(" vs ")}
-  if len(pair)==2:
-   events[:]=[e for e in events if not (
-    e.get("category")==row["category"] and e.get("competition")==row["competition"] and
-    dt.datetime.fromisoformat(e["start"]).astimezone(TZ).date()==day and
-    {norm(t) for t in e.get("name","").split(" vs ")}==pair)]
+  matches=[e for e in events if same_match(row,e) and e.get("competition")==row.get("competition")]
+  if len(matches)==1:
+   attach_score(row,matches[0],now or dt.datetime.now(dt.timezone.utc))
+   events.remove(matches[0])
   events.append(row)
 
 def independent_start_evidence(event):

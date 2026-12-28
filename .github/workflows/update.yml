@@ -8,6 +8,8 @@ on:
     paths:
       - 'app/**'
       - 'fetch.py'
+      - 'score_merge.py'
+      - 'score_results.py'
       - 'fetch_competitions.py'
       - 'darts_results.py'
       - 'darts_refresh_source.py'
@@ -43,19 +45,21 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Check fixture coverage and TV source tests
         run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Validate rugby score rendering
+        run: node tests/test_rugby_badges.js
       - name: Refresh verified standings and tournament draws
         run: python fetch_competitions.py
       - name: Retrieve and audit sports fixtures
         run: python fetch.py
-      - name: Check due darts finals using the shared source throttle
-        run: python darts_results.py
+      - name: Check due active scores using shared source throttle
+        run: python score_results.py
       - name: Publish fixture and source-health reports
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/events.json data/source-health.json data/competitions.json sources/darts-refresh-state.json
+          git add data/events.json data/source-health.json data/competitions.json sources/darts-refresh-state.json sources/score-refresh-state.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh validated sports fixtures and source audit'
             for attempt in 1 2 3 4 5; do
