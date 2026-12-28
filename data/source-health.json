@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:35:48.779712+00:00",
+  "updated": "2026-12-28T23:15:20.227461+00:00",
   "collection_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -23,304 +23,34 @@
     "2027-01-09",
     "2027-01-10"
   ],
-  "total_events": 338,
+  "total_events": 347,
   "by_category": {
     "football-nfl": 50,
     "soccer-por.1": 21,
     "soccer-eng.1": 41,
     "soccer-esp.1": 20,
-    "darts": 39,
+    "darts": 43,
     "soccer-bel.1": 9,
     "soccer-eng.2": 36,
     "rugby-urc": 16,
     "rugby-premiership": 12,
-    "rugby-top14": 21,
+    "rugby-top14": 19,
     "soccer-ita.1": 28,
     "gaa": 6,
     "soccer-fra.1": 9,
     "soccer-ned.1": 9,
     "soccer-ger.1": 9,
-    "rugby-champions": 12
+    "rugby-champions": 12,
+    "soccer-wsl": 7
   },
-  "failed_sources": {
-    "rugby-autumn": 21,
-    "rugby-nations": 21
-  },
-  "failed_source_dates": [
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-21",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-22",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-23",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-24",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-25",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-26",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-27",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-28",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-29",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-30",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-31",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-01",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-02",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-03",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-04",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-05",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-06",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-07",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-08",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-09",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-10",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-21",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-22",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-23",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-24",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-25",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-26",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-27",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-28",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-29",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-30",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-31",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-01",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-02",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-03",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-04",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-05",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-06",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-07",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-08",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-09",
-      "message": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-10",
-      "message": "HTTP Error 400: Bad Request"
-    }
-  ],
+  "failed_sources": {},
+  "failed_source_dates": [],
   "carried_forward_fixtures": [],
-  "retained_final_scores": [],
+  "retained_final_scores": [
+    "rugby-top14-604446",
+    "rugby-top14-604450"
+  ],
   "source_reliability": {
-    "golf-pga": {
-      "daily": [
-        {
-          "date": "2026-12-27",
-          "requests": 105,
-          "errors": 0,
-          "nonempty_responses": 0,
-          "status": "empty"
-        },
-        {
-          "date": "2026-12-28",
-          "requests": 126,
-          "errors": 0,
-          "nonempty_responses": 0,
-          "status": "empty"
-        }
-      ],
-      "consecutive_failed_days": 0,
-      "retirement_candidate": false
-    },
-    "golf-euro": {
-      "daily": [
-        {
-          "date": "2026-12-27",
-          "requests": 105,
-          "errors": 0,
-          "nonempty_responses": 0,
-          "status": "empty"
-        },
-        {
-          "date": "2026-12-28",
-          "requests": 126,
-          "errors": 0,
-          "nonempty_responses": 0,
-          "status": "empty"
-        }
-      ],
-      "consecutive_failed_days": 0,
-      "retirement_candidate": false
-    },
-    "golf-lpga": {
-      "daily": [
-        {
-          "date": "2026-12-27",
-          "requests": 105,
-          "errors": 0,
-          "nonempty_responses": 0,
-          "status": "empty"
-        },
-        {
-          "date": "2026-12-28",
-          "requests": 126,
-          "errors": 0,
-          "nonempty_responses": 0,
-          "status": "empty"
-        }
-      ],
-      "consecutive_failed_days": 0,
-      "retirement_candidate": false
-    },
     "soccer-eng.1": {
       "daily": [
         {
@@ -332,9 +62,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 0,
-          "nonempty_responses": 66,
+          "nonempty_responses": 77,
           "status": "available"
         }
       ],
@@ -352,7 +82,7 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 0,
           "nonempty_responses": 0,
           "status": "empty"
@@ -372,7 +102,7 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 0,
           "nonempty_responses": 0,
           "status": "empty"
@@ -392,7 +122,7 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 0,
           "nonempty_responses": 0,
           "status": "empty"
@@ -412,9 +142,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 132,
+          "requests": 154,
           "errors": 1,
-          "nonempty_responses": 71,
+          "nonempty_responses": 83,
           "status": "partial"
         }
       ],
@@ -432,7 +162,7 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 105,
           "nonempty_responses": 0,
           "status": "partial"
@@ -452,53 +182,13 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 105,
-          "nonempty_responses": 4,
+          "nonempty_responses": 8,
           "status": "partial"
         }
       ],
       "consecutive_failed_days": 0,
-      "retirement_candidate": false
-    },
-    "rugby-autumn": {
-      "daily": [
-        {
-          "date": "2026-12-27",
-          "requests": 105,
-          "errors": 105,
-          "nonempty_responses": 0,
-          "status": "failed"
-        },
-        {
-          "date": "2026-12-28",
-          "requests": 126,
-          "errors": 126,
-          "nonempty_responses": 0,
-          "status": "failed"
-        }
-      ],
-      "consecutive_failed_days": 2,
-      "retirement_candidate": false
-    },
-    "rugby-nations": {
-      "daily": [
-        {
-          "date": "2026-12-27",
-          "requests": 105,
-          "errors": 105,
-          "nonempty_responses": 0,
-          "status": "failed"
-        },
-        {
-          "date": "2026-12-28",
-          "requests": 126,
-          "errors": 126,
-          "nonempty_responses": 0,
-          "status": "failed"
-        }
-      ],
-      "consecutive_failed_days": 2,
       "retirement_candidate": false
     },
     "rugby-premiership": {
@@ -512,9 +202,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 105,
-          "nonempty_responses": 6,
+          "nonempty_responses": 12,
           "status": "partial"
         }
       ],
@@ -532,9 +222,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 105,
-          "nonempty_responses": 3,
+          "nonempty_responses": 6,
           "status": "partial"
         }
       ],
@@ -552,9 +242,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 105,
-          "nonempty_responses": 3,
+          "nonempty_responses": 6,
           "status": "partial"
         }
       ],
@@ -572,9 +262,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 21,
-          "nonempty_responses": 35,
+          "nonempty_responses": 42,
           "status": "partial"
         }
       ],
@@ -592,9 +282,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 21,
-          "nonempty_responses": 15,
+          "nonempty_responses": 18,
           "status": "partial"
         }
       ],
@@ -612,9 +302,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 21,
-          "nonempty_responses": 35,
+          "nonempty_responses": 42,
           "status": "partial"
         }
       ],
@@ -632,9 +322,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 21,
-          "nonempty_responses": 10,
+          "nonempty_responses": 12,
           "status": "partial"
         }
       ],
@@ -652,9 +342,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 21,
-          "nonempty_responses": 50,
+          "nonempty_responses": 60,
           "status": "partial"
         }
       ],
@@ -672,9 +362,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 21,
-          "nonempty_responses": 15,
+          "nonempty_responses": 18,
           "status": "partial"
         }
       ],
@@ -692,10 +382,23 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 21,
-          "nonempty_responses": 10,
+          "nonempty_responses": 12,
           "status": "partial"
+        }
+      ],
+      "consecutive_failed_days": 0,
+      "retirement_candidate": false
+    },
+    "soccer-wsl": {
+      "daily": [
+        {
+          "date": "2026-12-28",
+          "requests": 21,
+          "errors": 0,
+          "nonempty_responses": 2,
+          "status": "available"
         }
       ],
       "consecutive_failed_days": 0,
@@ -712,9 +415,9 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 21,
-          "nonempty_responses": 15,
+          "nonempty_responses": 18,
           "status": "partial"
         }
       ],
@@ -732,28 +435,8 @@
         },
         {
           "date": "2026-12-28",
-          "requests": 126,
+          "requests": 147,
           "errors": 20,
-          "nonempty_responses": 0,
-          "status": "partial"
-        }
-      ],
-      "consecutive_failed_days": 0,
-      "retirement_candidate": false
-    },
-    "racing-f1": {
-      "daily": [
-        {
-          "date": "2026-12-27",
-          "requests": 105,
-          "errors": 63,
-          "nonempty_responses": 0,
-          "status": "partial"
-        },
-        {
-          "date": "2026-12-28",
-          "requests": 126,
-          "errors": 19,
           "nonempty_responses": 0,
           "status": "partial"
         }
@@ -783,447 +466,6 @@
     ]
   },
   "source_requests": [
-    {
-      "source": "golf-pga",
-      "date": "2026-12-21",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261221&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261222&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261223&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261224&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261225&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-26",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261226&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261227&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261228&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-29",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261229&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261230&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2026-12-31",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20261231&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270101&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-02",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270102&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-03",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270103&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-04",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270104&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-05",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270105&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-06",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270106&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-07",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270107&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-08",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270108&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-09",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270109&limit=250"
-    },
-    {
-      "source": "golf-pga",
-      "date": "2027-01-10",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard?dates=20270110&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-21",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261221&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261222&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261223&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261224&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261225&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-26",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261226&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261227&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261228&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-29",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261229&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261230&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2026-12-31",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20261231&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270101&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-02",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270102&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-03",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270103&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-04",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270104&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-05",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270105&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-06",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270106&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-07",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270107&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-08",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270108&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-09",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270109&limit=250"
-    },
-    {
-      "source": "golf-euro",
-      "date": "2027-01-10",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/eur/scoreboard?dates=20270110&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-21",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261221&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261222&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261223&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261224&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261225&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-26",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261226&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261227&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261228&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-29",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261229&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261230&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2026-12-31",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20261231&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270101&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-02",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270102&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-03",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270103&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-04",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270104&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-05",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270105&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-06",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270106&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-07",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270107&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-08",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270108&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-09",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270109&limit=250"
-    },
-    {
-      "source": "golf-lpga",
-      "date": "2027-01-10",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/golf/lpga/scoreboard?dates=20270110&limit=250"
-    },
     {
       "source": "soccer-eng.1",
       "date": "2026-12-21",
@@ -2252,300 +1494,6 @@
       "status": "ok",
       "count": 0,
       "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20270110&limit=250"
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-22",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-23",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-24",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-25",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-26",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-27",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-28",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-29",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-30",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2026-12-31",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-01",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-02",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-03",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-04",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-05",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-06",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-07",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-autumn",
-      "date": "2027-01-10",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-21",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-22",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-23",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-24",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-25",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-26",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-27",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-28",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-29",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-30",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2026-12-31",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-01",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-02",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-03",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-04",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-05",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-06",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-07",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-08",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-09",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
-    },
-    {
-      "source": "rugby-nations",
-      "date": "2027-01-10",
-      "status": "error",
-      "message": "HTTP Error 400: Bad Request",
-      "count": 0
     },
     {
       "source": "rugby-premiership",
@@ -4018,6 +2966,153 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20270110&limit=250"
     },
     {
+      "source": "soccer-wsl",
+      "date": "2026-12-21",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261221&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-22",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261222&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-23",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261223&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-24",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261224&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-25",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261225&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-26",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261226&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-27",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261227&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-28",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261228&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-29",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261229&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-30",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261230&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2026-12-31",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20261231&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-01",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270101&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-02",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270102&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-03",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270103&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-04",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270104&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-05",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270105&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-06",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270106&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-07",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270107&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-08",
+      "status": "ok",
+      "count": 0,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270108&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-09",
+      "status": "ok",
+      "count": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270109&limit=250"
+    },
+    {
+      "source": "soccer-wsl",
+      "date": "2027-01-10",
+      "status": "ok",
+      "count": 6,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1/scoreboard?dates=20270110&limit=250"
+    },
+    {
       "source": "soccer-eng.2",
       "date": "2026-12-21",
       "status": "ok",
@@ -4312,153 +3407,6 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20270110&limit=250"
     },
     {
-      "source": "racing-f1",
-      "date": "2026-12-21",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261221&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-22",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261222&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-23",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261223&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-24",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261224&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-25",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261225&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-26",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261226&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-27",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261227&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-28",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261228&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-29",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261229&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-30",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261230&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2026-12-31",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20261231&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-01",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270101&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-02",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270102&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-03",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270103&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-04",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270104&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-05",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270105&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-06",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270106&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-07",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270107&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-08",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270108&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-09",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270109&limit=250"
-    },
-    {
-      "source": "racing-f1",
-      "date": "2027-01-10",
-      "status": "ok",
-      "count": 0,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?dates=20270110&limit=250"
-    },
-    {
       "source": "football-nfl",
       "date": "2026-12-20",
       "status": "ok",
@@ -4466,20 +3414,16 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=250"
     }
   ],
-  "successful_requests": 484,
-  "failed_requests": 42,
-  "empty_successful_requests": 408,
-  "timestamped_start_times": 338,
-  "verified_start_times": 97,
+  "successful_requests": 421,
+  "failed_requests": 0,
+  "empty_successful_requests": 343,
+  "timestamped_start_times": 344,
+  "verified_start_times": 96,
   "coverage_only": 0,
   "pending_kickoffs": 0,
-  "estimated_match_starts": 32,
-  "darts_verified_results_attached": 27,
+  "estimated_match_starts": 34,
+  "darts_verified_results_attached": 28,
   "darts_sessions_awaiting_order_of_play": [
-    {
-      "name": "World Championship \u2014 Round 4 evening (2 matches TBC)",
-      "start": "2026-12-29T19:00:00+00:00"
-    },
     {
       "name": "World Championship \u2014 Round 4 afternoon",
       "start": "2026-12-30T12:30:00+00:00"
@@ -4505,9 +3449,9 @@
       "start": "2027-01-03T20:00:00+00:00"
     }
   ],
-  "cross_referenced": 93,
+  "cross_referenced": 92,
   "official_schedule_issues": [],
-  "curated_fixtures": 83,
+  "curated_fixtures": 84,
   "inventory": {
     "missing_curated": [],
     "missing_curated_channels": [],
@@ -4573,9 +3517,9 @@
         "without_tv": 1
       },
       "2027-01-02": {
-        "total": 20,
+        "total": 18,
         "with_tv": 2,
-        "without_tv": 18
+        "without_tv": 16
       },
       "2027-01-03": {
         "total": 4,
@@ -4726,9 +3670,9 @@
           "2027-01-02",
           "2027-01-03"
         ],
-        "expected": 7,
-        "matched": 7,
-        "exact_start_times": 7,
+        "expected": 6,
+        "matched": 6,
+        "exact_start_times": 6,
         "matched_estimated_slots": 0,
         "recall_pct": 100.0,
         "missing": [],
@@ -4875,8 +3819,27 @@
         "missing": [],
         "time_mismatches": [],
         "ambiguous": []
+      },
+      {
+        "group": "darts-round4-dec29-matches",
+        "category": "darts",
+        "competition": "PDC World Championship",
+        "source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
+        "checked_at": "2026-12-28",
+        "covered_dates": [
+          "2026-12-29"
+        ],
+        "expected": 2,
+        "matched": 2,
+        "exact_start_times": 0,
+        "matched_estimated_slots": 2,
+        "recall_pct": 100.0,
+        "missing": [],
+        "time_mismatches": [],
+        "ambiguous": []
       }
     ],
+    "validation_status": "checked-windows-pass",
     "pending_kickoff_ids": [],
     "tv_conflicts": [
       {
@@ -4941,7 +3904,7 @@
       }
     ]
   },
-  "tv_confirmed": 93,
+  "tv_confirmed": 97,
   "nfl_tv_source": {
     "status": "ok",
     "count": 9,
@@ -4965,10 +3928,10 @@
       "url": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
     }
   ],
-  "tv_unconfirmed": 245,
+  "tv_unconfirmed": 250,
   "f1_official_sessions": 0,
   "golf_verified_coverage_sessions": 0,
-  "unverified_start_times": 209,
+  "unverified_start_times": 212,
   "conflicts": [],
   "limitations": [
     "Empty API results do not prove no events are scheduled.",

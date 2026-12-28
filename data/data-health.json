@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-28T23:14:01.380792+00:00",
-  "fixture_snapshot": "2026-12-28T22:57:04.596Z",
-  "last_full_check": null,
-  "last_incremental_check": null,
+  "updated": "2026-12-28T23:15:11.387651+00:00",
+  "fixture_snapshot": "2026-12-28T23:15:20.227461+00:00",
+  "last_full_check": "2026-12-28T23:15:11.387651+00:00",
+  "last_incremental_check": "2026-12-28T23:15:11.387651+00:00",
   "sports": {
     "Football": {
-      "fixtures": 182,
+      "fixtures": 189,
       "finals": 41,
       "unresolved": [],
-      "tv_unconfirmed": 163,
+      "tv_unconfirmed": 170,
       "categories": [
         "soccer-bel.1",
         "soccer-eng.1",
@@ -18,7 +18,8 @@
         "soccer-ger.1",
         "soccer-ita.1",
         "soccer-ned.1",
-        "soccer-por.1"
+        "soccer-por.1",
+        "soccer-wsl"
       ],
       "independently_checked_categories": 1,
       "last_score_check": "2026-12-28T22:44:22.103285+00:00",
@@ -41,10 +42,10 @@
       "result_collection": "automatic primary; coverage varies"
     },
     "Rugby": {
-      "fixtures": 61,
+      "fixtures": 59,
       "finals": 23,
       "unresolved": [],
-      "tv_unconfirmed": 44,
+      "tv_unconfirmed": 42,
       "categories": [
         "rugby-champions",
         "rugby-premiership",
@@ -122,11 +123,11 @@
       "result_collection": "manual/verified only"
     }
   },
-  "pdc_order_status": "not checked",
+  "pdc_order_status": "degraded",
   "darts_result_status": "ok",
   "rugby_fallback": {},
-  "fixture_requests_failed": 42,
-  "fixture_validation": "unknown",
+  "fixture_requests_failed": 0,
+  "fixture_validation": "checked-windows-pass",
   "incremental_issues": [],
   "full_error": null
 }
