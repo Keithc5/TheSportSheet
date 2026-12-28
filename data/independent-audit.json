@@ -1,0 +1,159 @@
+{
+  "checked_at": "2026-12-28T23:28:16.846369+00:00",
+  "checks": {
+    "football/2026-12-27": {
+      "matched": 4,
+      "missing_from_sheet": [
+        {
+          "category": "soccer-bel.1",
+          "date": "2026-12-27",
+          "name": "Anderlecht vs Sint-Truidense VV"
+        },
+        {
+          "category": "soccer-bel.1",
+          "date": "2026-12-27",
+          "name": "Genk vs Lommel"
+        },
+        {
+          "category": "soccer-bel.1",
+          "date": "2026-12-27",
+          "name": "AA Gent  vs Antwerp"
+        },
+        {
+          "category": "soccer-bel.1",
+          "date": "2026-12-27",
+          "name": "Mechelen vs Zulte-Waregem"
+        }
+      ],
+      "unmatched_sheet": 4,
+      "conflicts": [],
+      "recovered_finals": 0,
+      "categories": {
+        "soccer-eng.1": {
+          "matched": 3,
+          "finals_verified": 3
+        },
+        "soccer-por.1": {
+          "matched": 1,
+          "finals_verified": 1
+        }
+      },
+      "status": "partial",
+      "source": "https://www.skysports.com/football-scores-fixtures/2026-12-27",
+      "source_rows": 8
+    },
+    "football/2026-12-28": {
+      "matched": 2,
+      "missing_from_sheet": [
+        {
+          "category": "soccer-por.1",
+          "date": "2026-12-28",
+          "name": "FC Porto vs Nacional"
+        }
+      ],
+      "unmatched_sheet": 1,
+      "conflicts": [],
+      "recovered_finals": 0,
+      "categories": {
+        "soccer-por.1": {
+          "matched": 2,
+          "finals_verified": 2
+        }
+      },
+      "status": "partial",
+      "source": "https://www.skysports.com/football-scores-fixtures/2026-12-28",
+      "source_rows": 3
+    },
+    "football/2026-12-29": {
+      "matched": 14,
+      "missing_from_sheet": [
+        {
+          "category": "soccer-eng.1",
+          "date": "2026-12-29",
+          "name": "Tottenham Hotspur vs Brighton and Hove Albion"
+        },
+        {
+          "category": "soccer-por.1",
+          "date": "2026-12-29",
+          "name": "Casa Pia AC vs FC Famalicao"
+        },
+        {
+          "category": "soccer-por.1",
+          "date": "2026-12-29",
+          "name": "Benfica vs Sporting Lisbon"
+        }
+      ],
+      "unmatched_sheet": 3,
+      "conflicts": [],
+      "recovered_finals": 0,
+      "categories": {
+        "soccer-eng.1": {
+          "matched": 2,
+          "finals_verified": 0
+        },
+        "soccer-eng.2": {
+          "matched": 12,
+          "finals_verified": 0
+        }
+      },
+      "status": "partial",
+      "source": "https://www.skysports.com/football-scores-fixtures/2026-12-29",
+      "source_rows": 17
+    },
+    "football/2026-12-30": {
+      "matched": 7,
+      "missing_from_sheet": [
+        {
+          "category": "soccer-eng.1",
+          "date": "2026-12-30",
+          "name": "Crystal Palace vs Bournemouth"
+        }
+      ],
+      "unmatched_sheet": 1,
+      "conflicts": [],
+      "recovered_finals": 0,
+      "categories": {
+        "soccer-eng.1": {
+          "matched": 6,
+          "finals_verified": 0
+        },
+        "soccer-por.1": {
+          "matched": 1,
+          "finals_verified": 0
+        }
+      },
+      "status": "partial",
+      "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
+      "source_rows": 8
+    },
+    "nfl": {
+      "matched": 27,
+      "missing_from_sheet": [
+        {
+          "category": "football-nfl",
+          "date": "2027-01-04",
+          "name": "Philadelphia Eagles vs San Francisco 49ers"
+        }
+      ],
+      "unmatched_sheet": 4,
+      "conflicts": [],
+      "recovered_finals": 0,
+      "categories": {
+        "football-nfl": {
+          "matched": 27,
+          "finals_verified": 15
+        }
+      },
+      "status": "partial",
+      "source": "https://www.skysports.com/nfl/fixtures-results",
+      "source_rows": 28
+    },
+    "rugby": {
+      "status": "partial",
+      "source": "https://www.skysports.com/rugby-union/results",
+      "matched": 17,
+      "targets": 21,
+      "conflicts": []
+    }
+  }
+}
