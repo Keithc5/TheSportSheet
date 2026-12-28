@@ -34,6 +34,12 @@ class Reliability(unittest.TestCase):
     rows=[]
     self.assertEqual(fixture_reconcile.check(rows,NOW,['soccer-eng.1'],fake)[0],1)
     self.assertEqual(fixture_reconcile.check(rows,NOW,['soccer-eng.1'],fake)[0],0)
+ def test_retained_alias_final_does_not_duplicate_curated_fixture(self):
+    row={'id':'verified-rugby','category':'rugby-top14','name':'Racing 92 vs Stade Francais','start':'2026-12-27T17:05:00+00:00','completed':True,'result':'37 – 39'}
+    previous={**row,'id':'espn-1','name':'Racing 92 vs Stade Francais Paris'}
+    events=[row]
+    fetch.retain_final_scores(events,[previous],[dt.date(2026,12,27)])
+    self.assertEqual(len(events),1)
  def test_pdc_partial_session_not_accepted(self):
     draw=json.loads((ROOT/'data/competitions.json').read_text())['darts']
     text='Tuesday December 29\nEvening Session (1900 GMT)\nRound Four x2\nBeau Greaves v Rob Cross'

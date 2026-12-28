@@ -460,6 +460,16 @@ def retain_final_scores(events, previous, days):
    if dt.datetime.fromisoformat(old["start"]).astimezone(TZ).date() not in days:continue
   except (ValueError,TypeError,KeyError):continue
   cur=by_id.get(old["id"])
+  if cur is None:
+   equivalent=[e for e in events if same_match(e,old)]
+   if len(equivalent)>1:continue
+   if len(equivalent)==1:
+    cur=equivalent[0]
+    if cur.get("completed") and cur.get("result"):continue
+    if attach_score(cur,old,dt.datetime.now(dt.timezone.utc)):
+     cur["data_warning"]="Last confirmed final retained by stable participant identity"
+     retained.append(old["id"])
+    continue
   if cur is not None:
    if cur.get("name")!=old.get("name") or cur.get("start")!=old.get("start"):continue
    if re.search(r"postpon|cancel|abandon|suspend",str(cur.get("match_status","")),re.I):continue
