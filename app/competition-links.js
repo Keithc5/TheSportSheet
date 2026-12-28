@@ -30,6 +30,30 @@
   const score=typeof value==='string'?value.trim():typeof value==='number'?String(value):'';
   return score&&e.category==='football-nfl'&&e.completed===true&&e.overtime===true?score+' (OT)':score;
  }
+ // A live label requires both an explicit provider state and a fresh score.
+ const LIVE_SCORE_MAX_AGE=120000;
+ function liveScoreFresh(checkedAt,now=Date.now()){
+  const time=Date.parse(checkedAt||'');
+  return Number.isFinite(time)&&time<=now&&now-time<=LIVE_SCORE_MAX_AGE;
+ }
+ function liveStatusLabel(e,now=Date.now()){
+  return e.live===true&&e.completed!==true&&fixtureResult(e)?(liveScoreFresh(e.score_checked_at,now)?'LIVE':'Last reported'):'';
+ }
+ function scoreCentre(e,versus='darts-fixture-versus',now=Date.now(),finalPrefix=''){
+  const score=fixtureResult(e);
+  if(!score)return '<span class="'+h(versus)+'">'+(versus==='nfl-versus'?'VS':'vs')+'</span>';
+  if(e.completed===true)return '<span class="fixture-final-score" aria-label="Final score '+h(score)+'">'+h(finalPrefix+score)+'</span>';
+  const label=liveStatusLabel(e,now),fresh=label==='LIVE';
+  return '<span class="fixture-live-score" data-score-checked-at="'+h(e.score_checked_at||'')+'"><span class="fixture-live-status'+(fresh?' is-live':'')+'" title="'+(fresh?'Recently checked live score':'Score may be out of date')+'">'+label+'</span><strong aria-label="Reported score '+h(score)+'">'+h(score)+'</strong></span>';
+ }
+ function refreshLiveIndicators(root,now=Date.now()){
+  for(const el of root.querySelectorAll('[data-score-checked-at]')){
+   const fresh=liveScoreFresh(el.dataset.scoreCheckedAt,now),status=el.querySelector('.fixture-live-status');
+   if(!status)continue;
+   const label=fresh?'LIVE':'Last reported';
+   if(status.textContent!==label){status.textContent=label;status.classList.toggle('is-live',fresh);status.title=fresh?'Recently checked live score':'Score may be out of date'}
+  }
+ }
  // Faster checks of the published feed only; never poll third-party providers from a device.
  function nextRefreshMs(events,now=Date.now()){
   let delay=300000;
@@ -37,7 +61,8 @@
    if(e.completed===true||e.session||e.time_tbc||/postpon|cancel|abandon|suspend/i.test(e.match_status||''))continue;
    const start=Date.parse(e.start_time||e.start||'');
    if(!Number.isFinite(start))continue;
-   const age=now-start;
+   const session=e.category==='darts'&&e.estimated_start===true?Date.parse(e.session_start||''):NaN;
+   const age=now-(Number.isFinite(session)&&session<=start?session:start);
    if(e.live===true&&age>=-1800000&&age<=21600000)return 15000;
    if(age>=-1800000&&age<=14400000)delay=30000;
   }
@@ -80,18 +105,18 @@
   return '<span class="gaa-crest-fallback gaa-colours" role="img" aria-label="'+h(team.name+' club colours')+'" style="background:linear-gradient(135deg,'+bands+')"></span>';
  }
  function gaaName(team){return '<span class="gaa-club-name">'+h(team.name)+(team.county?'<small class="gaa-county">('+h(team.county)+')</small>':'')+'</span>'}
- function dartsFixtureMatchup(e){
+ function dartsFixtureMatchup(e,now=Date.now()){
   if(e.category!=='darts'||e.session)return '';
   const parts=String(e.name||'').split(/\s+(?:vs\.?|v\.?|versus)\s+/i);
   if(parts.length!==2)return '';
   const score=fixtureResult(e),scores=e.result_scores;
-  const winner=score&&Array.isArray(scores)&&scores.length===2&&scores.every(Number.isInteger)&&scores[0]!==scores[1]?(scores[0]>scores[1]?0:1):-1;
-  return '<div class="darts-fixture-matchup"><span class="darts-fixture-player'+(winner===0?' fixture-winner':'')+'">'+h(parts[0])+'</span><span class="'+(score?'fixture-final-score':'darts-fixture-versus')+'"'+(score?' aria-label="Final score '+h(score)+'" title="Verified final set score"':'')+'>'+h(score||'vs')+'</span><span class="darts-fixture-player'+(winner===1?' fixture-winner':'')+'">'+h(parts[1])+'</span></div>';
+  const winner=e.completed===true&&score&&Array.isArray(scores)&&scores.length===2&&scores.every(Number.isInteger)&&scores[0]!==scores[1]?(scores[0]>scores[1]?0:1):-1;
+  return '<div class="darts-fixture-matchup"><span class="darts-fixture-player'+(winner===0?' fixture-winner':'')+'">'+h(parts[0])+'</span>'+scoreCentre(e,'darts-fixture-versus',now)+'<span class="darts-fixture-player'+(winner===1?' fixture-winner':'')+'">'+h(parts[1])+'</span></div>';
  }
  function resultBadge(e){
-  if(e.completed!==true)return '';
+  if(e.completed!==true)return e.live===true&&fixtureResult(e)?scoreCentre(e):'';
   const score=fixtureResult(e);
-  return score?'<span class="fixture-final-score" aria-label="Final score '+h(score)+'">Final '+h(score)+'</span>':'<span class="fixture-result-pending">Final · score not confirmed</span>';
+  return score?scoreCentre(e,'darts-fixture-versus',Date.now(),'Final '):'<span class="fixture-result-pending">Final · score not confirmed</span>';
  }
  function keyForEvent(e){
   const k=String(e?.category||'');
@@ -242,5 +267,5 @@
   const update=data=>{if(element.dataset.competitionRender===token&&(data!==initial||!initial))content.innerHTML=competitionBody(key,data,state)};
   loadData(url).then(update).catch(()=>update(cached));
  }
- return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation,fixtureVisible,resultVisible,fixtureResult,dartsFixtureMatchup,resultBadge,nextRefreshMs,createScoreRefresh,snapshotVersion,snapshotTime,shouldFetchSnapshot,gaaMatch,gaaMark,gaaName});
+ return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation,fixtureVisible,resultVisible,fixtureResult,dartsFixtureMatchup,resultBadge,scoreCentre,liveStatusLabel,refreshLiveIndicators,nextRefreshMs,createScoreRefresh,snapshotVersion,snapshotTime,shouldFetchSnapshot,gaaMatch,gaaMark,gaaName});
 });

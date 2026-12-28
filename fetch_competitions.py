@@ -261,12 +261,20 @@ def result_candidates(html, seed, old_results):
         raise ValueError('Draw result markup or coverage changed')
     return list(known.values())
 
-def refresh_draw(seed, previous):
+def merge_draw_results(seed, previous):
     seed=validate_seed(seed)
     old=previous if previous and previous.get('season')==seed['season'] else seed
     # Curated corrections/additions in the seed take precedence over older cached results.
     known=result_index(old.get('results',[]));known.update(result_index(seed.get('results',[])))
-    out=dict(seed,results=list(known.values()),checkedAt=old.get('checkedAt',seed['checkedAt']))
+    out=dict(seed,results=list(known.values()),checkedAt=max(old.get('checkedAt',seed['checkedAt']),seed['checkedAt']))
+    if old.get('stale'):
+        out['stale']=True
+    # Retain source metadata for published results, including cached scores.
+    out['source']=old.get('source',seed.get('source'))
+    return out
+
+def refresh_draw(seed, previous):
+    out=merge_draw_results(seed,previous)
     try:
         results=result_candidates(get(DAVES_DRAW),seed,out['results'])
         out.update(results=results,checkedAt=now(),source='PDC official draw; Dave.Sport results')

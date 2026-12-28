@@ -18,17 +18,26 @@ def fixture_pair(event, draw, now):
         return None
     try:
         start=dt.datetime.fromisoformat((event.get('start_time') or event['start']).replace('Z','+00:00'))
-        if start.tzinfo is None or start>now:
+        if start.tzinfo is None:
             return None
         day=start.astimezone(TZ).date()
         if not dt.date(int(season[1]),12,1)<=day<=dt.date(int(season[1])+1,1,31):
+            return None
+        # Order-of-play estimates are not actual starts. A verified final may
+        # arrive before its estimated kickoff, but never before its session.
+        gate=start
+        if event.get('estimated_start') is True and event.get('session_start'):
+            session=dt.datetime.fromisoformat(event['session_start'].replace('Z','+00:00'))
+            if session.tzinfo is not None and session<=start and session.astimezone(TZ).date()==day:
+                gate=session
+        if gate>now:
             return None
     except (ValueError,TypeError,KeyError,AttributeError):
         return None
     names=re.split(r'\s+(?:vs\.?|v\.?|versus)\s+',event.get('name',''),flags=re.I)
     if len(names)!=2 or not all(competitions.norm(n) for n in names):
         return None
-    return names,start
+    return names,gate
 
 def apply_darts_results(events, draw, now=None):
     """Match the exact pair and tournament season; use only confirmed bracket winners."""
@@ -65,10 +74,16 @@ def apply_darts_results(events, draw, now=None):
         scores=[result['scores'][source_names.index(competitions.norm(n))] for n in names]
         update={'completed':True,'result':' – '.join(map(str,scores)),'result_scores':scores,
                 'result_winner':names[scores.index(max(scores))],
-                'result_source':competitions.DAVES_DRAW,'result_verification':'bracket-validated-final'}
-        if any(event.get(k)!=v for k,v in update.items()):
+                'result_source':result.get('source') or competitions.DAVES_DRAW,'result_verification':'bracket-validated-final'}
+        if result.get('sources'):
+            update['result_sources']=result['sources']
+        if result.get('checked_at'):
+            update['result_checked_at']=result['checked_at']
+        if any(event.get(k)!=v for k,v in update.items()) or any(k in event for k in ('live','live_score','score_checked_at')):
             event.update(update)
-            event['result_checked_at']=draw.get('checkedAt')
+            event.setdefault('result_checked_at',draw.get('checkedAt'))
+            for key in ('live','live_score','score_checked_at'):
+                event.pop(key,None)
             count+=1
     return count
 
@@ -86,15 +101,16 @@ def refresh_current_results():
         return
     now=dt.datetime.now(dt.timezone.utc)
     # First attach any already validated scores, including after deployment.
-    changed=apply_darts_results(feed['events'],old,now)
+    seed=json.loads(competitions.DRAW.read_text())
+    merged=competitions.merge_draw_results(seed,old)
+    changed=apply_darts_results(feed['events'],merged,now)
     active=any(pair and not event.get('completed') and now-pair[1]<=dt.timedelta(hours=18)
-               for event in feed['events'] if (pair:=fixture_pair(event,old,now)))
-    if active:
-        draw=competitions.refresh_draw(json.loads(competitions.DRAW.read_text()),old)
-        if draw!=old:
-            data['darts']=draw
-            competitions.DATA.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
-        changed+=apply_darts_results(feed['events'],draw,now)
+               for event in feed['events'] if (pair:=fixture_pair(event,merged,now)))
+    draw=competitions.refresh_draw(seed,merged) if active else merged
+    if draw!=old:
+        data['darts']=draw
+        competitions.DATA.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+    changed+=apply_darts_results(feed['events'],draw,now)
     if changed:
         # Keep the overall schedule timestamp unchanged; only results were checked.
         feed['dartsResultsUpdated']=now.isoformat()

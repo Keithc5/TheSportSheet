@@ -16,8 +16,8 @@ class CompetitionTests(unittest.TestCase):
  def test_both_views_use_native_shared_view(self):
   for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
    text=page.read_text()
-   self.assertIn('href="'+prefix+'competition-links.css?v=10"',text)
-   self.assertIn('src="'+prefix+'competition-links.js?v=10"',text)
+   self.assertIn('href="'+prefix+'competition-links.css?v=11"',text)
+   self.assertIn('src="'+prefix+'competition-links.js?v=11"',text)
    self.assertIn('data-view="competitions"',text)
    self.assertIn('SportSheetCompetitionLinks?.mount(',text)
    self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
@@ -48,7 +48,7 @@ class CompetitionTests(unittest.TestCase):
   f.validate_seed(SEED)
   rounds=f.advance(SEED, SEED['results'])
   self.assertEqual([len(x) for x in rounds],[64,32,16,8,4,2,1])
-  self.assertEqual(sum(m[1] is not None for r in rounds for m in r),80)
+  self.assertEqual(sum(m[1] is not None for r in rounds for m in r),len(SEED['results']))
   self.assertEqual(rounds[2][0][0],['Luke Littler','Scott Williams'])
   self.assertIsNone(rounds[2][0][1])
   self.assertIsNone(rounds[-1][0][1])
@@ -59,7 +59,7 @@ class CompetitionTests(unittest.TestCase):
   links=''.join('<a>'+r['players'][0]+' '+str(r['scores'][0])+' '+r['players'][1]+' '+str(r['scores'][1])+'</a>' for r in SEED['results'])
   page='<h1>World Championship 2026/27</h1>'+links+'<a>Gian van Veen 3 Henry Coates 1</a><a>Daryl Gurney 2 Mensur Suljovic 1</a>'
   results=f.result_candidates(page,SEED,SEED['results'])
-  self.assertEqual(len(results),81)
+  self.assertEqual(len(results),len(SEED['results'])+1)
   self.assertEqual(f.advance(SEED,results)[2][8][0][0],'Gian van Veen')
   with self.assertRaises(ValueError): f.result_candidates('<h1>2026/27</h1>',SEED,SEED['results'])
 
