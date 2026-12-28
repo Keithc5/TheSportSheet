@@ -1,26 +1,59 @@
 name: Refresh darts results
 on:
   schedule:
-    - cron: '7,37 * * * *'
+    # World Championship hours in UTC (Europe/Dublin is UTC in Dec/Jan).
+    # Five-minute scheduler opportunities; source checks are independently capped.
+    - cron: '2-57/5 12-23 11-31 12 *'
+    - cron: '2-57/5 12-23 1-3 1 *'
+    - cron: '2,17,32,47 0-2 11-31 12 *'
+    - cron: '2,17,32,47 0-2 1-4 1 *'
+  push:
+    branches: [main]
+    paths:
+      - 'darts_results.py'
+      - 'darts_refresh_source.py'
+      - '.github/workflows/darts-results.yml'
+      - 'data/darts-draw-seed.json'
   workflow_dispatch:
+    inputs:
+      followups:
+        description: 'Remaining bounded checks after this run'
+        required: false
+        type: number
+        default: 0
 permissions:
   contents: write
   actions: write
-concurrency:
-  group: weekend-fixtures
-  cancel-in-progress: false
 jobs:
   refresh:
+    concurrency:
+      group: weekend-fixtures
+      cancel-in-progress: false
+    outputs:
+      follow_up: ${{ steps.collect.outputs.follow_up }}
+      budget: ${{ steps.budget.outputs.value }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: true
+          ref: main  # queued jobs must see the latest persisted source throttle
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Limit follow-up budget
+        id: budget
+        env:
+          REQUESTED: ${{ inputs.followups }}
+        run: |
+          budget=2
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            case "$REQUESTED" in 1|2) budget="$REQUESTED";; *) budget=0;; esac
+          fi
+          echo "value=$budget" >> "$GITHUB_OUTPUT"
       - name: Refresh confirmed results for active darts fixtures
+        id: collect
         run: python darts_results.py
       - name: Publish updated results
         env:
@@ -28,17 +61,44 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/events.json data/competitions.json
+          git add data/events.json data/competitions.json sources/darts-refresh-state.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Refresh verified darts results'
+            publish=false
+            if ! git diff --cached --quiet -- data/events.json data/competitions.json; then
+              publish=true
+            fi
+            git commit -m 'Refresh verified darts results and source health'
             for attempt in 1 2 3 4 5; do
               git fetch origin main
               git rebase origin/main
               if git push origin HEAD:main; then
-                gh workflow run pages.yml --ref main
+                if [ "$publish" = true ]; then gh workflow run pages.yml --ref main; fi
                 exit 0
               fi
               sleep $((attempt * 3))
             done
             exit 1
           fi
+
+  follow-up:
+    # Cron can be delayed/dropped. Two bounded dispatches keep active checks
+    # going after an initial run. Sleep WITHOUT the shared fixture-write lock.
+    needs: refresh
+    if: needs.refresh.outputs.follow_up == 'true' && needs.refresh.outputs.budget != '0'
+    concurrency:
+      group: darts-final-followup
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 13
+    steps:
+      - name: Schedule a bounded follow-up
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUDGET: ${{ needs.refresh.outputs.budget }}
+        run: |
+          case "$BUDGET" in 1|2) ;; *) exit 0;; esac
+          sleep 600
+          gh workflow run darts-results.yml --repo "$GITHUB_REPOSITORY" --ref main -f followups="$((BUDGET - 1))"

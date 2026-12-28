@@ -220,7 +220,7 @@ class VisibleText(HTMLParser):
         self.text.append(data)
         if self.anchor is not None:self.anchor.append(data)
 
-def result_candidates(html, seed, old_results):
+def result_candidates(html, seed, old_results, eligible=None):
     parser=VisibleText();parser.feed(html)
     if not re.search(r'2026\s*[/–-]\s*(?:20)?27',' '.join(parser.text),re.I):
         raise ValueError('Draw season could not be verified')
@@ -251,7 +251,9 @@ def result_candidates(html, seed, old_results):
                 recognized+=1
                 score=list(scores.pop())
                 if not winner:
-                    known[pair_key(players)]={'players':players,'scores':score}
+                    # Rapid refresh extracts only missing facts for the verified session.
+                    if eligible is None or pair_key(players) in eligible:
+                        known[pair_key(players)]={'players':players,'scores':score}
                 else:
                     prior=known[pair_key(players)]
                     prior_score=[prior['scores'][[norm(p) for p in prior['players']].index(norm(p))] for p in players]
@@ -273,17 +275,6 @@ def merge_draw_results(seed, previous):
     out['source']=old.get('source',seed.get('source'))
     return out
 
-def refresh_draw(seed, previous):
-    out=merge_draw_results(seed,previous)
-    try:
-        results=result_candidates(get(DAVES_DRAW),seed,out['results'])
-        out.update(results=results,checkedAt=now(),source='PDC official draw; Dave.Sport results')
-        out.pop('stale',None)
-    except Exception as exc:
-        print(f'Darts: {type(exc).__name__}: {exc}')
-        out['stale']=True
-    return out
-
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--output',type=pathlib.Path,default=DATA)
@@ -292,7 +283,7 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         tables=dict(pool.map(lambda item:refresh_table(item,prior.get('tables',{})),LEAGUES.items()))
     tables={k:v for k,v in tables.items() if v}
-    draw=refresh_draw(json.loads(DRAW.read_text()),prior.get('darts'))
+    draw=merge_draw_results(json.loads(DRAW.read_text()),prior.get('darts'))
     data={'schemaVersion':1,'tables':tables,'darts':draw}
     args.output.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
     print(f'Published {len(tables)} tables; {sum(m[1] is not None for r in advance(draw,draw["results"]) for m in r)} confirmed darts matches')
