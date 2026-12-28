@@ -8,16 +8,17 @@ TZ=ZoneInfo("Europe/Dublin")
 STOP=re.compile(r"postpon|cancel|abandon|suspend",re.I)
 RUGBY_ALIASES={
     "northampton":"northampton saints","quins":"harlequins",
-    "bath rugby":"bath","bristol":"bristol bears","gloucester rugby":"gloucester",
+    "bath rugby":"bath","bristol":"bristol bears","bristol rugby":"bristol bears","gloucester rugby":"gloucester",
     "sale":"sale sharks","exeter":"exeter chiefs","leicester":"leicester tigers",
     "newcastle":"newcastle red bulls","newcastle falcons":"newcastle red bulls",
     "benetton treviso":"benetton","benetton rugby":"benetton","glasgow":"glasgow warriors",
-    "edinburgh rugby":"edinburgh","cardiff rugby":"cardiff","ospreys rugby":"ospreys",
+    "edinburgh rugby":"edinburgh","cardiff rugby":"cardiff","cardiff blues":"cardiff","ospreys rugby":"ospreys",
     "scarlets rugby":"scarlets","dragons rfc":"dragons","stormers":"dhl stormers",
     "bulls":"vodacom bulls","sharks":"hollywoodbets sharks","lions":"emirates lions",
     "zebre parma":"zebre","zebre rugby":"zebre","stade toulousain":"toulouse",
-    "stade rochelais":"la rochelle","asm clermont auvergne":"clermont",
-    "racing 92":"racing 92","montpellier herault rugby":"montpellier",
+    "stade rochelais":"la rochelle","asm clermont auvergne":"clermont","clermont auvergne":"clermont",
+    "castres olympique":"castres","bordeaux":"bordeaux begles",
+    "racing 92":"racing 92","montpellier herault rugby":"montpellier","montpellier herault":"montpellier",
     "aviron bayonnais":"bayonne","rc vannes":"vannes","stade francais paris":"stade francais",
     "dragons rugby":"dragons","newcastle red bulls":"newcastle red bulls",
 }

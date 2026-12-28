@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from zoneinfo import ZoneInfo
 from darts_results import apply_darts_results, load_draw
 import knockout_fixtures
-from score_merge import same_match, attach_score
+from score_merge import same_match, attach_score, names as score_names
 
 ROOT = pathlib.Path(__file__).parent
 TZ = ZoneInfo("Europe/Dublin")
@@ -569,6 +569,8 @@ def _inventory_name(event):
   return tuple(_fixture_parts(event)) or (norm(event.get("name","")),)
  if category=="football-nfl":
   return tuple(sorted(_nfl_pair(event.get("name","")))) or (norm(event.get("name","")),)
+ if category.startswith("rugby"):
+  return tuple(sorted(score_names(event))) or (norm(event.get("name","")),)
  return (norm(event.get("name","")),)
 
 def audit_expected(events, days, reference):
@@ -599,6 +601,9 @@ def audit_expected(events, days, reference):
    matched+=1
    event=found[0]
    value=event.get("start_time")
+   if category.startswith("rugby") and score_names(event)!=score_names({"category":category,"name":row["name"]}):
+    mismatches.append({"name":row["name"],"expected":row["start"],"actual":value,"reason":"Home/away order disagreement"})
+    continue
    if row.get("estimated_start"):
     # A match order and estimated slot are not an independently verified kickoff.
     if (event.get("estimated_start") is True and event.get("match_order")==row.get("match_order")
@@ -758,7 +763,7 @@ def main():
  jobs.append(("football-nfl",days[0]-dt.timedelta(days=1)))
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
   batches=list(pool.map(fetch_one,jobs))
- events=[e for batch,_ in batches for e in batch]
+ events=list({e["id"]:e for batch,_ in batches for e in batch}.values())
  f1,official_issues=official_f1_sessions(days)
  events.extend(f1)
  golf_coverage=verified_golf_coverage(days)
