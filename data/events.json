@@ -7369,13 +7369,26 @@
           "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "field": "start_time",
           "checked_at": "2026-12-22"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.clevelandbrowns.com/news/ravens-23-browns-20-final-score-stats-game-recap",
+          "field": "overtime",
+          "checked_at": "2026-12-28"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://cmg-cmg-rd-20052-prod.cdn.arcpublishing.com/sports/ravens-blow-another/BES57MS52M2H5L6LCV5FIC5R2U/",
+          "field": "overtime",
+          "checked_at": "2026-12-28"
         }
       ],
       "verification": "cross-referenced",
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "23 \u2013 20"
+      "result": "23 \u2013 20",
+      "overtime": true
     },
     {
       "id": "soccer-bel.1-401878900",
@@ -7669,15 +7682,29 @@
           "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "field": "start_time",
           "checked_at": "2026-12-22"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.tennesseetitans.com/news/titans-fall-16-10-to-raiders-drop-to-3-12",
+          "field": "result",
+          "checked_at": "2026-12-28"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.reviewjournal.com/sports/raiders/fernando-mendoza-earns-1st-home-victory-as-las-vegas-raiders-defeat-tennessee-titans-3931868/",
+          "field": "result",
+          "checked_at": "2026-12-28"
         }
       ],
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports+",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "16 \u2013 10",
       "tv_source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend",
-      "tv_verification": "broadcaster-confirmed"
+      "tv_verification": "broadcaster-confirmed",
+      "result_verification": "cross-referenced-final",
+      "result_checked_at": "2026-12-28"
     },
     {
       "id": "football-nfl-401873153",
@@ -7704,15 +7731,29 @@
           "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "field": "start_time",
           "checked_at": "2026-12-22"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.49ers.com/news/seven-game-winning-streak-ends-at-arrowhead-5-takeaways-from-sfvskc",
+          "field": "result",
+          "checked_at": "2026-12-28"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/chiefs-stifle-nfls-top-scoring-offense-beat-49ers-20-9-behind-mahomes/",
+          "field": "result",
+          "checked_at": "2026-12-28"
         }
       ],
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Virgin Media Three",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "20 \u2013 9",
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
-      "tv_verification": "broadcaster-confirmed"
+      "tv_verification": "broadcaster-confirmed",
+      "result_verification": "cross-referenced-final",
+      "result_checked_at": "2026-12-28"
     },
     {
       "id": "verified-darts-20261227-r3-pm-3",
@@ -7801,15 +7842,29 @@
           "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "field": "start_time",
           "checked_at": "2026-12-22"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.jaguars.com/news/o-zone-late-night-2026-week-16-jaguars-30-cowboys-24",
+          "field": "result",
+          "checked_at": "2026-12-28"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4",
+          "field": "result",
+          "checked_at": "2026-12-28"
         }
       ],
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports Action",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "24 \u2013 30",
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
-      "tv_verification": "broadcaster-confirmed"
+      "tv_verification": "broadcaster-confirmed",
+      "result_verification": "cross-referenced-final",
+      "result_checked_at": "2026-12-28"
     },
     {
       "id": "verified-darts-20261228-r3-am-1",
@@ -10071,6 +10126,57 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
     },
     {
+      "id": "verified-gaa-20270102-naomh-padraig-uisce-chaoin-vs-milltown",
+      "category": "gaa",
+      "sport": "GAA",
+      "competition": "All-Ireland Intermediate Club Football",
+      "name": "Naomh P\u00e1draig Uisce Chaoin vs Milltown",
+      "start": "2027-01-02T14:00:00+00:00",
+      "start_source": "https://kildaregaa.ie/clubs/milltown/",
+      "channel": "Sp\u00f3rt TG4 YouTube",
+      "sources": [
+        {
+          "provider": "gaa-county-official",
+          "url": "https://kildaregaa.ie/clubs/milltown/",
+          "field": "start_time"
+        },
+        {
+          "provider": "hoganstand",
+          "url": "https://www.hoganstand.com/County/Wexford/Article/Index/342709",
+          "field": "start_time"
+        },
+        {
+          "provider": "gaa-county-official",
+          "url": "https://kildaregaa.ie/clubs/milltown/",
+          "field": "channel"
+        }
+      ],
+      "detail": "P\u00e1irc Grattan, Inniskeen",
+      "checked_at": "2026-12-28",
+      "tv_source": "https://kildaregaa.ie/clubs/milltown/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-02T14:00:00+00:00",
+      "verification": "cross-referenced",
+      "team_logos": [
+        "",
+        ""
+      ],
+      "team_colours": [
+        [
+          "#13264e",
+          "#ffcb26"
+        ],
+        [
+          "#188041",
+          "#c92435"
+        ]
+      ],
+      "team_counties": [
+        "Donegal",
+        "Kildare"
+      ]
+    },
+    {
       "id": "verified-gaa-20270102-uibh-laoire-vs-caherlistrane",
       "category": "gaa",
       "sport": "GAA",
@@ -10105,6 +10211,20 @@
       "team_logos": [
         "",
         ""
+      ],
+      "team_colours": [
+        [
+          "#c92435",
+          "#ffffff"
+        ],
+        [
+          "#ffffff",
+          "#185ab5"
+        ]
+      ],
+      "team_counties": [
+        "Cork",
+        "Galway"
       ]
     },
     {
@@ -10142,6 +10262,21 @@
       "team_logos": [
         "",
         ""
+      ],
+      "team_colours": [
+        [
+          "#111111",
+          "#ffb900"
+        ],
+        [
+          "#168740",
+          "#eec235",
+          "#111111"
+        ]
+      ],
+      "team_counties": [
+        "Cork",
+        "Mayo"
       ]
     },
     {
@@ -10398,6 +10533,57 @@
       "checked_at": "2026-12-22",
       "start_time": "2027-01-02T15:00:00+00:00",
       "verification": "cross-referenced"
+    },
+    {
+      "id": "verified-gaa-20270102-curraha-vs-drumhowan",
+      "category": "gaa",
+      "sport": "GAA",
+      "competition": "All-Ireland Junior Club Football",
+      "name": "Curraha vs Drumhowan",
+      "start": "2027-01-02T15:00:00+00:00",
+      "start_source": "https://meath.gaa.ie/clubs/curraha/",
+      "channel": "Sp\u00f3rt TG4 YouTube",
+      "sources": [
+        {
+          "provider": "gaa-county-official",
+          "url": "https://meath.gaa.ie/clubs/curraha/",
+          "field": "start_time"
+        },
+        {
+          "provider": "hoganstand",
+          "url": "https://www.hoganstand.com/County/Wexford/Article/Index/342709",
+          "field": "start_time"
+        },
+        {
+          "provider": "gaa-county-official",
+          "url": "https://meath.gaa.ie/clubs/curraha/",
+          "field": "channel"
+        }
+      ],
+      "detail": "P\u00e1irc Esler, Newry",
+      "checked_at": "2026-12-28",
+      "tv_source": "https://meath.gaa.ie/clubs/curraha/",
+      "tv_verification": "dated-irish-listing",
+      "start_time": "2027-01-02T15:00:00+00:00",
+      "verification": "cross-referenced",
+      "team_logos": [
+        "",
+        ""
+      ],
+      "team_colours": [
+        [
+          "#188041",
+          "#ffcb26"
+        ],
+        [
+          "#ffcb26",
+          "#185ab5"
+        ]
+      ],
+      "team_counties": [
+        "Meath",
+        "Monaghan"
+      ]
     },
     {
       "id": "verified-rugby-premiership-20270102-saracens-vs-bath",
@@ -11225,6 +11411,20 @@
       "team_logos": [
         "",
         ""
+      ],
+      "team_colours": [
+        [
+          "#187442",
+          "#111111"
+        ],
+        [
+          "#2164bd",
+          "#13264e"
+        ]
+      ],
+      "team_counties": [
+        "Cork",
+        "Galway"
       ]
     },
     {
@@ -11477,6 +11677,20 @@
       "team_logos": [
         "",
         ""
+      ],
+      "team_colours": [
+        [
+          "#111111",
+          "#ffb900"
+        ],
+        [
+          "#c92435",
+          "#ffffff"
+        ]
+      ],
+      "team_counties": [
+        "Armagh",
+        "Dublin"
       ]
     },
     {
@@ -12063,5 +12277,6 @@
       "result": null
     }
   ],
-  "dartsResultsUpdated": "2026-12-28T01:35:17.848942+00:00"
+  "dartsResultsUpdated": "2026-12-28T01:35:17.848942+00:00",
+  "dataRevision": "2026-12-28-gaa-nfl"
 }

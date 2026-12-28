@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "Verified local GAA club crest assets. Add only authentic club crests, never generated approximations. Each asset must exist in assets/gaa/. Aliases are exact matches.",
+  "description": "Verified GAA club identities and colours. Colour swatches are not crests. Authentic local crest assets only, exact aliases, ambiguous names scoped to verified fixture IDs.",
   "clubs": {
     "Ballyhale Shamrocks": {
       "aliases": [
@@ -19,7 +19,14 @@
         "Crossmaglen"
       ],
       "asset": "",
-      "source": "https://www.crossrangers.com/profile/"
+      "source": "https://www.crossrangers.com/profile/",
+      "county": "Armagh",
+      "colours": [
+        "#111111",
+        "#ffb900"
+      ],
+      "county_source": "https://www.gaa.ie/article/upcoming-aib-all-ireland-club-championships-fixtures-confirmed",
+      "checked_at": "2026-12-28"
     },
     "Edendork St Malachy's": {
       "aliases": [
@@ -31,12 +38,155 @@
     "Caherlistrane": {
       "aliases": [],
       "asset": "",
-      "source": ""
+      "source": "https://www.galwaygaa.ie/clubprofile/3916/",
+      "county": "Galway",
+      "colours": [
+        "#ffffff",
+        "#185ab5"
+      ],
+      "county_source": "https://www.hoganstand.com/County/Wexford/Article/Index/342709",
+      "checked_at": "2026-12-28"
     },
     "Éire Óg": {
       "aliases": [],
       "asset": "",
       "source": ""
+    },
+    "Uibh Laoire": {
+      "aliases": [
+        "Iveleary",
+        "Uíbh Laoire"
+      ],
+      "asset": "",
+      "county": "Cork",
+      "colours": [
+        "#c92435",
+        "#ffffff"
+      ],
+      "source": "https://www.eastcorkgaa.com/content_page/10078412/",
+      "county_source": "https://gaacork.ie/2026/12/06/rebel-treble-canovee-uibh-laoire-and-nemo-rangers-crowned-munster-champions/",
+      "checked_at": "2026-12-28"
+    },
+    "Canovee": {
+      "aliases": [],
+      "asset": "",
+      "county": "Cork",
+      "colours": [
+        "#111111",
+        "#ffb900"
+      ],
+      "source": "https://grenaghladies.com/clubprofile/4749/?competition_id=206361&team_id=34889",
+      "county_source": "https://gaacork.ie/2026/12/06/rebel-treble-canovee-uibh-laoire-and-nemo-rangers-crowned-munster-champions/",
+      "checked_at": "2026-12-28"
+    },
+    "Ardagh": {
+      "aliases": [],
+      "asset": "",
+      "county": "Mayo",
+      "colours": [
+        "#168740",
+        "#eec235",
+        "#111111"
+      ],
+      "source": "https://gaelicscore.ie/clubs/mayo/ardagh",
+      "county_source": "https://www.hoganstand.com/County/Wexford/Article/Index/342709",
+      "checked_at": "2026-12-28",
+      "fixture_ids": [
+        "verified-gaa-20270102-canovee-vs-ardagh"
+      ]
+    },
+    "Nemo Rangers": {
+      "aliases": [],
+      "asset": "",
+      "county": "Cork",
+      "colours": [
+        "#187442",
+        "#111111"
+      ],
+      "source": "https://gaelicscore.ie/clubs/cork/nemo-rangers",
+      "county_source": "https://gaacork.ie/2026/12/06/rebel-treble-canovee-uibh-laoire-and-nemo-rangers-crowned-munster-champions/",
+      "checked_at": "2026-12-28"
+    },
+    "Salthill-Knocknacarra": {
+      "aliases": [
+        "Salthill Knocknacarra"
+      ],
+      "asset": "",
+      "county": "Galway",
+      "colours": [
+        "#2164bd",
+        "#13264e"
+      ],
+      "source": "https://www.galwaygaa.ie/clubprofile/54660/",
+      "county_source": "https://www.gaa.ie/article/upcoming-aib-all-ireland-club-championships-fixtures-confirmed",
+      "checked_at": "2026-12-28"
+    },
+    "Cuala": {
+      "aliases": [],
+      "asset": "",
+      "county": "Dublin",
+      "colours": [
+        "#c92435",
+        "#ffffff"
+      ],
+      "source": "https://gaelicscore.ie/clubs/dublin/cuala",
+      "county_source": "https://www.gaa.ie/article/upcoming-aib-all-ireland-club-championships-fixtures-confirmed",
+      "checked_at": "2026-12-28"
+    },
+    "Naomh Pádraig Uisce Chaoin": {
+      "aliases": [
+        "Naomh Padraig Uisce Chaoin"
+      ],
+      "asset": "",
+      "county": "Donegal",
+      "colours": [
+        "#13264e",
+        "#ffcb26"
+      ],
+      "source": "https://cdnc.heyzine.com/files/uploaded/v3/95488f92c7688e72af254f54d9aa929c6e4ae030.pdf#page=77",
+      "county_source": "https://donegalgaa.ie/clubs/muff/",
+      "checked_at": "2026-12-28"
+    },
+    "Milltown": {
+      "aliases": [],
+      "asset": "",
+      "county": "Kildare",
+      "colours": [
+        "#188041",
+        "#c92435"
+      ],
+      "source": "https://gaelicscore.ie/clubs/kildare/milltown",
+      "county_source": "https://kildaregaa.ie/clubs/milltown/",
+      "checked_at": "2026-12-28",
+      "fixture_ids": [
+        "verified-gaa-20270102-naomh-padraig-uisce-chaoin-vs-milltown"
+      ]
+    },
+    "Curraha": {
+      "aliases": [],
+      "asset": "",
+      "county": "Meath",
+      "colours": [
+        "#188041",
+        "#ffcb26"
+      ],
+      "source": "https://gaelicscore.ie/clubs/meath/curraha",
+      "county_source": "https://meath.gaa.ie/clubs/curraha/",
+      "checked_at": "2026-12-28"
+    },
+    "Drumhowan": {
+      "aliases": [
+        "Drumhowan Geraldines"
+      ],
+      "asset": "",
+      "county": "Monaghan",
+      "colours": [
+        "#ffcb26",
+        "#185ab5"
+      ],
+      "source": "https://gaelicscore.ie/clubs/monaghan/drumhowan-geraldines",
+      "county_source": "https://www.monaghangaa.ie/clubs/drumhowan/",
+      "checked_at": "2026-12-28"
     }
   }
 }

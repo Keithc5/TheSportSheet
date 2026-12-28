@@ -34,7 +34,12 @@ jobs:
           assert manifest['start_url']=='/TheSportSheet/app/'
           assert (root/'app/index.html').exists() and (root/'app/sw.js').exists()
           assert '../data/events.json' in (root/'app/index.html').read_text()
-          events=json.loads((root/'data/events.json').read_text())['events']
+          feed=json.loads((root/'data/events.json').read_text())
+          events=feed['events']
+          version='|'.join(str(feed.get(key) or '') for key in ('updated','dartsResultsUpdated','dataRevision'))
+          # Tiny edition marker for adaptive foreground score checks; generated
+          # from the same feed in every Pages deployment, never an upstream poll.
+          (root/'data/score-version.json').write_text(json.dumps({'version':version},separators=(',',':'))+'\n')
           assert events, 'Refusing empty fixture feed'
           from fetch import validate_output
           validate_output(events)

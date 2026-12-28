@@ -194,31 +194,31 @@
       "checked_at": "2026-12-22",
       "events": [
         {
-          "name": "World Championship — Round 4 evening (2 matches TBC)",
+          "name": "World Championship \u2014 Round 4 evening (2 matches TBC)",
           "start": "2026-12-29T19:00:00+00:00"
         },
         {
-          "name": "World Championship — Round 4 afternoon",
+          "name": "World Championship \u2014 Round 4 afternoon",
           "start": "2026-12-30T12:30:00+00:00"
         },
         {
-          "name": "World Championship — Round 4 evening",
+          "name": "World Championship \u2014 Round 4 evening",
           "start": "2026-12-30T19:00:00+00:00"
         },
         {
-          "name": "World Championship — Quarter-finals afternoon",
+          "name": "World Championship \u2014 Quarter-finals afternoon",
           "start": "2027-01-01T12:30:00+00:00"
         },
         {
-          "name": "World Championship — Quarter-finals evening",
+          "name": "World Championship \u2014 Quarter-finals evening",
           "start": "2027-01-01T19:00:00+00:00"
         },
         {
-          "name": "World Championship — Semi-finals",
+          "name": "World Championship \u2014 Semi-finals",
           "start": "2027-01-02T19:30:00+00:00"
         },
         {
-          "name": "World Championship — Final",
+          "name": "World Championship \u2014 Final",
           "start": "2027-01-03T20:00:00+00:00"
         }
       ],
@@ -695,6 +695,44 @@
           "match_order": 1
         }
       ]
+    },
+    {
+      "id": "gaa-intermediate-20270102",
+      "category": "gaa",
+      "competition": "All-Ireland Intermediate Club Football",
+      "source": "https://www.hoganstand.com/County/Wexford/Article/Index/342709",
+      "checked_at": "2026-12-28",
+      "events": [
+        {
+          "name": "Uibh Laoire vs Caherlistrane",
+          "start": "2027-01-02T14:30:00+00:00"
+        },
+        {
+          "name": "Naomh P\u00e1draig Uisce Chaoin vs Milltown",
+          "start": "2027-01-02T14:00:00+00:00"
+        }
+      ],
+      "window_start": "2027-01-02",
+      "window_end": "2027-01-02"
+    },
+    {
+      "id": "gaa-junior-20270102",
+      "category": "gaa",
+      "competition": "All-Ireland Junior Club Football",
+      "source": "https://www.hoganstand.com/County/Wexford/Article/Index/342709",
+      "checked_at": "2026-12-28",
+      "events": [
+        {
+          "name": "Canovee vs Ardagh",
+          "start": "2027-01-02T14:30:00+00:00"
+        },
+        {
+          "name": "Curraha vs Drumhowan",
+          "start": "2027-01-02T15:00:00+00:00"
+        }
+      ],
+      "window_start": "2027-01-02",
+      "window_end": "2027-01-02"
     }
   ],
   "pending_kickoffs": [
