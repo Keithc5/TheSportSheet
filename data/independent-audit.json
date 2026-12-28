@@ -1,31 +1,10 @@
 {
-  "checked_at": "2026-12-28T23:28:16.846369+00:00",
+  "checked_at": "2026-12-28T23:32:09.065994+00:00",
   "checks": {
     "football/2026-12-27": {
-      "matched": 4,
-      "missing_from_sheet": [
-        {
-          "category": "soccer-bel.1",
-          "date": "2026-12-27",
-          "name": "Anderlecht vs Sint-Truidense VV"
-        },
-        {
-          "category": "soccer-bel.1",
-          "date": "2026-12-27",
-          "name": "Genk vs Lommel"
-        },
-        {
-          "category": "soccer-bel.1",
-          "date": "2026-12-27",
-          "name": "AA Gent  vs Antwerp"
-        },
-        {
-          "category": "soccer-bel.1",
-          "date": "2026-12-27",
-          "name": "Mechelen vs Zulte-Waregem"
-        }
-      ],
-      "unmatched_sheet": 4,
+      "matched": 8,
+      "missing_from_sheet": [],
+      "unmatched_sheet": 0,
       "conflicts": [],
       "recovered_finals": 0,
       "categories": {
@@ -33,88 +12,68 @@
           "matched": 3,
           "finals_verified": 3
         },
+        "soccer-bel.1": {
+          "matched": 4,
+          "finals_verified": 4
+        },
         "soccer-por.1": {
           "matched": 1,
           "finals_verified": 1
         }
       },
-      "status": "partial",
+      "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-27",
       "source_rows": 8
     },
     "football/2026-12-28": {
-      "matched": 2,
-      "missing_from_sheet": [
-        {
-          "category": "soccer-por.1",
-          "date": "2026-12-28",
-          "name": "FC Porto vs Nacional"
-        }
-      ],
-      "unmatched_sheet": 1,
+      "matched": 3,
+      "missing_from_sheet": [],
+      "unmatched_sheet": 0,
       "conflicts": [],
       "recovered_finals": 0,
       "categories": {
         "soccer-por.1": {
-          "matched": 2,
-          "finals_verified": 2
+          "matched": 3,
+          "finals_verified": 3
         }
       },
-      "status": "partial",
+      "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-28",
       "source_rows": 3
     },
     "football/2026-12-29": {
-      "matched": 14,
-      "missing_from_sheet": [
-        {
-          "category": "soccer-eng.1",
-          "date": "2026-12-29",
-          "name": "Tottenham Hotspur vs Brighton and Hove Albion"
-        },
-        {
-          "category": "soccer-por.1",
-          "date": "2026-12-29",
-          "name": "Casa Pia AC vs FC Famalicao"
-        },
-        {
-          "category": "soccer-por.1",
-          "date": "2026-12-29",
-          "name": "Benfica vs Sporting Lisbon"
-        }
-      ],
-      "unmatched_sheet": 3,
+      "matched": 17,
+      "missing_from_sheet": [],
+      "unmatched_sheet": 0,
       "conflicts": [],
       "recovered_finals": 0,
       "categories": {
         "soccer-eng.1": {
-          "matched": 2,
+          "matched": 3,
           "finals_verified": 0
         },
         "soccer-eng.2": {
           "matched": 12,
           "finals_verified": 0
+        },
+        "soccer-por.1": {
+          "matched": 2,
+          "finals_verified": 0
         }
       },
-      "status": "partial",
+      "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-29",
       "source_rows": 17
     },
     "football/2026-12-30": {
-      "matched": 7,
-      "missing_from_sheet": [
-        {
-          "category": "soccer-eng.1",
-          "date": "2026-12-30",
-          "name": "Crystal Palace vs Bournemouth"
-        }
-      ],
-      "unmatched_sheet": 1,
+      "matched": 8,
+      "missing_from_sheet": [],
+      "unmatched_sheet": 0,
       "conflicts": [],
       "recovered_finals": 0,
       "categories": {
         "soccer-eng.1": {
-          "matched": 6,
+          "matched": 7,
           "finals_verified": 0
         },
         "soccer-por.1": {
@@ -122,21 +81,22 @@
           "finals_verified": 0
         }
       },
-      "status": "partial",
+      "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
       "source_rows": 8
     },
     "nfl": {
       "matched": 27,
-      "missing_from_sheet": [
+      "missing_from_sheet": [],
+      "unmatched_sheet": 4,
+      "conflicts": [
         {
-          "category": "football-nfl",
-          "date": "2027-01-04",
-          "name": "Philadelphia Eagles vs San Francisco 49ers"
+          "name": "Philadelphia Eagles vs San Francisco 49ers",
+          "reason": "date disagreement; possible reschedule",
+          "sheet": "2027-01-03T21:25:00+00:00",
+          "source": "2027-01-04T01:20:00+00:00"
         }
       ],
-      "unmatched_sheet": 4,
-      "conflicts": [],
       "recovered_finals": 0,
       "categories": {
         "football-nfl": {
@@ -153,6 +113,24 @@
       "source": "https://www.skysports.com/rugby-union/results",
       "matched": 17,
       "targets": 21,
+      "conflicts": []
+    },
+    "irish_tv": {
+      "status": "ok",
+      "source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
+      "secondary_source": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+      "matched": 7,
+      "updated_channels": 1,
+      "conflicts": [],
+      "irish_rows": 14,
+      "broadcaster_rows": 10
+    },
+    "gaa": {
+      "status": "empty-or-unparsed",
+      "source": "https://www.gaa.ie/fixtures-results",
+      "matched": 0,
+      "targets": 6,
+      "date_sections": 3,
       "conflicts": []
     }
   }

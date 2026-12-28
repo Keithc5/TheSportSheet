@@ -1,7 +1,145 @@
 {
-  "updated": "2026-12-28T23:17:43.107708+00:00",
-  "fixture_snapshot": "2026-12-28T23:17:53.498553+00:00",
-  "last_full_check": "2026-12-28T23:17:43.107708+00:00",
+  "independent_audit": {
+    "checked_at": "2026-12-28T23:32:09.065994+00:00",
+    "checks": {
+      "football/2026-12-27": {
+        "matched": 8,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {
+          "soccer-eng.1": {
+            "matched": 3,
+            "finals_verified": 3
+          },
+          "soccer-bel.1": {
+            "matched": 4,
+            "finals_verified": 4
+          },
+          "soccer-por.1": {
+            "matched": 1,
+            "finals_verified": 1
+          }
+        },
+        "status": "ok",
+        "source": "https://www.skysports.com/football-scores-fixtures/2026-12-27",
+        "source_rows": 8
+      },
+      "football/2026-12-28": {
+        "matched": 3,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {
+          "soccer-por.1": {
+            "matched": 3,
+            "finals_verified": 3
+          }
+        },
+        "status": "ok",
+        "source": "https://www.skysports.com/football-scores-fixtures/2026-12-28",
+        "source_rows": 3
+      },
+      "football/2026-12-29": {
+        "matched": 17,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {
+          "soccer-eng.1": {
+            "matched": 3,
+            "finals_verified": 0
+          },
+          "soccer-eng.2": {
+            "matched": 12,
+            "finals_verified": 0
+          },
+          "soccer-por.1": {
+            "matched": 2,
+            "finals_verified": 0
+          }
+        },
+        "status": "ok",
+        "source": "https://www.skysports.com/football-scores-fixtures/2026-12-29",
+        "source_rows": 17
+      },
+      "football/2026-12-30": {
+        "matched": 8,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {
+          "soccer-eng.1": {
+            "matched": 7,
+            "finals_verified": 0
+          },
+          "soccer-por.1": {
+            "matched": 1,
+            "finals_verified": 0
+          }
+        },
+        "status": "ok",
+        "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
+        "source_rows": 8
+      },
+      "nfl": {
+        "matched": 27,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 4,
+        "conflicts": [
+          {
+            "name": "Philadelphia Eagles vs San Francisco 49ers",
+            "reason": "date disagreement; possible reschedule",
+            "sheet": "2027-01-03T21:25:00+00:00",
+            "source": "2027-01-04T01:20:00+00:00"
+          }
+        ],
+        "recovered_finals": 0,
+        "categories": {
+          "football-nfl": {
+            "matched": 27,
+            "finals_verified": 15
+          }
+        },
+        "status": "partial",
+        "source": "https://www.skysports.com/nfl/fixtures-results",
+        "source_rows": 28
+      },
+      "rugby": {
+        "status": "partial",
+        "source": "https://www.skysports.com/rugby-union/results",
+        "matched": 17,
+        "targets": 21,
+        "conflicts": []
+      },
+      "irish_tv": {
+        "status": "ok",
+        "source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
+        "secondary_source": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+        "matched": 7,
+        "updated_channels": 1,
+        "conflicts": [],
+        "irish_rows": 14,
+        "broadcaster_rows": 10
+      },
+      "gaa": {
+        "status": "empty-or-unparsed",
+        "source": "https://www.gaa.ie/fixtures-results",
+        "matched": 0,
+        "targets": 6,
+        "date_sections": 3,
+        "conflicts": []
+      }
+    }
+  },
+  "updated": "2026-12-28T23:32:09.065994+00:00",
+  "fixture_snapshot": "2026-12-28T23:32:15.364756+00:00",
+  "last_full_check": "2026-12-28T23:32:09.065994+00:00",
+  "last_full_attempt": "2026-12-28T23:32:09.065994+00:00",
   "last_incremental_check": "2026-12-28T23:15:11.387651+00:00",
   "sports": {
     "Football": {
@@ -84,7 +222,7 @@
       "last_score_check": null,
       "failed_sources": [],
       "status": "coverage-unverified",
-      "result_collection": "manual/verified only"
+      "result_collection": "official public fallback; coverage unverified"
     },
     "Golf": {
       "fixtures": 0,
