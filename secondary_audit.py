@@ -9,11 +9,22 @@ import urllib.robotparser
 from urllib.parse import urlsplit
 from collections import defaultdict
 import score_merge as merge
+import fetch
 import rugby_fallback
 from rugby_fallback import Text, UA
 
 FOOTBALL="https://www.skysports.com/football-scores-fixtures/"
 NFL="https://www.skysports.com/nfl/fixtures-results"
+IRISH_TV="https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football"
+SKY_TV="https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
+# Explicit aliases observed in the first actual dual-source audit. No fuzzy matching.
+ALIASES={"sint truidense vv":"sint truidense","genk":"racing genk","lommel":"lommel sk",
+ "aa gent":"kaa gent","mechelen":"kv mechelen","nacional":"c d nacional",
+ "casa pia ac":"casa pia","sporting lisbon":"sporting cp"}
+def pair(row):
+    if row.get("category","").startswith("soccer-"):
+        return tuple(ALIASES.get(n,n) for n in fetch._fixture_parts(row))
+    return merge.names(row)
 LEAGUES={
     "Premier League":"soccer-eng.1", "EFL Championship":"soccer-eng.2",
     "Spanish La Liga":"soccer-esp.1", "Italian Serie A":"soccer-ita.1",
@@ -68,7 +79,7 @@ def football(text,day):
             out.append({"category":category,"name":result[1]+" vs "+result[3],"date":str(day),"result":f"{result[2]} – {result[4]}"})
     return dedup(out)
 def dedup(rows):
-    return list({(r["category"],r["date"],merge.names(r),r.get("start"),r.get("result")):r for r in rows if merge.names(r)}.values())
+    return list({(r["category"],r["date"],pair(r),r.get("start"),r.get("result")):r for r in rows if pair(r)}.values())
 def nfl(text,now):
     if not re.search(r"NFL.{0,80}(?:2026|2027)|(?:2026|2027) NFL season",text,re.I):return []
     day=None;out=[]
@@ -94,16 +105,19 @@ def reconcile(events,rows,url,now):
     """Match only unique competition/date/team pairs; never invent a kickoff."""
     index=defaultdict(list)
     for e in events:
-        t=merge.kickoff(e);names=merge.names(e)
+        t=merge.kickoff(e);names=pair(e)
         if t and names:index[(e.get("category"),str(t.astimezone(merge.TZ).date()),frozenset(names))].append(e)
     source_index=defaultdict(list)
-    for r in rows:source_index[(r["category"],r["date"],frozenset(merge.names(r)))].append(r)
+    for r in rows:source_index[(r["category"],r["date"],frozenset(pair(r)))].append(r)
     result={"matched":0,"missing_from_sheet":[],"unmatched_sheet":0,"conflicts":[],"recovered_finals":0,"categories":{}}
     covered={(r["category"],r["date"]) for r in rows}
     for key,rs in source_index.items():
         targets=index.get(key,[])
         if len(targets)!=1 or len(rs)!=1:
-            if not targets:result["missing_from_sheet"].append({"category":key[0],"date":key[1],"name":rs[0]["name"]})
+            if not targets:
+                nearby=[e for k,es in index.items() if k[0]==key[0] and k[2]==key[2] and abs((dt.date.fromisoformat(k[1])-dt.date.fromisoformat(key[1])).days)<=1 for e in es]
+                if len(nearby)==1:result["conflicts"].append({"name":rs[0]["name"],"reason":"date disagreement; possible reschedule","sheet":nearby[0]["start"],"source":rs[0].get("start") or key[1]})
+                else:result["missing_from_sheet"].append({"category":key[0],"date":key[1],"name":rs[0]["name"]})
             else:result["conflicts"].append({"name":rs[0]["name"],"reason":"ambiguous duplicate"})
             continue
         e=targets[0];r=rs[0];result["matched"]+=1
@@ -113,7 +127,7 @@ def reconcile(events,rows,url,now):
         if r.get("result") and not merge.STOP.search(str(e.get("match_status",""))):
             values=merge.scores(r["result"])
             if not values:continue
-            if merge.names(r)!=merge.names(e):values=values[::-1]
+            if pair(r)!=pair(e):values=values[::-1]
             score=" – ".join(map(str,values))
             if e.get("completed") and e.get("result"):
                 if merge.scores(e["result"])!=values:result["conflicts"].append({"name":e["name"],"reason":"final score disagreement","sheet":e["result"],"source":score})
@@ -125,6 +139,96 @@ def reconcile(events,rows,url,now):
                 result["recovered_finals"]+=1
     result["unmatched_sheet"]=sum(len(v) for key,v in index.items() if key[:2] in covered and key not in source_index)
     return result
+
+GAA="https://www.gaa.ie/fixtures-results"
+def gaa_audit(events,text,now):
+    # The official month selector may be client-rendered. A blank/partial
+    # page is not evidence that fixtures do not exist.
+    targets=[e for e in events if e.get("category")=="gaa" and merge.kickoff(e) and now-dt.timedelta(days=14)<=merge.kickoff(e)<=now+dt.timedelta(days=8)]
+    flat=" ".join(text.split())
+    pattern=r"\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December)\b"
+    headings=list(re.finditer(pattern,flat,re.I));sections=defaultdict(list)
+    for i,m in enumerate(headings):
+        try:
+            month=dt.datetime.strptime(m[2],"%B").month
+            date=min([dt.date(y,month,int(m[1])) for y in (now.year-1,now.year,now.year+1)],key=lambda x:abs(x-now.date()))
+        except ValueError:continue
+        sections[date].append(flat[m.end():headings[i+1].start() if i+1<len(headings) else len(flat)])
+    matched=0;changed=0;conflicts=[]
+    for e in targets:
+        start=merge.kickoff(e).astimezone(merge.TZ);sections_today=sections[start.date()]
+        names=re.split(r"\s+vs\s+",e["name"],flags=re.I)
+        comp=e.get("competition","").lower()
+        level=next((x for x in ("senior","intermediate","junior") if x in comp),None)
+        sport=next((x for x in ("football","hurling") if x in comp),None)
+        if len(names)!=2 or not level or not sport:continue
+        # Require the matching competition before both teams. Limit the
+        # venue/referee text between the final scores and away team.
+        values=set()
+        for section in sections_today:
+            for c in re.split(r"(?=AIB GAA (?:Football|Hurling) All-Ireland)",section,flags=re.I):
+                if not re.match(rf"AIB GAA {sport} All-Ireland {level} Club Championship",c,re.I):continue
+                a,b=(re.escape(n) for n in names)
+                expression=rf"(?<!\w){a}\s+(?:Semi[- ]?Final|Quarter[- ]?Final|Final|Round\s+\d+)\s+(\d{{1,2}}-\d{{1,2}})\s+(\d{{1,2}}-\d{{1,2}})\s+Venue:\s+[^@]{{1,180}}?\s+{b}(?!\w)"
+                for r in re.finditer(expression,c,re.I):values.add(r.groups())
+        if len(values)!=1 or start>now:continue
+        score=" – ".join(values.pop());matched+=1
+        if e.get("completed") and e.get("result") and e["result"]!=score:
+            conflicts.append({"name":e["name"],"reason":"official GAA score disagreement","sheet":e["result"],"source":score})
+        elif merge.attach_score(e,{**e,"completed":True,"result":score,"match_status":"STATUS_FINAL","result_source":GAA,"result_verification":"official-gaa-final","result_sources":[{"provider":"gaa-official","url":GAA,"field":"final_score"}]},now):changed+=1
+    return changed,{"status":"partial" if conflicts or matched else "empty-or-unparsed" if targets else "no-current-targets","source":GAA,"matched":matched,"targets":len(targets),"date_sections":len(headings),"conflicts":conflicts}
+
+def irish_tv(text,now):
+    if "Ireland TV guide" not in text:return []
+    entries=lines(text);date=None;out=[];current=None;time=None
+    for line in entries:
+        d=re.fullmatch(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*(\d{1,2})\s+(\w+)",line,re.I)
+        if d:
+            if current:out.append(current);current=None
+            try:
+                month=dt.datetime.strptime(d[2],"%B").month
+                date=min([dt.date(y,month,int(d[1])) for y in (now.year-1,now.year,now.year+1)],key=lambda x:abs(x-now.date()))
+            except ValueError:date=None
+            time=None;continue
+        if not date:continue
+        if re.fullmatch(r"\d{2}:\d{2}",line):
+            if current:out.append(current);current=None
+            time=line;continue
+        if time and re.fullmatch(r".+?\s+v(?:s\.?)?\s+.+",line,re.I):
+            if current:out.append(current)
+            current={"category":"soccer-eng.1","name":line,"date":str(date),"time":time,"channels":[]}
+            time=None;continue
+        if current:
+            found=re.findall(r"Sky Sports(?:\+ Plus|\+| Main Event Ultra HD| Main Event| Premier League| Football| Cricket| Golf| Tennis| Mix)",line,re.I)
+            for name in found:
+                name=name.replace("Sky Sports+ Plus","Sky Sports+")
+                if name not in current["channels"]:current["channels"].append(name)
+    if current:out.append(current)
+    return [r for r in out if r["channels"]]
+def tv_audit(events,now,fetcher):
+    irish=irish_tv(fetcher(IRISH_TV),now)
+    sky=fetch._sky_guide_entries(fetcher(SKY_TV),today=now.astimezone(merge.TZ).date())
+    changed=0;matched=0;conflicts=[]
+    for e in events:
+        if e.get("category")!="soccer-eng.1" or not merge.kickoff(e) or merge.kickoff(e)<now:continue
+        start=merge.kickoff(e).astimezone(merge.TZ);day=str(start.date());clock=start.strftime("%H:%M")
+        matches=[r for r in irish if r["date"]==day and r["time"]==clock and pair(r)==pair(e)]
+        official=[r for r in sky if r["date"]==day and r["time"]==clock and r["teams"]==list(pair(e))]
+        if len(matches)!=1 or len(official)!=1:continue
+        match=matches[0];broad=official[0];common=[c for c in broad["channels"] if c in match["channels"]]
+        if not common:
+            conflicts.append({"name":e["name"],"reason":"Irish and broadcaster channel disagreement","irish":match["channels"],"broadcaster":broad["channels"]});continue
+        matched+=1
+        # The Irish source corroborates streaming; require the primary listed channel from both.
+        if "Sky Sports+" in match["channels"] and "Sky Sports+" not in common:common.append("Sky Sports+ (stream)")
+        channel=" / ".join(common)
+        if e.get("channel")==channel:continue
+        e.update(channel=channel,tv_source=IRISH_TV,tv_verification="cross-checked-irish-broadcaster")
+        for provider,url in (("irish-guide",IRISH_TV),("sky-broadcaster",SKY_TV)):
+            evidence={"provider":provider,"url":url,"field":"channel"}
+            if evidence not in e.setdefault("sources",[]):e["sources"].append(evidence)
+        changed+=1
+    return changed,{"status":"partial" if conflicts else "ok" if matched else "empty-or-unparsed","source":IRISH_TV,"secondary_source":SKY_TV,"matched":matched,"updated_channels":changed,"conflicts":conflicts,"irish_rows":len(irish),"broadcaster_rows":len(sky)}
 
 def run(events,now,fetcher=download):
     report={};changed=0
@@ -155,4 +259,12 @@ def run(events,now,fetcher=download):
             elif merge.attach_score(e,row,now):changed+=1
     except Exception as exc:record={"status":"error","source":rugby_fallback.URL,"message":str(exc)[:180]}
     report["rugby"]=record
+    try:
+        n,record=tv_audit(events,now,fetcher);changed+=n
+    except Exception as exc:record={"status":"error","source":IRISH_TV,"message":str(exc)[:180]}
+    report["irish_tv"]=record
+    try:
+        n,record=gaa_audit(events,fetcher(GAA),now);changed+=n
+    except Exception as exc:record={"status":"error","source":GAA,"message":str(exc)[:180]}
+    report["gaa"]=record
     return changed,{"checked_at":now.isoformat(),"checks":report}

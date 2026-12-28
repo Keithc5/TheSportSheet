@@ -40,8 +40,8 @@ def health(feed,state,now):
            "last_score_check":max((g.get("last_success") or "" for g in groups),default="") or (draw.get("last_success") if label=="Darts" else None),
            "failed_sources":failures,"status":"degraded" if overdue or failures else
                "coverage-unverified" if not categories or checked_count<len(categories) or label in ("GAA","Golf","Formula 1","Snooker") else "checked-window",
-           "result_collection":"manual/verified only" if label in ("GAA","Golf","Formula 1","Snooker") else "automatic primary; coverage varies"}
-    return {"independent_audit":read(DATA/"independent-audit.json"),"updated":now.isoformat(),"fixture_snapshot":feed.get("updated"),"last_full_check":state.get("full"),
+           "result_collection":"official public fallback; coverage unverified" if label=="GAA" else "manual/verified only" if label in ("Golf","Formula 1","Snooker") else "automatic primary; coverage varies"}
+    return {"independent_audit":read(DATA/"independent-audit.json"),"updated":now.isoformat(),"fixture_snapshot":feed.get("updated"),"last_full_check":state.get("full"),"last_full_attempt":state.get("full_attempt"),
        "last_incremental_check":state.get("incremental"),"sports":sports,"pdc_order_status":order.get("status","not checked"),
        "darts_result_status":draw.get("status","not checked"),"rugby_fallback":scores.get("rugby_fallback",{}),
        "fixture_requests_failed":report.get("failed_requests"),"fixture_validation":report.get("inventory",{}).get("validation_status","unknown"),
@@ -60,14 +60,15 @@ def main():
         if changed:
             fetch.validate_output(feed["events"]);feed["events"].sort(key=lambda e:e.get("start_time") or e.get("coverage_time") or e["start"])
             feed["dataRevision"]=now.isoformat();write(DATA/"events.json",feed)
-    if args.full or due(state.get("full"),now,240):
+    if args.full or (due(state.get("full"),now,240) and due(state.get("full_attempt"),now,15)) or (state.get("full_error") and due(state.get("full_attempt"),now,15)):
+        state["full_attempt"]=now.isoformat()
         try:
             fetch_competitions.main([]);fetch.main()
             # Reapply cached order and date-only bracket fixtures after rebuild.
             darts_results.refresh_current_results()
             state["full"]=now.isoformat();state.pop("full_error",None)
         except (Exception,SystemExit) as exc:
-            state["full_error"]=str(exc)[:500];state["full"]=now.isoformat()
+            state["full_error"]=str(exc)[:500]
             print("::warning::Full fixture refresh degraded:",str(exc)[:500])
     if args.full or due(state.get("secondary"),now,60):
         current=read(DATA/"events.json")
@@ -86,6 +87,6 @@ def main():
     version="|".join(str(current.get(key) or "") for key in ("updated","dartsResultsUpdated","dataRevision"))
     write(DATA/"score-version.json",{"version":version})
     prior_health=read(DATA/"data-health.json")
-    if due(prior_health.get("updated"),now,15) or final_ids(current["events"])!=final_ids(before["events"]) or current.get("dataRevision")!=before.get("dataRevision"):
+    if args.full or state.get("secondary")==now.isoformat() or current.get("updated")!=before.get("updated") or due(prior_health.get("updated"),now,15) or final_ids(current["events"])!=final_ids(before["events"]) or current.get("dataRevision")!=before.get("dataRevision"):
         write(DATA/"data-health.json",health(current,state,now))
 if __name__=="__main__":main()
