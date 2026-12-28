@@ -7764,7 +7764,17 @@
       "match_order": 3,
       "session_match_count": 3,
       "start_time": "2026-12-27T22:15:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "4 \u2013 2",
+      "result_scores": [
+        4,
+        2
+      ],
+      "result_winner": "Luke Littler",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_checked_at": "2026-12-28T01:35:18+00:00"
     },
     {
       "id": "football-nfl-401873154",
@@ -12052,5 +12062,6 @@
       "completed": false,
       "result": null
     }
-  ]
+  ],
+  "dartsResultsUpdated": "2026-12-28T01:35:17.848942+00:00"
 }
