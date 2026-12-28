@@ -7682,15 +7682,29 @@
           "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "field": "start_time",
           "checked_at": "2026-12-22"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.tennesseetitans.com/news/titans-fall-16-10-to-raiders-drop-to-3-12",
+          "field": "result",
+          "checked_at": "2026-12-28"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.reviewjournal.com/sports/raiders/fernando-mendoza-earns-1st-home-victory-as-las-vegas-raiders-defeat-tennessee-titans-3931868/",
+          "field": "result",
+          "checked_at": "2026-12-28"
         }
       ],
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports+",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "16 \u2013 10",
       "tv_source": "https://www.skysports.com/nfl/news/13582747/nfl-2026-season-live-on-sky-sports-fixtures-kick-off-times-tv-channel-for-games-this-week-and-weekend",
-      "tv_verification": "broadcaster-confirmed"
+      "tv_verification": "broadcaster-confirmed",
+      "result_verification": "cross-referenced-final",
+      "result_checked_at": "2026-12-28"
     },
     {
       "id": "football-nfl-401873153",
@@ -7717,15 +7731,29 @@
           "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "field": "start_time",
           "checked_at": "2026-12-22"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.49ers.com/news/seven-game-winning-streak-ends-at-arrowhead-5-takeaways-from-sfvskc",
+          "field": "result",
+          "checked_at": "2026-12-28"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/chiefs-stifle-nfls-top-scoring-offense-beat-49ers-20-9-behind-mahomes/",
+          "field": "result",
+          "checked_at": "2026-12-28"
         }
       ],
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Virgin Media Three",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "20 \u2013 9",
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
-      "tv_verification": "broadcaster-confirmed"
+      "tv_verification": "broadcaster-confirmed",
+      "result_verification": "cross-referenced-final",
+      "result_checked_at": "2026-12-28"
     },
     {
       "id": "verified-darts-20261227-r3-pm-3",
@@ -7814,15 +7842,29 @@
           "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "field": "start_time",
           "checked_at": "2026-12-22"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.jaguars.com/news/o-zone-late-night-2026-week-16-jaguars-30-cowboys-24",
+          "field": "result",
+          "checked_at": "2026-12-28"
+        },
+        {
+          "provider": "verified-nfl-result",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4",
+          "field": "result",
+          "checked_at": "2026-12-28"
         }
       ],
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports Action",
-      "completed": false,
-      "result": null,
+      "completed": true,
+      "result": "24 \u2013 30",
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
-      "tv_verification": "broadcaster-confirmed"
+      "tv_verification": "broadcaster-confirmed",
+      "result_verification": "cross-referenced-final",
+      "result_checked_at": "2026-12-28"
     },
     {
       "id": "verified-darts-20261228-r3-am-1",

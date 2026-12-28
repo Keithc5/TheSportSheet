@@ -46,6 +46,15 @@ class ScoreAndClubTests(unittest.TestCase):
   self.assertTrue(e['overtime'])
   wrong={**e,'result':'20 – 23'};wrong.pop('overtime')
   fetch.attach_verified_overtime([wrong]);self.assertNotIn('overtime',wrong)
+ def test_verified_missing_final_fills_only_matching_fixture(self):
+  e={'id':'football-nfl-401873154','name':'Dallas Cowboys vs Jacksonville Jaguars','category':'football-nfl','start':'2026-12-28T01:20:00+00:00','completed':False,'result':None,'live':True,'live_score':'24 – 27'}
+  fetch.attach_verified_overtime([e])
+  self.assertTrue(e['completed'])
+  self.assertEqual(e['result'],'24 – 30')
+  self.assertNotIn('live_score',e)
+  self.assertEqual(e['result_verification'],'cross-referenced-final')
+  conflicting={**e,'result':'27 – 30'}
+  fetch.attach_verified_overtime([conflicting]);self.assertEqual(conflicting['result'],'27 – 30')
  @unittest.skipUnless(shutil.which('node'),'Node not installed')
  def test_dummy_polling_transitions(self):
   code=r"""

@@ -420,15 +420,24 @@ def attach_gaa_crests(events):
  return {"matched_team_appearances":matched,"colour_team_appearances":coloured,"county_team_appearances":counties,"missing_clubs":sorted(missing)}
 
 def attach_verified_overtime(events):
- """Explicit, dated historical OT facts, guarded by exact event identity and score."""
+ """Apply dated verified NFL final/OT facts, guarded by exact event identity."""
  path=ROOT/"data"/"nfl-result-overrides.json"
  if not path.exists():return
  rows=json.loads(path.read_text())
  for e in events:
   row=rows.get(e.get("id"),{})
-  if (e.get("category")=="football-nfl" and e.get("completed") is True
-      and e.get("name")==row.get("name") and e.get("start","")[:10]==row.get("date")
-      and e.get("result")==row.get("result") and row.get("overtime") is True):
+  if not (e.get("category")=="football-nfl" and e.get("name")==row.get("name")
+          and e.get("start","")[:10]==row.get("date")):continue
+  if e.get("completed") is True and e.get("result") and e["result"]!=row.get("result"):continue
+  if re.search(r"postpon|cancel|abandon|suspend",str(e.get("match_status","")),re.I):continue
+  if row.get("confirmed_final") is True:
+   e.update(completed=True,result=row["result"],result_verification="cross-referenced-final",result_checked_at=row["checked_at"])
+   e.pop("live",None);e.pop("live_score",None)
+   if e.get("match_status"):e["match_status"]="STATUS_FINAL"
+   for url in row["sources"]:
+    source={"provider":"verified-nfl-result","url":url,"field":"result","checked_at":row["checked_at"]}
+    if source not in e.setdefault("sources",[]):e["sources"].append(source)
+  if e.get("completed") is True and e.get("result")==row.get("result") and row.get("overtime") is True:
    e["overtime"]=True
    for url in row["sources"]:
     source={"provider":"verified-nfl-result","url":url,"field":"overtime","checked_at":row["checked_at"]}
