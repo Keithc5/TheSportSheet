@@ -230,6 +230,36 @@ def tv_audit(events,now,fetcher):
         changed+=1
     return changed,{"status":"partial" if conflicts else "ok" if matched else "empty-or-unparsed","source":IRISH_TV,"secondary_source":SKY_TV,"matched":matched,"updated_channels":changed,"conflicts":conflicts,"irish_rows":len(irish),"broadcaster_rows":len(sky)}
 
+def rugby_audit(events,text,now):
+    """Report *unique* comparisons, not parsed rows that can match duplicates."""
+    targets=[e for e in events if e.get("category","").startswith("rugby") and merge.kickoff(e)
+             and now-dt.timedelta(days=3)<=merge.kickoff(e)<=now-dt.timedelta(hours=2)]
+    rows=rugby_fallback.parse(text,targets,now)
+    record={"source":rugby_fallback.URL,"matched":0,"targets":len(targets),"conflicts":[],
+            "unmatched":[],"categories":{}}
+    changed=0
+    for target in targets:
+        counts=record["categories"].setdefault(target["category"],{"targets":0,"matched":0,"finals_verified":0})
+        counts["targets"]+=1
+        candidates=[r for r in rows if merge.same_match(target,r)]
+        other_targets=[t for t in targets if merge.same_match(target,t)]
+        if len(other_targets)!=1 or len(candidates)>1:
+            record["conflicts"].append({"name":target["name"],"reason":"ambiguous duplicate fixture","start":target["start"]})
+            continue
+        if not candidates:
+            record["unmatched"].append({"name":target["name"],"category":target["category"],"start":target["start"]})
+            continue
+        row=candidates[0];record["matched"]+=1;counts["matched"]+=1
+        if target.get("completed"):
+            if merge.scores(target.get("result"))!=merge.scores(row["result"]):
+                record["conflicts"].append({"name":target["name"],"reason":"final score disagreement","sheet":target.get("result"),"source":row["result"]})
+            else:counts["finals_verified"]+=1
+        elif merge.attach_score(target,row,now):
+            changed+=1;counts["finals_verified"]+=1
+    record["status"]=("no-current-targets" if not targets else "partial" if record["conflicts"] or (record["matched"] and record["unmatched"])
+                      else "ok" if record["matched"]==len(targets) else "empty-or-unparsed")
+    return changed,record
+
 def run(events,now,fetcher=download):
     report={};changed=0
     day=now.astimezone(merge.TZ).date()
@@ -248,15 +278,7 @@ def run(events,now,fetcher=download):
     except Exception as exc:record={"status":"error","source":NFL,"message":str(exc)[:180]}
     report["nfl"]=record
     try:
-        targets=[e for e in events if e.get("category","").startswith("rugby") and merge.kickoff(e) and now-dt.timedelta(days=3)<=merge.kickoff(e)<=now-dt.timedelta(hours=2)]
-        rows=rugby_fallback.parse(fetcher(rugby_fallback.URL),targets,now)
-        record={"status":"ok" if rows and len(rows)==len(targets) else "partial" if rows else "empty-or-unparsed","source":rugby_fallback.URL,"matched":len(rows),"targets":len(targets),"conflicts":[]}
-        for row in rows:
-            matches=[e for e in targets if merge.same_match(e,row)]
-            if len(matches)!=1:continue
-            e=matches[0]
-            if e.get("completed") and merge.scores(e.get("result"))!=merge.scores(row["result"]):record["conflicts"].append({"name":e["name"],"reason":"final score disagreement"})
-            elif merge.attach_score(e,row,now):changed+=1
+        n,record=rugby_audit(events,fetcher(rugby_fallback.URL),now);changed+=n
     except Exception as exc:record={"status":"error","source":rugby_fallback.URL,"message":str(exc)[:180]}
     report["rugby"]=record
     try:
