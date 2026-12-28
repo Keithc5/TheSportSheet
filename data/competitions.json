@@ -4637,7 +4637,7 @@
   "darts": {
     "name": "PDC World Championship",
     "season": "2026/27",
-    "checkedAt": "2026-12-28T22:22:33.356Z",
+    "checkedAt": "2026-12-28T23:07:29.292417+00:00",
     "source": "PDC official draw; Dave.Sport results",
     "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
     "matches": [
@@ -6274,6 +6274,25 @@
           }
         ],
         "checked_at": "2026-12-28T22:22:33.356Z"
+      },
+      {
+        "players": [
+          "Gian van Veen",
+          "Daryl Gurney"
+        ],
+        "scores": [
+          3,
+          4
+        ],
+        "source": "https://dave.sport/darts/world-darts-championship/draw/",
+        "checked_at": "2026-12-28T23:07:29.292417+00:00",
+        "sources": [
+          {
+            "provider": "dave-sport",
+            "url": "https://dave.sport/darts/world-darts-championship/draw/",
+            "field": "final_score"
+          }
+        ]
       }
     ]
   }
