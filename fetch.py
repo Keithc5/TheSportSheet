@@ -16,6 +16,7 @@ from html.parser import HTMLParser
 from collections import Counter, defaultdict
 from zoneinfo import ZoneInfo
 from darts_results import apply_darts_results, load_draw
+import knockout_fixtures
 from score_merge import same_match, attach_score
 
 ROOT = pathlib.Path(__file__).parent
@@ -44,6 +45,7 @@ LEAGUES = {
  "soccer-por.1": ("soccer","por.1","Football","Primeira Liga"),
  "soccer-ned.1": ("soccer","ned.1","Football","Eredivisie"),
  "soccer-bel.1": ("soccer","bel.1","Football","Belgian Pro League"),
+ "soccer-wsl": ("soccer","eng.w.1","Football","Women’s Super League"),
  "soccer-eng.2": ("soccer","eng.2","Football","Championship"),
  "soccer-uefa.europa": ("soccer","uefa.europa","Football","Europa League"),
  "racing-f1": ("racing","f1","Formula 1","Formula 1"),
@@ -159,6 +161,7 @@ def fetch_one(item):
     "start_source":url,"sources":[{"provider":"espn","url":url,"field":"start_time"}],
     "verification":"single-source","detail":"","channel":"",
     "completed":completed,"result":result_text if completed else None,
+    **({"result_source":url,"result_checked_at":dt.datetime.now(dt.timezone.utc).isoformat(),"result_verification":"provider-confirmed-final","result_sources":[{"provider":"espn","url":url,"field":"final_score"}]} if completed and result_text else {}),
     **({"live":True,"live_score":result_text,"score_checked_at":dt.datetime.now(dt.timezone.utc).isoformat()} if live and result_text else {}),
     **({"overtime":True} if category=="football-nfl" and completed and nfl_overtime(status) else {}),
     **({"match_status":state.get("name")} if state.get("name") else {}),
@@ -641,7 +644,7 @@ def validate_output(events):
   if not identifier or identifier in seen: raise ValueError("Missing/duplicate fixture ID: "+str(identifier))
   seen.add(identifier)
   if not event.get("name") or not event.get("category"): raise ValueError("Incomplete fixture "+identifier)
-  if not event.get("start_time") and not event.get("coverage_time") and not (event.get("time_tbc") and event.get("category")=="football-nfl" and event.get("data_warning")):
+  if not event.get("start_time") and not event.get("coverage_time") and not (event.get("time_tbc") and event.get("category") in ("football-nfl","darts") and event.get("data_warning")):
    raise ValueError("No usable time for "+identifier)
   value=event.get("start_time") or event.get("coverage_time") or event.get("start")
   if dt.datetime.fromisoformat(value.replace("Z","+00:00")).tzinfo is None:
@@ -650,13 +653,14 @@ def validate_output(events):
 def preserve_failed_source_fixtures(events, health, days):
  """Retain previously published future fixtures and completed scores on failed dates.
 
- A source outage is not a cancellation or a correction. Keep final scores
- inside the collection window; do not infer results for unfinished past games.
+ A source omission/outage is not a cancellation or a correction. Keep known
+ fixtures and confirmed finals in the collection window, including unresolved past games.
  Never replace freshly retrieved records.
  """
  failed={(h["source"],h["date"]) for h in health if h["status"]=="error"}
+ checked={(h["source"],h["date"]) for h in health}
  previous=ROOT/"data"/"events.json"
- if not failed or not previous.exists(): return []
+ if not previous.exists(): return []
  try:
   rows=json.loads(previous.read_text()).get("events",[])
  except (ValueError,OSError,TypeError):
@@ -670,7 +674,7 @@ def preserve_failed_source_fixtures(events, health, days):
   try:
    instant=dt.datetime.fromisoformat(start.replace("Z","+00:00"))
    if instant.tzinfo is None: continue
-   if instant<=now and not (row.get("completed") is True and isinstance(row.get("result"),str) and row["result"].strip()): continue
+   # Keep published unresolved matches in the rolling results window for recovery; never infer a score.
   except (ValueError,AttributeError,TypeError): continue
   # Match both the ESPN query date and Irish-local day; NFL can cross midnight.
   local_day=instant.astimezone(TZ).date()
@@ -678,9 +682,10 @@ def preserve_failed_source_fixtures(events, health, days):
   query_days={str(local_day)}
   if row.get("category")=="football-nfl":
    query_days.add(str(instant.astimezone(ZoneInfo("America/New_York")).date()))
-  if not any((row["category"],d) in failed for d in query_days): continue
+  if not any((row["category"],d) in checked for d in query_days): continue
+  if any(same_match(row,e) for e in events): continue
   copy=dict(row)
-  copy["data_warning"]="Retained from last successful refresh; source request failed"
+  copy["data_warning"]="Retained from last successful refresh; fixture omitted or source request failed"
   copy.setdefault("previous_verification",row.get("verification"))
   copy["verification"]="stale-source-fallback"
   events.append(copy)
@@ -733,7 +738,7 @@ def load_source_reliability():
 
 def main():
  days=collection_days()
- jobs=[(cat,day) for cat in LEAGUES for day in days]
+ jobs=[(cat,day) for cat in LEAGUES for day in days if cat not in {"rugby-autumn","rugby-nations"} and not cat.startswith(("golf-","racing-"))]
  # Earliest Irish Monday can contain a Sunday-night US kickoff.
  jobs.append(("football-nfl",days[0]-dt.timedelta(days=1)))
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
@@ -765,11 +770,14 @@ def main():
  events=sorted(unique.values(),key=lambda e:e.get("start_time") or e.get("coverage_time") or e["start"])
  reference=expected_reference()
  pending=mark_pending_kickoffs(events,reference)
- darts_results_count=apply_darts_results(events,load_draw())
+ draw=load_draw()
+ knockout_fixtures.reconcile(events,draw,dt.datetime.now(dt.timezone.utc))
+ darts_results_count=apply_darts_results(events,draw)
  validate_output(events)
  inventory=validate_inventory(events,curated,days)
  expected_reports=audit_expected(events,days,reference)
  inventory["independent_expected_groups"]=expected_reports
+ inventory["validation_status"]="degraded" if any(r["missing"] or r["time_mismatches"] or r["ambiguous"] for r in expected_reports) else "checked-windows-pass"
  inventory["pending_kickoff_ids"]=pending
  inventory["tv_conflicts"]=[r for r in reference.get("tv_conflicts",[]) if dt.date.fromisoformat(r["date"]) in days]
  if inventory["missing_curated"] or inventory["missing_curated_channels"]:

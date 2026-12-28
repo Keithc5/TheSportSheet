@@ -7,6 +7,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import fetch_competitions as competitions
 import darts_refresh_source as source
+import knockout_fixtures
+import pdc_order
 
 ROOT=Path(__file__).resolve().parent
 EVENTS=ROOT/'data'/'events.json'
@@ -28,6 +30,8 @@ def fixture_pair(event, draw, now):
         # Order-of-play estimates are not actual starts. A verified final may
         # arrive before its estimated kickoff, but never before its session.
         gate=start
+        if event.get("time_tbc") and event.get("earliest_session_start"):
+            gate=dt.datetime.fromisoformat(event["earliest_session_start"])
         if event.get('estimated_start') is True and event.get('session_start'):
             session=dt.datetime.fromisoformat(event['session_start'].replace('Z','+00:00'))
             if session.tzinfo is not None and session<=start and session.astimezone(TZ).date()==day:
@@ -101,7 +105,7 @@ def eligible_pairs(events,draw,now):
         if not pair or event.get('completed') or re.search(r'postpon|cancel|abandon|suspend',str(event.get('match_status','')),re.I):
             continue
         start=dt.datetime.fromisoformat((event.get('start_time') or event['start']).replace('Z','+00:00'))
-        if now-start<=dt.timedelta(hours=6):
+        if now-start<=dt.timedelta(days=14):
             eligible.add(competitions.pair_key(pair[0]))
     return eligible
 
@@ -125,7 +129,8 @@ def refresh_current_results():
     # First attach any already validated scores, including after deployment.
     seed=json.loads(competitions.DRAW.read_text())
     merged=competitions.merge_draw_results(seed,old)
-    changed=apply_darts_results(feed['events'],merged,now)
+    changed=knockout_fixtures.reconcile(feed['events'],merged,now)
+    changed+=apply_darts_results(feed['events'],merged,now)
     eligible=eligible_pairs(feed['events'],merged,now)
     state=source.load_state()
     draw,next_state=source.check(seed,merged,eligible,state,now)
@@ -136,10 +141,15 @@ def refresh_current_results():
     if draw!=old:
         data['darts']=draw
         competitions.DATA.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+    changed+=knockout_fixtures.reconcile(feed['events'],draw,now)
     changed+=apply_darts_results(feed['events'],draw,now)
+    if any(e.get('category')=='darts' and e.get('session') for e in feed['events']):
+        order=pdc_order.fetch_order(draw,now,force=bool(changed))
+        changed+=pdc_order.apply(feed['events'],draw,order,now)
     if changed:
         # Keep the overall schedule timestamp unchanged; only results were checked.
         feed['dartsResultsUpdated']=now.isoformat()
+        feed['events'].sort(key=lambda e:e.get('start_time') or e.get('coverage_time') or e['start'])
         EVENTS.write_text(json.dumps(feed,ensure_ascii=True,indent=2)+'\n')
     print(f'Attached {changed} verified darts results (active match check: {active})')
     return followup_due(feed['events'],draw,next_state,now)

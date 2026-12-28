@@ -2069,7 +2069,25 @@
     "detail": "Rodney Parade",
     "checked_at": "2026-12-22",
     "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
-    "tv_verification": "dated-irish-listing"
+    "tv_verification": "dated-irish-listing",
+    "completed": true,
+    "result": "22 – 19",
+    "match_status": "STATUS_FINAL",
+    "result_source": "https://dragonsrfc.wales/fixtures.html",
+    "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
+    "result_verification": "cross-referenced-final",
+    "result_sources": [
+      {
+        "provider": "official-or-established-rugby",
+        "url": "https://dragonsrfc.wales/fixtures.html",
+        "field": "final_score"
+      },
+      {
+        "provider": "sky-rugby",
+        "url": "https://www.skysports.com/rugby-union/results",
+        "field": "final_score"
+      }
+    ]
   },
   {
     "id": "verified-rugby-urc-20261226-ospreys-vs-scarlets",
@@ -2469,7 +2487,25 @@
     "detail": "",
     "checked_at": "2026-12-22",
     "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
-    "tv_verification": "dated-irish-listing"
+    "tv_verification": "dated-irish-listing",
+    "completed": true,
+    "result": "36 – 14",
+    "match_status": "STATUS_FINAL",
+    "result_source": "https://www.skysports.com/rugby-union/news/13627584/gallagher-prem-bristol-bears-move-top-of-table-with-win-over-newcastle-falcons-as-gloucester-beat-sale-sharks",
+    "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
+    "result_verification": "cross-referenced-final",
+    "result_sources": [
+      {
+        "provider": "official-or-established-rugby",
+        "url": "https://www.skysports.com/rugby-union/news/13627584/gallagher-prem-bristol-bears-move-top-of-table-with-win-over-newcastle-falcons-as-gloucester-beat-sale-sharks",
+        "field": "final_score"
+      },
+      {
+        "provider": "sky-rugby",
+        "url": "https://www.skysports.com/rugby-union/results",
+        "field": "final_score"
+      }
+    ]
   },
   {
     "id": "verified-rugby-premiership-20261226-sale-sharks-vs-gloucester",
@@ -2812,7 +2848,25 @@
       }
     ],
     "detail": "",
-    "checked_at": "2026-12-22"
+    "checked_at": "2026-12-22",
+    "completed": true,
+    "result": "27 – 13",
+    "match_status": "STATUS_FINAL",
+    "result_source": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
+    "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
+    "result_verification": "cross-referenced-final",
+    "result_sources": [
+      {
+        "provider": "official-or-established-rugby",
+        "url": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
+        "field": "final_score"
+      },
+      {
+        "provider": "sky-rugby",
+        "url": "https://www.skysports.com/rugby-union/competitions/top-14/results",
+        "field": "final_score"
+      }
+    ]
   },
   {
     "id": "verified-rugby-top14-20261227-perpignan-vs-lyon",
@@ -2867,7 +2921,25 @@
     "detail": "",
     "checked_at": "2026-12-22",
     "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
-    "tv_verification": "dated-irish-listing"
+    "tv_verification": "dated-irish-listing",
+    "completed": true,
+    "result": "32 – 30",
+    "match_status": "STATUS_FINAL",
+    "result_source": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
+    "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
+    "result_verification": "cross-referenced-final",
+    "result_sources": [
+      {
+        "provider": "official-or-established-rugby",
+        "url": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
+        "field": "final_score"
+      },
+      {
+        "provider": "sky-rugby",
+        "url": "https://www.skysports.com/rugby-union/competitions/top-14/results",
+        "field": "final_score"
+      }
+    ]
   },
   {
     "id": "verified-rugby-top14-20261227-racing-92-vs-stade-francais",
@@ -2898,7 +2970,25 @@
     "detail": "",
     "checked_at": "2026-12-22",
     "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
-    "tv_verification": "dated-irish-listing"
+    "tv_verification": "dated-irish-listing",
+    "completed": true,
+    "result": "37 – 39",
+    "match_status": "STATUS_FINAL",
+    "result_source": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
+    "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
+    "result_verification": "cross-referenced-final",
+    "result_sources": [
+      {
+        "provider": "official-or-established-rugby",
+        "url": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
+        "field": "final_score"
+      },
+      {
+        "provider": "sky-rugby",
+        "url": "https://www.skysports.com/rugby-union/competitions/top-14/results",
+        "field": "final_score"
+      }
+    ]
   },
   {
     "id": "verified-rugby-top14-20261227-toulouse-vs-toulon",

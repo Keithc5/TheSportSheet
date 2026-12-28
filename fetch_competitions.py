@@ -275,10 +275,10 @@ def merge_draw_results(seed, previous):
     out['source']=old.get('source',seed.get('source'))
     return out
 
-def main():
+def main(argv=None):
     parser=argparse.ArgumentParser()
     parser.add_argument('--output',type=pathlib.Path,default=DATA)
-    args=parser.parse_args()
+    args=parser.parse_args(argv)
     prior=json.loads(DATA.read_text()) if DATA.exists() else {'tables':{}}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         tables=dict(pool.map(lambda item:refresh_table(item,prior.get('tables',{})),LEAGUES.items()))

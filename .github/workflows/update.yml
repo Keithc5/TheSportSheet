@@ -1,77 +1,14 @@
-name: Refresh sports fixtures
+name: Refresh sports fixtures (manual)
 on:
-  schedule:
-    - cron: '17 3,7,11,15,19,23 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'app/**'
-      - 'fetch.py'
-      - 'score_merge.py'
-      - 'score_results.py'
-      - 'fetch_competitions.py'
-      - 'darts_results.py'
-      - 'darts_refresh_source.py'
-      - 'data/darts-draw-seed.json'
-      - 'tests/**'
-      - 'data/verified-tv-*.json'
-      - 'data/nfl-tv-verified.json'
-      - 'data/premier-league-tv-verified.json'
-      - 'data/official-f1-sessions.json'
-      - 'data/verified-fixtures.json'
-      - 'data/expected-fixtures.json'
-      - 'sources/sources.json'
-      - '.github/workflows/update.yml'
 permissions:
-  contents: write
   actions: write
-concurrency:
-  group: weekend-fixtures
-  cancel-in-progress: false
+  contents: read
 jobs:
-  update:
+  request:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: true
-          ref: main  # queued jobs must see the latest persisted source throttle
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Validate collector
-        run: python -m unittest discover -s tests
-      - name: Check fixture coverage and TV source tests
-        run: python -m unittest discover -s tests -p 'test_*.py'
-      - name: Validate rugby score rendering
-        run: node tests/test_rugby_badges.js
-      - name: Refresh verified standings and tournament draws
-        run: python fetch_competitions.py
-      - name: Retrieve and audit sports fixtures
-        run: python fetch.py
-      - name: Check due active scores using shared source throttle
-        run: python score_results.py
-      - name: Publish fixture and source-health reports
+      - name: Request complete fixture audit from the single data writer
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/events.json data/source-health.json data/competitions.json sources/darts-refresh-state.json sources/score-refresh-state.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'Refresh validated sports fixtures and source audit'
-            for attempt in 1 2 3 4 5; do
-              git fetch origin main
-              git rebase origin/main
-              if git push origin HEAD:main; then
-                gh workflow run pages.yml --ref main
-                exit 0
-              fi
-              echo "Concurrent update detected; retrying publish ($attempt/5)"
-              sleep $((attempt * 3))
-            done
-            echo 'Failed to publish after five attempts' >&2
-            exit 1
-          fi
+        run: gh workflow run darts-results.yml --repo "$GITHUB_REPOSITORY" --ref main -f full=true

@@ -9,11 +9,13 @@ from pathlib import Path
 import fetch
 import score_merge as merge
 import darts_results
+import rugby_fallback
 
 ROOT=Path(__file__).resolve().parent
 EVENTS=ROOT/"data/events.json"
 HEALTH=ROOT/"sources/score-refresh-state.json"
 ACTIVE_HOURS=6
+RECOVERY_HOURS=14*24
 INTERVAL=dt.timedelta(minutes=5)
 BACKOFF_MAX=dt.timedelta(hours=6)
 # The remaining two rugby league identifiers are not verified; do not repeatedly
@@ -21,7 +23,7 @@ BACKOFF_MAX=dt.timedelta(hours=6)
 SUPPORTED={k for k in fetch.LEAGUES if k.startswith("soccer-") or k=="football-nfl" or k in
            ("rugby","rugby-urc","rugby-premiership","rugby-top14","rugby-champions")}
 
-def pending(event,now,hours=ACTIVE_HOURS):
+def pending(event,now,hours=RECOVERY_HOURS):
     if event.get("completed") and event.get("result"):return False
     if event.get("session") or event.get("time_tbc") or event.get("coverage_time") and not event.get("start_time"):return False
     if merge.STOP.search(str(event.get("match_status",""))):return False
@@ -41,11 +43,12 @@ def jobs(events,now):
     return groups
 
 def collect(events,state,now,fetcher=None):
+    allow_fallback=fetcher is None
     fetcher=fetcher or fetch.fetch_one
     groups=jobs(events,now)
     prior=state.get("groups",{})
     # Bound state to recent dates. Do not repeatedly hit permanent failures.
-    records={k:dict(v) for k,v in prior.items() if (merge.timestamp(v.get("last_attempt")) or now)>=now-dt.timedelta(days=2)}
+    records={k:dict(v) for k,v in prior.items() if (merge.timestamp(v.get("last_attempt")) or now)>=now-dt.timedelta(days=15)}
     due=[]
     for category,day in groups:
         key=f"{category}/{day}"
@@ -59,9 +62,9 @@ def collect(events,state,now,fetcher=None):
             if health.get("status")=="ok":
                 count,matched=merge.apply_batch(groups[(category,day)],rows,now)
                 changed+=count
-                record.update(last_success=now.isoformat(),matched=matched,changed=count,failures=0)
+                record.update(last_success=now.isoformat(),matched=matched,changed=count,failures=0,unresolved=sum(pending(e,now) for e in groups[(category,day)]))
                 if matched<len(groups[(category,day)]):record["status"]="partial-or-unmatched"
-                delay=INTERVAL
+                delay=INTERVAL if any(pending(e,now,ACTIVE_HOURS) for e in groups[(category,day)]) else dt.timedelta(hours=1)
             else:
                 failures=int(previous.get("failures",0))+1
                 message=health.get("message","")
@@ -76,6 +79,17 @@ def collect(events,state,now,fetcher=None):
                         try:delay=max(delay,email.utils.parsedate_to_datetime(retry)-now)
                         except (ValueError,TypeError,OverflowError):pass
             record["next_attempt"]=(now+delay).isoformat();records[key]=record
+    fallback=dict(state.get("rugby_fallback",{}))
+    old_rugby=[e for e in events if str(e.get("category","")).startswith("rugby") and pending(e,now)
+              and now-merge.kickoff(e)>=dt.timedelta(hours=2)]
+    last=merge.timestamp(fallback.get("last_attempt"))
+    if allow_fallback and old_rugby and (not last or now-last>=dt.timedelta(hours=1)):
+        try:
+            rows=rugby_fallback.parse(rugby_fallback.get(),old_rugby,now)
+            n,_=merge.apply_batch(old_rugby,rows,now);changed+=n
+            fallback={"last_attempt":now.isoformat(),"status":"ok" if rows else "empty-or-unmatched","matched":len(rows),"changed":n}
+        except Exception as exc:
+            fallback={"last_attempt":now.isoformat(),"status":"error","message":str(exc)[:180]}
     remaining=jobs(events,now)
     followup=any((merge.timestamp(records.get(f"{cat}/{day}",{}).get("next_attempt")) or now)<=now+dt.timedelta(minutes=12)
                  for cat,day in remaining)
@@ -88,7 +102,7 @@ def collect(events,state,now,fetcher=None):
         for e in events)
     unresolved=[{"id":e.get("id"),"category":e.get("category"),"name":e.get("name")}
                 for e in events if pending(e,now) and e.get("category") in {"gaa","rugby-autumn","rugby-nations"}]
-    return changed,{"groups":records,"unsupported_active":unresolved},followup
+    return changed,{"checked_at":now.isoformat(),"groups":records,"unsupported_active":unresolved,"rugby_fallback":fallback},followup
 
 def refresh():
     now=dt.datetime.now(dt.timezone.utc);feed=json.loads(EVENTS.read_text())

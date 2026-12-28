@@ -1,104 +1,69 @@
-name: Refresh active sports scores
+name: Refresh sports data
 on:
   schedule:
-    # Year-round opportunities, independent of full fixture discovery.
-    # Per-league/date requests are capped and skipped when no match is active.
-    - cron: '2,12,22,32,42,52 * * * *'
+    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
   push:
     branches: [main]
     paths:
-      - 'darts_results.py'
-      - 'score_results.py'
-      - 'score_merge.py'
+      - '*.py'
       - 'data/verified-fixtures.json'
-      - 'darts_refresh_source.py'
-      - '.github/workflows/darts-results.yml'
+      - 'data/expected-fixtures.json'
       - 'data/darts-draw-seed.json'
+      - 'data/official-f1-sessions.json'
+      - 'data/golf-tv-sessions.json'
+      - 'data/*tv-*.json'
+      - '.github/workflows/darts-results.yml'
+      - 'tests/**'
   workflow_dispatch:
     inputs:
-      followups:
-        description: 'Remaining bounded checks after this run'
-        required: false
-        type: number
-        default: 18
+      full:
+        description: Force full inventory refresh
+        type: boolean
+        default: true
 permissions:
   contents: write
   actions: write
+concurrency:
+  group: sports-data-writer
+  cancel-in-progress: false
 jobs:
-  refresh:
-    concurrency:
-      group: weekend-fixtures
-      cancel-in-progress: false
-    outputs:
-      follow_up: ${{ steps.collect.outputs.follow_up }}
-      budget: ${{ steps.budget.outputs.value }}
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: true
-          ref: main  # queued jobs must see the latest persisted source throttle
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Limit follow-up budget
-        id: budget
-        env:
-          REQUESTED: ${{ inputs.followups }}
+      - name: Validate code and data
         run: |
-          budget=18
-          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
-            if [[ "$REQUESTED" =~ ^([0-9]|1[0-8])$ ]]; then budget="$REQUESTED"; else budget=0; fi
-          fi
-          echo "value=$budget" >> "$GITHUB_OUTPUT"
-      - name: Refresh scores for active fixtures
-        id: collect
-        run: python score_results.py
-      - name: Publish updated results
+          python -m unittest discover -s tests
+          node tests/test_rugby_badges.js
+      - name: Collect, reconcile and publish latest snapshot
         env:
           GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.full }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/events.json data/competitions.json sources/darts-refresh-state.json sources/score-refresh-state.json
-          if ! git diff --cached --quiet; then
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            args=()
+            if [ "$FORCE" = true ] || [ "$GITHUB_EVENT_NAME" = push ]; then args+=(--full); fi
+            python pipeline.py "${args[@]}"
+            git add data/events.json data/competitions.json data/source-health.json data/data-health.json sources/*-state.json
+            if git diff --cached --quiet; then exit 0; fi
             publish=false
-            if ! git diff --cached --quiet -- data/events.json data/competitions.json; then
-              publish=true
+            if ! git diff --cached --quiet -- data/; then publish=true; fi
+            git commit -m 'Refresh and reconcile sports data'
+            if git push origin HEAD:main; then
+              if [ "$publish" = true ]; then gh workflow run pages.yml --ref main; fi
+              exit 0
             fi
-            git commit -m 'Refresh active sports scores and source health'
-            for attempt in 1 2 3 4 5; do
-              git fetch origin main
-              git rebase origin/main
-              if git push origin HEAD:main; then
-                if [ "$publish" = true ]; then gh workflow run pages.yml --ref main; fi
-                exit 0
-              fi
-              sleep $((attempt * 3))
-            done
-            exit 1
-          fi
-
-  follow-up:
-    # Cron can be delayed/dropped. Up to 18 bounded dispatches keep active checks
-    # going after an initial run. Sleep WITHOUT the shared fixture-write lock.
-    needs: refresh
-    if: needs.refresh.outputs.follow_up == 'true' && needs.refresh.outputs.budget != '0'
-    concurrency:
-      group: sports-score-followup
-      cancel-in-progress: false
-    permissions:
-      contents: read
-      actions: write
-    runs-on: ubuntu-latest
-    timeout-minutes: 13
-    steps:
-      - name: Schedule a bounded follow-up
-        env:
-          GH_TOKEN: ${{ github.token }}
-          BUDGET: ${{ needs.refresh.outputs.budget }}
-        run: |
-          [[ "$BUDGET" =~ ^([1-9]|1[0-8])$ ]] || exit 0
-          sleep 600
-          gh workflow run darts-results.yml --repo "$GITHUB_REPOSITORY" --ref main -f followups="$((BUDGET - 1))"
+            echo 'Main changed; retry from latest data rather than rebasing stale scores'
+          done
+          exit 1

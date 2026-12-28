@@ -18,6 +18,8 @@ RUGBY_ALIASES={
     "zebre parma":"zebre","zebre rugby":"zebre","stade toulousain":"toulouse",
     "stade rochelais":"la rochelle","asm clermont auvergne":"clermont",
     "racing 92":"racing 92","montpellier herault rugby":"montpellier",
+    "aviron bayonnais":"bayonne","rc vannes":"vannes","stade francais paris":"stade francais",
+    "dragons rugby":"dragons","newcastle red bulls":"newcastle red bulls",
 }
 def timestamp(value):
     try:

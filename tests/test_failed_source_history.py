@@ -38,7 +38,7 @@ class FailedSourceHistoryTests(unittest.TestCase):
             events=[fresh]
             with patch.object(fetch,'ROOT',root),patch.object(fetch.dt,'datetime',Clock):
                 retained=fetch.preserve_failed_source_fixtures(events,health,fetch.collection_days(now.date()))
-            self.assertEqual(set(retained),{'final','future','nfl'})
+            self.assertEqual(set(retained),{'final','future','nfl','past-unfinished','no-score','healthy'})
             by_id={e['id']:e for e in events}
             self.assertEqual(by_id['fresh']['result'],'3 – 2')
             self.assertEqual(by_id['final']['result'],'2 – 1')

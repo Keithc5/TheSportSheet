@@ -54,7 +54,8 @@ class DartsRapidTests(unittest.TestCase):
         rows=[match(),match(completed=True),match(match_status='postponed')]
         self.assertEqual(eligible_pairs(rows,BASE,NOW),{PAIR})
         self.assertEqual(eligible_pairs(rows,BASE,NOW-dt.timedelta(hours=4)),set())
-        self.assertEqual(eligible_pairs(rows,BASE,NOW+dt.timedelta(hours=7)),set())
+        self.assertEqual(eligible_pairs(rows,BASE,NOW+dt.timedelta(hours=7)),{PAIR})
+        self.assertEqual(eligible_pairs(rows,BASE,NOW+dt.timedelta(days=15)),set())
         with patch.object(s,'request') as req:
             self.assertEqual(s.check(SEED,BASE,set(),{},NOW),(BASE,{}))
             req.assert_not_called()
