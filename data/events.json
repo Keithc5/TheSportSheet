@@ -4370,18 +4370,25 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "3 – 1",
-      "score_checked_at": "2026-12-28T22:35:49.051462+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "3 – 1",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=250",
+      "result_checked_at": "2026-12-28T22:44:22.103285+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "verified-darts-20261228-r3-pm-2",
@@ -11227,5 +11234,5 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
     }
   ],
-  "dataRevision": "2026-12-28T22:35:49.053186+00:00"
+  "dataRevision": "2026-12-28T22:44:22.363148+00:00"
 }
