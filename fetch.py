@@ -476,7 +476,7 @@ def retain_final_scores(events, previous, days):
    if cur.get("completed") is True and cur.get("result"):continue
    for source in old.get("sources",[]):
     if source not in cur.setdefault("sources",[]):cur["sources"].append(source)
-   for k in ("result","completed","overtime","result_source","result_sources","result_checked_at","result_verification","match_status"):
+   for k in ("result","completed","overtime","result_source","result_sources","result_checked_at","result_verification","match_status","result_attribution"):
     if k in old:cur[k]=old[k]
    cur.pop("live",None);cur.pop("live_score",None);cur.pop("score_checked_at",None)
   else:

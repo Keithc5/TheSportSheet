@@ -3,7 +3,7 @@ import argparse
 import datetime as dt
 import json
 from pathlib import Path
-import fetch, fetch_competitions, score_results, darts_results, fixture_reconcile, secondary_audit
+import fetch, fetch_competitions, score_results, darts_results, fixture_reconcile, secondary_audit, f1_results
 import score_merge as merge
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/"data"
@@ -40,7 +40,7 @@ def health(feed,state,now):
            "last_score_check":max((g.get("last_success") or "" for g in groups),default="") or (draw.get("last_success") if label=="Darts" else None),
            "failed_sources":failures,"status":"degraded" if overdue or failures else
                "coverage-unverified" if not categories or checked_count<len(categories) or label in ("GAA","Golf","Formula 1","Snooker") else "checked-window",
-           "result_collection":"official public fallback; coverage unverified" if label=="GAA" else "manual/verified only" if label in ("Golf","Formula 1","Snooker") else "automatic primary; coverage varies"}
+           "result_collection":"official public fallback; coverage unverified" if label=="GAA" else "automatic classification source; race-window coverage unverified" if label=="Formula 1" else "manual/verified only" if label in ("Golf","Snooker") else "automatic primary; coverage varies"}
     return {"independent_audit":read(DATA/"independent-audit.json"),"updated":now.isoformat(),"fixture_snapshot":feed.get("updated"),"last_full_check":state.get("full"),"last_full_attempt":state.get("full_attempt"),
        "last_incremental_check":state.get("incremental"),"sports":sports,"pdc_order_status":order.get("status","not checked"),
        "darts_result_status":draw.get("status","not checked"),"rugby_fallback":scores.get("rugby_fallback",{}),
@@ -74,6 +74,16 @@ def main():
         current=read(DATA/"events.json")
         old_finals=final_ids(current["events"])
         changed,audit=secondary_audit.run(current["events"],now)
+        previous=read(DATA/"independent-audit.json")
+        # No repeated off-season API polling; race-week result recovery can
+        # run hourly. Retain the last source report for mobile settings.
+        f1_active=any(e.get("category")=="racing-f1" and not e.get("completed") and merge.kickoff(e) and now-dt.timedelta(days=14)<=merge.kickoff(e)<=now for e in current["events"])
+        if due(state.get("f1"),now,60 if f1_active else 1440):
+            n,record=f1_results.run(current["events"],now);changed+=n
+            state["f1"]=now.isoformat()
+            audit["checks"]["f1"]=record
+        elif "f1" in previous.get("checks",{}):
+            audit["checks"]["f1"]=previous["checks"]["f1"]
         write(DATA/"independent-audit.json",audit)
         state["secondary"]=now.isoformat()
         if changed:

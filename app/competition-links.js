@@ -116,7 +116,7 @@
  function resultBadge(e){
   if(e.completed!==true)return e.live===true&&fixtureResult(e)?scoreCentre(e):'';
   const score=fixtureResult(e);
-  return score?scoreCentre(e,'darts-fixture-versus',Date.now(),'Final '):'<span class="fixture-result-pending">Final · score not confirmed</span>';
+  return score?scoreCentre(e,'darts-fixture-versus',Date.now(),'Final ')+(e.result_attribution?' <small><a href="https://github.com/jolpica/jolpica-f1" target="_blank" rel="noopener">Jolpica F1</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></small>':''):'<span class="fixture-result-pending">Final · score not confirmed</span>';
  }
  function keyForEvent(e){
   const k=String(e?.category||'');
