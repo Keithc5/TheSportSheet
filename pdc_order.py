@@ -20,23 +20,39 @@ def parse(text,draw):
     for rnd,matches in enumerate(competitions.advance(draw,draw["results"])):
         for slot,(players,winner) in enumerate(matches,1):
             if all(players):names[competitions.pair_key(players)]=(rnd+1,slot,players)
-    day=None;session=None;groups={};expected={}
-    for line in (" ".join(l.split()) for l in text.splitlines() if l.strip()):
-        date=re.fullmatch(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) (December|January) (\d{1,2})",line,re.I)
-        if date:
-            month=MONTH[date[1].title()];day=dt.date(2026 if month==12 else 2027,month,int(date[2]));session=None;continue
-        if not day:continue
-        session_match=re.fullmatch(r"(Afternoon|Evening) Session(?:\s*\((\d{4})\s*GMT\))?",line,re.I)
-        if session_match:
-            if not session_match[2]:session=None;continue
-            h=session_match[2];session=f"{day}T{h[:2]}:{h[2:]}:00+00:00";groups.setdefault(session,[]);continue
-        if not session:continue
-        count=re.fullmatch(r"(?:Round (?:Three|Four)|Quarter-Finals|Semi-Finals|Final)\s*x(\d)",line,re.I)
-        if count:expected[session]=expected.get(session,0)+int(count[1]);continue
-        pair=re.fullmatch(r"(.+?)\s+v(?:s\.?)?\s+(.+)",line,re.I)
-        if pair:
-            key=competitions.pair_key(pair.groups())
-            if key in names and key not in [r[0] for r in groups[session]]:groups[session].append((key,names[key]))
+    # Flatten visible DOM whitespace: the PDC may split a date, session,
+    # round label and even the separator between names across elements.
+    flat=" ".join(text.split())
+    date_pattern=r"\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(December|January)\s+(\d{1,2})\b"
+    session_pattern=r"\b(Afternoon|Evening)\s+Session\s*\(\s*(\d{1,2}):?(\d{2})\s*GMT\s*\)"
+    count_pattern=r"\b(?:Round\s+(?:Three|Four)|Quarter[- ]Finals|Semi[- ]Finals|Final)\s*[x×]\s*(\d)\b"
+    groups={};expected={}
+    dates=list(re.finditer(date_pattern,flat,re.I))
+    for k,date in enumerate(dates):
+        month=MONTH[date[1].title()]
+        try:day=dt.date(2026 if month==12 else 2027,month,int(date[2]))
+        except ValueError:continue
+        if not dt.date(2026,12,27)<=day<=dt.date(2027,1,3):continue
+        section=flat[date.end():dates[k+1].start() if k+1<len(dates) else len(flat)]
+        sessions=list(re.finditer(session_pattern,section,re.I))
+        for n,sm in enumerate(sessions):
+            h,m=int(sm[2]),int(sm[3])
+            if not (0<=h<24 and 0<=m<60):continue
+            session=f"{day}T{h:02}:{m:02}:00+00:00"
+            body=section[sm.end():sessions[n+1].start() if n+1<len(sessions) else len(section)]
+            body=re.split(r"\b(?:Draw Bracket|Prize Money|Ticket Information|Tournament Format)\b",body,maxsplit=1,flags=re.I)[0]
+            total=sum(int(c) for c in re.findall(count_pattern,body,re.I))
+            if not 1<=total<=4:continue
+            matches=[]
+            for key,info in names.items():
+                rnd,slot,players=info
+                a,b=(re.escape(player) for player in players)
+                sep=r"\s+(?:v(?:s\.?)?|\d{1,2}\s*[-–]\s*\d{1,2})\s+"
+                hits=list(re.finditer(rf"(?<!\w)(?:{a}{sep}{b}|{b}{sep}{a})(?!\w)",body,re.I))
+                if len(hits)==1:matches.append((hits[0].start(),key,info))
+            if len(matches)==total:
+                groups[session]=[(key,info) for _,key,info in sorted(matches)]
+                expected[session]=total
     out=[]
     for session,rows in groups.items():
         total=expected.get(session)
@@ -49,7 +65,7 @@ def parse(text,draw):
 def fetch_order(draw,now,force=False):
     state=json.loads(STATE.read_text()) if STATE.exists() else {}
     last=timestamp(state.get("last_attempt"))
-    if last and now-last<dt.timedelta(minutes=15 if force else 60):return state
+    if state.get("parser_version")==2 and last and now-last<dt.timedelta(minutes=15 if force else 60):return state
     try:
         robot=urllib.robotparser.RobotFileParser("https://www.pdc.tv/robots.txt")
         with urllib.request.urlopen(urllib.request.Request(robot.url,headers={"User-Agent":UA}),timeout=10) as r:
@@ -61,12 +77,14 @@ def fetch_order(draw,now,force=False):
         if len(raw)>3_000_000:raise ValueError("PDC response oversized")
         parser=Text();parser.feed(raw.decode("utf-8",errors="replace"))
         rows=parse("".join(parser.parts),draw)
-        if not rows:raise ValueError("No complete named sessions parsed; retain verified order")
+        if not rows:
+            flat=" ".join("".join(parser.parts).split())
+            raise ValueError(f"No complete named sessions parsed (date headings: {len(re.findall(r'(?:December|January) [0-9]{1,2}',flat,re.I))}, session headings: {len(re.findall(r'(?:Afternoon|Evening) Session',flat,re.I))}); retain verified order")
         existing={competitions.pair_key(r["players"]):r for r in state.get("rows",[])}
         existing.update({competitions.pair_key(r["players"]):r for r in rows})
-        state.update(rows=list(existing.values()),status="ok",last_success=now.isoformat())
+        state.update(rows=list(existing.values()),status="ok",last_success=now.isoformat());state.pop("message",None)
     except Exception as exc:state.update(status="degraded",message=str(exc)[:180])
-    state["last_attempt"]=now.isoformat();STATE.write_text(json.dumps(state,indent=2)+"\n")
+    state["parser_version"]=2;state["last_attempt"]=now.isoformat();STATE.write_text(json.dumps(state,indent=2)+"\n")
     return state
 
 def apply(events,draw,state,now):

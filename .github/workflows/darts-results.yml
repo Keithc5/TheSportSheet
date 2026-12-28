@@ -55,13 +55,10 @@ jobs:
             args=()
             if [ "$FORCE" = true ] || [ "$GITHUB_EVENT_NAME" = push ]; then args+=(--full); fi
             python pipeline.py "${args[@]}"
-            git add data/events.json data/competitions.json data/source-health.json data/data-health.json sources/*-state.json
+            git add data/events.json data/competitions.json data/source-health.json data/data-health.json data/score-version.json data/independent-audit.json sources/*-state.json
             if git diff --cached --quiet; then exit 0; fi
-            publish=false
-            if ! git diff --cached --quiet -- data/; then publish=true; fi
             git commit -m 'Refresh and reconcile sports data'
             if git push origin HEAD:main; then
-              if [ "$publish" = true ]; then gh workflow run pages.yml --ref main; fi
               exit 0
             fi
             echo 'Main changed; retry from latest data rather than rebasing stale scores'

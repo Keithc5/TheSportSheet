@@ -3,7 +3,7 @@ import argparse
 import datetime as dt
 import json
 from pathlib import Path
-import fetch, fetch_competitions, score_results, darts_results, fixture_reconcile
+import fetch, fetch_competitions, score_results, darts_results, fixture_reconcile, secondary_audit
 import score_merge as merge
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/"data"
@@ -41,7 +41,7 @@ def health(feed,state,now):
            "failed_sources":failures,"status":"degraded" if overdue or failures else
                "coverage-unverified" if not categories or checked_count<len(categories) or label in ("GAA","Golf","Formula 1","Snooker") else "checked-window",
            "result_collection":"manual/verified only" if label in ("GAA","Golf","Formula 1","Snooker") else "automatic primary; coverage varies"}
-    return {"updated":now.isoformat(),"fixture_snapshot":feed.get("updated"),"last_full_check":state.get("full"),
+    return {"independent_audit":read(DATA/"independent-audit.json"),"updated":now.isoformat(),"fixture_snapshot":feed.get("updated"),"last_full_check":state.get("full"),
        "last_incremental_check":state.get("incremental"),"sports":sports,"pdc_order_status":order.get("status","not checked"),
        "darts_result_status":draw.get("status","not checked"),"rugby_fallback":scores.get("rugby_fallback",{}),
        "fixture_requests_failed":report.get("failed_requests"),"fixture_validation":report.get("inventory",{}).get("validation_status","unknown"),
@@ -69,8 +69,23 @@ def main():
         except (Exception,SystemExit) as exc:
             state["full_error"]=str(exc)[:500];state["full"]=now.isoformat()
             print("::warning::Full fixture refresh degraded:",str(exc)[:500])
+    if args.full or due(state.get("secondary"),now,60):
+        current=read(DATA/"events.json")
+        old_finals=final_ids(current["events"])
+        changed,audit=secondary_audit.run(current["events"],now)
+        write(DATA/"independent-audit.json",audit)
+        state["secondary"]=now.isoformat()
+        if changed:
+            cats={cat for ident,cat in final_ids(current["events"]).items() if ident not in old_finals}
+            if cats:fixture_reconcile.check(current["events"],now,cats)
+            fetch.validate_output(current["events"])
+            current["events"].sort(key=lambda e:e.get("start_time") or e.get("coverage_time") or e["start"])
+            current["dataRevision"]=now.isoformat();write(DATA/"events.json",current)
     write(STATE,state)
-    current=read(DATA/"events.json"); prior_health=read(DATA/"data-health.json")
+    current=read(DATA/"events.json")
+    version="|".join(str(current.get(key) or "") for key in ("updated","dartsResultsUpdated","dataRevision"))
+    write(DATA/"score-version.json",{"version":version})
+    prior_health=read(DATA/"data-health.json")
     if due(prior_health.get("updated"),now,15) or final_ids(current["events"])!=final_ids(before["events"]) or current.get("dataRevision")!=before.get("dataRevision"):
         write(DATA/"data-health.json",health(current,state,now))
 if __name__=="__main__":main()
