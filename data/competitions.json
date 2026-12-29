@@ -4,7 +4,7 @@
     "soccer-eng.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "2026-27 English Premier League",
@@ -22,28 +22,40 @@
               "team": "Arsenal"
             },
             {
-              "p": 17,
+              "p": 18,
               "w": 10,
-              "d": 4,
+              "d": 5,
               "l": 3,
               "gf": 34,
               "ga": 22,
               "gd": 12,
-              "pts": 34,
+              "pts": 35,
               "rank": 2,
               "team": "Manchester City"
             },
             {
-              "p": 17,
+              "p": 18,
               "w": 10,
-              "d": 3,
+              "d": 4,
               "l": 4,
-              "gf": 36,
-              "ga": 11,
+              "gf": 37,
+              "ga": 12,
               "gd": 25,
-              "pts": 33,
+              "pts": 34,
               "rank": 3,
               "team": "Brighton & Hove Albion"
+            },
+            {
+              "p": 18,
+              "w": 8,
+              "d": 6,
+              "l": 4,
+              "gf": 27,
+              "ga": 14,
+              "gd": 13,
+              "pts": 30,
+              "rank": 4,
+              "team": "Leeds United"
             },
             {
               "p": 17,
@@ -54,7 +66,7 @@
               "ga": 17,
               "gd": 7,
               "pts": 30,
-              "rank": 4,
+              "rank": 5,
               "team": "Liverpool"
             },
             {
@@ -66,20 +78,8 @@
               "ga": 23,
               "gd": 8,
               "pts": 28,
-              "rank": 5,
-              "team": "Aston Villa"
-            },
-            {
-              "p": 17,
-              "w": 7,
-              "d": 6,
-              "l": 4,
-              "gf": 22,
-              "ga": 14,
-              "gd": 8,
-              "pts": 27,
               "rank": 6,
-              "team": "Leeds United"
+              "team": "Aston Villa"
             },
             {
               "p": 17,
@@ -107,18 +107,6 @@
             },
             {
               "p": 17,
-              "w": 6,
-              "d": 7,
-              "l": 4,
-              "gf": 23,
-              "ga": 17,
-              "gd": 6,
-              "pts": 25,
-              "rank": 9,
-              "team": "Hull City"
-            },
-            {
-              "p": 17,
               "w": 7,
               "d": 4,
               "l": 6,
@@ -126,18 +114,30 @@
               "ga": 23,
               "gd": 3,
               "pts": 25,
-              "rank": 10,
+              "rank": 9,
               "team": "Newcastle United"
             },
             {
-              "p": 17,
+              "p": 18,
               "w": 6,
-              "d": 5,
-              "l": 6,
-              "gf": 18,
-              "ga": 17,
+              "d": 7,
+              "l": 5,
+              "gf": 23,
+              "ga": 22,
               "gd": 1,
-              "pts": 23,
+              "pts": 25,
+              "rank": 10,
+              "team": "Hull City"
+            },
+            {
+              "p": 18,
+              "w": 6,
+              "d": 6,
+              "l": 6,
+              "gf": 19,
+              "ga": 18,
+              "gd": 1,
+              "pts": 24,
               "rank": 11,
               "team": "Tottenham Hotspur"
             },
@@ -154,6 +154,18 @@
               "team": "AFC Bournemouth"
             },
             {
+              "p": 18,
+              "w": 4,
+              "d": 7,
+              "l": 7,
+              "gf": 18,
+              "ga": 25,
+              "gd": -7,
+              "pts": 19,
+              "rank": 13,
+              "team": "Everton"
+            },
+            {
               "p": 17,
               "w": 4,
               "d": 6,
@@ -162,20 +174,8 @@
               "ga": 23,
               "gd": -6,
               "pts": 18,
-              "rank": 13,
-              "team": "Nottingham Forest"
-            },
-            {
-              "p": 17,
-              "w": 4,
-              "d": 6,
-              "l": 7,
-              "gf": 18,
-              "ga": 25,
-              "gd": -7,
-              "pts": 18,
               "rank": 14,
-              "team": "Everton"
+              "team": "Nottingham Forest"
             },
             {
               "p": 17,
@@ -256,296 +256,296 @@
     "soccer-eng.2": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:14+00:00",
       "groups": [
         {
           "name": "2026-27 English League Championship",
           "rows": [
             {
-              "p": 23,
-              "w": 13,
+              "p": 24,
+              "w": 14,
               "d": 6,
               "l": 4,
-              "gf": 41,
-              "ga": 25,
-              "gd": 16,
-              "pts": 45,
+              "gf": 44,
+              "ga": 27,
+              "gd": 17,
+              "pts": 48,
               "rank": 1,
               "team": "Middlesbrough"
             },
             {
-              "p": 23,
+              "p": 24,
+              "w": 14,
+              "d": 3,
+              "l": 7,
+              "gf": 36,
+              "ga": 27,
+              "gd": 9,
+              "pts": 45,
+              "rank": 2,
+              "team": "Stoke City"
+            },
+            {
+              "p": 24,
               "w": 12,
-              "d": 7,
+              "d": 8,
               "l": 4,
               "gf": 40,
               "ga": 26,
               "gd": 14,
-              "pts": 43,
-              "rank": 2,
+              "pts": 44,
+              "rank": 3,
               "team": "Wolverhampton Wanderers"
             },
             {
-              "p": 23,
+              "p": 24,
               "w": 12,
               "d": 7,
-              "l": 4,
+              "l": 5,
               "gf": 34,
-              "ga": 20,
-              "gd": 14,
+              "ga": 26,
+              "gd": 8,
               "pts": 43,
-              "rank": 3,
+              "rank": 4,
               "team": "West Bromwich Albion"
             },
             {
-              "p": 23,
-              "w": 13,
-              "d": 3,
-              "l": 7,
-              "gf": 33,
-              "ga": 27,
-              "gd": 6,
-              "pts": 42,
-              "rank": 4,
-              "team": "Stoke City"
-            },
-            {
-              "p": 23,
+              "p": 24,
               "w": 11,
               "d": 6,
-              "l": 6,
-              "gf": 39,
-              "ga": 26,
-              "gd": 13,
+              "l": 7,
+              "gf": 42,
+              "ga": 30,
+              "gd": 12,
               "pts": 39,
               "rank": 5,
               "team": "Birmingham City"
             },
             {
-              "p": 23,
+              "p": 24,
               "w": 10,
-              "d": 6,
-              "l": 7,
-              "gf": 37,
-              "ga": 30,
-              "gd": 7,
-              "pts": 36,
-              "rank": 6,
-              "team": "Swansea City"
-            },
-            {
-              "p": 23,
-              "w": 9,
               "d": 8,
               "l": 6,
-              "gf": 45,
+              "gf": 48,
               "ga": 29,
-              "gd": 16,
-              "pts": 35,
-              "rank": 7,
+              "gd": 19,
+              "pts": 38,
+              "rank": 6,
               "team": "West Ham United"
             },
             {
-              "p": 23,
-              "w": 11,
-              "d": 6,
-              "l": 6,
-              "gf": 41,
-              "ga": 29,
-              "gd": 12,
-              "pts": 35,
-              "rank": 8,
-              "team": "Southampton"
+              "p": 24,
+              "w": 10,
+              "d": 7,
+              "l": 7,
+              "gf": 39,
+              "ga": 32,
+              "gd": 7,
+              "pts": 37,
+              "rank": 7,
+              "team": "Swansea City"
             },
             {
-              "p": 23,
+              "p": 24,
+              "w": 10,
+              "d": 6,
+              "l": 8,
+              "gf": 46,
+              "ga": 34,
+              "gd": 12,
+              "pts": 36,
+              "rank": 8,
+              "team": "Norwich City"
+            },
+            {
+              "p": 24,
               "w": 9,
-              "d": 8,
+              "d": 9,
               "l": 6,
-              "gf": 34,
-              "ga": 26,
+              "gf": 36,
+              "ga": 28,
               "gd": 8,
-              "pts": 35,
+              "pts": 36,
               "rank": 9,
               "team": "Sheffield United"
             },
             {
-              "p": 23,
-              "w": 9,
-              "d": 8,
-              "l": 6,
-              "gf": 28,
-              "ga": 25,
-              "gd": 3,
+              "p": 24,
+              "w": 11,
+              "d": 6,
+              "l": 7,
+              "gf": 41,
+              "ga": 32,
+              "gd": 9,
               "pts": 35,
               "rank": 10,
+              "team": "Southampton"
+            },
+            {
+              "p": 24,
+              "w": 9,
+              "d": 8,
+              "l": 7,
+              "gf": 28,
+              "ga": 26,
+              "gd": 2,
+              "pts": 35,
+              "rank": 11,
               "team": "Wrexham"
             },
             {
-              "p": 23,
-              "w": 9,
-              "d": 6,
-              "l": 8,
-              "gf": 45,
-              "ga": 34,
-              "gd": 11,
-              "pts": 33,
-              "rank": 11,
-              "team": "Norwich City"
-            },
-            {
-              "p": 23,
+              "p": 24,
               "w": 8,
-              "d": 9,
+              "d": 10,
               "l": 6,
-              "gf": 32,
-              "ga": 27,
+              "gf": 34,
+              "ga": 29,
               "gd": 5,
-              "pts": 33,
+              "pts": 34,
               "rank": 12,
               "team": "Queens Park Rangers"
             },
             {
-              "p": 23,
+              "p": 24,
               "w": 10,
               "d": 3,
-              "l": 10,
-              "gf": 36,
-              "ga": 41,
-              "gd": -5,
+              "l": 11,
+              "gf": 38,
+              "ga": 44,
+              "gd": -6,
               "pts": 33,
               "rank": 13,
               "team": "Bolton Wanderers"
             },
             {
-              "p": 23,
-              "w": 8,
-              "d": 6,
-              "l": 9,
-              "gf": 27,
-              "ga": 28,
-              "gd": -1,
-              "pts": 30,
-              "rank": 14,
-              "team": "Portsmouth"
-            },
-            {
-              "p": 23,
-              "w": 8,
+              "p": 24,
+              "w": 9,
               "d": 5,
               "l": 10,
-              "gf": 31,
+              "gf": 32,
               "ga": 36,
-              "gd": -5,
-              "pts": 29,
-              "rank": 15,
+              "gd": -4,
+              "pts": 32,
+              "rank": 14,
               "team": "Blackburn Rovers"
             },
             {
-              "p": 23,
-              "w": 7,
+              "p": 24,
+              "w": 8,
               "d": 7,
               "l": 9,
-              "gf": 40,
-              "ga": 42,
-              "gd": -2,
-              "pts": 28,
-              "rank": 16,
+              "gf": 44,
+              "ga": 45,
+              "gd": -1,
+              "pts": 31,
+              "rank": 15,
               "team": "Cardiff City"
             },
             {
-              "p": 23,
-              "w": 7,
-              "d": 7,
-              "l": 9,
-              "gf": 24,
-              "ga": 32,
-              "gd": -8,
-              "pts": 28,
-              "rank": 17,
-              "team": "Charlton Athletic"
-            },
-            {
-              "p": 23,
-              "w": 7,
+              "p": 24,
+              "w": 8,
               "d": 6,
               "l": 10,
-              "gf": 31,
-              "ga": 36,
-              "gd": -5,
-              "pts": 27,
-              "rank": 18,
+              "gf": 35,
+              "ga": 38,
+              "gd": -3,
+              "pts": 30,
+              "rank": 16,
               "team": "Millwall"
             },
             {
-              "p": 23,
-              "w": 5,
-              "d": 7,
-              "l": 11,
-              "gf": 22,
-              "ga": 37,
-              "gd": -15,
-              "pts": 22,
-              "rank": 19,
-              "team": "Lincoln City"
+              "p": 24,
+              "w": 8,
+              "d": 6,
+              "l": 10,
+              "gf": 29,
+              "ga": 32,
+              "gd": -3,
+              "pts": 30,
+              "rank": 17,
+              "team": "Portsmouth"
             },
             {
-              "p": 23,
+              "p": 24,
+              "w": 7,
+              "d": 7,
+              "l": 10,
+              "gf": 24,
+              "ga": 33,
+              "gd": -9,
+              "pts": 28,
+              "rank": 18,
+              "team": "Charlton Athletic"
+            },
+            {
+              "p": 24,
               "w": 5,
-              "d": 6,
+              "d": 7,
               "l": 12,
               "gf": 26,
               "ga": 42,
               "gd": -16,
-              "pts": 21,
-              "rank": 20,
+              "pts": 22,
+              "rank": 19,
               "team": "Watford"
             },
             {
-              "p": 23,
-              "w": 4,
-              "d": 8,
-              "l": 11,
-              "gf": 21,
+              "p": 24,
+              "w": 5,
+              "d": 7,
+              "l": 12,
+              "gf": 22,
               "ga": 38,
+              "gd": -16,
+              "pts": 22,
+              "rank": 20,
+              "team": "Lincoln City"
+            },
+            {
+              "p": 24,
+              "w": 4,
+              "d": 9,
+              "l": 11,
+              "gf": 23,
+              "ga": 40,
               "gd": -17,
-              "pts": 20,
+              "pts": 21,
               "rank": 21,
               "team": "Derby County"
             },
             {
-              "p": 23,
-              "w": 5,
-              "d": 5,
-              "l": 13,
-              "gf": 21,
-              "ga": 42,
-              "gd": -21,
-              "pts": 20,
-              "rank": 22,
-              "team": "Bristol City"
-            },
-            {
-              "p": 23,
-              "w": 2,
+              "p": 24,
+              "w": 3,
               "d": 11,
               "l": 10,
-              "gf": 31,
+              "gf": 32,
               "ga": 45,
-              "gd": -14,
-              "pts": 17,
-              "rank": 23,
+              "gd": -13,
+              "pts": 20,
+              "rank": 22,
               "team": "Burnley"
             },
             {
-              "p": 23,
-              "w": 3,
+              "p": 24,
+              "w": 5,
+              "d": 5,
+              "l": 14,
+              "gf": 21,
+              "ga": 45,
+              "gd": -24,
+              "pts": 20,
+              "rank": 23,
+              "team": "Bristol City"
+            },
+            {
+              "p": 24,
+              "w": 4,
               "d": 7,
               "l": 13,
-              "gf": 23,
+              "gf": 29,
               "ga": 39,
-              "gd": -16,
-              "pts": 16,
+              "gd": -10,
+              "pts": 19,
               "rank": 24,
               "team": "Preston North End"
             }
@@ -556,7 +556,7 @@
     "soccer-esp.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "2026-27 LALIGA",
@@ -808,7 +808,7 @@
     "soccer-ger.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "2026-27 German Bundesliga",
@@ -1036,7 +1036,7 @@
     "soccer-ita.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "2026-2027 Italian Serie A",
@@ -1288,7 +1288,7 @@
     "soccer-fra.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "French Ligue 1 2026-27",
@@ -1516,7 +1516,7 @@
     "soccer-por.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "2026-2027 Portuguese Liga",
@@ -1534,25 +1534,25 @@
               "team": "FC Porto"
             },
             {
-              "p": 15,
-              "w": 13,
+              "p": 16,
+              "w": 14,
               "d": 1,
               "l": 1,
-              "gf": 46,
-              "ga": 14,
-              "gd": 32,
-              "pts": 40,
+              "gf": 49,
+              "ga": 15,
+              "gd": 34,
+              "pts": 43,
               "rank": 2,
               "team": "Benfica"
             },
             {
-              "p": 15,
+              "p": 16,
               "w": 10,
               "d": 3,
-              "l": 2,
-              "gf": 34,
-              "ga": 16,
-              "gd": 18,
+              "l": 3,
+              "gf": 35,
+              "ga": 19,
+              "gd": 16,
               "pts": 33,
               "rank": 3,
               "team": "Sporting CP"
@@ -1630,14 +1630,14 @@
               "team": "Alverca"
             },
             {
-              "p": 15,
+              "p": 16,
               "w": 4,
-              "d": 5,
+              "d": 6,
               "l": 6,
-              "gf": 23,
-              "ga": 25,
+              "gf": 25,
+              "ga": 27,
               "gd": -2,
-              "pts": 17,
+              "pts": 18,
               "rank": 10,
               "team": "FC Famalicao"
             },
@@ -1690,6 +1690,18 @@
               "team": "Estrela"
             },
             {
+              "p": 16,
+              "w": 2,
+              "d": 6,
+              "l": 8,
+              "gf": 12,
+              "ga": 27,
+              "gd": -15,
+              "pts": 12,
+              "rank": 15,
+              "team": "Casa Pia"
+            },
+            {
               "p": 15,
               "w": 3,
               "d": 3,
@@ -1698,20 +1710,8 @@
               "ga": 32,
               "gd": -17,
               "pts": 12,
-              "rank": 15,
-              "team": "Rio Ave"
-            },
-            {
-              "p": 15,
-              "w": 2,
-              "d": 5,
-              "l": 8,
-              "gf": 10,
-              "ga": 25,
-              "gd": -15,
-              "pts": 11,
               "rank": 16,
-              "team": "Casa Pia"
+              "team": "Rio Ave"
             },
             {
               "p": 15,
@@ -1744,7 +1744,7 @@
     "soccer-ned.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "2026-2027 Dutch Eredivisie",
@@ -1972,7 +1972,7 @@
     "soccer-bel.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "Pro League",
@@ -2200,7 +2200,7 @@
     "soccer-uefa.champions": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "League Phase",
@@ -2644,7 +2644,7 @@
     "soccer-uefa.europa": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "League Phase",
@@ -3088,7 +3088,7 @@
     "soccer-nations": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "Group A1",
@@ -3813,7 +3813,7 @@
     "soccer-fifa.world": {
       "source": "ESPN",
       "season": "2026",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "Group A",
@@ -4456,7 +4456,7 @@
     "soccer-wsl": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T18:23:15+00:00",
+      "checkedAt": "2026-12-29T23:54:13+00:00",
       "groups": [
         {
           "name": "2026-27 English Women's Super League",
