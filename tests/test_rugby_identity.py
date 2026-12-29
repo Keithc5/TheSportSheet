@@ -24,6 +24,22 @@ class RugbyIdentity(unittest.TestCase):
             self.assertEqual(events[0]["result"],"10 – 20" if score_merge.names(x)==score_merge.names(y) else "20 – 10")
             self.assertEqual(fetch.retain_final_scores(events,[x],[dt.date(2026,12,27)]),[])
             self.assertEqual(len(events),1)
+    def test_three_way_duplicate_requires_independent_exact_order(self):
+        actual="2027-01-02T15:35:00+00:00"
+        a=match("Perpignan vs Bordeaux",id="espn-old",start="2027-01-02T15:30:00+00:00")
+        b=match("Bordeaux Begles vs Perpignan",id="espn-new",start=actual)
+        verified=match("Bordeaux-Begles vs Perpignan",id="verified",start=actual,sources=[
+            {"provider":"official","url":"https://official.example/schedule","field":"start_time"},
+            {"provider":"independent","url":"https://other.example/schedule","field":"start_time"}])
+        rows=[a,b];fetch.merge_curated(rows,[verified],NOW)
+        self.assertEqual(rows,[verified])
+        rows=[a,b];fetch.merge_curated(rows,[{**verified,"sources":[]}],NOW)
+        self.assertEqual(len(rows),3)
+        rows=[{**a,"match_status":"STATUS_POSTPONED"},b];fetch.merge_curated(rows,[verified],NOW)
+        self.assertEqual(len(rows),3)
+        rows=[{**a,"completed":True,"result":"10 – 20"},{**b,"completed":True,"result":"21 – 10"}]
+        fetch.merge_curated(rows,[verified],NOW)
+        self.assertEqual(len(rows),3)
     def test_inventory_recognizes_aliases_but_checks_home_away_and_dupes(self):
         day=dt.date(2026,12,27)
         rows=[match("Dragons vs Cardiff Blues","rugby-urc")]

@@ -171,7 +171,8 @@ def gaa_audit(events,text,now):
                 a,b=(re.escape(n) for n in names)
                 expression=rf"(?<!\w){a}\s+(?:Semi[- ]?Final|Quarter[- ]?Final|Final|Round\s+\d+)\s+(\d{{1,2}}-\d{{1,2}})\s+(\d{{1,2}}-\d{{1,2}})\s+Venue:\s+[^@]{{1,180}}?\s+{b}(?!\w)"
                 for r in re.finditer(expression,c,re.I):values.add(r.groups())
-        if len(values)!=1 or start>now:continue
+        if len(values)!=1 or start+dt.timedelta(hours=2)>now:continue
+        if values=={("0-0","0-0")}:continue
         score=" – ".join(values.pop());matched+=1
         if e.get("completed") and e.get("result") and e["result"]!=score:
             conflicts.append({"name":e["name"],"reason":"official GAA score disagreement","sheet":e["result"],"source":score})
