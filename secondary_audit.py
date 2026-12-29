@@ -101,7 +101,7 @@ def nfl(text,now):
         if match[2] is not None:row.update(result=f"{match[2]} – {match[3]}",overtime=bool(match[5]))
         out.append(row)
     return dedup(out)
-def reconcile(events,rows,url,now):
+def reconcile(events,rows,url,now,requested_dates=()):
     """Match only unique competition/date/team pairs; never invent a kickoff."""
     index=defaultdict(list)
     for e in events:
@@ -138,6 +138,30 @@ def reconcile(events,rows,url,now):
             elif merge.kickoff(e)<=now and merge.attach_score(e,{**e,"completed":True,"result":score,"match_status":"STATUS_FINAL","overtime":r.get("overtime",False),"result_source":url,"result_verification":"independent-provider-final","result_sources":[{"provider":"sky-independent","url":url,"field":"final_score"}]},now):
                 result["recovered_finals"]+=1
     result["unmatched_sheet"]=sum(len(v) for key,v in index.items() if key[:2] in covered and key not in source_index)
+    # Compute denominator by competition/date. An absent category in a parsed
+    # page is unobserved, not a zero-event confirmation.
+    scopes=covered|{key[:2] for key in index if key[0] in LEAGUES.values() and key[1] in requested_dates}
+    coverage=[]
+    for category,date in sorted(scopes):
+        a={k:v for k,v in source_index.items() if k[:2]==(category,date)}
+        b={k:v for k,v in index.items() if k[:2]==(category,date)}
+        common=[k for k in a.keys()&b.keys() if len(a[k])==len(b[k])==1]
+        timed=[k for k in common if a[k][0].get("start")]
+        exact=sum(abs(merge.kickoff(b[k][0])-merge.timestamp(a[k][0]["start"]))<=dt.timedelta(minutes=1) for k in timed)
+        finals=[k for k in common if a[k][0].get("result")]
+        verified=0
+        for k in finals:
+            row,event=a[k][0],b[k][0]
+            values=merge.scores(row["result"])
+            if values and pair(row)!=pair(event):values=values[::-1]
+            if values and event.get("completed") and merge.scores(event.get("result"))==values:verified+=1
+        coverage.append({"category":category,"date":date,"source_rows":sum(map(len,a.values())),
+                         "sheet_rows":sum(map(len,b.values())),"matched_unique":len(common),
+                         "source_pairs":len(a),"source_timed":sum(bool(r.get("start")) for rs in a.values() for r in rs),"matched_timed":len(timed),"exact_start_times":exact,
+                         "source_finals":sum(bool(r.get("result")) for rs in a.values() for r in rs),"source_finals_matched":len(finals),"finals_verified":verified,
+                         "recall_pct":round(100*len(common)/len(a),1) if a else None,
+                         "status":"unobserved-source" if not a else "checked-window" if len(common)==len(a)==len(b) and all(len(v)==1 for v in b.values()) and exact==len(timed) and verified==len(finals) else "partial"})
+    result["coverage"]=coverage
     return result
 
 GAA="https://www.gaa.ie/fixtures-results"
@@ -264,17 +288,40 @@ def rugby_audit(events,text,now):
                       else "ok" if record["matched"]==len(targets) else "empty-or-unparsed")
     return changed,record
 
-def run(events,now,fetcher=download):
+def football_audit_dates(events,now,previous):
+    day=now.astimezone(merge.TZ).date()
+    window=fetch.collection_days(day)
+    base=[day+dt.timedelta(days=offset) for offset in (-1,0,1,2)]
+    candidates=[d for d in window if d not in base]
+    old=previous.get("checks",{})
+    active={merge.kickoff(e).astimezone(merge.TZ).date() for e in events
+            if e.get("category") in LEAGUES.values() and merge.kickoff(e)}
+    # Two rotating slots prioritise fixture days and never-checked/oldest dates.
+    # No repeated retry storm on an empty page or failed request.
+    def key(d):
+        record=old.get("football/"+str(d),{})
+        checked=merge.timestamp(record.get("checked_at") or previous.get("checked_at")) if record else None
+        return (checked or dt.datetime.min.replace(tzinfo=dt.timezone.utc),d not in active,abs((d-day).days),d)
+    return base+sorted(candidates,key=key)[:2]
+
+def run(events,now,fetcher=download,previous=None):
     report={};changed=0
     day=now.astimezone(merge.TZ).date()
-    # Four short dated pages, one league-independent NFL page, one rugby page.
-    for offset in (-1,0,1,2):
-        date=day+dt.timedelta(days=offset);url=FOOTBALL+str(date)
+    previous=previous or {}
+    dates=football_audit_dates(events,now,previous)
+    window={str(d) for d in fetch.collection_days(day)}
+    for key,record in previous.get("checks",{}).items():
+        if key.startswith("football/") and key.split("/",1)[1] in window:
+            report[key]={**record,"checked_at":record.get("checked_at") or previous.get("checked_at"),"retained":True}
+    # Four urgent dated pages plus at most two rotating independent checks.
+    for date in dates:
+        url=FOOTBALL+str(date)
         try:
             rows=football(fetcher(url),date)
-            record=reconcile(events,rows,url,now);changed+=record["recovered_finals"]
-            record.update(status="partial" if record["conflicts"] or record["missing_from_sheet"] or record["unmatched_sheet"] else "ok" if rows else "empty-or-unparsed",source=url,source_rows=len(rows))
+            record=reconcile(events,rows,url,now,requested_dates=[str(date)]);changed+=record["recovered_finals"]
+            record.update(status="partial" if rows and (record["conflicts"] or record["missing_from_sheet"] or record["unmatched_sheet"] or any(g["status"]!="checked-window" for g in record["coverage"])) else "ok" if rows else "empty-or-unparsed",source=url,source_rows=len(rows))
         except Exception as exc:record={"status":"error","source":url,"message":str(exc)[:180]}
+        record.update(checked_at=now.isoformat(),retained=False)
         report["football/"+str(date)]=record
     try:
         rows=nfl(fetcher(NFL),now);record=reconcile(events,rows,NFL,now);changed+=record["recovered_finals"]
@@ -293,4 +340,4 @@ def run(events,now,fetcher=download):
         n,record=gaa_audit(events,fetcher(GAA),now);changed+=n
     except Exception as exc:record={"status":"error","source":GAA,"message":str(exc)[:180]}
     report["gaa"]=record
-    return changed,{"checked_at":now.isoformat(),"checks":report}
+    return changed,{"checked_at":now.isoformat(),"checks":report,"football_window":{"dates":sorted(window),"fresh_checks":[str(d) for d in dates],"previously_checked_dates":sorted(k.split("/",1)[1] for k,v in report.items() if k.startswith("football/") and v.get("retained"))}}

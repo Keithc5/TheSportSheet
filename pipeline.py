@@ -80,8 +80,8 @@ def main():
     if args.full or due(state.get("secondary"),now,60):
         current=read(DATA/"events.json")
         old_finals=final_ids(current["events"])
-        changed,audit=secondary_audit.run(current["events"],now)
         previous=read(DATA/"independent-audit.json")
+        changed,audit=secondary_audit.run(current["events"],now,previous=previous)
         # No repeated off-season API polling; race-week result recovery can
         # run hourly. Retain the last source report for mobile settings.
         f1_active=any(e.get("category")=="racing-f1" and not e.get("completed") and merge.kickoff(e) and now-dt.timedelta(days=14)<=merge.kickoff(e)<=now for e in current["events"])
