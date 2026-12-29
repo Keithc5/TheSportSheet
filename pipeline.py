@@ -50,6 +50,35 @@ def fixture_evidence(rows,categories,report,audit,now):
             "last_live_check":max((t.isoformat() for t,_ in live.values()),default=None),
             "dated_failures":[g["group"] for g in groups if not group_pass(g)]}
 
+def schedule_evidence(report,now):
+    """Actual observed hosted scheduling starts, not cron declarations."""
+    starts=sorted({t for r in report.get("workflow_runs",[]) if r.get("event")=="schedule"
+                   and r.get("conclusion")!="cancelled"
+                   and (t:=merge.timestamp(r.get("run_started_at"))) and t<=now})
+    if not starts:return {"status":"unobserved","target_minutes":5}
+    gaps=[round((b-a).total_seconds()/60,1) for a,b in zip(starts,starts[1:])]
+    age=round((now-starts[-1]).total_seconds()/60,1)
+    return {"status":"delayed" if age>15 or any(g>15 for g in gaps) else "observed",
+            "target_minutes":5,"sample_count":len(starts),"last_scheduled_start":starts[-1].isoformat(),
+            "age_minutes":age,"longest_gap_minutes":max(gaps,default=None),
+            "latest_gap_minutes":gaps[-1] if gaps else None,"gaps_over_15_minutes":sum(g>15 for g in gaps),
+            "observed_at":now.isoformat()}
+
+def queue_final_categories(state,before,after):
+    pending=set(state.get("pending_final_categories",[]))
+    old=final_ids(before);new=final_ids(after)
+    pending.update(cat for ident,cat in new.items() if ident not in old)
+    state["pending_final_categories"]=sorted(pending)
+    return pending
+
+def publish_metadata(feed,state,now,force=False):
+    write(STATE,state)
+    version="|".join(str(feed.get(key) or "") for key in ("updated","dartsResultsUpdated","dataRevision"))
+    write(DATA/"score-version.json",{"version":version})
+    previous=read(DATA/"data-health.json")
+    if force or due(previous.get("updated"),now,15):
+        write(DATA/"data-health.json",health(feed,state,now))
+
 def health(feed,state,now):
     report=read(DATA/"source-health.json");scores=read(ROOT/"sources/score-refresh-state.json")
     order=read(ROOT/"sources/pdc-order-state.json")
@@ -78,18 +107,31 @@ def health(feed,state,now):
            "failed_sources":failures,"status":status,"fixture_audit":evidence,
            "result_collection":"official public fallback; coverage unverified" if label=="GAA" else "automatic classification source; race-window coverage unverified" if label=="Formula 1" else "manual/verified only" if label in ("Golf","Snooker") else "automatic primary; coverage varies"}
     return {"independent_audit":audit,"updated":now.isoformat(),"fixture_snapshot":feed.get("updated"),"last_full_check":state.get("full"),"last_full_attempt":state.get("full_attempt"),
-       "last_incremental_check":state.get("incremental"),"sports":sports,"pdc_order_status":order.get("status","not checked"),
+       "last_incremental_check":state.get("incremental"),"scheduler":state.get("scheduler",{}),"sports":sports,"pdc_order_status":order.get("status","not checked"),
        "darts_result_status":draw.get("status","not checked"),"rugby_fallback":scores.get("rugby_fallback",{}),
        "fixture_requests_failed":report.get("failed_requests"),"fixture_validation":report.get("inventory",{}).get("validation_status","unknown"),
        "incremental_issues":state.get("incremental_issues",[]),"full_error":state.get("full_error")}
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument("--full",action="store_true");args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument("--full",action="store_true")
+    parser.add_argument("--phase",choices=("all","scores","maintenance"),default="all")
+    parser.add_argument("--schedule-report",type=Path);args=parser.parse_args()
     now=dt.datetime.now(dt.timezone.utc);state=read(STATE);before=read(DATA/"events.json",{"events":[]})
-    # Scores first so knockout advancement is not delayed behind 500+ requests.
-    score_results.refresh();darts_results.refresh_current_results()
-    feed=read(DATA/"events.json");new=final_ids(feed["events"]);old=final_ids(before["events"])
-    cats={cat for ident,cat in new.items() if ident not in old}
-    if due(state.get("incremental"),now,60):cats.update(fetch.LEAGUES);state["incremental"]=now.isoformat()
+    if args.phase in ("all","scores"):
+        # Publish this checkpoint before slow fixture, table and audit requests.
+        # The pending reconciliation queue survives a crash or writer retry.
+        score_results.refresh();darts_results.refresh_current_results()
+        feed=read(DATA/"events.json");cats=queue_final_categories(state,before["events"],feed["events"])
+        if args.schedule_report and due(read(DATA/"data-health.json").get("updated"),now,15):
+            state["scheduler"]=schedule_evidence(read(args.schedule_report),now)
+            if state["scheduler"]["status"]=="delayed":
+                print("::warning::GitHub scheduled starts exceeded the best-effort 5-minute target:",state["scheduler"])
+        if args.phase=="scores":
+            publish_metadata(feed,state,now, bool(cats) or feed.get("dataRevision")!=before.get("dataRevision") or feed.get("dartsResultsUpdated")!=before.get("dartsResultsUpdated"))
+            return
+    else:
+        feed=before;cats=set(state.get("pending_final_categories",[]))
+    hourly=due(state.get("incremental"),now,60)
+    if hourly:cats.update(fetch.LEAGUES)
     knockout_changed=gaa_schedule.reconcile(feed["events"],now,fetch.collection_days(now.astimezone(fetch.TZ).date()))
     knockout_changed+=snooker_schedule.reconcile(feed["events"],now,fetch.collection_days(now.astimezone(fetch.TZ).date()))
     if knockout_changed:
@@ -100,6 +142,10 @@ def main():
     if cats:
         changed,checks=fixture_reconcile.check(feed["events"],now,cats)
         state["incremental_issues"]=[h for h in checks if h.get("status")!="ok" or h.get("ambiguous")]
+        if hourly:state["incremental"]=now.isoformat()
+        # The affected competitions were checked; the normal hourly recovery
+        # window retries any source-level errors without flooding upstream.
+        state["pending_final_categories"]=[]
         if changed:
             fetch.validate_output(feed["events"]);feed["events"].sort(key=lambda e:e.get("start_time") or e.get("coverage_time") or e["start"])
             feed["dataRevision"]=now.isoformat();write(DATA/"events.json",feed)
@@ -138,11 +184,6 @@ def main():
             fetch.validate_output(current["events"])
             current["events"].sort(key=lambda e:e.get("start_time") or e.get("coverage_time") or e["start"])
             current["dataRevision"]=now.isoformat();write(DATA/"events.json",current)
-    write(STATE,state)
     current=read(DATA/"events.json")
-    version="|".join(str(current.get(key) or "") for key in ("updated","dartsResultsUpdated","dataRevision"))
-    write(DATA/"score-version.json",{"version":version})
-    prior_health=read(DATA/"data-health.json")
-    if args.full or state.get("secondary")==now.isoformat() or current.get("updated")!=before.get("updated") or due(prior_health.get("updated"),now,15) or final_ids(current["events"])!=final_ids(before["events"]) or current.get("dataRevision")!=before.get("dataRevision"):
-        write(DATA/"data-health.json",health(current,state,now))
+    publish_metadata(current,state,now,args.full or state.get("secondary")==now.isoformat() or current.get("updated")!=before.get("updated") or final_ids(current["events"])!=final_ids(before["events"]) or current.get("dataRevision")!=before.get("dataRevision"))
 if __name__=="__main__":main()

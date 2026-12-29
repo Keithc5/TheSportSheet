@@ -16,8 +16,8 @@ class CompetitionTests(unittest.TestCase):
  def test_both_views_use_native_shared_view(self):
   for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
    text=page.read_text()
-   self.assertIn('href="'+prefix+'competition-links.css?v=11"',text)
-   self.assertIn('src="'+prefix+'competition-links.js?v=11"',text)
+   self.assertIn('href="'+prefix+'competition-links.css?v=12"',text)
+   self.assertIn('src="'+prefix+'competition-links.js?v=12"',text)
    self.assertIn('data-view="competitions"',text)
    self.assertIn('SportSheetCompetitionLinks?.mount(',text)
    self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
@@ -210,3 +210,35 @@ for(const half of ['top','bottom']){
   self.assertIn('grid-template-rows:subgrid',css)
   self.assertNotIn('.draw-round:nth-child(2) .draw-matches',css)
 if __name__=='__main__':unittest.main()
+
+class StandingsZoneTests(unittest.TestCase):
+ @unittest.skipUnless(shutil.which('node'),'Node not installed')
+ def test_season_specific_zones_and_rendering(self):
+  script="""
+const assert=require('node:assert/strict');
+const api=require('./app/competition-links.js'), data=require('./data/competitions.json');
+function z(key,rank,group=0){const t=data.tables[key];return api.zoneAt(api.zoneRules(key,t,t.groups[group]),rank)}
+const cases=[
+ ['soccer-eng.1',1,'ucl'],['soccer-eng.1',5,'uel'],['soccer-eng.1',7,'possible'],['soccer-eng.1',17,''],['soccer-eng.1',18,'relegate'],
+ ['soccer-eng.2',2,'promote'],['soccer-eng.2',3,'playoff'],['soccer-eng.2',8,'playoff'],['soccer-eng.2',9,''],['soccer-eng.2',22,'relegate'],
+ ['soccer-esp.1',18,'relegate'],['soccer-ita.1',18,'relegate'],
+ ['soccer-ger.1',16,'relplay'],['soccer-fra.1',4,'uclq'],['soccer-fra.1',16,'relplay'],
+ ['soccer-por.1',3,'uclq'],['soccer-por.1',4,'uel'],['soccer-por.1',16,'relplay'],
+ ['soccer-ned.1',2,'uclq'],['soccer-ned.1',3,'uel'],['soccer-ned.1',7,'europeplay'],['soccer-ned.1',8,''],
+ ['soccer-bel.1',16,''],['soccer-bel.1',17,'relegate'],['soccer-wsl',13,'relplay'],['soccer-wsl',14,'relegate'],
+ ['soccer-uefa.champions',8,'knockout'],['soccer-uefa.champions',9,'knockplay'],['soccer-uefa.europa',25,'eliminated'],
+ ['soccer-fifa.world',3,'third']
+];
+for(const [key,rank,expected] of cases)assert.equal(z(key,rank),expected,key+' '+rank);
+assert.equal(z('soccer-nations',3,0),'crosssafe');assert.equal(z('soccer-nations',4,4),'relplay');assert.equal(z('soccer-nations',3,12),'promote');
+const old={...data.tables['soccer-eng.2'],season:'2025/26'};
+assert.equal(api.zoneRules('soccer-eng.2',old,old.groups[0]).length,0);
+const missing={...data.tables['soccer-eng.2'].groups[0],rows:[]};
+assert.equal(api.zoneRules('soccer-eng.2',data.tables['soccer-eng.2'],missing).length,0);
+const html=api.renderDetail('soccer-eng.2',data);
+assert.equal((html.match(/<tr class="zone-playoff">/g)||[]).length,6);
+assert.equal((html.match(/<tr class="zone-promote">/g)||[]).length,2);
+assert.equal((html.match(/<tr class="zone-relegate">/g)||[]).length,3);
+assert(html.includes('Automatic promotion')&&html.includes('3–8 enter'));
+"""
+  subprocess.run(['node','-e',script],cwd=ROOT,check=True)

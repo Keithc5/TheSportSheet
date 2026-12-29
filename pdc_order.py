@@ -10,7 +10,7 @@ import urllib.error
 import urllib.robotparser
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin
 import fetch_competitions as competitions
 import knockout_fixtures as knockout
 from rugby_fallback import Text, UA
@@ -27,11 +27,39 @@ PDC_ARTICLES={
 # Separate public match-centre schedule, discovered directly in the public
 # official index. Only try if the main official tab is unparsed, not denied.
 MATCH_CENTRE="https://matchcentre.pdc.tv/tournaments/paddy-power-world-darts-championship"
-PARSER_VERSION=5
+PDC_NEWS="https://www.pdc.tv/news/"
+PARSER_VERSION=6
 ROUND_LABELS={"round three":3,"round four":4,"quarter finals":5,"semi finals":6,"final":7}
 
 def official_source(url):
-    return url in (knockout.PDC,MATCH_CENTRE) or url in PDC_ARTICLES.values()
+    return url in (knockout.PDC,MATCH_CENTRE) or article_date(url) is not None
+
+def article_date(url):
+    """Only public canonical daily reports for this tournament, not arbitrary URLs."""
+    parsed=urlsplit(str(url or ""))
+    if parsed.scheme!="https" or parsed.netloc!="www.pdc.tv" or parsed.query or parsed.fragment:return None
+    match=re.fullmatch(r"/news/(2026|2027)/(december|january)/(\d{1,2})/2026-27-paddy-power-world-darts-championship-+day-\d{1,2}-latest/?",parsed.path)
+    if not match:return None
+    try:day=dt.date(int(match[1]),MONTH[match[2].title()],int(match[3]))
+    except ValueError:return None
+    return day.isoformat() if dt.date(2026,12,27)<=day<=dt.date(2027,1,3) else None
+
+class ArticleLinks(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True);self.links=set()
+    def handle_starttag(self,tag,attrs):
+        if tag!="a":return
+        href=dict(attrs).get("href")
+        if not href:return
+        url=urljoin(PDC_NEWS,href)
+        if article_date(url):self.links.add(url.rstrip("/")+"/")
+
+def discover_articles(html,day):
+    parser=ArticleLinks();parser.feed(html)
+    links=sorted(x for x in parser.links if article_date(x)==day)
+    # A conflicting set of reports is never resolved by guesswork.
+    return links if len(links)==1 else []
+
 
 def rounds_for(day):
     if day.month==12:
@@ -237,10 +265,27 @@ def fetch_order(draw,now,force=False):
     day=now.astimezone(knockout.TZ).date().isoformat()
     article=PDC_ARTICLES.get(day)
     today_sessions={r["session_start"] for r in official if r["session_start"][:10]==day}
+    # Discover future daily reports from actual public links, rather than
+    # hardcoding each day's slug or constructing unpublished article URLs.
+    previous_news=prior.get("pdc_news",{})
+    if not article and len(today_sessions)<(1 if day in ("2027-01-02","2027-01-03") else 2) and not attempts["pdc"].get("blocked") and not (prior.get("pdc_article",{}).get("blocked") and timestamp(prior["pdc_article"].get("next_attempt")) and now<timestamp(prior["pdc_article"].get("next_attempt"))):
+        remembered=state.get("discovered_articles",{}).get(day)
+        if remembered and article_date(remembered)==day:
+            article=remembered
+        else:
+            news_last=timestamp(previous_news.get("checked_at"))
+            if not news_last or now-news_last>=dt.timedelta(hours=1):
+                links,attempts["pdc_news"]=attempt_order(PDC_NEWS,draw,now,previous_news,
+                    lambda html,_:discover_articles(html,day))
+                if links:
+                    article=links[0];state.setdefault("discovered_articles",{})[day]=article
+            else:attempts["pdc_news"]=previous_news
+    elif previous_news:attempts["pdc_news"]=previous_news
     # The dated official news article is a fallback for an unparsed/incomplete
     # tournament tab, not a way around an access denial on the same host.
-    if article and len(today_sessions)<2 and not attempts["pdc"].get("blocked"):
+    if article and len(today_sessions)<(1 if day in ("2027-01-02","2027-01-03") else 2) and not attempts["pdc"].get("blocked") and not attempts.get("pdc_news",{}).get("blocked"):
         previous=prior.get("pdc_article",{})
+        if previous.get("source")!=article and not previous.get("blocked"):previous={}
         article_last=timestamp(previous.get("checked_at"))
         if not article_last or now-article_last>=dt.timedelta(hours=6 if previous.get("status")=="empty-or-unparsed" else 1):
             extra,attempts["pdc_article"]=attempt_order(article,draw,now,previous,parse_html)
@@ -253,6 +298,7 @@ def fetch_order(draw,now,force=False):
     centre_last=timestamp(previous_centre.get("checked_at"))
     if (len(today_sessions)<2 and not attempts["pdc"].get("blocked")
             and not attempts.get("pdc_article",{}).get("blocked")
+            and not attempts.get("pdc_news",{}).get("blocked")
             and (not centre_last or now-centre_last>=dt.timedelta(hours=6 if previous_centre.get("status")=="empty-or-unparsed" else 1))):
         extra,attempts["match_centre"]=attempt_order(MATCH_CENTRE,draw,now,previous_centre,parse_html)
         official=merge_session_rows(official,[{**r,"source":MATCH_CENTRE} for r in extra])

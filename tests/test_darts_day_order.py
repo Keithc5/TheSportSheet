@@ -126,3 +126,22 @@ class DayOrder(unittest.TestCase):
         worlds=[e for e in rows if e.get('competition')=='PDC World Championship' and e['name']=='Alan Soutar vs Cam Crabtree']
         self.assertEqual(len(worlds),1)
         self.assertTrue(worlds[0]['time_tbc'])
+
+    def test_discover_published_article_only(self):
+        day='2026-12-30'
+        link='/news/2026/december/30/2026-27-paddy-power-world-darts-championship---day-17-latest/'
+        page=f'<a href="{link}">Day 17</a><a href="https://example.org{link}">external</a><a href="{link}?x=1">query</a>'
+        self.assertEqual(pdc_order.discover_articles(page,day),['https://www.pdc.tv'+link])
+        self.assertEqual(pdc_order.discover_articles(page,'2027-01-01'),[])
+        self.assertFalse(pdc_order.official_source('https://example.org'+link))
+        self.assertTrue(pdc_order.official_source('https://www.pdc.tv'+link))
+        with tempfile.TemporaryDirectory() as work, patch.object(pdc_order,'STATE',Path(work)/'order.json'):
+            # No hard-coded Day 17 URL: discover from link, validate the article,
+            # and retain the actual URL even when the article is not yet complete.
+            when=NOW+dt.timedelta(days=1)
+            with patch.object(pdc_order,'download',side_effect=['shell',page,'shell','shell','shell']) as download:
+                state=pdc_order.fetch_order(DRAW,when)
+                self.assertEqual(state['discovered_articles'][day],'https://www.pdc.tv'+link)
+                self.assertEqual(download.call_args_list[1].args[0],pdc_order.PDC_NEWS)
+                self.assertEqual(download.call_args_list[2].args[0],'https://www.pdc.tv'+link)
+                self.assertEqual(state['rows'],[]) if 'rows' in state else None

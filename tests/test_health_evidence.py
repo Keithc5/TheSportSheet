@@ -25,3 +25,22 @@ class HealthEvidence(unittest.TestCase):
     out=pipeline.fixture_evidence(ROWS,[CATEGORY],{},audit,NOW)
     self.assertEqual(out["live_scopes_partial"],1)
     self.assertEqual(out["live_scopes_passed"],0)
+
+ def test_scheduler_uses_actual_starts_not_claimed_cadence(self):
+    report={'workflow_runs':[
+        {'event':'schedule','run_started_at':'2026-12-29T04:43:35+00:00'},
+        {'event':'push','run_started_at':'2026-12-29T10:00:00+00:00'},
+        {'event':'schedule','conclusion':'cancelled','run_started_at':'2026-12-29T11:00:00+00:00'},
+        {'event':'schedule','run_started_at':'2026-12-29T13:09:16+00:00'}]}
+    out=pipeline.schedule_evidence(report,NOW+dt.timedelta(hours=2))
+    self.assertEqual(out['sample_count'],2)
+    self.assertAlmostEqual(out['longest_gap_minutes'],505.7,places=1)
+    self.assertEqual(out['status'],'delayed')
+    self.assertEqual(pipeline.schedule_evidence({},NOW)['status'],'unobserved')
+
+ def test_pending_categories_survive_score_checkpoint_retry(self):
+    state={'pending_final_categories':['darts']}
+    before=[{'id':'a','category':'soccer-eng.1','completed':False}]
+    after=[{**before[0],'completed':True,'result':'1 – 0'}]
+    self.assertEqual(pipeline.queue_final_categories(state,before,after),{'darts','soccer-eng.1'})
+    self.assertEqual(pipeline.queue_final_categories(state,after,after),{'darts','soccer-eng.1'})

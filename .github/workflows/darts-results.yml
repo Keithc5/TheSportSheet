@@ -54,18 +54,27 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git reset --hard origin/main
-            args=()
-            if [ "$FORCE" = true ] || [ "$GITHUB_EVENT_NAME" = push ]; then args+=(--full); fi
-            python pipeline.py "${args[@]}"
-            git add data/events.json data/competitions.json data/source-health.json data/data-health.json data/score-version.json data/independent-audit.json sources/*-state.json
-            if git diff --cached --quiet; then exit 0; fi
-            git commit -m 'Refresh and reconcile sports data'
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            echo 'Main changed; retry from latest data rather than rebasing stale scores'
-          done
-          exit 1
+          # Read actual recent scheduled starts; an API failure must not block scores.
+          report="$(mktemp)"
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/darts-results.yml/runs?event=schedule&per_page=24" > "$report" || echo '{}' > "$report"
+          publish_phase() {
+            local phase="$1" attempt
+            shift
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git reset --hard origin/main
+              python pipeline.py --phase "$phase" "$@"
+              git add data/events.json data/competitions.json data/source-health.json data/data-health.json data/score-version.json data/independent-audit.json sources/*-state.json
+              if git diff --cached --quiet; then return 0; fi
+              git commit -m "Refresh sports data ($phase checkpoint)"
+              if git push origin HEAD:main; then return 0; fi
+              echo 'Main changed; retry from latest data rather than rebasing stale scores'
+            done
+            return 1
+          }
+          # Same writer and lock for both phases. A failed slow audit cannot
+          # prevent the earlier scores checkpoint from reaching main.
+          publish_phase scores --schedule-report "$report"
+          args=()
+          if [ "$FORCE" = true ] || [ "$GITHUB_EVENT_NAME" = push ]; then args+=(--full); fi
+          publish_phase maintenance "${args[@]}"

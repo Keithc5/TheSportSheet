@@ -135,8 +135,68 @@
  // Points sit directly beside the team so the key league information stays
  // visible on a phone; the remaining seven stats are still available.
  const standingsColumns=[['rank','#','Position'],['team','Team','Team'],['pts','Pts','Points'],['p','P','Played'],['w','W','Won'],['d','D','Drawn'],['l','L','Lost'],['gf','GF','Goals for'],['ga','GA','Goals against'],['gd','GD','Goal difference']];
- function table(data){
-  return meta(data)+'<p class="standings-swipe">Swipe horizontally for all statistics.</p>'+data.groups.map(g=>'<section class="standings-group">'+(data.groups.length>1?'<h3>'+h(g.name)+'</h3>':'')+'<div class="standings-scroll" tabindex="0" role="region" aria-label="'+h(g.name)+' standings"><table class="standings-table"><colgroup><col class="rank-col"><col class="team-width"><col class="points-col">'+ '<col class="stat-col">'.repeat(7)+'</colgroup><thead><tr>'+standingsColumns.map(([k,label,description])=>'<th scope="col" title="'+h(description)+'"'+(k==='team'?' class="team-col"':k==='pts'?' class="standings-points"':'')+'>'+h(label)+'</th>').join('')+'</tr></thead><tbody>'+g.rows.map(r=>'<tr><td>'+h(r.rank)+'</td><th scope="row" class="team-col">'+h(r.team)+'</th>'+standingsColumns.slice(2).map(([k])=>'<td'+(k==='pts'?' class="standings-points"':'')+'>'+h(k==='gd'&&r[k]>0?'+'+r[k]:r[k]??'–')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></section>').join('')+'<p class="competition-footnote">Pts points · P played · W won · D drawn · L lost · GF goals for · GA goals against · GD goal difference. Provider ranking and points deductions are preserved.</p>';
+ // Season-specific baseline positions, not predictions or confirmed qualification.
+ // See README for the official format and UEFA allocation references.
+ const zoneLabels=Object.freeze({
+  ucl:['Champions League','CL'],uclq:['Champions League qualifying','CL qual.'],
+  uel:['Europa League','EL'],uecl:['Conference League','Conf.'],
+  possible:['Possible extra European place','Europe?'],europeplay:['European play-offs','Euro play-off'],
+  promote:['Automatic promotion','Promoted'],playoff:['Promotion play-offs','Play-off'],
+  relplay:['Relegation play-off','Rel. play-off'],relegate:['Relegation','Relegation'],
+  wcl:['Women’s Champions League','UWCL'],wec:['Women’s Europa Cup','WEC'],
+  knockout:['Direct knockout qualification','Qualified'],knockplay:['Knockout play-off','Play-off'],
+  eliminated:['Elimination','Eliminated'],third:['Possible qualification (best third-placed teams)','Possible'],
+  crosssafe:['Stay or relegation play-off','Stay / play-off'],crossdrop:['Relegation or relegation play-off','Drop / play-off']
+ });
+ const topFour=[[1,4,'ucl'],[5,5,'uel'],[6,6,'uecl'],[7,7,'possible']];
+ const bottomThree=[[18,20,'relegate']];
+ const bottomTwoPlay=[[16,16,'relplay'],[17,18,'relegate']];
+ const seasonZones=Object.freeze({
+  'soccer-eng.1':[20,[[1,4,'ucl'],[5,5,'uel'],[6,7,'possible'],...bottomThree]],
+  'soccer-eng.2':[24,[[1,2,'promote'],[3,8,'playoff'],[22,24,'relegate']]],
+  'soccer-esp.1':[20,[...topFour,...bottomThree]],
+  'soccer-ita.1':[20,[...topFour,...bottomThree]],
+  'soccer-ger.1':[18,[...topFour,...bottomTwoPlay]],
+  'soccer-fra.1':[18,[[1,3,'ucl'],[4,4,'uclq'],[5,5,'uel'],[6,6,'uecl'],[7,7,'possible'],...bottomTwoPlay]],
+  'soccer-por.1':[18,[[1,2,'ucl'],[3,3,'uclq'],[4,4,'uel'],[5,5,'uecl'],[6,6,'possible'],...bottomTwoPlay]],
+  'soccer-ned.1':[18,[[1,1,'ucl'],[2,2,'uclq'],[3,3,'uel'],[4,7,'europeplay'],...bottomTwoPlay]],
+  'soccer-bel.1':[18,[[1,1,'ucl'],[2,2,'uclq'],[3,3,'uel'],[4,4,'uecl'],[5,5,'possible'],[17,18,'relegate']]],
+  'soccer-wsl':[14,[[1,3,'wcl'],[13,13,'relplay'],[14,14,'relegate']]],
+  'soccer-uefa.champions':[36,[[1,8,'knockout'],[9,24,'knockplay'],[25,36,'eliminated']]],
+  'soccer-uefa.europa':[36,[[1,8,'knockout'],[9,24,'knockplay'],[25,36,'eliminated']]]
+ });
+ function zoneRules(key,data,g){
+  const n=g.rows.length;
+  if(key==='soccer-fifa.world'&&data.season==='2026'&&n===4)return [[1,2,'knockout'],[3,3,'third'],[4,4,'eliminated']];
+  if(data.season!=='2026/27')return [];
+  if(key==='soccer-nations'){
+   const league=/^Group ([ABCD])[1-4]$/.exec(g.name)?.[1];
+   if(league==='A'&&n===4)return [[1,2,'knockout'],[3,3,'crosssafe'],[4,4,'crossdrop']];
+   if(league==='B'&&n===4)return [[1,1,'promote'],[2,2,'playoff'],[4,4,'relplay']];
+   if(league==='C'&&n===4)return [[1,1,'promote'],[2,2,'playoff']];
+   if(league==='D'&&n===3)return [[1,3,'promote']];
+   return [];
+  }
+  const spec=seasonZones[key];return spec&&spec[0]===n?spec[1]:[];
+ }
+ function zoneAt(rules,rank){return rules.find(([lo,hi])=>rank>=lo&&rank<=hi)?.[2]||''}
+ function zoneLegend(key,data){
+  const ids=[...new Set(data.groups.flatMap(g=>zoneRules(key,data,g).map(r=>r[2])))];
+  if(!ids.length)return '';
+  let note='';
+  if(key==='soccer-eng.2')note='2026/27: 1–2 go up automatically; 3–8 enter the expanded promotion play-offs.';
+  else if(key==='soccer-nations')note='League A: group places 3 and 4 also depend on comparison with other groups. All League D teams move up for the next edition.';
+  else if(key==='soccer-fifa.world')note='The eight best third-placed teams advance; the remaining four are eliminated.';
+  else if(key==='soccer-wsl')note='European positions are standard entries; qualifying routes and additional places may change. Relegation rules reflect the 14-team league.';
+  else if(tables[key]?.group==='Domestic leagues')note='Standard 2026/27 positions for 2027/28 Europe; cup winners, UEFA performance places and titleholders can shift the cut-offs. Not confirmation of qualification.'+(key==='soccer-ned.1'?' European play-offs normally cover 4–7; cup outcomes can shift the range.':'');
+  return '<div class="standings-zones" aria-label="Standings position key">'+ids.map(id=>'<span class="standings-zone-key"><i class="zone-'+id+'" aria-hidden="true"></i>'+h(zoneLabels[id][0])+'</span>').join('')+'</div>'+(note?'<p class="zone-note">'+h(note)+'</p>':'');
+ }
+ function zoneRow(rules,r){
+  const id=zoneAt(rules,r.rank);
+  return id?{cls:' class="zone-'+id+'"',rank:' title="'+h(zoneLabels[id][0])+'"',label:'<small class="standings-zone-label">'+h(zoneLabels[id][1])+'</small>'}:{cls:'',rank:'',label:''};
+ }
+ function table(key,data){
+  return meta(data)+zoneLegend(key,data)+'<p class="standings-swipe">Swipe horizontally for all statistics.</p>'+data.groups.map(g=>{const rules=zoneRules(key,data,g);return '<section class="standings-group">'+(data.groups.length>1?'<h3>'+h(g.name)+'</h3>':'')+'<div class="standings-scroll" tabindex="0" role="region" aria-label="'+h(g.name)+' standings"><table class="standings-table"><colgroup><col class="rank-col"><col class="team-width"><col class="points-col">'+ '<col class="stat-col">'.repeat(7)+'</colgroup><thead><tr>'+standingsColumns.map(([k,label,description])=>'<th scope="col" title="'+h(description)+'"'+(k==='team'?' class="team-col"':k==='pts'?' class="standings-points"':'')+'>'+h(label)+'</th>').join('')+'</tr></thead><tbody>'+g.rows.map(r=>{const z=zoneRow(rules,r);return '<tr'+z.cls+'><td'+z.rank+'>'+h(r.rank)+'</td><th scope="row" class="team-col">'+h(r.team)+z.label+'</th>'+standingsColumns.slice(2).map(([k])=>'<td'+(k==='pts'?' class="standings-points"':'')+'>'+h(k==='gd'&&r[k]>0?'+'+r[k]:r[k]??'–')+'</td>').join('')+'</tr>'}).join('')+'</tbody></table></div></section>'}).join('')+'<p class="competition-footnote">Pts points · P played · W won · D drawn · L lost · GF goals for · GA goals against · GD goal difference. Provider ranking and points deductions are preserved.</p>';
  }
  const roundNames=['Round 1','Round 2','Round 3','Round 4','Quarter-finals','Semi-finals','Final'];
  const roundWins=[3,3,4,4,5,6,7];
@@ -241,7 +301,7 @@
  function backButton(label){return '<button type="button" class="competition-back" data-competition-back><span aria-hidden="true">←</span> '+h(label)+'</button>'}
  function competitionBody(key,data,state){
   const info=key==='darts-world'?data?.darts:data?.tables?.[key];
-  return (!info?'<div class="competition-empty">No verified data available yet. Please try again after the next refresh.</div>':key==='darts-world'?drawView(info,state):table(info));
+  return (!info?'<div class="competition-empty">No verified data available yet. Please try again after the next refresh.</div>':key==='darts-world'?drawView(info,state):table(key,info));
  }
  function renderDetail(key,data,state={},backLabel='Back to Tables & draws'){
   const item=catalog[key];
@@ -267,5 +327,5 @@
   const update=data=>{if(element.dataset.competitionRender===token&&(data!==initial||!initial))content.innerHTML=competitionBody(key,data,state)};
   loadData(url).then(update).catch(()=>update(cached));
  }
- return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,buildBracket,mount,createNavigation,fixtureVisible,resultVisible,fixtureResult,dartsFixtureMatchup,resultBadge,scoreCentre,liveStatusLabel,refreshLiveIndicators,nextRefreshMs,createScoreRefresh,snapshotVersion,snapshotTime,shouldFetchSnapshot,gaaMatch,gaaMark,gaaName});
+ return Object.freeze({tables,darts,forEvent,eventLink,renderDirectory,renderDetail,zoneRules,zoneAt,buildBracket,mount,createNavigation,fixtureVisible,resultVisible,fixtureResult,dartsFixtureMatchup,resultBadge,scoreCentre,liveStatusLabel,refreshLiveIndicators,nextRefreshMs,createScoreRefresh,snapshotVersion,snapshotTime,shouldFetchSnapshot,gaaMatch,gaaMark,gaaName});
 });
