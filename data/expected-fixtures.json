@@ -820,6 +820,81 @@
           "start": "2027-01-17T13:30:00+00:00"
         }
       ]
+    },
+    {
+      "id": "nfl17-finalized",
+      "category": "football-nfl",
+      "competition": "NFL Week 17",
+      "source": "https://www.nfl.com/news/week-17-schedule-change",
+      "checked_at": "2026-12-29",
+      "events": [
+        {
+          "name": "Cincinnati Bengals vs Baltimore Ravens",
+          "start": "2027-01-01T01:15:00+00:00"
+        },
+        {
+          "name": "Jacksonville Jaguars vs Washington Commanders",
+          "start": "2027-01-02T21:30:00+00:00"
+        },
+        {
+          "name": "Los Angeles Chargers vs Kansas City Chiefs",
+          "start": "2027-01-03T01:00:00+00:00"
+        },
+        {
+          "name": "Atlanta Falcons vs New Orleans Saints",
+          "start": "2027-01-03T18:00:00+00:00"
+        },
+        {
+          "name": "Cleveland Browns vs Indianapolis Colts",
+          "start": "2027-01-03T18:00:00+00:00"
+        },
+        {
+          "name": "Dallas Cowboys vs New York Giants",
+          "start": "2027-01-03T18:00:00+00:00"
+        },
+        {
+          "name": "Tennessee Titans vs Pittsburgh Steelers",
+          "start": "2027-01-03T18:00:00+00:00"
+        },
+        {
+          "name": "Miami Dolphins vs Buffalo Bills",
+          "start": "2027-01-03T18:00:00+00:00"
+        },
+        {
+          "name": "New York Jets vs Minnesota Vikings",
+          "start": "2027-01-03T18:00:00+00:00"
+        },
+        {
+          "name": "Tampa Bay Buccaneers vs Los Angeles Rams",
+          "start": "2027-01-03T18:00:00+00:00"
+        },
+        {
+          "name": "Carolina Panthers vs Seattle Seahawks",
+          "start": "2027-01-03T18:00:00+00:00"
+        },
+        {
+          "name": "Arizona Cardinals vs Las Vegas Raiders",
+          "start": "2027-01-03T21:05:00+00:00"
+        },
+        {
+          "name": "Chicago Bears vs Detroit Lions",
+          "start": "2027-01-03T21:25:00+00:00"
+        },
+        {
+          "name": "San Francisco 49ers vs Philadelphia Eagles",
+          "start": "2027-01-03T21:25:00+00:00"
+        },
+        {
+          "name": "New England Patriots vs Denver Broncos",
+          "start": "2027-01-04T01:20:00+00:00"
+        },
+        {
+          "name": "Green Bay Packers vs Houston Texans",
+          "start": "2027-01-05T01:15:00+00:00"
+        }
+      ],
+      "window_start": "2027-01-01",
+      "window_end": "2027-01-05"
     }
   ],
   "pending_kickoffs": [
@@ -858,6 +933,150 @@
       "source": "https://media.nfl.com/content/dam/communications/football-communications/2026/news/05%2014%2026%20-%202026%20NFL%20Schedule%20-%20By%20Week.pdf#page=17",
       "checked_at": "2026-12-22",
       "reason": "Official NFL Week 17 lists date, kickoff and network TBD; midnight ET placeholder is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873181",
+      "category": "football-nfl",
+      "name": "Buffalo Bills vs New York Jets",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873174",
+      "category": "football-nfl",
+      "name": "Cincinnati Bengals vs Cleveland Browns",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873179",
+      "category": "football-nfl",
+      "name": "Denver Broncos vs Los Angeles Chargers",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873176",
+      "category": "football-nfl",
+      "name": "Green Bay Packers vs Detroit Lions",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873177",
+      "category": "football-nfl",
+      "name": "Indianapolis Colts vs Jacksonville Jaguars",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873178",
+      "category": "football-nfl",
+      "name": "Kansas City Chiefs vs Las Vegas Raiders",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873185",
+      "category": "football-nfl",
+      "name": "Los Angeles Rams vs Seattle Seahawks",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873173",
+      "category": "football-nfl",
+      "name": "Minnesota Vikings vs Chicago Bears",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873180",
+      "category": "football-nfl",
+      "name": "New England Patriots vs Miami Dolphins",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873186",
+      "category": "football-nfl",
+      "name": "New Orleans Saints vs Tampa Bay Buccaneers",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873182",
+      "category": "football-nfl",
+      "name": "New York Giants vs Philadelphia Eagles",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873184",
+      "category": "football-nfl",
+      "name": "Arizona Cardinals vs San Francisco 49ers",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873175",
+      "category": "football-nfl",
+      "name": "Washington Commanders vs Dallas Cowboys",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873172",
+      "category": "football-nfl",
+      "name": "Carolina Panthers vs Atlanta Falcons",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873183",
+      "category": "football-nfl",
+      "name": "Baltimore Ravens vs Pittsburgh Steelers",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+    },
+    {
+      "id": "football-nfl-401873187",
+      "category": "football-nfl",
+      "name": "Houston Texans vs Tennessee Titans",
+      "placeholder": "2027-01-10T05:00:00+00:00",
+      "source": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "checked_at": "2026-12-29",
+      "reason": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     }
   ],
   "tv_conflicts": [

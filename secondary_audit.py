@@ -114,14 +114,21 @@ def reconcile(events,rows,url,now,requested_dates=()):
         if t and names:index[(e.get("category"),str(t.astimezone(merge.TZ).date()),frozenset(names))].append(e)
     source_index=defaultdict(list)
     for r in rows:source_index[(r["category"],r["date"],frozenset(pair(r)))].append(r)
-    result={"matched":0,"missing_from_sheet":[],"unmatched_sheet":0,"conflicts":[],"recovered_finals":0,"categories":{}}
+    result={"matched":0,"missing_from_sheet":[],"unmatched_sheet":0,"conflicts":[],"recovered_finals":0,"categories":{},"official_schedule_disagreements":[]}
     covered={(r["category"],r["date"]) for r in rows}
     for key,rs in source_index.items():
         targets=index.get(key,[])
         if len(targets)!=1 or len(rs)!=1:
             if not targets:
                 nearby=[e for k,es in index.items() if k[0]==key[0] and k[2]==key[2] and abs((dt.date.fromisoformat(k[1])-dt.date.fromisoformat(key[1])).days)<=1 for e in es]
-                if len(nearby)==1:result["conflicts"].append({"name":rs[0]["name"],"reason":"date disagreement; possible reschedule","sheet":nearby[0]["start"],"source":rs[0].get("start") or key[1]})
+                if len(nearby)==1:
+                    disagreement={"name":rs[0]["name"],"reason":"date disagreement; possible reschedule","sheet":nearby[0]["start"],"source":rs[0].get("start") or key[1]}
+                    official=key[0]=="football-nfl" and not rs[0].get("result") and any(
+                        x.get("provider")=="independent-inventory-nfl17-finalized" and x.get("url")=="https://www.nfl.com/news/week-17-schedule-change" and x.get("field")=="start_time" for x in nearby[0].get("sources",[]))
+                    if official:
+                        disagreement["reason"]="Dated league schedule confirmed; secondary guide differs"
+                        result["official_schedule_disagreements"].append(disagreement)
+                    else:result["conflicts"].append(disagreement)
                 else:result["missing_from_sheet"].append({"category":key[0],"date":key[1],"name":rs[0]["name"]})
             else:result["conflicts"].append({"name":rs[0]["name"],"reason":"ambiguous duplicate"})
             continue
