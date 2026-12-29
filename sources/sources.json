@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "purpose": "Research and operational inventory; candidate does not imply verified access, licensing or accuracy.",
   "status_definitions": {
     "working": "Confirmed successful recurring automated retrieval",
@@ -875,10 +875,10 @@
       "data": [
         "named_session_order"
       ],
-      "status": "candidate",
-      "automation": "implemented-runtime-unverified",
-      "notes": "28 Dec 2026 manual inspection: explicit three-cell date/time/round tables; Dec 29 PM lists only one named match plus placeholders and Dec 30 sessions have no named lineup. Parser requires full bracket-confirmed session and exact table date; robots checked at runtime. Do not equate complete past sessions with current full coverage.",
-      "last_checked": "2026-12-28",
+      "status": "partially-working",
+      "automation": "implemented-partial",
+      "notes": "13:09 UTC collector parsed 15 named matches; Dec 29 evening incomplete and later session assignments unavailable. Runtime order state records PDC tab empty/unparsed. Complete named venue sessions only; no assumed start or round.",
+      "last_checked": "2026-12-29",
       "code": "pdc_order.py"
     },
     {
@@ -953,6 +953,40 @@
       "notes": "Dated broadcaster corroboration; exact Irish listings distinguished from UK rights in verified fixture records.",
       "last_checked": "2026-12-28",
       "code": "data/championship-tv-verified.json"
+    },
+    {
+      "id": "pdc-worlds-day16-order-2026",
+      "name": "PDC official Day 16 order of play",
+      "url": "https://www.pdc.tv/news/2026/december/29/2026-27-paddy-power-world-darts-championship---day-16-latest/",
+      "type": "official-website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "named_session_order"
+      ],
+      "status": "used-once",
+      "automation": "implemented-runtime-unverified",
+      "last_checked": "2026-12-29",
+      "notes": "Public dated article confirms both Dec 29 sessions, three matches each including mixed rounds. Fallback only for unparsed/incomplete official tournament tab, respects robots/access denials and hourly cadence. No future article URL is guessed; full session parser tested offline, runtime retrieval not yet proven.",
+      "code": "pdc_order.py"
+    },
+    {
+      "id": "flashscore-worlds-day16-results",
+      "name": "Flashscore Day 16 results report",
+      "url": "https://www.flashscore.ca/news/pdc-world-darts-championship-day-sixteen-live-updates-december-29/235daTF5/",
+      "type": "website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "final_scores"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "last_checked": "2026-12-29",
+      "notes": "Two completed R3 results independently corroborated by The Sun day 16 report, retained in seed with already validated prerequisite bracket results. Not an automated source.",
+      "code": "data/darts-draw-seed.json"
     }
   ]
 }
