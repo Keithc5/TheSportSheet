@@ -194,14 +194,6 @@
       "checked_at": "2026-12-22",
       "events": [
         {
-          "name": "World Championship — Round 4 afternoon",
-          "start": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "name": "World Championship — Round 4 evening",
-          "start": "2026-12-30T19:00:00+00:00"
-        },
-        {
           "name": "World Championship — Quarter-finals afternoon",
           "start": "2027-01-01T12:30:00+00:00"
         },
@@ -895,6 +887,59 @@
       ],
       "window_start": "2027-01-01",
       "window_end": "2027-01-05"
+    },
+    {
+      "id": "darts-round4-dec30-matches",
+      "category": "darts",
+      "competition": "PDC World Championship",
+      "source": "https://www.live-darts.com/matches/",
+      "checked_at": "2026-12-29",
+      "window_start": "2026-12-30",
+      "window_end": "2026-12-30",
+      "events": [
+        {
+          "name": "Alan Soutar vs Cam Crabtree",
+          "start": "2026-12-30T12:45:00+00:00",
+          "estimated_start": true,
+          "session_start": "2026-12-30T12:30:00+00:00",
+          "match_order": 1
+        },
+        {
+          "name": "Andrew Gilding vs Martin Schindler",
+          "start": "2026-12-30T14:15:00+00:00",
+          "estimated_start": true,
+          "session_start": "2026-12-30T12:30:00+00:00",
+          "match_order": 2
+        },
+        {
+          "name": "Daryl Gurney vs Gary Anderson",
+          "start": "2026-12-30T15:45:00+00:00",
+          "estimated_start": true,
+          "session_start": "2026-12-30T12:30:00+00:00",
+          "match_order": 3
+        },
+        {
+          "name": "Ross Smith vs Stephen Bunting",
+          "start": "2026-12-30T19:15:00+00:00",
+          "estimated_start": true,
+          "session_start": "2026-12-30T19:00:00+00:00",
+          "match_order": 1
+        },
+        {
+          "name": "Luke Humphries vs Jermaine Wattimena",
+          "start": "2026-12-30T20:45:00+00:00",
+          "estimated_start": true,
+          "session_start": "2026-12-30T19:00:00+00:00",
+          "match_order": 2
+        },
+        {
+          "name": "Ryan Joyce vs Dave Chisnall",
+          "start": "2026-12-30T22:15:00+00:00",
+          "estimated_start": true,
+          "session_start": "2026-12-30T19:00:00+00:00",
+          "match_order": 3
+        }
+      ]
     }
   ],
   "pending_kickoffs": [
