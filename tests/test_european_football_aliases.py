@@ -30,3 +30,11 @@ class EuropeanAliases(unittest.TestCase):
     self.assertNotEqual(audit.pair({"category":"soccer-por.1","name":a}),audit.pair({"category":"soccer-por.1","name":b}))
     r=audit.reconcile([{"category":c,"name":a,"start":"2027-01-02T15:00:00+00:00"}],[{"category":c,"name":b,"date":"2027-01-02","start":"2027-01-02T18:00:00+00:00"}],audit.FOOTBALL,NOW)
     self.assertEqual(len(r["conflicts"]),1)
+ def test_three_known_partial_dates_rechecked_once_after_parser_fix(self):
+    dates=["2027-01-02","2027-01-03","2027-01-04"]
+    prev={"checks":{"football/"+day:{"checked_at":NOW.isoformat(),"status":"partial","parser_version":2} for day in dates}}
+    selected=audit.football_audit_dates([],NOW,prev)
+    self.assertEqual(len(selected),7)
+    self.assertEqual({str(d) for d in selected[-3:]},set(dates))
+    for r in prev["checks"].values():r["parser_version"]=3
+    self.assertEqual(len(audit.football_audit_dates([],NOW,prev)),6)

@@ -326,7 +326,10 @@ def football_audit_dates(events,now,previous):
         checked=merge.timestamp(record.get("checked_at") or previous.get("checked_at")) if record else None
         retry_after_fix=record.get("status")=="partial" and record.get("parser_version",1)<FOOTBALL_PARSER_VERSION
         return (not retry_after_fix,checked or dt.datetime.min.replace(tzinfo=dt.timezone.utc),d not in active,abs((d-day).days),d)
-    return base+sorted(candidates,key=key)[:2]
+    # At most one extra date after a parser correction: promptly revalidate
+    # up to three previously partial windows without growing normal polling.
+    stale_partial=sum(not key(d)[0] for d in candidates)
+    return base+sorted(candidates,key=key)[:3 if stale_partial>=3 else 2]
 
 def run(events,now,fetcher=download,previous=None):
     report={};changed=0
@@ -337,7 +340,7 @@ def run(events,now,fetcher=download,previous=None):
     for key,record in previous.get("checks",{}).items():
         if key.startswith("football/") and key.split("/",1)[1] in window:
             report[key]={**record,"checked_at":record.get("checked_at") or previous.get("checked_at"),"retained":True}
-    # Four urgent dated pages plus at most two rotating independent checks.
+    # Four urgent dated pages plus two rotating checks (three only after a parser correction).
     for date in dates:
         url=FOOTBALL+str(date)
         try:
