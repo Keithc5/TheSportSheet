@@ -1,6 +1,6 @@
 {
   "independent_audit": {
-    "checked_at": "2026-12-29T00:17:28.080052+00:00",
+    "checked_at": "2026-12-29T00:22:15.910170+00:00",
     "checks": {
       "football/2026-12-28": {
         "matched": 3,
@@ -14,6 +14,7 @@
             "finals_verified": 3
           }
         },
+        "official_schedule_disagreements": [],
         "coverage": [
           {
             "category": "soccer-por.1",
@@ -35,7 +36,7 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-28",
         "source_rows": 3,
-        "checked_at": "2026-12-29T00:17:28.080052+00:00",
+        "checked_at": "2026-12-29T00:22:15.910170+00:00",
         "retained": false,
         "parser_version": 2
       },
@@ -59,6 +60,7 @@
             "finals_verified": 0
           }
         },
+        "official_schedule_disagreements": [],
         "coverage": [
           {
             "category": "soccer-eng.1",
@@ -112,7 +114,7 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-29",
         "source_rows": 17,
-        "checked_at": "2026-12-29T00:17:28.080052+00:00",
+        "checked_at": "2026-12-29T00:22:15.910170+00:00",
         "retained": false,
         "parser_version": 2
       },
@@ -132,6 +134,7 @@
             "finals_verified": 0
           }
         },
+        "official_schedule_disagreements": [],
         "coverage": [
           {
             "category": "soccer-eng.1",
@@ -169,7 +172,7 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
         "source_rows": 8,
-        "checked_at": "2026-12-29T00:17:28.080052+00:00",
+        "checked_at": "2026-12-29T00:22:15.910170+00:00",
         "retained": false,
         "parser_version": 2
       },
@@ -180,11 +183,12 @@
         "conflicts": [],
         "recovered_finals": 0,
         "categories": {},
+        "official_schedule_disagreements": [],
         "coverage": [],
         "status": "empty-or-unparsed",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-31",
         "source_rows": 0,
-        "checked_at": "2026-12-29T00:17:28.080052+00:00",
+        "checked_at": "2026-12-29T00:22:15.910170+00:00",
         "retained": false,
         "parser_version": 2
       },
@@ -338,7 +342,7 @@
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-26",
         "source_rows": 24,
         "checked_at": "2026-12-29T00:17:28.080052+00:00",
-        "retained": false,
+        "retained": true,
         "parser_version": 2
       },
       "football/2027-01-01": {
@@ -395,6 +399,299 @@
         "source": "https://www.skysports.com/football-scores-fixtures/2027-01-01",
         "source_rows": 13,
         "checked_at": "2026-12-29T00:17:28.080052+00:00",
+        "retained": true,
+        "parser_version": 2
+      },
+      "football/2027-01-02": {
+        "matched": 17,
+        "missing_from_sheet": [
+          {
+            "category": "soccer-esp.1",
+            "date": "2027-01-02",
+            "name": "Rayo Vallecano vs Atletico Madrid"
+          },
+          {
+            "category": "soccer-ita.1",
+            "date": "2027-01-02",
+            "name": "Roma vs Frosinone"
+          },
+          {
+            "category": "soccer-fra.1",
+            "date": "2027-01-02",
+            "name": "Lorient vs Auxerre"
+          },
+          {
+            "category": "soccer-fra.1",
+            "date": "2027-01-02",
+            "name": "Monaco vs Nice"
+          },
+          {
+            "category": "soccer-fra.1",
+            "date": "2027-01-02",
+            "name": "Troyes vs Rennes"
+          }
+        ],
+        "unmatched_sheet": 5,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {
+          "soccer-eng.1": {
+            "matched": 7,
+            "finals_verified": 0
+          },
+          "soccer-esp.1": {
+            "matched": 3,
+            "finals_verified": 0
+          },
+          "soccer-ita.1": {
+            "matched": 4,
+            "finals_verified": 0
+          },
+          "soccer-fra.1": {
+            "matched": 2,
+            "finals_verified": 0
+          },
+          "soccer-por.1": {
+            "matched": 1,
+            "finals_verified": 0
+          }
+        },
+        "official_schedule_disagreements": [],
+        "coverage": [
+          {
+            "category": "soccer-eng.1",
+            "date": "2027-01-02",
+            "source_rows": 7,
+            "sheet_rows": 7,
+            "matched_unique": 7,
+            "source_pairs": 7,
+            "source_timed": 7,
+            "matched_timed": 7,
+            "exact_start_times": 7,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 100.0,
+            "status": "checked-window"
+          },
+          {
+            "category": "soccer-esp.1",
+            "date": "2027-01-02",
+            "source_rows": 4,
+            "sheet_rows": 4,
+            "matched_unique": 3,
+            "source_pairs": 4,
+            "source_timed": 4,
+            "matched_timed": 3,
+            "exact_start_times": 3,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 75.0,
+            "status": "partial"
+          },
+          {
+            "category": "soccer-fra.1",
+            "date": "2027-01-02",
+            "source_rows": 5,
+            "sheet_rows": 5,
+            "matched_unique": 2,
+            "source_pairs": 5,
+            "source_timed": 5,
+            "matched_timed": 2,
+            "exact_start_times": 2,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 40.0,
+            "status": "partial"
+          },
+          {
+            "category": "soccer-ita.1",
+            "date": "2027-01-02",
+            "source_rows": 5,
+            "sheet_rows": 5,
+            "matched_unique": 4,
+            "source_pairs": 5,
+            "source_timed": 5,
+            "matched_timed": 4,
+            "exact_start_times": 4,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 80.0,
+            "status": "partial"
+          },
+          {
+            "category": "soccer-por.1",
+            "date": "2027-01-02",
+            "source_rows": 1,
+            "sheet_rows": 1,
+            "matched_unique": 1,
+            "source_pairs": 1,
+            "source_timed": 1,
+            "matched_timed": 1,
+            "exact_start_times": 1,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 100.0,
+            "status": "checked-window"
+          }
+        ],
+        "status": "partial",
+        "source": "https://www.skysports.com/football-scores-fixtures/2027-01-02",
+        "source_rows": 22,
+        "checked_at": "2026-12-29T00:22:15.910170+00:00",
+        "retained": false,
+        "parser_version": 2
+      },
+      "football/2027-01-03": {
+        "matched": 12,
+        "missing_from_sheet": [
+          {
+            "category": "soccer-esp.1",
+            "date": "2027-01-03",
+            "name": "Malaga vs Elche"
+          },
+          {
+            "category": "soccer-esp.1",
+            "date": "2027-01-03",
+            "name": "Celta Vigo vs Deportivo La Coruna"
+          },
+          {
+            "category": "soccer-ita.1",
+            "date": "2027-01-03",
+            "name": "Inter Milan vs Sassuolo"
+          },
+          {
+            "category": "soccer-fra.1",
+            "date": "2027-01-03",
+            "name": "Paris FC vs Le Havre"
+          },
+          {
+            "category": "soccer-fra.1",
+            "date": "2027-01-03",
+            "name": "RC Lens vs Paris Saint-Germain"
+          },
+          {
+            "category": "soccer-por.1",
+            "date": "2027-01-03",
+            "name": "Vitoria de Guimaraes vs Rio Ave"
+          }
+        ],
+        "unmatched_sheet": 6,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {
+          "soccer-eng.1": {
+            "matched": 2,
+            "finals_verified": 0
+          },
+          "soccer-esp.1": {
+            "matched": 3,
+            "finals_verified": 0
+          },
+          "soccer-ita.1": {
+            "matched": 4,
+            "finals_verified": 0
+          },
+          "soccer-fra.1": {
+            "matched": 2,
+            "finals_verified": 0
+          },
+          "soccer-por.1": {
+            "matched": 1,
+            "finals_verified": 0
+          }
+        },
+        "official_schedule_disagreements": [],
+        "coverage": [
+          {
+            "category": "soccer-eng.1",
+            "date": "2027-01-03",
+            "source_rows": 2,
+            "sheet_rows": 2,
+            "matched_unique": 2,
+            "source_pairs": 2,
+            "source_timed": 2,
+            "matched_timed": 2,
+            "exact_start_times": 2,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 100.0,
+            "status": "checked-window"
+          },
+          {
+            "category": "soccer-esp.1",
+            "date": "2027-01-03",
+            "source_rows": 5,
+            "sheet_rows": 5,
+            "matched_unique": 3,
+            "source_pairs": 5,
+            "source_timed": 5,
+            "matched_timed": 3,
+            "exact_start_times": 3,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 60.0,
+            "status": "partial"
+          },
+          {
+            "category": "soccer-fra.1",
+            "date": "2027-01-03",
+            "source_rows": 4,
+            "sheet_rows": 4,
+            "matched_unique": 2,
+            "source_pairs": 4,
+            "source_timed": 4,
+            "matched_timed": 2,
+            "exact_start_times": 2,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 50.0,
+            "status": "partial"
+          },
+          {
+            "category": "soccer-ita.1",
+            "date": "2027-01-03",
+            "source_rows": 5,
+            "sheet_rows": 5,
+            "matched_unique": 4,
+            "source_pairs": 5,
+            "source_timed": 5,
+            "matched_timed": 4,
+            "exact_start_times": 4,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 80.0,
+            "status": "partial"
+          },
+          {
+            "category": "soccer-por.1",
+            "date": "2027-01-03",
+            "source_rows": 2,
+            "sheet_rows": 2,
+            "matched_unique": 1,
+            "source_pairs": 2,
+            "source_timed": 2,
+            "matched_timed": 1,
+            "exact_start_times": 1,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 50.0,
+            "status": "partial"
+          }
+        ],
+        "status": "partial",
+        "source": "https://www.skysports.com/football-scores-fixtures/2027-01-03",
+        "source_rows": 18,
+        "checked_at": "2026-12-29T00:22:15.910170+00:00",
         "retained": false,
         "parser_version": 2
       },
@@ -402,14 +699,7 @@
         "matched": 27,
         "missing_from_sheet": [],
         "unmatched_sheet": 4,
-        "conflicts": [
-          {
-            "name": "Philadelphia Eagles vs San Francisco 49ers",
-            "reason": "date disagreement; possible reschedule",
-            "sheet": "2027-01-03T21:25:00+00:00",
-            "source": "2027-01-04T01:20:00+00:00"
-          }
-        ],
+        "conflicts": [],
         "recovered_finals": 0,
         "categories": {
           "football-nfl": {
@@ -417,6 +707,14 @@
             "finals_verified": 15
           }
         },
+        "official_schedule_disagreements": [
+          {
+            "name": "Philadelphia Eagles vs San Francisco 49ers",
+            "reason": "Dated league schedule confirmed; secondary guide differs",
+            "sheet": "2027-01-03T21:25:00+00:00",
+            "source": "2027-01-04T01:20:00+00:00"
+          }
+        ],
         "coverage": [
           {
             "category": "football-nfl",
@@ -669,18 +967,20 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2026-12-26",
-        "2027-01-01"
+        "2027-01-02",
+        "2027-01-03"
       ],
       "previously_checked_dates": [
-        "2026-12-27"
+        "2026-12-26",
+        "2026-12-27",
+        "2027-01-01"
       ]
     }
   },
-  "updated": "2026-12-29T00:17:28.080052+00:00",
-  "fixture_snapshot": "2026-12-29T00:17:41.606538+00:00",
-  "last_full_check": "2026-12-29T00:17:28.080052+00:00",
-  "last_full_attempt": "2026-12-29T00:17:28.080052+00:00",
+  "updated": "2026-12-29T00:22:15.910170+00:00",
+  "fixture_snapshot": "2026-12-29T00:22:27.268843+00:00",
+  "last_full_check": "2026-12-29T00:22:15.910170+00:00",
+  "last_full_attempt": "2026-12-29T00:22:15.910170+00:00",
   "last_incremental_check": "2026-12-29T00:17:28.080052+00:00",
   "sports": {
     "Football": {
