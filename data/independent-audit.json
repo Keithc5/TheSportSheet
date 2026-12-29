@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T00:22:15.910170+00:00",
+  "checked_at": "2026-12-29T00:25:19.402747+00:00",
   "checks": {
     "football/2026-12-28": {
       "matched": 3,
@@ -35,7 +35,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-28",
       "source_rows": 3,
-      "checked_at": "2026-12-29T00:22:15.910170+00:00",
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
       "retained": false,
       "parser_version": 2
     },
@@ -113,7 +113,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-29",
       "source_rows": 17,
-      "checked_at": "2026-12-29T00:22:15.910170+00:00",
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
       "retained": false,
       "parser_version": 2
     },
@@ -171,7 +171,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
       "source_rows": 8,
-      "checked_at": "2026-12-29T00:22:15.910170+00:00",
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
       "retained": false,
       "parser_version": 2
     },
@@ -187,7 +187,7 @@
       "status": "empty-or-unparsed",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-31",
       "source_rows": 0,
-      "checked_at": "2026-12-29T00:22:15.910170+00:00",
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
       "retained": false,
       "parser_version": 2
     },
@@ -542,7 +542,7 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-02",
       "source_rows": 22,
       "checked_at": "2026-12-29T00:22:15.910170+00:00",
-      "retained": false,
+      "retained": true,
       "parser_version": 2
     },
     "football/2027-01-03": {
@@ -691,6 +691,104 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-03",
       "source_rows": 18,
       "checked_at": "2026-12-29T00:22:15.910170+00:00",
+      "retained": true,
+      "parser_version": 2
+    },
+    "football/2027-01-04": {
+      "matched": 1,
+      "missing_from_sheet": [
+        {
+          "category": "soccer-esp.1",
+          "date": "2027-01-04",
+          "name": "Real Betis vs Alaves"
+        }
+      ],
+      "unmatched_sheet": 1,
+      "conflicts": [],
+      "recovered_finals": 0,
+      "categories": {
+        "soccer-por.1": {
+          "matched": 1,
+          "finals_verified": 0
+        }
+      },
+      "official_schedule_disagreements": [],
+      "coverage": [
+        {
+          "category": "soccer-esp.1",
+          "date": "2027-01-04",
+          "source_rows": 1,
+          "sheet_rows": 1,
+          "matched_unique": 0,
+          "source_pairs": 1,
+          "source_timed": 1,
+          "matched_timed": 0,
+          "exact_start_times": 0,
+          "source_finals": 0,
+          "source_finals_matched": 0,
+          "finals_verified": 0,
+          "recall_pct": 0.0,
+          "status": "partial"
+        },
+        {
+          "category": "soccer-por.1",
+          "date": "2027-01-04",
+          "source_rows": 1,
+          "sheet_rows": 1,
+          "matched_unique": 1,
+          "source_pairs": 1,
+          "source_timed": 1,
+          "matched_timed": 1,
+          "exact_start_times": 1,
+          "source_finals": 0,
+          "source_finals_matched": 0,
+          "finals_verified": 0,
+          "recall_pct": 100.0,
+          "status": "checked-window"
+        }
+      ],
+      "status": "partial",
+      "source": "https://www.skysports.com/football-scores-fixtures/2027-01-04",
+      "source_rows": 2,
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
+      "retained": false,
+      "parser_version": 2
+    },
+    "football/2026-12-22": {
+      "matched": 2,
+      "missing_from_sheet": [],
+      "unmatched_sheet": 0,
+      "conflicts": [],
+      "recovered_finals": 0,
+      "categories": {
+        "soccer-por.1": {
+          "matched": 2,
+          "finals_verified": 2
+        }
+      },
+      "official_schedule_disagreements": [],
+      "coverage": [
+        {
+          "category": "soccer-por.1",
+          "date": "2026-12-22",
+          "source_rows": 2,
+          "sheet_rows": 2,
+          "matched_unique": 2,
+          "source_pairs": 2,
+          "source_timed": 0,
+          "matched_timed": 0,
+          "exact_start_times": 0,
+          "source_finals": 2,
+          "source_finals_matched": 2,
+          "finals_verified": 2,
+          "recall_pct": 100.0,
+          "status": "checked-window"
+        }
+      ],
+      "status": "ok",
+      "source": "https://www.skysports.com/football-scores-fixtures/2026-12-22",
+      "source_rows": 2,
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
       "retained": false,
       "parser_version": 2
     },
@@ -862,7 +960,9 @@
       ],
       "status": "partial",
       "source": "https://www.skysports.com/nfl/fixtures-results",
-      "source_rows": 28
+      "source_rows": 28,
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
+      "retained": false
     },
     "rugby": {
       "source": "https://www.skysports.com/rugby-union/results",
@@ -887,36 +987,21 @@
           "finals_verified": 7
         }
       },
-      "status": "ok"
+      "status": "ok",
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
+      "retained": false
     },
     "irish_tv": {
-      "status": "partial",
+      "status": "empty-or-unparsed",
       "source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
       "secondary_source": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
-      "matched": 7,
-      "updated_channels": 1,
-      "conflicts": [
-        {
-          "name": "Fulham vs Arsenal",
-          "reason": "Dated cross-checked Irish listing retained; recurring guide disagrees",
-          "confirmed": "Sky Sports Football / Sky Sports+ (stream)",
-          "candidate": "Sky Sports Main Event / Sky Sports+ (stream)"
-        },
-        {
-          "name": "Aston Villa vs Liverpool",
-          "reason": "Dated cross-checked Irish listing retained; recurring guide disagrees",
-          "confirmed": "Sky Sports Premier League / Sky Sports+ (stream)",
-          "candidate": "Sky Sports Football / Sky Sports+ (stream)"
-        },
-        {
-          "name": "Ipswich Town vs Chelsea",
-          "reason": "Dated cross-checked Irish listing retained; recurring guide disagrees",
-          "confirmed": "Sky Sports+ (stream)",
-          "candidate": "Sky Sports+"
-        }
-      ],
-      "irish_rows": 14,
-      "broadcaster_rows": 10
+      "matched": 0,
+      "updated_channels": 0,
+      "conflicts": [],
+      "irish_rows": 0,
+      "broadcaster_rows": 10,
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
+      "retained": false
     },
     "gaa": {
       "status": "empty-or-unparsed",
@@ -924,7 +1009,9 @@
       "matched": 0,
       "targets": 6,
       "date_sections": 3,
-      "conflicts": []
+      "conflicts": [],
+      "checked_at": "2026-12-29T00:25:19.402747+00:00",
+      "retained": false
     },
     "f1": {
       "status": "empty-or-unparsed",
@@ -934,7 +1021,9 @@
       "conflicts": [],
       "errors": [],
       "attribution": "Jolpica F1 • CC BY-NC-SA 4.0",
-      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "checked_at": "2026-12-28T23:34:52.625530+00:00",
+      "retained": true
     }
   },
   "football_window": {
@@ -966,13 +1055,15 @@
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
-      "2027-01-02",
-      "2027-01-03"
+      "2027-01-04",
+      "2026-12-22"
     ],
     "previously_checked_dates": [
       "2026-12-26",
       "2026-12-27",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
     ]
   }
 }
