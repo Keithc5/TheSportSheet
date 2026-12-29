@@ -1,31 +1,7 @@
 {
   "independent_audit": {
-    "checked_at": "2026-12-28T23:59:54.882779+00:00",
+    "checked_at": "2026-12-29T00:05:19.214545+00:00",
     "checks": {
-      "football/2026-12-27": {
-        "matched": 8,
-        "missing_from_sheet": [],
-        "unmatched_sheet": 0,
-        "conflicts": [],
-        "recovered_finals": 0,
-        "categories": {
-          "soccer-eng.1": {
-            "matched": 3,
-            "finals_verified": 3
-          },
-          "soccer-bel.1": {
-            "matched": 4,
-            "finals_verified": 4
-          },
-          "soccer-por.1": {
-            "matched": 1,
-            "finals_verified": 1
-          }
-        },
-        "status": "ok",
-        "source": "https://www.skysports.com/football-scores-fixtures/2026-12-27",
-        "source_rows": 8
-      },
       "football/2026-12-28": {
         "matched": 3,
         "missing_from_sheet": [],
@@ -85,6 +61,17 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
         "source_rows": 8
+      },
+      "football/2026-12-31": {
+        "matched": 0,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {},
+        "status": "empty-or-unparsed",
+        "source": "https://www.skysports.com/football-scores-fixtures/2026-12-31",
+        "source_rows": 0
       },
       "nfl": {
         "matched": 27,
@@ -164,10 +151,10 @@
       }
     }
   },
-  "updated": "2026-12-28T23:59:54.882779+00:00",
-  "fixture_snapshot": "2026-12-29T00:00:08.296850+00:00",
-  "last_full_check": "2026-12-28T23:59:54.882779+00:00",
-  "last_full_attempt": "2026-12-28T23:59:54.882779+00:00",
+  "updated": "2026-12-29T00:05:19.214545+00:00",
+  "fixture_snapshot": "2026-12-29T00:05:33.450268+00:00",
+  "last_full_check": "2026-12-29T00:05:19.214545+00:00",
+  "last_full_attempt": "2026-12-29T00:05:19.214545+00:00",
   "last_incremental_check": "2026-12-28T23:15:11.387651+00:00",
   "sports": {
     "Football": {
@@ -208,10 +195,10 @@
       "result_collection": "automatic primary; coverage varies"
     },
     "Rugby": {
-      "fixtures": 52,
+      "fixtures": 50,
       "finals": 18,
       "unresolved": [],
-      "tv_unconfirmed": 35,
+      "tv_unconfirmed": 33,
       "categories": [
         "rugby-champions",
         "rugby-premiership",
@@ -239,7 +226,7 @@
       "result_collection": "automatic primary; coverage varies"
     },
     "GAA": {
-      "fixtures": 6,
+      "fixtures": 8,
       "finals": 0,
       "unresolved": [],
       "tv_unconfirmed": 0,
@@ -297,7 +284,7 @@
   "darts_result_status": "ok",
   "rugby_fallback": {},
   "fixture_requests_failed": 0,
-  "fixture_validation": "degraded",
+  "fixture_validation": "checked-windows-pass",
   "incremental_issues": [],
   "full_error": null
 }
