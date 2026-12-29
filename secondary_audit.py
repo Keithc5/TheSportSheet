@@ -24,11 +24,22 @@ ALIASES={"sint truidense vv":"sint truidense","genk":"racing genk","lommel":"lom
 BELGIAN_ALIASES={"royal charleroi sc":"charleroi","oh leuven":"oud heverlee leuven",
                  "kvc westerlo":"westerlo","raal la louvi re":"la louviere",
                  "raal la louviere":"la louviere","union st gilloise":"union saint gilloise"}
-FOOTBALL_PARSER_VERSION=2
+# Exact aliases from the expanded Jan 2–4 live comparison, scoped to the league.
+LEAGUE_ALIASES={
+    "soccer-bel.1":BELGIAN_ALIASES,
+    "soccer-esp.1":{"atl tico madrid":"atletico madrid","m laga":"malaga",
+                    "deportivo":"deportivo la coruna","alav s":"alaves"},
+    "soccer-ita.1":{"as roma":"roma","internazionale":"inter milan"},
+    "soccer-fra.1":{"aj auxerre":"auxerre","as monaco":"monaco","stade rennais":"rennes",
+                    "le havre ac":"le havre","rc lens":"lens"},
+    "soccer-por.1":{"vit ria de guimaraes":"vitoria de guimaraes"},
+}
+FOOTBALL_PARSER_VERSION=3
 def pair(row):
     if row.get("category","").startswith("soccer-"):
         parts=tuple(ALIASES.get(n,n) for n in fetch._fixture_parts(row))
-        return tuple(BELGIAN_ALIASES.get(n,n) for n in parts) if row["category"]=="soccer-bel.1" else parts
+        aliases=LEAGUE_ALIASES.get(row["category"],{})
+        return tuple(aliases.get(n,n) for n in parts)
     return merge.names(row)
 LEAGUES={
     "Premier League":"soccer-eng.1", "EFL Championship":"soccer-eng.2",
