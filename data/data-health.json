@@ -1,6 +1,6 @@
 {
   "independent_audit": {
-    "checked_at": "2026-12-29T00:28:38.661705+00:00",
+    "checked_at": "2026-12-29T04:43:45.170677+00:00",
     "checks": {
       "football/2026-12-28": {
         "matched": 3,
@@ -36,7 +36,7 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-28",
         "source_rows": 3,
-        "checked_at": "2026-12-29T00:28:38.661705+00:00",
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
         "retained": false,
         "parser_version": 3
       },
@@ -114,7 +114,7 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-29",
         "source_rows": 17,
-        "checked_at": "2026-12-29T00:28:38.661705+00:00",
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
         "retained": false,
         "parser_version": 3
       },
@@ -172,7 +172,7 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
         "source_rows": 8,
-        "checked_at": "2026-12-29T00:28:38.661705+00:00",
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
         "retained": false,
         "parser_version": 3
       },
@@ -188,7 +188,7 @@
         "status": "empty-or-unparsed",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-31",
         "source_rows": 0,
-        "checked_at": "2026-12-29T00:28:38.661705+00:00",
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
         "retained": false,
         "parser_version": 3
       },
@@ -517,7 +517,7 @@
         "source": "https://www.skysports.com/football-scores-fixtures/2027-01-02",
         "source_rows": 22,
         "checked_at": "2026-12-29T00:28:38.661705+00:00",
-        "retained": false,
+        "retained": true,
         "parser_version": 3
       },
       "football/2027-01-03": {
@@ -635,7 +635,7 @@
         "source": "https://www.skysports.com/football-scores-fixtures/2027-01-03",
         "source_rows": 18,
         "checked_at": "2026-12-29T00:28:38.661705+00:00",
-        "retained": false,
+        "retained": true,
         "parser_version": 3
       },
       "football/2027-01-04": {
@@ -693,7 +693,7 @@
         "source": "https://www.skysports.com/football-scores-fixtures/2027-01-04",
         "source_rows": 2,
         "checked_at": "2026-12-29T00:28:38.661705+00:00",
-        "retained": false,
+        "retained": true,
         "parser_version": 3
       },
       "football/2026-12-22": {
@@ -733,6 +733,142 @@
         "checked_at": "2026-12-29T00:25:19.402747+00:00",
         "retained": true,
         "parser_version": 2
+      },
+      "football/2027-01-05": {
+        "matched": 8,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {
+          "soccer-eng.1": {
+            "matched": 5,
+            "finals_verified": 0
+          },
+          "soccer-ita.1": {
+            "matched": 3,
+            "finals_verified": 0
+          }
+        },
+        "official_schedule_disagreements": [],
+        "coverage": [
+          {
+            "category": "soccer-eng.1",
+            "date": "2027-01-05",
+            "source_rows": 5,
+            "sheet_rows": 5,
+            "matched_unique": 5,
+            "source_pairs": 5,
+            "source_timed": 5,
+            "matched_timed": 5,
+            "exact_start_times": 5,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 100.0,
+            "status": "checked-window"
+          },
+          {
+            "category": "soccer-ita.1",
+            "date": "2027-01-05",
+            "source_rows": 3,
+            "sheet_rows": 3,
+            "matched_unique": 3,
+            "source_pairs": 3,
+            "source_timed": 3,
+            "matched_timed": 3,
+            "exact_start_times": 3,
+            "source_finals": 0,
+            "source_finals_matched": 0,
+            "finals_verified": 0,
+            "recall_pct": 100.0,
+            "status": "checked-window"
+          }
+        ],
+        "status": "ok",
+        "source": "https://www.skysports.com/football-scores-fixtures/2027-01-05",
+        "source_rows": 8,
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
+        "retained": false,
+        "parser_version": 3
+      },
+      "football/2026-12-21": {
+        "matched": 4,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
+        "conflicts": [],
+        "recovered_finals": 0,
+        "categories": {
+          "soccer-eng.1": {
+            "matched": 1,
+            "finals_verified": 1
+          },
+          "soccer-esp.1": {
+            "matched": 1,
+            "finals_verified": 1
+          },
+          "soccer-por.1": {
+            "matched": 2,
+            "finals_verified": 2
+          }
+        },
+        "official_schedule_disagreements": [],
+        "coverage": [
+          {
+            "category": "soccer-eng.1",
+            "date": "2026-12-21",
+            "source_rows": 1,
+            "sheet_rows": 1,
+            "matched_unique": 1,
+            "source_pairs": 1,
+            "source_timed": 0,
+            "matched_timed": 0,
+            "exact_start_times": 0,
+            "source_finals": 1,
+            "source_finals_matched": 1,
+            "finals_verified": 1,
+            "recall_pct": 100.0,
+            "status": "checked-window"
+          },
+          {
+            "category": "soccer-esp.1",
+            "date": "2026-12-21",
+            "source_rows": 1,
+            "sheet_rows": 1,
+            "matched_unique": 1,
+            "source_pairs": 1,
+            "source_timed": 0,
+            "matched_timed": 0,
+            "exact_start_times": 0,
+            "source_finals": 1,
+            "source_finals_matched": 1,
+            "finals_verified": 1,
+            "recall_pct": 100.0,
+            "status": "checked-window"
+          },
+          {
+            "category": "soccer-por.1",
+            "date": "2026-12-21",
+            "source_rows": 2,
+            "sheet_rows": 2,
+            "matched_unique": 2,
+            "source_pairs": 2,
+            "source_timed": 0,
+            "matched_timed": 0,
+            "exact_start_times": 0,
+            "source_finals": 2,
+            "source_finals_matched": 2,
+            "finals_verified": 2,
+            "recall_pct": 100.0,
+            "status": "checked-window"
+          }
+        ],
+        "status": "ok",
+        "source": "https://www.skysports.com/football-scores-fixtures/2026-12-21",
+        "source_rows": 4,
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
+        "retained": false,
+        "parser_version": 3
       },
       "nfl": {
         "matched": 27,
@@ -903,7 +1039,7 @@
         "status": "partial",
         "source": "https://www.skysports.com/nfl/fixtures-results",
         "source_rows": 28,
-        "checked_at": "2026-12-29T00:28:38.661705+00:00",
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
         "retained": false
       },
       "rugby": {
@@ -930,7 +1066,7 @@
           }
         },
         "status": "ok",
-        "checked_at": "2026-12-29T00:28:38.661705+00:00",
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
         "retained": false
       },
       "irish_tv": {
@@ -961,7 +1097,7 @@
         ],
         "irish_rows": 14,
         "broadcaster_rows": 10,
-        "checked_at": "2026-12-29T00:28:38.661705+00:00",
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
         "retained": false
       },
       "gaa": {
@@ -971,7 +1107,7 @@
         "targets": 6,
         "date_sections": 3,
         "conflicts": [],
-        "checked_at": "2026-12-29T00:28:38.661705+00:00",
+        "checked_at": "2026-12-29T04:43:45.170677+00:00",
         "retained": false
       },
       "f1": {
@@ -1016,23 +1152,25 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-04"
+        "2027-01-05",
+        "2026-12-21"
       ],
       "previously_checked_dates": [
         "2026-12-22",
         "2026-12-26",
         "2026-12-27",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04"
       ]
     }
   },
-  "updated": "2026-12-29T00:28:38.661705+00:00",
-  "fixture_snapshot": "2026-12-29T00:28:50.145487+00:00",
-  "last_full_check": "2026-12-29T00:28:38.661705+00:00",
-  "last_full_attempt": "2026-12-29T00:28:38.661705+00:00",
-  "last_incremental_check": "2026-12-29T00:17:28.080052+00:00",
+  "updated": "2026-12-29T04:43:45.170677+00:00",
+  "fixture_snapshot": "2026-12-29T04:43:53.716544+00:00",
+  "last_full_check": "2026-12-29T04:43:45.170677+00:00",
+  "last_full_attempt": "2026-12-29T04:43:45.170677+00:00",
+  "last_incremental_check": "2026-12-29T04:43:45.170677+00:00",
   "sports": {
     "Football": {
       "fixtures": 189,
@@ -1058,27 +1196,27 @@
       "fixture_audit": {
         "dated_groups_passed": 1,
         "dated_groups_checked": 1,
-        "live_scopes_passed": 27,
+        "live_scopes_passed": 32,
         "live_scopes_partial": 0,
         "fixture_scopes": 50,
-        "fixture_scopes_unobserved": 23,
+        "fixture_scopes_unobserved": 18,
         "independently_checked_categories": 7,
         "pending_kickoffs": 0,
-        "last_live_check": "2026-12-29T00:28:38.661705+00:00",
+        "last_live_check": "2026-12-29T04:43:45.170677+00:00",
         "dated_failures": []
       },
       "result_collection": "automatic primary; coverage varies"
     },
     "NFL": {
       "fixtures": 50,
-      "finals": 17,
+      "finals": 18,
       "unresolved": [],
       "tv_unconfirmed": 38,
       "categories": [
         "football-nfl"
       ],
       "independently_checked_categories": 1,
-      "last_score_check": null,
+      "last_score_check": "2026-12-29T04:43:45.173740+00:00",
       "failed_sources": [],
       "status": "partial-validation",
       "fixture_audit": {
@@ -1090,7 +1228,7 @@
         "fixture_scopes_unobserved": 3,
         "independently_checked_categories": 1,
         "pending_kickoffs": 16,
-        "last_live_check": "2026-12-29T00:28:38.661705+00:00",
+        "last_live_check": "2026-12-29T04:43:45.170677+00:00",
         "dated_failures": []
       },
       "result_collection": "automatic primary; coverage varies"
