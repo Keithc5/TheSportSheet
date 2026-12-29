@@ -1,6 +1,6 @@
 {
   "independent_audit": {
-    "checked_at": "2026-12-29T00:05:19.214545+00:00",
+    "checked_at": "2026-12-29T00:11:33.450084+00:00",
     "checks": {
       "football/2026-12-28": {
         "matched": 3,
@@ -122,13 +122,13 @@
         "status": "ok"
       },
       "irish_tv": {
-        "status": "ok",
+        "status": "empty-or-unparsed",
         "source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
         "secondary_source": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
-        "matched": 7,
-        "updated_channels": 1,
+        "matched": 0,
+        "updated_channels": 0,
         "conflicts": [],
-        "irish_rows": 14,
+        "irish_rows": 0,
         "broadcaster_rows": 10
       },
       "gaa": {
@@ -151,17 +151,17 @@
       }
     }
   },
-  "updated": "2026-12-29T00:05:19.214545+00:00",
-  "fixture_snapshot": "2026-12-29T00:05:33.450268+00:00",
-  "last_full_check": "2026-12-29T00:05:19.214545+00:00",
-  "last_full_attempt": "2026-12-29T00:05:19.214545+00:00",
+  "updated": "2026-12-29T00:11:33.450084+00:00",
+  "fixture_snapshot": "2026-12-29T00:11:44.363127+00:00",
+  "last_full_check": "2026-12-29T00:11:33.450084+00:00",
+  "last_full_attempt": "2026-12-29T00:11:33.450084+00:00",
   "last_incremental_check": "2026-12-28T23:15:11.387651+00:00",
   "sports": {
     "Football": {
       "fixtures": 189,
       "finals": 41,
       "unresolved": [],
-      "tv_unconfirmed": 170,
+      "tv_unconfirmed": 141,
       "categories": [
         "soccer-bel.1",
         "soccer-eng.1",
