@@ -1,0 +1,98 @@
+[
+  {
+    "id": "verified-gaa-2027-football-junior-final",
+    "competition": "All-Ireland Junior Club Football",
+    "start": "2027-01-16T15:15:00+00:00",
+    "semifinal_ids": [
+      "verified-gaa-20270102-canovee-vs-ardagh",
+      "verified-gaa-20270102-curraha-vs-drumhowan"
+    ],
+    "channel": "TG4",
+    "sources": [
+      {
+        "provider": "hoganstand",
+        "url": "https://hoganstand.com/Article/Index/342765",
+        "field": "start_time"
+      },
+      {
+        "provider": "the42",
+        "url": "https://www.thejournal.ie/all-ireland-club-final-fixtures-7266255-Dec2026/?publication=the42",
+        "field": "start_time"
+      },
+      {
+        "provider": "hoganstand",
+        "url": "https://hoganstand.com/Article/Index/342765",
+        "field": "channel"
+      },
+      {
+        "provider": "the42",
+        "url": "https://www.thejournal.ie/all-ireland-club-final-fixtures-7266255-Dec2026/?publication=the42",
+        "field": "channel"
+      }
+    ]
+  },
+  {
+    "id": "verified-gaa-2027-football-intermediate-final",
+    "competition": "All-Ireland Intermediate Club Football",
+    "start": "2027-01-16T17:15:00+00:00",
+    "semifinal_ids": [
+      "verified-gaa-20270102-uibh-laoire-vs-caherlistrane",
+      "verified-gaa-20270102-naomh-padraig-uisce-chaoin-vs-milltown"
+    ],
+    "channel": "TG4",
+    "sources": [
+      {
+        "provider": "hoganstand",
+        "url": "https://hoganstand.com/Article/Index/342765",
+        "field": "start_time"
+      },
+      {
+        "provider": "the42",
+        "url": "https://www.thejournal.ie/all-ireland-club-final-fixtures-7266255-Dec2026/?publication=the42",
+        "field": "start_time"
+      },
+      {
+        "provider": "hoganstand",
+        "url": "https://hoganstand.com/Article/Index/342765",
+        "field": "channel"
+      },
+      {
+        "provider": "the42",
+        "url": "https://www.thejournal.ie/all-ireland-club-final-fixtures-7266255-Dec2026/?publication=the42",
+        "field": "channel"
+      }
+    ]
+  },
+  {
+    "id": "verified-gaa-2027-football-senior-final",
+    "competition": "All-Ireland Senior Club Football",
+    "start": "2027-01-17T15:45:00+00:00",
+    "semifinal_ids": [
+      "verified-gaa-20270103-crossmaglen-rangers-vs-cuala",
+      "verified-gaa-20270103-nemo-rangers-vs-salthill-knocknacarra"
+    ],
+    "channel": "TG4",
+    "sources": [
+      {
+        "provider": "hoganstand",
+        "url": "https://hoganstand.com/Article/Index/342765",
+        "field": "start_time"
+      },
+      {
+        "provider": "the42",
+        "url": "https://www.thejournal.ie/all-ireland-club-final-fixtures-7266255-Dec2026/?publication=the42",
+        "field": "start_time"
+      },
+      {
+        "provider": "hoganstand",
+        "url": "https://hoganstand.com/Article/Index/342765",
+        "field": "channel"
+      },
+      {
+        "provider": "the42",
+        "url": "https://www.thejournal.ie/all-ireland-club-final-fixtures-7266255-Dec2026/?publication=the42",
+        "field": "channel"
+      }
+    ]
+  }
+]

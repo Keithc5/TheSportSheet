@@ -17,7 +17,8 @@ from collections import Counter, defaultdict
 from zoneinfo import ZoneInfo
 from darts_results import apply_darts_results, load_draw
 import knockout_fixtures
-from score_merge import same_match, attach_score, names as score_names
+import gaa_schedule
+from score_merge import same_match, attach_score, names as score_names, kickoff as score_kickoff, scores as score_values, STOP as score_stop
 
 ROOT = pathlib.Path(__file__).parent
 TZ = ZoneInfo("Europe/Dublin")
@@ -514,7 +515,7 @@ def verified_golf_coverage(days):
 def curated_fixtures(days):
  """Load dated, source-attributed verified fixtures; never invent future matches."""
  rows=[]
- for filename in ("verified-fixtures.json","snooker-verified-fixtures.json"):
+ for filename in ("verified-fixtures.json","snooker-verified-fixtures.json","gaa-verified-fixtures.json"):
   path=ROOT/"data"/filename
   if path.exists():rows.extend(json.loads(path.read_text()))
  result=[];issues=[]
@@ -545,6 +546,21 @@ def merge_curated(events, curated, now=None):
   if len(matches)==1:
    attach_score(row,matches[0],now or dt.datetime.now(dt.timezone.utc))
    events.remove(matches[0])
+  elif len(matches)>1 and row.get("category","").startswith("rugby") and independent_start_evidence(row):
+   # An independently dated fixture can resolve multiple primary aliases
+   # only if at least one exactly agrees with both time and home/away, and
+   # no candidate has a contradictory final or cancellation.
+   exact=[e for e in matches if score_kickoff(e)==score_kickoff(row) and score_names(e)==score_names(row)]
+   finals=[];unsafe=any(score_stop.search(str(e.get("match_status",""))) for e in matches)
+   for e in [row]+matches:
+    if not e.get("completed"):continue
+    values=score_values(e.get("result"),e.get("category"))
+    if not values:unsafe=True;continue
+    if score_names(e)!=score_names(row):values=values[::-1]
+    finals.append((values,e))
+   if exact and not unsafe and len({v for v,_ in finals})<=1:
+    if finals:attach_score(row,finals[0][1],now or dt.datetime.now(dt.timezone.utc))
+    for e in matches:events.remove(e)
   events.append(row)
 
 def independent_start_evidence(event):
@@ -779,6 +795,7 @@ def main():
  try: previous=json.loads((ROOT/"data"/"events.json").read_text()).get("events",[])
  except (OSError,ValueError,TypeError):previous=[]
  retained_scores=retain_final_scores(events,previous,days)
+ gaa_schedule.reconcile(events,dt.datetime.now(dt.timezone.utc),days,previous)
  attach_verified_overtime(events)
  tv=attach_tv(events,days)
  premier_league_tv_health=attach_premier_league_tv(events,days)

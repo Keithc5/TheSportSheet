@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import fetch, fetch_competitions, score_results, darts_results, fixture_reconcile, secondary_audit, f1_results
 import score_merge as merge
+import gaa_schedule
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/"data"
 STATE=ROOT/"sources/pipeline-state.json"
@@ -54,6 +55,12 @@ def main():
     feed=read(DATA/"events.json");new=final_ids(feed["events"]);old=final_ids(before["events"])
     cats={cat for ident,cat in new.items() if ident not in old}
     if due(state.get("incremental"),now,60):cats.update(fetch.LEAGUES);state["incremental"]=now.isoformat()
+    gaa_changed=gaa_schedule.reconcile(feed["events"],now,fetch.collection_days(now.astimezone(fetch.TZ).date()))
+    if gaa_changed:
+        fetch.attach_gaa_crests(feed["events"])
+        fetch.validate_output(feed["events"])
+        feed["events"].sort(key=lambda e:e.get("start_time") or e.get("coverage_time") or e["start"])
+        feed["dataRevision"]=now.isoformat();write(DATA/"events.json",feed)
     if cats:
         changed,checks=fixture_reconcile.check(feed["events"],now,cats)
         state["incremental_issues"]=[h for h in checks if h.get("status")!="ok" or h.get("ambiguous")]
@@ -86,7 +93,9 @@ def main():
             audit["checks"]["f1"]=previous["checks"]["f1"]
         write(DATA/"independent-audit.json",audit)
         state["secondary"]=now.isoformat()
+        changed+=gaa_schedule.reconcile(current["events"],now,fetch.collection_days(now.astimezone(fetch.TZ).date()))
         if changed:
+            fetch.attach_gaa_crests(current["events"])
             cats={cat for ident,cat in final_ids(current["events"]).items() if ident not in old_finals}
             if cats:fixture_reconcile.check(current["events"],now,cats)
             fetch.validate_output(current["events"])
