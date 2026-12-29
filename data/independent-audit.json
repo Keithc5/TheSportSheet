@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T23:52:04.826813+00:00",
+  "checked_at": "2026-12-28T23:59:54.882779+00:00",
   "checks": {
     "football/2026-12-27": {
       "matched": 8,
@@ -109,11 +109,29 @@
       "source_rows": 28
     },
     "rugby": {
-      "status": "partial",
       "source": "https://www.skysports.com/rugby-union/results",
-      "matched": 17,
-      "targets": 21,
-      "conflicts": []
+      "matched": 18,
+      "targets": 18,
+      "conflicts": [],
+      "unmatched": [],
+      "categories": {
+        "rugby-urc": {
+          "targets": 6,
+          "matched": 6,
+          "finals_verified": 6
+        },
+        "rugby-premiership": {
+          "targets": 5,
+          "matched": 5,
+          "finals_verified": 5
+        },
+        "rugby-top14": {
+          "targets": 7,
+          "matched": 7,
+          "finals_verified": 7
+        }
+      },
+      "status": "ok"
     },
     "irish_tv": {
       "status": "ok",

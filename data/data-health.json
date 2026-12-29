@@ -1,6 +1,6 @@
 {
   "independent_audit": {
-    "checked_at": "2026-12-28T23:52:04.826813+00:00",
+    "checked_at": "2026-12-28T23:59:54.882779+00:00",
     "checks": {
       "football/2026-12-27": {
         "matched": 8,
@@ -110,11 +110,29 @@
         "source_rows": 28
       },
       "rugby": {
-        "status": "partial",
         "source": "https://www.skysports.com/rugby-union/results",
-        "matched": 17,
-        "targets": 21,
-        "conflicts": []
+        "matched": 18,
+        "targets": 18,
+        "conflicts": [],
+        "unmatched": [],
+        "categories": {
+          "rugby-urc": {
+            "targets": 6,
+            "matched": 6,
+            "finals_verified": 6
+          },
+          "rugby-premiership": {
+            "targets": 5,
+            "matched": 5,
+            "finals_verified": 5
+          },
+          "rugby-top14": {
+            "targets": 7,
+            "matched": 7,
+            "finals_verified": 7
+          }
+        },
+        "status": "ok"
       },
       "irish_tv": {
         "status": "ok",
@@ -146,10 +164,10 @@
       }
     }
   },
-  "updated": "2026-12-28T23:52:04.826813+00:00",
-  "fixture_snapshot": "2026-12-28T23:52:15.166985+00:00",
-  "last_full_check": "2026-12-28T23:52:04.826813+00:00",
-  "last_full_attempt": "2026-12-28T23:52:04.826813+00:00",
+  "updated": "2026-12-28T23:59:54.882779+00:00",
+  "fixture_snapshot": "2026-12-29T00:00:08.296850+00:00",
+  "last_full_check": "2026-12-28T23:59:54.882779+00:00",
+  "last_full_attempt": "2026-12-28T23:59:54.882779+00:00",
   "last_incremental_check": "2026-12-28T23:15:11.387651+00:00",
   "sports": {
     "Football": {
@@ -190,10 +208,10 @@
       "result_collection": "automatic primary; coverage varies"
     },
     "Rugby": {
-      "fixtures": 57,
-      "finals": 21,
+      "fixtures": 52,
+      "finals": 18,
       "unresolved": [],
-      "tv_unconfirmed": 40,
+      "tv_unconfirmed": 35,
       "categories": [
         "rugby-champions",
         "rugby-premiership",
@@ -279,7 +297,7 @@
   "darts_result_status": "ok",
   "rugby_fallback": {},
   "fixture_requests_failed": 0,
-  "fixture_validation": "checked-windows-pass",
+  "fixture_validation": "degraded",
   "incremental_issues": [],
   "full_error": null
 }
