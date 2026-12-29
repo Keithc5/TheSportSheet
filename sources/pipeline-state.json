@@ -5,16 +5,18 @@
   "secondary": "2026-12-29T16:48:09.713392+00:00",
   "full_attempt": "2026-12-29T16:48:09.713392+00:00",
   "f1": "2026-12-28T23:34:52.625530+00:00",
-  "pending_final_categories": [],
+  "pending_final_categories": [
+    "darts"
+  ],
   "scheduler": {
     "status": "delayed",
     "target_minutes": 5,
     "sample_count": 24,
     "last_scheduled_start": "2026-12-29T13:09:16+00:00",
-    "age_minutes": 211.6,
+    "age_minutes": 313.9,
     "longest_gap_minutes": 1194.3,
     "latest_gap_minutes": 505.7,
     "gaps_over_15_minutes": 23,
-    "observed_at": "2026-12-29T16:40:50.548266+00:00"
+    "observed_at": "2026-12-29T18:23:11.730648+00:00"
   }
 }
