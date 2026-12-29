@@ -27,4 +27,5 @@ jobs:
           python -m json.tool data/gaa-verified-fixtures.json >/dev/null
           python -m json.tool data/gaa-final-slots.json >/dev/null
           python -m json.tool data/premier-league-tv-verified.json >/dev/null
+          python -m json.tool data/championship-tv-verified.json >/dev/null
           python -m json.tool data/nfl-tv-verified.json >/dev/null
