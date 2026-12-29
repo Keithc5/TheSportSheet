@@ -141,10 +141,10 @@
   ucl:['Champions League','CL'],uclq:['Champions League qualifying','CL qual.'],
   uel:['Europa League','EL'],uecl:['Conference League','Conf.'],
   possible:['Possible extra European place','Europe?'],europeplay:['European play-offs','Euro play-off'],
-  promote:['Automatic promotion','Promoted'],playoff:['Promotion play-offs','Play-off'],
+  promote:['Automatic promotion','Promotion place'],playoff:['Promotion play-offs','Play-off'],
   relplay:['Relegation play-off','Rel. play-off'],relegate:['Relegation','Relegation'],
   wcl:['Women’s Champions League','UWCL'],wec:['Women’s Europa Cup','WEC'],
-  knockout:['Direct knockout qualification','Qualified'],knockplay:['Knockout play-off','Play-off'],
+  knockout:['Direct knockout qualification','Knockout place'],knockplay:['Knockout play-off','Play-off'],
   eliminated:['Elimination','Eliminated'],third:['Possible qualification (best third-placed teams)','Possible'],
   crosssafe:['Stay or relegation play-off','Stay / play-off'],crossdrop:['Relegation or relegation play-off','Drop / play-off']
  });

@@ -1,6 +1,6 @@
-const CACHE='sport-sheet-pwa-v8';
+const CACHE='sport-sheet-pwa-v9';
 const root=new URL('./',self.location.href);
-const shell=['./','./index.html','./app/competition-links.js?v=12','./app/rugby-badges.js?v=1','./app/competition-links.css?v=12','./app/football-clock-180.png','./app/football-clock-192.png','./app/football-clock-512.png','./manifest.webmanifest'];
+const shell=['./','./index.html','./app/competition-links.js?v=13','./app/rugby-badges.js?v=1','./app/competition-links.css?v=13','./app/football-clock-180.png','./app/football-clock-192.png','./app/football-clock-512.png','./manifest.webmanifest'];
 const datasets=['data/events.json','data/competitions.json'];
 async function refreshData(c,path,request){const res=await fetch(request,{cache:'no-cache'});if(!res.ok)throw Error('Network response');const body=await res.clone().json();if(!body||typeof body!=='object'||(path==='data/events.json'&&!Array.isArray(body.events)))throw Error('Invalid data');await c.put(new URL(path,root).href,res.clone());return res;}
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(shell.map(path=>new Request(new URL(path,root),{cache:'reload'})));await Promise.allSettled(datasets.map(p=>refreshData(c,p,new URL(p,root).href)));await self.skipWaiting();})()));
