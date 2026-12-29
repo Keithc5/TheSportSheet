@@ -10,6 +10,7 @@ import fetch
 import score_merge as merge
 import darts_results
 import rugby_fallback
+import snooker_schedule
 
 ROOT=Path(__file__).resolve().parent
 EVENTS=ROOT/"data/events.json"
@@ -109,9 +110,13 @@ def refresh():
     old=json.loads(HEALTH.read_text()) if HEALTH.exists() else {}
     # Manual verified results may be added for any sport without changing the
     # published fixture; GAA scores retain goals-points notation.
-    verified=json.loads((ROOT/"data/verified-fixtures.json").read_text())
+    verified=[]
+    for filename in ("verified-fixtures.json","gaa-verified-fixtures.json","snooker-verified-fixtures.json"):
+        path=ROOT/"data"/filename
+        if path.exists():verified.extend(json.loads(path.read_text()))
     manual={r["id"]:r for r in verified if r.get("completed") is True
-            and r.get("result_source") and r.get("result_sources")}
+            and r.get("result_source") and r.get("result_sources")
+            and (r.get("category")!="snooker-masters" or snooker_schedule.winner(r,now,r.get("best_of",11)) is not None)}
     manual_changes=sum(merge.attach_score(e,manual[e["id"]],now)
                        for e in feed["events"] if e["id"] in manual)
     changed,state,followup=collect(feed["events"],old,now)

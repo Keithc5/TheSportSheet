@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 from darts_results import apply_darts_results, load_draw
 import knockout_fixtures
 import gaa_schedule
+import snooker_schedule
 from score_merge import same_match, attach_score, names as score_names, kickoff as score_kickoff, scores as score_values, STOP as score_stop
 
 ROOT = pathlib.Path(__file__).parent
@@ -466,7 +467,7 @@ def retain_final_scores(events, previous, days):
  by_id={e["id"]:e for e in events}
  retained=[]
  for old in previous:
-  if old.get("category") not in set(LEAGUES)|{"gaa"} or old.get("completed") is not True or not old.get("result"):continue
+  if old.get("category") not in set(LEAGUES)|{"gaa","snooker-masters"} or old.get("completed") is not True or not old.get("result"):continue
   try:
    if dt.datetime.fromisoformat(old["start"]).astimezone(TZ).date() not in days:continue
   except (ValueError,TypeError,KeyError):continue
@@ -806,6 +807,7 @@ def main():
  except (OSError,ValueError,TypeError):previous=[]
  retained_scores=retain_final_scores(events,previous,days)
  gaa_schedule.reconcile(events,dt.datetime.now(dt.timezone.utc),days,previous)
+ snooker_schedule.reconcile(events,dt.datetime.now(dt.timezone.utc),days,previous)
  attach_verified_overtime(events)
  tv=attach_tv(events,days)
  premier_league_tv_health=attach_premier_league_tv(events,days)

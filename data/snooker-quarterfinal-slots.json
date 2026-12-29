@@ -1,0 +1,86 @@
+[
+  {
+    "id": "verified-snooker-masters-2027-qf-1",
+    "start": "2027-01-14T13:00:00+00:00",
+    "predecessors": [
+      "verified-snooker-masters-2027-r1-4",
+      "verified-snooker-masters-2027-r1-5"
+    ],
+    "best_of": 11,
+    "sources": [
+      {
+        "provider": "snooker-org-dated-order",
+        "url": "https://provrankings.snooker.org/res/index.asp?event=2560",
+        "field": "start_time"
+      },
+      {
+        "provider": "worldsnooker-dated-order",
+        "url": "https://www.worldsnooker.com/tournaments/masters/",
+        "field": "start_time"
+      }
+    ]
+  },
+  {
+    "id": "verified-snooker-masters-2027-qf-2",
+    "start": "2027-01-14T19:00:00+00:00",
+    "predecessors": [
+      "verified-snooker-masters-2027-r1-2",
+      "verified-snooker-masters-2027-r1-1"
+    ],
+    "best_of": 11,
+    "sources": [
+      {
+        "provider": "snooker-org-dated-order",
+        "url": "https://provrankings.snooker.org/res/index.asp?event=2560",
+        "field": "start_time"
+      },
+      {
+        "provider": "worldsnooker-dated-order",
+        "url": "https://www.worldsnooker.com/tournaments/masters/",
+        "field": "start_time"
+      }
+    ]
+  },
+  {
+    "id": "verified-snooker-masters-2027-qf-3",
+    "start": "2027-01-15T13:00:00+00:00",
+    "predecessors": [
+      "verified-snooker-masters-2027-r1-6",
+      "verified-snooker-masters-2027-r1-3"
+    ],
+    "best_of": 11,
+    "sources": [
+      {
+        "provider": "snooker-org-dated-order",
+        "url": "https://provrankings.snooker.org/res/index.asp?event=2560",
+        "field": "start_time"
+      },
+      {
+        "provider": "worldsnooker-dated-order",
+        "url": "https://www.worldsnooker.com/tournaments/masters/",
+        "field": "start_time"
+      }
+    ]
+  },
+  {
+    "id": "verified-snooker-masters-2027-qf-4",
+    "start": "2027-01-15T19:00:00+00:00",
+    "predecessors": [
+      "verified-snooker-masters-2027-r1-8",
+      "verified-snooker-masters-2027-r1-7"
+    ],
+    "best_of": 11,
+    "sources": [
+      {
+        "provider": "snooker-org-dated-order",
+        "url": "https://provrankings.snooker.org/res/index.asp?event=2560",
+        "field": "start_time"
+      },
+      {
+        "provider": "worldsnooker-dated-order",
+        "url": "https://www.worldsnooker.com/tournaments/masters/",
+        "field": "start_time"
+      }
+    ]
+  }
+]

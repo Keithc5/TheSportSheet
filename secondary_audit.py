@@ -21,9 +21,14 @@ SKY_TV="https://www.skysports.com/watch/football-on-sky/competitions/premier-lea
 ALIASES={"sint truidense vv":"sint truidense","genk":"racing genk","lommel":"lommel sk",
  "aa gent":"kaa gent","mechelen":"kv mechelen","nacional":"c d nacional",
  "casa pia ac":"casa pia","sporting lisbon":"sporting cp"}
+BELGIAN_ALIASES={"royal charleroi sc":"charleroi","oh leuven":"oud heverlee leuven",
+                 "kvc westerlo":"westerlo","raal la louvi re":"la louviere",
+                 "raal la louviere":"la louviere","union st gilloise":"union saint gilloise"}
+FOOTBALL_PARSER_VERSION=2
 def pair(row):
     if row.get("category","").startswith("soccer-"):
-        return tuple(ALIASES.get(n,n) for n in fetch._fixture_parts(row))
+        parts=tuple(ALIASES.get(n,n) for n in fetch._fixture_parts(row))
+        return tuple(BELGIAN_ALIASES.get(n,n) for n in parts) if row["category"]=="soccer-bel.1" else parts
     return merge.names(row)
 LEAGUES={
     "Premier League":"soccer-eng.1", "EFL Championship":"soccer-eng.2",
@@ -301,7 +306,8 @@ def football_audit_dates(events,now,previous):
     def key(d):
         record=old.get("football/"+str(d),{})
         checked=merge.timestamp(record.get("checked_at") or previous.get("checked_at")) if record else None
-        return (checked or dt.datetime.min.replace(tzinfo=dt.timezone.utc),d not in active,abs((d-day).days),d)
+        retry_after_fix=record.get("status")=="partial" and record.get("parser_version",1)<FOOTBALL_PARSER_VERSION
+        return (not retry_after_fix,checked or dt.datetime.min.replace(tzinfo=dt.timezone.utc),d not in active,abs((d-day).days),d)
     return base+sorted(candidates,key=key)[:2]
 
 def run(events,now,fetcher=download,previous=None):
@@ -321,7 +327,7 @@ def run(events,now,fetcher=download,previous=None):
             record=reconcile(events,rows,url,now,requested_dates=[str(date)]);changed+=record["recovered_finals"]
             record.update(status="partial" if rows and (record["conflicts"] or record["missing_from_sheet"] or record["unmatched_sheet"] or any(g["status"]!="checked-window" for g in record["coverage"])) else "ok" if rows else "empty-or-unparsed",source=url,source_rows=len(rows))
         except Exception as exc:record={"status":"error","source":url,"message":str(exc)[:180]}
-        record.update(checked_at=now.isoformat(),retained=False)
+        record.update(checked_at=now.isoformat(),retained=False,parser_version=FOOTBALL_PARSER_VERSION)
         report["football/"+str(date)]=record
     try:
         rows=nfl(fetcher(NFL),now);record=reconcile(events,rows,NFL,now);changed+=record["recovered_finals"]
