@@ -155,3 +155,20 @@
 .fixture-live-status.is-live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff6767;margin-right:4px;animation:score-live-pulse 1.8s ease-in-out infinite}
 @keyframes score-live-pulse{0%,100%{opacity:1}50%{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.fixture-live-status.is-live::before{animation:none}}
+
+/* Position markers stay visible in the sticky rank/team columns on narrow screens. */
+.standings-zones{display:flex;flex-wrap:wrap;gap:7px 13px;margin:0 0 7px;max-width:960px;color:#eaf2f8;font-size:12px;font-weight:650}
+.standings-zone-key{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.standings-zone-key i{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--zone-colour);flex:none}
+.zone-ucl,.zone-wcl{--zone-colour:#286ad5}
+.zone-uclq{--zone-colour:#67a5f2}
+.zone-uel,.zone-wec{--zone-colour:#dc7511}
+.zone-uecl{--zone-colour:#00877c}
+.zone-possible,.zone-third,.zone-crosssafe{--zone-colour:#8295a8}
+.zone-europeplay,.zone-knockplay,.zone-playoff{--zone-colour:#7857bc}
+.zone-promote,.zone-knockout{--zone-colour:#20834a}
+.zone-relplay,.zone-crossdrop{--zone-colour:#d69515}
+.zone-relegate,.zone-eliminated{--zone-colour:#c33744}
+.standings-table tbody tr[class^="zone-"]>td:first-child{box-shadow:inset 5px 0 var(--zone-colour)}
+.standings-zone-label{display:block;color:#344a60;font-weight:650;font-size:10px;line-height:1.2;margin-top:3px}
+.zone-note{font-size:12px;line-height:1.42;color:#cfdae5;margin:0 0 12px;max-width:960px}
