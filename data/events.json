@@ -21,7 +21,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "24 – 27",
+      "result": "24 \u2013 27",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.837479+00:00",
       "result_verification": "provider-confirmed-final",
@@ -54,7 +54,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "2 – 5",
+      "result": "2 \u2013 5",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.252017+00:00",
       "result_verification": "provider-confirmed-final",
@@ -97,7 +97,7 @@
       "detail": "",
       "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": true,
-      "result": "0 – 2",
+      "result": "0 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261221&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.572513+00:00",
       "result_verification": "provider-confirmed-final",
@@ -137,7 +137,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "2 – 1",
+      "result": "2 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261221&limit=250",
       "result_checked_at": "2026-12-29T18:23:18.215037+00:00",
       "result_verification": "provider-confirmed-final",
@@ -175,7 +175,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "3 – 4",
+      "result": "3 \u2013 4",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261221&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.252038+00:00",
       "result_verification": "provider-confirmed-final",
@@ -213,7 +213,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "20 – 23",
+      "result": "20 \u2013 23",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.688516+00:00",
       "result_verification": "provider-confirmed-final",
@@ -233,7 +233,7 @@
       "competition": "PDC World Championship",
       "name": "Daryl Gurney vs Mensur Suljovic",
       "start": "2026-12-22T12:40:00+00:00",
-      "detail": "Round Two · Match 1 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 1 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -273,7 +273,7 @@
       "start_time": "2026-12-22T12:40:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 2",
+      "result": "3 \u2013 2",
       "result_scores": [
         3,
         2
@@ -290,7 +290,7 @@
       "competition": "PDC World Championship",
       "name": "Niels Zonneveld vs Paolo Nebrida",
       "start": "2026-12-22T13:40:00+00:00",
-      "detail": "Round Two · Match 2 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 2 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -330,7 +330,7 @@
       "start_time": "2026-12-22T13:40:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 2",
+      "result": "3 \u2013 2",
       "result_scores": [
         3,
         2
@@ -354,7 +354,7 @@
       "competition": "PDC World Championship",
       "name": "Danny Noppert vs Justin Hood",
       "start": "2026-12-22T14:40:00+00:00",
-      "detail": "Round Two · Match 3 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 3 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -394,7 +394,7 @@
       "start_time": "2026-12-22T14:40:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "1 – 3",
+      "result": "1 \u2013 3",
       "result_scores": [
         1,
         3
@@ -411,7 +411,7 @@
       "competition": "PDC World Championship",
       "name": "Stephen Bunting vs Lukas Wenig",
       "start": "2026-12-22T15:40:00+00:00",
-      "detail": "Round Two · Match 4 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 4 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -451,7 +451,7 @@
       "start_time": "2026-12-22T15:40:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 0",
+      "result": "3 \u2013 0",
       "result_scores": [
         3,
         0
@@ -478,7 +478,7 @@
       "category": "soccer-por.1",
       "sport": "Football",
       "competition": "Primeira Liga",
-      "name": "Braga vs Académico de Viseu",
+      "name": "Braga vs Acad\u00e9mico de Viseu",
       "start": "2026-12-22T18:45:00+00:00",
       "start_time": "2026-12-22T18:45:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222&limit=250",
@@ -493,7 +493,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "3 – 2",
+      "result": "3 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.309272+00:00",
       "result_verification": "provider-confirmed-final",
@@ -518,7 +518,7 @@
       "competition": "PDC World Championship",
       "name": "Dirk van Duijvenbode vs Raymond van Barneveld",
       "start": "2026-12-22T19:15:00+00:00",
-      "detail": "Round Two · Match 1 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 1 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -558,7 +558,7 @@
       "start_time": "2026-12-22T19:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "1 – 3",
+      "result": "1 \u2013 3",
       "result_scores": [
         1,
         3
@@ -587,7 +587,7 @@
       "competition": "PDC World Championship",
       "name": "Gary Anderson vs Michael Smith",
       "start": "2026-12-22T20:15:00+00:00",
-      "detail": "Round Two · Match 2 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 2 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -627,7 +627,7 @@
       "start_time": "2026-12-22T20:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 0",
+      "result": "3 \u2013 0",
       "result_scores": [
         3,
         0
@@ -657,7 +657,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "3 – 1",
+      "result": "3 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.309293+00:00",
       "result_verification": "provider-confirmed-final",
@@ -682,7 +682,7 @@
       "competition": "PDC World Championship",
       "name": "Gian van Veen vs Henry Coates",
       "start": "2026-12-22T21:15:00+00:00",
-      "detail": "Round Two · Match 3 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 3 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -722,7 +722,7 @@
       "start_time": "2026-12-22T21:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 0",
+      "result": "3 \u2013 0",
       "result_scores": [
         3,
         0
@@ -739,7 +739,7 @@
       "competition": "PDC World Championship",
       "name": "Ross Smith vs Rob Owen",
       "start": "2026-12-22T22:15:00+00:00",
-      "detail": "Round Two · Match 4 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 4 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -779,7 +779,7 @@
       "start_time": "2026-12-22T22:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 1",
+      "result": "3 \u2013 1",
       "result_scores": [
         3,
         1
@@ -803,7 +803,7 @@
       "competition": "PDC World Championship",
       "name": "Niko Springer vs Ryuta Arihara",
       "start": "2026-12-23T12:40:00+00:00",
-      "detail": "Round Two · Match 1 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 1 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -843,7 +843,7 @@
       "start_time": "2026-12-23T12:40:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 1",
+      "result": "3 \u2013 1",
       "result_scores": [
         3,
         1
@@ -872,7 +872,7 @@
       "competition": "PDC World Championship",
       "name": "Ryan Joyce vs Nitin Kumar",
       "start": "2026-12-23T13:40:00+00:00",
-      "detail": "Round Two · Match 2 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 2 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -912,7 +912,7 @@
       "start_time": "2026-12-23T13:40:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 0",
+      "result": "3 \u2013 0",
       "result_scores": [
         3,
         0
@@ -929,7 +929,7 @@
       "competition": "PDC World Championship",
       "name": "Raymond Smith vs Alan Soutar",
       "start": "2026-12-23T14:40:00+00:00",
-      "detail": "Round Two · Match 3 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 3 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -969,7 +969,7 @@
       "start_time": "2026-12-23T14:40:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "2 – 3",
+      "result": "2 \u2013 3",
       "result_scores": [
         2,
         3
@@ -998,7 +998,7 @@
       "competition": "PDC World Championship",
       "name": "Luke Woodhouse vs Man Lok Leung",
       "start": "2026-12-23T15:40:00+00:00",
-      "detail": "Round Two · Match 4 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 4 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -1038,7 +1038,7 @@
       "start_time": "2026-12-23T15:40:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "2 – 3",
+      "result": "2 \u2013 3",
       "result_scores": [
         2,
         3
@@ -1055,7 +1055,7 @@
       "competition": "PDC World Championship",
       "name": "Wessel Nijman vs Max Hopp",
       "start": "2026-12-23T19:15:00+00:00",
-      "detail": "Round Two · Match 1 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 1 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -1095,7 +1095,7 @@
       "start_time": "2026-12-23T19:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "0 – 3",
+      "result": "0 \u2013 3",
       "result_scores": [
         0,
         3
@@ -1112,7 +1112,7 @@
       "competition": "PDC World Championship",
       "name": "Ryan Searle vs Cam Crabtree",
       "start": "2026-12-23T20:15:00+00:00",
-      "detail": "Round Two · Match 2 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 2 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -1152,7 +1152,7 @@
       "start_time": "2026-12-23T20:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "1 – 3",
+      "result": "1 \u2013 3",
       "result_scores": [
         1,
         3
@@ -1169,7 +1169,7 @@
       "competition": "PDC World Championship",
       "name": "Michael van Gerwen vs Keane Barry",
       "start": "2026-12-23T21:15:00+00:00",
-      "detail": "Round Two · Match 3 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 3 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -1209,7 +1209,7 @@
       "start_time": "2026-12-23T21:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 1",
+      "result": "3 \u2013 1",
       "result_scores": [
         3,
         1
@@ -1226,7 +1226,7 @@
       "competition": "PDC World Championship",
       "name": "Damon Heta vs Dave Chisnall",
       "start": "2026-12-23T22:15:00+00:00",
-      "detail": "Round Two · Match 4 of 4 · Estimated start; depends on earlier matches",
+      "detail": "Round Two \u00b7 Match 4 of 4 \u00b7 Estimated start; depends on earlier matches",
       "start_source": "https://dartcloudapp.de/en/tournaments/pdc-world-darts-championship-2027",
       "channel": "Sky Sports Darts",
       "sources": [
@@ -1266,7 +1266,7 @@
       "start_time": "2026-12-23T22:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "1 – 3",
+      "result": "1 \u2013 3",
       "result_scores": [
         1,
         3
@@ -1307,7 +1307,7 @@
       "detail": "",
       "channel": "Sky Sports Action",
       "completed": true,
-      "result": "13 – 17",
+      "result": "13 \u2013 17",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261224&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.690725+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1353,7 +1353,7 @@
       "detail": "",
       "channel": "Netflix",
       "completed": true,
-      "result": "21 – 19",
+      "result": "21 \u2013 19",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.725213+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1399,7 +1399,7 @@
       "detail": "",
       "channel": "Netflix",
       "completed": true,
-      "result": "20 – 24",
+      "result": "20 \u2013 24",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.725255+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1445,7 +1445,7 @@
       "detail": "",
       "channel": "Sky Sports Action",
       "completed": true,
-      "result": "20 – 13",
+      "result": "20 \u2013 13",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.725287+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1496,7 +1496,7 @@
       "detail": "",
       "channel": "TNT Sports 1",
       "completed": true,
-      "result": "2 – 0",
+      "result": "2 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.583700+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1537,7 +1537,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "2 – 2",
+      "result": "2 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.807663+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1575,7 +1575,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "2 – 1",
+      "result": "2 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366496+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1613,7 +1613,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "1 – 0",
+      "result": "1 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366517+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1657,7 +1657,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 2",
+      "result": "0 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.583736+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1701,7 +1701,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 4",
+      "result": "0 \u2013 4",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.583764+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1745,7 +1745,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 0",
+      "result": "0 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.583778+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1799,7 +1799,7 @@
       "detail": "",
       "channel": "Premier Sports 1",
       "completed": true,
-      "result": "1 – 0",
+      "result": "1 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.583791+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1840,7 +1840,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 1",
+      "result": "0 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.807684+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1878,7 +1878,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 2",
+      "result": "0 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366531+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1916,7 +1916,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 1",
+      "result": "0 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366545+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1954,7 +1954,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "2 – 1",
+      "result": "2 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366558+00:00",
       "result_verification": "provider-confirmed-final",
@@ -1992,7 +1992,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 0",
+      "result": "0 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366570+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2030,7 +2030,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "4 – 4",
+      "result": "4 \u2013 4",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366582+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2068,7 +2068,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "1 – 1",
+      "result": "1 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366594+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2106,7 +2106,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "1 – 1",
+      "result": "1 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366606+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2144,7 +2144,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "1 – 2",
+      "result": "1 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366618+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2182,7 +2182,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "1 – 1",
+      "result": "1 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366630+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2220,7 +2220,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "2 – 2",
+      "result": "2 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:20.366641+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2269,7 +2269,7 @@
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "dated-irish-listing",
       "completed": true,
-      "result": "22 – 19",
+      "result": "22 \u2013 19",
       "match_status": "STATUS_FINAL",
       "result_source": "https://dragonsrfc.wales/fixtures.html",
       "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
@@ -2320,7 +2320,7 @@
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "dated-irish-listing",
       "completed": true,
-      "result": "36 – 14",
+      "result": "36 \u2013 14",
       "match_status": "STATUS_FINAL",
       "result_source": "https://www.skysports.com/rugby-union/news/13627584/gallagher-prem-bristol-bears-move-top-of-table-with-win-over-newcastle-falcons-as-gloucester-beat-sale-sharks",
       "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
@@ -2360,7 +2360,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 0",
+      "result": "0 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.807701+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2414,7 +2414,7 @@
       "detail": "",
       "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": true,
-      "result": "1 – 1",
+      "result": "1 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.583803+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2468,7 +2468,7 @@
       "start_time": "2026-12-26T17:30:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "45 – 20",
+      "result": "45 \u2013 20",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.260679+00:00",
@@ -2514,7 +2514,7 @@
       "start_time": "2026-12-26T17:30:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "26 – 29",
+      "result": "26 \u2013 29",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/267979/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.527412+00:00",
@@ -2532,7 +2532,7 @@
       "category": "soccer-bel.1",
       "sport": "Football",
       "competition": "Belgian Pro League",
-      "name": "RAAL La Louvière vs Waasland-Beveren",
+      "name": "RAAL La Louvi\u00e8re vs Waasland-Beveren",
       "start": "2026-12-26T19:45:00+00:00",
       "start_time": "2026-12-26T19:45:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226&limit=250",
@@ -2547,7 +2547,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 1",
+      "result": "0 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.807715+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2585,7 +2585,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 3",
+      "result": "0 \u2013 3",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.807728+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2639,7 +2639,7 @@
       "detail": "",
       "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": true,
-      "result": "1 – 2",
+      "result": "1 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.583815+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2691,7 +2691,7 @@
       "detail": "",
       "channel": "Sky Sports NFL / Sky Sports Main Event / Sky Sports+",
       "completed": true,
-      "result": "23 – 41",
+      "result": "23 \u2013 41",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.722441+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2732,7 +2732,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "10 – 17",
+      "result": "10 \u2013 17",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261226&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.722488+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2765,7 +2765,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "2 – 2",
+      "result": "2 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.880818+00:00",
       "result_verification": "provider-confirmed-final",
@@ -2824,7 +2824,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 1 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -2835,7 +2835,7 @@
       "start_time": "2026-12-27T12:45:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "2 – 4",
+      "result": "2 \u2013 4",
       "result_scores": [
         2,
         4
@@ -2878,7 +2878,7 @@
       "start_time": "2026-12-27T13:00:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "30 – 26",
+      "result": "30 \u2013 26",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.804668+00:00",
@@ -2917,7 +2917,7 @@
       "start_time": "2026-12-27T13:30:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "31 – 14",
+      "result": "31 \u2013 14",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.297820+00:00",
@@ -2966,7 +2966,7 @@
       "detail": "",
       "channel": "Sky Sports Premier League / Sky Sports Main Event",
       "completed": true,
-      "result": "1 – 3",
+      "result": "1 \u2013 3",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.573889+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3028,7 +3028,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 2 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -3039,7 +3039,7 @@
       "start_time": "2026-12-27T14:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 1",
+      "result": "4 \u2013 1",
       "result_scores": [
         4,
         1
@@ -3069,7 +3069,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 1",
+      "result": "0 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.880839+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3120,7 +3120,7 @@
       "start_time": "2026-12-27T15:00:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "17 – 22",
+      "result": "17 \u2013 22",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.297838+00:00",
@@ -3159,7 +3159,7 @@
       "start_time": "2026-12-27T15:00:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "17 – 45",
+      "result": "17 \u2013 45",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.804706+00:00",
@@ -3196,7 +3196,7 @@
       "detail": "",
       "checked_at": "2026-12-22",
       "completed": true,
-      "result": "27 – 13",
+      "result": "27 \u2013 13",
       "match_status": "STATUS_FINAL",
       "result_source": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
       "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
@@ -3242,7 +3242,7 @@
       "start_time": "2026-12-27T15:00:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "17 – 15",
+      "result": "17 \u2013 15",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.804684+00:00",
@@ -3286,7 +3286,7 @@
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "dated-irish-listing",
       "completed": true,
-      "result": "32 – 30",
+      "result": "32 \u2013 30",
       "match_status": "STATUS_FINAL",
       "result_source": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
       "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
@@ -3339,7 +3339,7 @@
       "start_time": "2026-12-27T15:05:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "20 – 19",
+      "result": "20 \u2013 19",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/267979/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.551912+00:00",
@@ -3372,7 +3372,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "4 – 0",
+      "result": "4 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.346349+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3431,7 +3431,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 3 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -3442,7 +3442,7 @@
       "start_time": "2026-12-27T15:45:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "0 – 4",
+      "result": "0 \u2013 4",
       "result_scores": [
         0,
         4
@@ -3488,7 +3488,7 @@
       "detail": "",
       "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": true,
-      "result": "2 – 0",
+      "result": "2 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.573920+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3540,7 +3540,7 @@
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "dated-irish-listing",
       "completed": true,
-      "result": "37 – 39",
+      "result": "37 \u2013 39",
       "match_status": "STATUS_FINAL",
       "result_source": "https://top14.lnr.fr/calendrier-et-resultats?day=27539&season=27591",
       "result_checked_at": "2026-12-28T23:12:59.901109+00:00",
@@ -3580,7 +3580,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "3 – 0",
+      "result": "3 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.880855+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3631,7 +3631,7 @@
       "start_time": "2026-12-27T17:30:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "34 – 12",
+      "result": "34 \u2013 12",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.297850+00:00",
@@ -3677,7 +3677,7 @@
       "start_time": "2026-12-27T17:30:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "12 – 27",
+      "result": "12 \u2013 27",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/267979/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.551928+00:00",
@@ -3716,7 +3716,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "9 – 26",
+      "result": "9 \u2013 26",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.771536+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3755,7 +3755,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "20 – 22",
+      "result": "20 \u2013 22",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.771581+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3794,7 +3794,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "41 – 16",
+      "result": "41 \u2013 16",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.771612+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3838,7 +3838,7 @@
       "detail": "",
       "channel": "Sky Sports+",
       "completed": true,
-      "result": "34 – 0",
+      "result": "34 \u2013 0",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.771639+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3884,7 +3884,7 @@
       "detail": "",
       "channel": "Sky Sports NFL",
       "completed": true,
-      "result": "6 – 16",
+      "result": "6 \u2013 16",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.771666+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3937,7 +3937,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "23 – 20",
+      "result": "23 \u2013 20",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.771693+00:00",
       "result_verification": "provider-confirmed-final",
@@ -3971,7 +3971,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "2 – 1",
+      "result": "2 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.880869+00:00",
       "result_verification": "provider-confirmed-final",
@@ -4025,7 +4025,7 @@
       "detail": "",
       "channel": "Sky Sports Main Event / Sky Sports Premier League",
       "completed": true,
-      "result": "1 – 1",
+      "result": "1 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:15.573945+00:00",
       "result_verification": "provider-confirmed-final",
@@ -4087,7 +4087,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 1 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -4098,7 +4098,7 @@
       "start_time": "2026-12-27T19:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 2",
+      "result": "4 \u2013 2",
       "result_scores": [
         4,
         2
@@ -4146,7 +4146,7 @@
       "start_time": "2026-12-27T19:45:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "24 – 7",
+      "result": "24 \u2013 7",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.297862+00:00",
@@ -4192,7 +4192,7 @@
       "start_time": "2026-12-27T20:05:00+00:00",
       "verification": "cross-referenced",
       "completed": true,
-      "result": "31 – 6",
+      "result": "31 \u2013 6",
       "match_status": "STATUS_FINAL",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-29T18:23:17.804737+00:00",
@@ -4246,7 +4246,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 2 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -4257,7 +4257,7 @@
       "start_time": "2026-12-27T20:45:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 2",
+      "result": "4 \u2013 2",
       "result_scores": [
         4,
         2
@@ -4310,7 +4310,7 @@
       "detail": "",
       "channel": "Sky Sports+",
       "completed": true,
-      "result": "16 – 10",
+      "result": "16 \u2013 10",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-28",
       "result_verification": "cross-referenced-final",
@@ -4368,7 +4368,7 @@
       "detail": "",
       "channel": "Virgin Media Three",
       "completed": true,
-      "result": "20 – 9",
+      "result": "20 \u2013 9",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-28",
       "result_verification": "cross-referenced-final",
@@ -4424,7 +4424,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 3 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -4435,7 +4435,7 @@
       "start_time": "2026-12-27T22:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 2",
+      "result": "4 \u2013 2",
       "result_scores": [
         4,
         2
@@ -4488,7 +4488,7 @@
       "detail": "",
       "channel": "Sky Sports Action",
       "completed": true,
-      "result": "24 – 30",
+      "result": "24 \u2013 30",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=250",
       "result_checked_at": "2026-12-28",
       "result_verification": "cross-referenced-final",
@@ -4544,7 +4544,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 1 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -4555,7 +4555,7 @@
       "start_time": "2026-12-28T12:45:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 1",
+      "result": "4 \u2013 1",
       "result_scores": [
         4,
         1
@@ -4618,7 +4618,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 2 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -4629,7 +4629,7 @@
       "start_time": "2026-12-28T14:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "2 – 4",
+      "result": "2 \u2013 4",
       "result_scores": [
         2,
         4
@@ -4697,7 +4697,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 3 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -4708,7 +4708,7 @@
       "start_time": "2026-12-28T15:45:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "1 – 4",
+      "result": "1 \u2013 4",
       "result_scores": [
         1,
         4
@@ -4756,7 +4756,7 @@
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "dated-irish-listing",
       "completed": true,
-      "result": "35 – 40",
+      "result": "35 \u2013 40",
       "match_status": "STATUS_FINAL",
       "result_source": "https://www.skysports.com/rugby-union/news/13628193/gallagher-prem-archie-mcparland-hat-trick-inspires-northampton-to-victory-over-harlequins",
       "result_verification": "broadcaster-confirmed-final",
@@ -4791,7 +4791,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "0 – 2",
+      "result": "0 \u2013 2",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.356173+00:00",
       "result_verification": "provider-confirmed-final",
@@ -4829,7 +4829,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "1 – 1",
+      "result": "1 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.356194+00:00",
       "result_verification": "provider-confirmed-final",
@@ -4888,7 +4888,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 1 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -4899,7 +4899,7 @@
       "start_time": "2026-12-28T19:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 1",
+      "result": "4 \u2013 1",
       "result_scores": [
         4,
         1
@@ -4941,7 +4941,7 @@
       "detail": "",
       "channel": "",
       "completed": true,
-      "result": "3 – 1",
+      "result": "3 \u2013 1",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=250",
       "result_checked_at": "2026-12-29T18:23:19.356209+00:00",
       "result_verification": "provider-confirmed-final",
@@ -5000,7 +5000,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 2 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -5011,7 +5011,7 @@
       "start_time": "2026-12-28T20:45:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 0",
+      "result": "4 \u2013 0",
       "result_scores": [
         4,
         0
@@ -5074,7 +5074,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 3 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -5085,7 +5085,7 @@
       "start_time": "2026-12-28T22:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "3 – 4",
+      "result": "3 \u2013 4",
       "result_scores": [
         3,
         4
@@ -5133,7 +5133,7 @@
       "detail": "",
       "channel": "Sky Sports Action",
       "completed": true,
-      "result": "17 – 10",
+      "result": "17 \u2013 10",
       "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261228&limit=250",
       "result_checked_at": "2026-12-29T18:23:16.777202+00:00",
       "result_verification": "provider-confirmed-final",
@@ -5189,7 +5189,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 1 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 1 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -5200,7 +5200,7 @@
       "start_time": "2026-12-29T12:45:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 2",
+      "result": "4 \u2013 2",
       "result_scores": [
         4,
         2
@@ -5263,7 +5263,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 2 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 2 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -5274,7 +5274,7 @@
       "start_time": "2026-12-29T14:15:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "2 – 4",
+      "result": "2 \u2013 4",
       "result_scores": [
         2,
         4
@@ -5337,7 +5337,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Round Three · Match 3 of 3 · Estimated start; depends on earlier matches",
+      "detail": "Round Three \u00b7 Match 3 of 3 \u00b7 Estimated start; depends on earlier matches",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -5348,7 +5348,7 @@
       "start_time": "2026-12-29T15:45:00+00:00",
       "verification": "estimated",
       "completed": true,
-      "result": "4 – 1",
+      "result": "4 \u2013 1",
       "result_scores": [
         4,
         1
@@ -5399,12 +5399,9 @@
       "verification": "single-source",
       "detail": "",
       "channel": "Sky Sports Football / Sky Sports Main Event / Sky Sports+ (stream)",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "0 – 0",
-      "score_checked_at": "2026-12-29T18:23:20.373616+00:00",
-      "match_status": "STATUS_FIRST_HALF",
+      "completed": true,
+      "result": "0 \u2013 1",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
@@ -5412,7 +5409,17 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250",
+      "result_checked_at": "2026-12-29T20:48:00.925022+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-por.1-401885357",
@@ -5433,14 +5440,24 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "completed": true,
+      "result": "2 \u2013 2",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229&limit=250",
+      "result_checked_at": "2026-12-29T20:48:00.948677+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "verified-darts-20261229-r3-pm-1",
@@ -5488,7 +5505,7 @@
           "field": "session_order"
         }
       ],
-      "detail": "Round Three · Match 1 of 3 · Estimated start",
+      "detail": "Round Three \u00b7 Match 1 of 3 \u00b7 Estimated start",
       "checked_at": "2026-12-27",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
       "tv_verification": "dated-irish-listing",
@@ -5498,7 +5515,24 @@
       "session_match_count": 3,
       "start_time": "2026-12-29T19:15:00+00:00",
       "verification": "estimated",
-      "time_tbc": false
+      "time_tbc": false,
+      "completed": true,
+      "result": "2 \u2013 4",
+      "result_scores": [
+        2,
+        4
+      ],
+      "result_winner": "Ryan Joyce",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_sources": [
+        {
+          "provider": "dave-sport",
+          "url": "https://dave.sport/darts/world-darts-championship/draw/",
+          "field": "final_score"
+        }
+      ],
+      "result_checked_at": "2026-12-29T20:48:01.030657+00:00"
     },
     {
       "id": "soccer-eng.1-401879190",
@@ -5536,7 +5570,7 @@
       "channel": "Sky Sports+",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
@@ -5544,7 +5578,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "fixture-specific-irish-listing",
-      "tv_checked_at": "2026-12-22"
+      "tv_checked_at": "2026-12-22",
+      "live": true,
+      "live_score": "0 \u2013 3",
+      "score_checked_at": "2026-12-29T20:48:01.016896+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.1-401879186",
@@ -5582,7 +5620,7 @@
       "channel": "Sky Sports Main Event",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
@@ -5590,7 +5628,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "fixture-specific-irish-listing",
-      "tv_checked_at": "2026-12-22"
+      "tv_checked_at": "2026-12-22",
+      "live": true,
+      "live_score": "1 \u2013 1",
+      "score_checked_at": "2026-12-29T20:48:01.016912+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879676",
@@ -5623,7 +5665,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/336.png"
@@ -5631,7 +5673,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "0 \u2013 0",
+      "score_checked_at": "2026-12-29T20:48:00.925043+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879675",
@@ -5664,7 +5710,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
@@ -5672,7 +5718,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "0 \u2013 0",
+      "score_checked_at": "2026-12-29T20:48:00.925056+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879674",
@@ -5705,7 +5755,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_IN_PROGRESS",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
@@ -5713,7 +5763,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "0 \u2013 0",
+      "score_checked_at": "2026-12-29T20:48:00.925066+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879673",
@@ -5746,7 +5800,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/358.png"
@@ -5754,7 +5808,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "1 \u2013 1",
+      "score_checked_at": "2026-12-29T20:48:00.925078+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879672",
@@ -5787,7 +5845,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
@@ -5795,7 +5853,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "1 \u2013 1",
+      "score_checked_at": "2026-12-29T20:48:00.925087+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879671",
@@ -5828,7 +5890,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/372.png"
@@ -5836,7 +5898,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "1 \u2013 0",
+      "score_checked_at": "2026-12-29T20:48:00.925096+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879669",
@@ -5869,7 +5935,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
@@ -5877,7 +5943,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "1 \u2013 1",
+      "score_checked_at": "2026-12-29T20:48:00.925105+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879668",
@@ -5910,7 +5980,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_IN_PROGRESS",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
@@ -5918,7 +5988,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "0 \u2013 0",
+      "score_checked_at": "2026-12-29T20:48:00.925115+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879667",
@@ -5951,7 +6025,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
@@ -5959,7 +6033,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "0 \u2013 3",
+      "score_checked_at": "2026-12-29T20:48:00.925123+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879677",
@@ -5992,7 +6070,7 @@
       "channel": "Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_IN_PROGRESS",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
@@ -6000,7 +6078,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "0 \u2013 0",
+      "score_checked_at": "2026-12-29T20:48:00.925134+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.1-401879192",
@@ -6048,7 +6130,7 @@
       "channel": "Sky Sports Premier League / Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
@@ -6056,7 +6138,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "tv_source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
       "tv_verification": "cross-checked-irish-broadcaster",
-      "tv_checked_at": "2026-12-22"
+      "tv_checked_at": "2026-12-22",
+      "live": true,
+      "live_score": "0 \u2013 0",
+      "score_checked_at": "2026-12-29T20:48:01.016922+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-eng.2-401879670",
@@ -6089,7 +6175,7 @@
       "channel": "Sky Sports Football / Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
@@ -6097,7 +6183,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "0 \u2013 0",
+      "score_checked_at": "2026-12-29T20:48:00.925143+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=250"
     },
     {
       "id": "soccer-por.1-401885350",
@@ -6168,7 +6258,7 @@
           "field": "session_order"
         }
       ],
-      "detail": "Round Four · Match 2 of 3 · Estimated start",
+      "detail": "Round Four \u00b7 Match 2 of 3 \u00b7 Estimated start",
       "checked_at": "2026-12-28",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title?googsrc=ai-uk",
       "tv_verification": "dated-irish-listing",
@@ -6221,7 +6311,7 @@
           "field": "session_order"
         }
       ],
-      "detail": "Round Four · Match 3 of 3 · Estimated start",
+      "detail": "Round Four \u00b7 Match 3 of 3 \u00b7 Estimated start",
       "checked_at": "2026-12-28",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title?googsrc=ai-uk",
       "tv_verification": "dated-irish-listing",
@@ -6245,7 +6335,7 @@
       "time_tbc": true,
       "data_warning": "Both players confirmed by bracket; session/order not confirmed",
       "verification": "bracket-confirmed-date",
-      "detail": "Round Four · Players confirmed; session/time TBC",
+      "detail": "Round Four \u00b7 Players confirmed; session/time TBC",
       "channel": "Sky Sports Darts",
       "start_source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
       "sources": [
@@ -6276,7 +6366,7 @@
       "time_tbc": true,
       "data_warning": "Both players confirmed by bracket; session/order not confirmed",
       "verification": "bracket-confirmed-date",
-      "detail": "Round Four · Players confirmed; session/time TBC",
+      "detail": "Round Four \u00b7 Players confirmed; session/time TBC",
       "channel": "Sky Sports Darts",
       "start_source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
       "sources": [
@@ -6307,7 +6397,7 @@
       "time_tbc": true,
       "data_warning": "Both players confirmed by bracket; session/order not confirmed",
       "verification": "bracket-confirmed-date",
-      "detail": "Round Four · Players confirmed; session/time TBC",
+      "detail": "Round Four \u00b7 Players confirmed; session/time TBC",
       "channel": "Sky Sports Darts",
       "start_source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
       "sources": [
@@ -6338,7 +6428,7 @@
       "time_tbc": true,
       "data_warning": "Both players confirmed by bracket; session/order not confirmed",
       "verification": "bracket-confirmed-date",
-      "detail": "Round Four · Players confirmed; session/time TBC",
+      "detail": "Round Four \u00b7 Players confirmed; session/time TBC",
       "channel": "Sky Sports Darts",
       "start_source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
       "sources": [
@@ -6369,7 +6459,7 @@
       "time_tbc": true,
       "data_warning": "Both players confirmed by bracket; session/order not confirmed",
       "verification": "bracket-confirmed-date",
-      "detail": "Round Four · Players confirmed; session/time TBC",
+      "detail": "Round Four \u00b7 Players confirmed; session/time TBC",
       "channel": "Sky Sports Darts",
       "start_source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
       "sources": [
@@ -6389,11 +6479,42 @@
       "bracket_slot": 7
     },
     {
+      "id": "bracket-worlds-2026-r4-8",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Ryan Joyce vs Dave Chisnall",
+      "start": "2026-12-30T00:00:00+00:00",
+      "start_time": null,
+      "earliest_session_start": "2026-12-30T12:30:00+00:00",
+      "time_tbc": true,
+      "data_warning": "Both players confirmed by bracket; session/order not confirmed",
+      "verification": "bracket-confirmed-date",
+      "detail": "Round Four \u00b7 Players confirmed; session/time TBC",
+      "channel": "Sky Sports Darts",
+      "start_source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
+          "field": "session_calendar"
+        },
+        {
+          "provider": "validated-bracket",
+          "url": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
+          "field": "fixture_pair"
+        }
+      ],
+      "bracket_generated": true,
+      "bracket_round": 4,
+      "bracket_slot": 8
+    },
+    {
       "id": "verified-darts-20261230-world-championship-round-4-afternoon",
       "category": "darts",
       "sport": "Darts",
       "competition": "PDC World Championship",
-      "name": "World Championship — Round 4 afternoon",
+      "name": "World Championship \u2014 Round 4 afternoon",
       "start": "2026-12-30T12:30:00+00:00",
       "start_source": "https://developer.pdc.tv/wcfaq",
       "channel": "Sky Sports Darts",
@@ -6419,7 +6540,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Session coverage · confirmed pairings listed separately; order of play pending",
+      "detail": "Session coverage \u00b7 confirmed pairings listed separately; order of play pending",
       "checked_at": "2026-12-22",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
       "tv_verification": "dated-irish-listing",
@@ -6432,7 +6553,7 @@
       "category": "darts",
       "sport": "Darts",
       "competition": "PDC World Championship",
-      "name": "World Championship — Round 4 evening",
+      "name": "World Championship \u2014 Round 4 evening",
       "start": "2026-12-30T19:00:00+00:00",
       "start_source": "https://developer.pdc.tv/wcfaq",
       "channel": "Sky Sports Darts",
@@ -6458,7 +6579,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Session coverage · confirmed pairings listed separately; order of play pending",
+      "detail": "Session coverage \u00b7 confirmed pairings listed separately; order of play pending",
       "checked_at": "2026-12-22",
       "tv_source": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
       "tv_verification": "dated-irish-listing",
@@ -6923,7 +7044,7 @@
       "category": "darts",
       "sport": "Darts",
       "competition": "PDC World Championship",
-      "name": "World Championship — Quarter-finals afternoon",
+      "name": "World Championship \u2014 Quarter-finals afternoon",
       "start": "2027-01-01T12:30:00+00:00",
       "start_source": "https://developer.pdc.tv/wcfaq",
       "channel": "Sky Sports Darts",
@@ -7413,7 +7534,7 @@
       "category": "darts",
       "sport": "Darts",
       "competition": "PDC World Championship",
-      "name": "World Championship — Quarter-finals evening",
+      "name": "World Championship \u2014 Quarter-finals evening",
       "start": "2027-01-01T19:00:00+00:00",
       "start_source": "https://developer.pdc.tv/wcfaq",
       "channel": "Sky Sports Darts",
@@ -7622,7 +7743,7 @@
       "category": "soccer-esp.1",
       "sport": "Football",
       "competition": "La Liga",
-      "name": "Rayo Vallecano vs Atlético Madrid",
+      "name": "Rayo Vallecano vs Atl\u00e9tico Madrid",
       "start": "2027-01-02T13:00:00+00:00",
       "start_time": "2027-01-02T13:00:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
@@ -7732,10 +7853,10 @@
       "category": "gaa",
       "sport": "GAA",
       "competition": "All-Ireland Intermediate Club Football",
-      "name": "Naomh Pádraig Uisce Chaoin vs Milltown",
+      "name": "Naomh P\u00e1draig Uisce Chaoin vs Milltown",
       "start": "2027-01-02T14:00:00+00:00",
       "start_source": "https://kildaregaa.ie/clubs/milltown/",
-      "channel": "Spórt TG4 YouTube",
+      "channel": "Sp\u00f3rt TG4 YouTube",
       "sources": [
         {
           "provider": "gaa-county-official",
@@ -7753,7 +7874,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Páirc Grattan, Inniskeen",
+      "detail": "P\u00e1irc Grattan, Inniskeen",
       "checked_at": "2026-12-28",
       "tv_source": "https://kildaregaa.ie/clubs/milltown/",
       "tv_verification": "dated-irish-listing",
@@ -7786,7 +7907,7 @@
       "name": "Uibh Laoire vs Caherlistrane",
       "start": "2027-01-02T14:30:00+00:00",
       "start_source": "https://munster.gaa.ie/fixtures/events-calendar/",
-      "channel": "Spórt TG4 YouTube",
+      "channel": "Sp\u00f3rt TG4 YouTube",
       "sources": [
         {
           "provider": "gaa-official",
@@ -7837,7 +7958,7 @@
       "name": "Canovee vs Ardagh",
       "start": "2027-01-02T14:30:00+00:00",
       "start_source": "https://munster.gaa.ie/fixtures/events-calendar/",
-      "channel": "Spórt TG4 YouTube",
+      "channel": "Sp\u00f3rt TG4 YouTube",
       "sources": [
         {
           "provider": "gaa-official",
@@ -8162,7 +8283,7 @@
       "name": "Curraha vs Drumhowan",
       "start": "2027-01-02T15:00:00+00:00",
       "start_source": "https://meath.gaa.ie/clubs/curraha/",
-      "channel": "Spórt TG4 YouTube",
+      "channel": "Sp\u00f3rt TG4 YouTube",
       "sources": [
         {
           "provider": "gaa-county-official",
@@ -8180,7 +8301,7 @@
           "field": "channel"
         }
       ],
-      "detail": "Páirc Esler, Newry",
+      "detail": "P\u00e1irc Esler, Newry",
       "checked_at": "2026-12-28",
       "tv_source": "https://meath.gaa.ie/clubs/curraha/",
       "tv_verification": "dated-irish-listing",
@@ -8646,7 +8767,7 @@
       "category": "darts",
       "sport": "Darts",
       "competition": "PDC World Championship",
-      "name": "World Championship — Semi-finals",
+      "name": "World Championship \u2014 Semi-finals",
       "start": "2027-01-02T19:30:00+00:00",
       "start_source": "https://developer.pdc.tv/wcfaq",
       "channel": "Sky Sports Darts",
@@ -9314,7 +9435,7 @@
       "category": "soccer-por.1",
       "sport": "Football",
       "competition": "Primeira Liga",
-      "name": "Moreirense vs Académico de Viseu",
+      "name": "Moreirense vs Acad\u00e9mico de Viseu",
       "start": "2027-01-03T15:30:00+00:00",
       "start_time": "2027-01-03T15:30:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20270103&limit=250",
@@ -9524,7 +9645,7 @@
       "category": "soccer-esp.1",
       "sport": "Football",
       "competition": "La Liga",
-      "name": "Málaga vs Elche",
+      "name": "M\u00e1laga vs Elche",
       "start": "2027-01-03T17:30:00+00:00",
       "start_time": "2027-01-03T17:30:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270103&limit=250",
@@ -9932,7 +10053,7 @@
       "category": "darts",
       "sport": "Darts",
       "competition": "PDC World Championship",
-      "name": "World Championship — Final",
+      "name": "World Championship \u2014 Final",
       "start": "2027-01-03T20:00:00+00:00",
       "start_source": "https://developer.pdc.tv/wcfaq",
       "channel": "Sky Sports Darts",
@@ -9997,7 +10118,7 @@
       "category": "soccer-por.1",
       "sport": "Football",
       "competition": "Primeira Liga",
-      "name": "Vitória de Guimaraes vs Rio Ave",
+      "name": "Vit\u00f3ria de Guimaraes vs Rio Ave",
       "start": "2027-01-03T20:30:00+00:00",
       "start_time": "2027-01-03T20:30:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20270103&limit=250",
@@ -10141,7 +10262,7 @@
       "category": "soccer-esp.1",
       "sport": "Football",
       "competition": "La Liga",
-      "name": "Real Betis vs Alavés",
+      "name": "Real Betis vs Alav\u00e9s",
       "start": "2027-01-04T20:00:00+00:00",
       "start_time": "2027-01-04T20:00:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270104&limit=250",
@@ -10892,7 +11013,7 @@
       "id": "soccer-wsl-401902833",
       "category": "soccer-wsl",
       "sport": "Football",
-      "competition": "Women’s Super League",
+      "competition": "Women\u2019s Super League",
       "name": "London City Lionesses vs West Ham United",
       "start": "2027-01-09T12:45:00+00:00",
       "start_time": "2027-01-09T12:45:00+00:00",
@@ -10944,7 +11065,7 @@
       "category": "soccer-esp.1",
       "sport": "Football",
       "competition": "La Liga",
-      "name": "Atlético Madrid vs Racing Santander",
+      "name": "Atl\u00e9tico Madrid vs Racing Santander",
       "start": "2027-01-09T13:00:00+00:00",
       "start_time": "2027-01-09T13:00:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270109&limit=250",
@@ -11316,7 +11437,7 @@
       "category": "soccer-ger.1",
       "sport": "Football",
       "competition": "Bundesliga",
-      "name": "Borussia Mönchengladbach vs Bayern Munich",
+      "name": "Borussia M\u00f6nchengladbach vs Bayern Munich",
       "start": "2027-01-09T17:30:00+00:00",
       "start_time": "2027-01-09T17:30:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=250",
@@ -11553,7 +11674,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873174",
@@ -11583,7 +11704,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873179",
@@ -11613,7 +11734,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873176",
@@ -11643,7 +11764,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873177",
@@ -11673,7 +11794,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873178",
@@ -11703,7 +11824,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873185",
@@ -11733,7 +11854,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873173",
@@ -11763,7 +11884,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873180",
@@ -11793,7 +11914,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873186",
@@ -11823,7 +11944,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873182",
@@ -11853,7 +11974,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873184",
@@ -11883,7 +12004,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873175",
@@ -11913,7 +12034,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873172",
@@ -11943,7 +12064,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873183",
@@ -11973,7 +12094,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "football-nfl-401873187",
@@ -12003,7 +12124,7 @@
       "result": null,
       "match_status": "STATUS_SCHEDULED",
       "time_tbc": true,
-      "data_warning": "Official NFL Week 18 dates and times TBD (January 9–10 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
+      "data_warning": "Official NFL Week 18 dates and times TBD (January 9\u201310 US; potentially early January 11 in Ireland). Midnight ET is not a confirmed kickoff."
     },
     {
       "id": "soccer-ned.1-401875497",
@@ -12065,7 +12186,7 @@
       "id": "soccer-wsl-401902836",
       "category": "soccer-wsl",
       "sport": "Football",
-      "competition": "Women’s Super League",
+      "competition": "Women\u2019s Super League",
       "name": "Aston Villa vs Everton",
       "start": "2027-01-10T12:00:00+00:00",
       "start_time": "2027-01-10T12:00:00+00:00",
@@ -12093,7 +12214,7 @@
       "id": "soccer-wsl-401902834",
       "category": "soccer-wsl",
       "sport": "Football",
-      "competition": "Women’s Super League",
+      "competition": "Women\u2019s Super League",
       "name": "Crystal Palace vs Manchester United",
       "start": "2027-01-10T12:00:00+00:00",
       "start_time": "2027-01-10T12:00:00+00:00",
@@ -12121,7 +12242,7 @@
       "id": "soccer-wsl-401902831",
       "category": "soccer-wsl",
       "sport": "Football",
-      "competition": "Women’s Super League",
+      "competition": "Women\u2019s Super League",
       "name": "Tottenham Hotspur vs Liverpool",
       "start": "2027-01-10T12:45:00+00:00",
       "start_time": "2027-01-10T12:45:00+00:00",
@@ -12173,7 +12294,7 @@
       "category": "soccer-esp.1",
       "sport": "Football",
       "competition": "La Liga",
-      "name": "Alavés vs Real Sociedad",
+      "name": "Alav\u00e9s vs Real Sociedad",
       "start": "2027-01-10T13:00:00+00:00",
       "start_time": "2027-01-10T13:00:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270110&limit=250",
@@ -12207,7 +12328,7 @@
       "channel": "TNT Sports (channel TBC)",
       "tv_source": "https://www.wst.tv/news/2026/july/20/WST-Extends-Partnership-With-TNT-Sports-Until-2031/",
       "tv_verification": "competition-rights-confirmed-channel-pending",
-      "detail": "First round · Best of 11 frames",
+      "detail": "First round \u00b7 Best of 11 frames",
       "sources": [
         {
           "provider": "totally-snookered",
@@ -12302,7 +12423,7 @@
       "start": "2027-01-10T13:30:00+00:00",
       "start_source": "https://kilkennygaa.ie/2026/12/three-kilkenny-clubs-heading-to-croke-park-for-all-ireland-finals/",
       "channel": "TG4",
-      "detail": "Final · Croke Park",
+      "detail": "Final \u00b7 Croke Park",
       "checked_at": "2026-12-28",
       "tv_source": "https://kilkennygaa.ie/2026/12/three-kilkenny-clubs-heading-to-croke-park-for-all-ireland-finals/",
       "tv_verification": "dated-irish-listing",
@@ -12398,7 +12519,7 @@
       "id": "soccer-wsl-401902837",
       "category": "soccer-wsl",
       "sport": "Football",
-      "competition": "Women’s Super League",
+      "competition": "Women\u2019s Super League",
       "name": "Arsenal vs Brighton & Hove Albion",
       "start": "2027-01-10T14:00:00+00:00",
       "start_time": "2027-01-10T14:00:00+00:00",
@@ -12426,7 +12547,7 @@
       "id": "soccer-wsl-401902835",
       "category": "soccer-wsl",
       "sport": "Football",
-      "competition": "Women’s Super League",
+      "competition": "Women\u2019s Super League",
       "name": "Charlton Athletic vs Birmingham City",
       "start": "2027-01-10T14:00:00+00:00",
       "start_time": "2027-01-10T14:00:00+00:00",
@@ -12482,7 +12603,7 @@
       "id": "soccer-wsl-401902832",
       "category": "soccer-wsl",
       "sport": "Football",
-      "competition": "Women’s Super League",
+      "competition": "Women\u2019s Super League",
       "name": "Manchester City vs Chelsea",
       "start": "2027-01-10T15:00:00+00:00",
       "start_time": "2027-01-10T15:00:00+00:00",
@@ -12585,7 +12706,7 @@
       "category": "soccer-esp.1",
       "sport": "Football",
       "competition": "La Liga",
-      "name": "Valencia vs Málaga",
+      "name": "Valencia vs M\u00e1laga",
       "start": "2027-01-10T15:15:00+00:00",
       "start_time": "2027-01-10T15:15:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270110&limit=250",
@@ -12673,7 +12794,7 @@
       "start": "2027-01-10T15:30:00+00:00",
       "start_source": "https://kilkennygaa.ie/2026/12/three-kilkenny-clubs-heading-to-croke-park-for-all-ireland-finals/",
       "channel": "TG4",
-      "detail": "Final · Croke Park",
+      "detail": "Final \u00b7 Croke Park",
       "checked_at": "2026-12-28",
       "tv_source": "https://kilkennygaa.ie/2026/12/three-kilkenny-clubs-heading-to-croke-park-for-all-ireland-finals/",
       "tv_verification": "dated-irish-listing",
@@ -12849,7 +12970,7 @@
       "category": "soccer-por.1",
       "sport": "Football",
       "competition": "Primeira Liga",
-      "name": "Académico de Viseu vs Casa Pia",
+      "name": "Acad\u00e9mico de Viseu vs Casa Pia",
       "start": "2027-01-10T18:00:00+00:00",
       "start_time": "2027-01-10T18:00:00+00:00",
       "start_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20270110&limit=250",
@@ -12939,7 +13060,7 @@
       "channel": "TNT Sports (channel TBC)",
       "tv_source": "https://www.wst.tv/news/2026/july/20/WST-Extends-Partnership-With-TNT-Sports-Until-2031/",
       "tv_verification": "competition-rights-confirmed-channel-pending",
-      "detail": "First round · Best of 11 frames",
+      "detail": "First round \u00b7 Best of 11 frames",
       "sources": [
         {
           "provider": "totally-snookered",
@@ -13090,6 +13211,6 @@
       "detail": "TV coverage, not tee time"
     }
   ],
-  "dartsResultsUpdated": "2026-12-29T18:23:22.174694+00:00",
-  "dataRevision": "2026-12-29T18:23:14.355478+00:00"
+  "dartsResultsUpdated": "2026-12-29T20:48:01.030657+00:00",
+  "dataRevision": "2026-12-29T20:48:01.018802+00:00"
 }

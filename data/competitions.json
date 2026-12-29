@@ -4637,7 +4637,7 @@
   "darts": {
     "name": "PDC World Championship",
     "season": "2026/27",
-    "checkedAt": "2026-12-29T18:21:24Z",
+    "checkedAt": "2026-12-29T20:48:01.030657+00:00",
     "source": "PDC official draw; Dave.Sport results",
     "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
     "matches": [
@@ -6393,6 +6393,25 @@
           }
         ],
         "checked_at": "2026-12-29T18:21:24Z"
+      },
+      {
+        "players": [
+          "Michael van Gerwen",
+          "Ryan Joyce"
+        ],
+        "scores": [
+          2,
+          4
+        ],
+        "source": "https://dave.sport/darts/world-darts-championship/draw/",
+        "checked_at": "2026-12-29T20:48:01.030657+00:00",
+        "sources": [
+          {
+            "provider": "dave-sport",
+            "url": "https://dave.sport/darts/world-darts-championship/draw/",
+            "field": "final_score"
+          }
+        ]
       }
     ]
   }

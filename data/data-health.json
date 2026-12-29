@@ -1652,7 +1652,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T18:23:14.355478+00:00",
+  "updated": "2026-12-29T20:48:00.783152+00:00",
   "fixture_snapshot": "2026-12-29T18:23:22.158259+00:00",
   "last_full_check": "2026-12-29T18:23:14.355478+00:00",
   "last_full_attempt": "2026-12-29T18:23:14.355478+00:00",
@@ -1661,17 +1661,17 @@
     "status": "delayed",
     "target_minutes": 5,
     "sample_count": 24,
-    "last_scheduled_start": "2026-12-29T13:09:16+00:00",
-    "age_minutes": 313.9,
+    "last_scheduled_start": "2026-12-29T20:47:48+00:00",
+    "age_minutes": 0.2,
     "longest_gap_minutes": 1194.3,
-    "latest_gap_minutes": 505.7,
+    "latest_gap_minutes": 458.5,
     "gaps_over_15_minutes": 23,
-    "observed_at": "2026-12-29T18:23:11.730648+00:00"
+    "observed_at": "2026-12-29T20:48:00.783152+00:00"
   },
   "sports": {
     "Football": {
       "fixtures": 189,
-      "finals": 41,
+      "finals": 43,
       "unresolved": [],
       "tv_unconfirmed": 141,
       "categories": [
@@ -1687,7 +1687,7 @@
         "soccer-wsl"
       ],
       "independently_checked_categories": 8,
-      "last_score_check": "2026-12-29T18:23:11.737597+00:00",
+      "last_score_check": "2026-12-29T20:48:00.786259+00:00",
       "failed_sources": [],
       "status": "partial-validation",
       "fixture_audit": {
@@ -1760,15 +1760,15 @@
       "result_collection": "automatic primary; coverage varies"
     },
     "Darts": {
-      "fixtures": 45,
-      "finals": 31,
+      "fixtures": 46,
+      "finals": 32,
       "unresolved": [],
       "tv_unconfirmed": 0,
       "categories": [
         "darts"
       ],
       "independently_checked_categories": 1,
-      "last_score_check": "2026-12-29T16:40:50.565310+00:00",
+      "last_score_check": "2026-12-29T20:48:01.030657+00:00",
       "failed_sources": [],
       "status": "partial-validation",
       "fixture_audit": {
@@ -1779,7 +1779,7 @@
         "fixture_scopes": 9,
         "fixture_scopes_unobserved": 9,
         "independently_checked_categories": 1,
-        "pending_kickoffs": 5,
+        "pending_kickoffs": 6,
         "last_live_check": null,
         "dated_failures": []
       },
