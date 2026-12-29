@@ -40,6 +40,9 @@ Evening Session (1900 GMT)
 Round Four x3"""
 
 class DayOrder(unittest.TestCase):
+    def setUp(self):
+        patcher=patch.object(pdc_order,'CURATED',ROOT/'tests/nonexistent-curated-order.json')
+        patcher.start();self.addCleanup(patcher.stop)
     def test_complete_real_fixture_order_and_placeholders(self):
         rows=pdc_order.parse(TODAY,DRAW)
         self.assertEqual(len(rows),6)
@@ -145,3 +148,27 @@ class DayOrder(unittest.TestCase):
                 self.assertEqual(download.call_args_list[1].args[0],pdc_order.PDC_NEWS)
                 self.assertEqual(download.call_args_list[2].args[0],'https://www.pdc.tv'+link)
                 self.assertEqual(state['rows'],[]) if 'rows' in state else None
+
+
+    def test_curated_current_official_order_is_distinct_from_live_retrieval(self):
+        # Freeze the original day's input; future reviewed sessions can be added
+        # without making this historical test depend on later bracket results.
+        doc=json.loads((ROOT/'data/pdc-verified-order.json').read_text())
+        doc['sessions']=[r for r in doc['sessions'] if r['session_start'][:10]=='2026-12-29']
+        for session in doc['sessions']:session['checked_at']='2026-12-29T16:44:29+00:00'
+        with tempfile.TemporaryDirectory() as work:
+            path=Path(work)/'verified.json';path.write_text(json.dumps(doc))
+            with patch.object(pdc_order,'CURATED',path):
+                rows,digest=pdc_order.read_curated(DRAW,NOW+dt.timedelta(hours=1))
+                self.assertEqual(len(rows),6)
+                self.assertTrue(digest)
+                self.assertTrue(all(r['verification_mode']=='curated-official' for r in rows))
+                with patch.object(pdc_order,'STATE',Path(work)/'order.json'), patch.object(pdc_order,'download',return_value='shell'):
+                    state=pdc_order.fetch_order(DRAW,NOW+dt.timedelta(hours=1))
+                    self.assertEqual(state['status'],'verified-curated')
+                    self.assertEqual(state['attempts']['pdc']['rows'],0)
+                    self.assertEqual(state['curated_rows'],len(rows))
+            doc['sessions'][0]['matches'].pop()
+            path.write_text(json.dumps(doc))
+            with patch.object(pdc_order,'CURATED',path):
+                self.assertEqual(pdc_order.read_curated(DRAW,NOW+dt.timedelta(hours=1))[0],[])
