@@ -1614,11 +1614,22 @@
       ]
     }
   },
-  "updated": "2026-12-29T16:25:34.791588+00:00",
+  "updated": "2026-12-29T16:40:50.548266+00:00",
   "fixture_snapshot": "2026-12-29T16:25:46.501291+00:00",
   "last_full_check": "2026-12-29T16:25:34.791588+00:00",
   "last_full_attempt": "2026-12-29T16:25:34.791588+00:00",
   "last_incremental_check": "2026-12-29T16:20:48.969905+00:00",
+  "scheduler": {
+    "status": "delayed",
+    "target_minutes": 5,
+    "sample_count": 24,
+    "last_scheduled_start": "2026-12-29T13:09:16+00:00",
+    "age_minutes": 211.6,
+    "longest_gap_minutes": 1194.3,
+    "latest_gap_minutes": 505.7,
+    "gaps_over_15_minutes": 23,
+    "observed_at": "2026-12-29T16:40:50.548266+00:00"
+  },
   "sports": {
     "Football": {
       "fixtures": 189,
@@ -1719,7 +1730,7 @@
         "darts"
       ],
       "independently_checked_categories": 1,
-      "last_score_check": "2026-12-29T16:20:48.984057+00:00",
+      "last_score_check": "2026-12-29T16:40:50.565310+00:00",
       "failed_sources": [],
       "status": "partial-validation",
       "fixture_audit": {
