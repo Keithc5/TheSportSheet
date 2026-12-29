@@ -1,8 +1,8 @@
 {
   "status": "verified-curated",
-  "last_attempt": "2026-12-29T20:48:01.030657+00:00",
+  "last_attempt": "2026-12-29T23:53:40.736433+00:00",
   "parser_version": 7,
-  "venue_last_attempt": "2026-12-29T20:48:01.030657+00:00",
+  "venue_last_attempt": "2026-12-29T23:53:40.736433+00:00",
   "rows": [
     {
       "players": [
@@ -251,7 +251,7 @@
       "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
     }
   ],
-  "last_success": "2026-12-29T20:48:01.030657+00:00",
+  "last_success": "2026-12-29T23:53:40.736433+00:00",
   "last_successful_sources": [
     "curated-official",
     "venue"
@@ -261,26 +261,26 @@
       "status": "empty-or-unparsed",
       "rows": 0,
       "source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
-      "checked_at": "2026-12-29T20:48:01.030657+00:00"
+      "checked_at": "2026-12-29T23:53:40.736433+00:00"
     },
     "pdc_article": {
       "status": "empty-or-unparsed",
       "rows": 0,
       "source": "https://www.pdc.tv/news/2026/december/29/2026-27-paddy-power-world-darts-championship---day-16-latest/",
-      "checked_at": "2026-12-29T16:20:48.984057+00:00"
+      "checked_at": "2026-12-29T23:53:40.736433+00:00"
     },
     "match_centre": {
       "status": "error",
       "message": "<urlopen error [Errno -2] Name or service not known>",
       "source": "https://matchcentre.pdc.tv/tournaments/paddy-power-world-darts-championship",
-      "checked_at": "2026-12-29T20:48:01.030657+00:00",
-      "next_attempt": "2026-12-29T21:48:01.030657+00:00"
+      "checked_at": "2026-12-29T23:53:40.736433+00:00",
+      "next_attempt": "2026-12-30T00:53:40.736433+00:00"
     },
     "venue": {
       "status": "ok",
       "rows": 15,
       "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
-      "checked_at": "2026-12-29T20:48:01.030657+00:00"
+      "checked_at": "2026-12-29T23:53:40.736433+00:00"
     }
   },
   "curated_digest": "10c6efdf1bd47523f3b8dbd43ea5b7c60a59db490e677d0b46bc5173e353b15d",

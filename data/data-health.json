@@ -1648,7 +1648,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T20:48:05.335813+00:00",
+  "updated": "2026-12-29T23:53:39.892623+00:00",
   "fixture_snapshot": "2026-12-29T18:23:22.158259+00:00",
   "last_full_check": "2026-12-29T18:23:14.355478+00:00",
   "last_full_attempt": "2026-12-29T18:23:14.355478+00:00",
@@ -1658,16 +1658,16 @@
     "target_minutes": 5,
     "sample_count": 24,
     "last_scheduled_start": "2026-12-29T20:47:48+00:00",
-    "age_minutes": 0.2,
+    "age_minutes": 185.9,
     "longest_gap_minutes": 1194.3,
     "latest_gap_minutes": 458.5,
     "gaps_over_15_minutes": 23,
-    "observed_at": "2026-12-29T20:48:00.783152+00:00"
+    "observed_at": "2026-12-29T23:53:39.892623+00:00"
   },
   "sports": {
     "Football": {
       "fixtures": 189,
-      "finals": 43,
+      "finals": 58,
       "unresolved": [],
       "tv_unconfirmed": 141,
       "categories": [
@@ -1683,7 +1683,7 @@
         "soccer-wsl"
       ],
       "independently_checked_categories": 8,
-      "last_score_check": "2026-12-29T20:48:00.786259+00:00",
+      "last_score_check": "2026-12-29T23:53:39.895316+00:00",
       "failed_sources": [],
       "status": "partial-validation",
       "fixture_audit": {
@@ -1756,8 +1756,8 @@
       "result_collection": "automatic primary; coverage varies"
     },
     "Darts": {
-      "fixtures": 46,
-      "finals": 32,
+      "fixtures": 47,
+      "finals": 34,
       "unresolved": [],
       "tv_unconfirmed": 0,
       "categories": [
@@ -1775,7 +1775,7 @@
         "fixture_scopes": 9,
         "fixture_scopes_unobserved": 9,
         "independently_checked_categories": 1,
-        "pending_kickoffs": 6,
+        "pending_kickoffs": 7,
         "last_live_check": null,
         "dated_failures": []
       },
