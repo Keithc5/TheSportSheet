@@ -916,6 +916,43 @@
       "notes": "Jan 3 and Jan 10 live programmes corroborated with Irish schedule https://compound.ie/sport/golf/tgl-2027-prize-money-pay-schedule/ and independent event times. Jan 6 17:00 listing is not live event kickoff (02:00); excluded rather than treat as live. Broader recurring collection still outstanding.",
       "last_checked": "2026-12-28",
       "code": "data/golf-tv-sessions.json"
+    },
+    {
+      "id": "fotmob-ireland-tv-manual",
+      "name": "FotMob Ireland football TV guide",
+      "url": "https://www.fotmob.com/tv-guide/ie",
+      "type": "website",
+      "sports": [
+        "Football"
+      ],
+      "data": [
+        "irish_tv_channels",
+        "fixture_start_times",
+        "streaming_only"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "Manually cross-checked exact Irish PL and Championship fixture dates, times and channels. No automated extraction or permission assumed.",
+      "last_checked": "2026-12-28",
+      "code": "data/premier-league-tv-verified.json; data/championship-tv-verified.json"
+    },
+    {
+      "id": "skygroup-festive-broadcasts",
+      "name": "Sky Group 2026 festive EFL broadcast announcement",
+      "url": "https://skygroup.sky/en-gb/article/all-108-efl-matches-from-three-festive-rounds-exclusively-live-on-sky-sports",
+      "type": "official-broadcaster",
+      "sports": [
+        "Football"
+      ],
+      "data": [
+        "tv_channels",
+        "festive_streaming_rights"
+      ],
+      "status": "used-once",
+      "automation": "curated",
+      "notes": "Dated broadcaster corroboration; exact Irish listings distinguished from UK rights in verified fixture records.",
+      "last_checked": "2026-12-28",
+      "code": "data/championship-tv-verified.json"
     }
   ]
 }

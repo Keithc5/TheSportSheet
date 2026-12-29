@@ -862,6 +862,24 @@
   ],
   "tv_conflicts": [
     {
+      "name": "Ipswich Town vs Chelsea",
+      "date": "2026-12-30",
+      "category": "soccer-eng.1",
+      "source_a": "https://www.fotmob.com/tv-guide/ie",
+      "listed_channels_a": [
+        "Sky Sports Cricket",
+        "Sky Sports+ (stream)"
+      ],
+      "source_b": "https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/",
+      "listed_channels_b": [
+        "Sky Sports+"
+      ],
+      "checked_at": "2026-12-28",
+      "status": "Stream confirmed; additional linear channel unresolved"
+    }
+  ],
+  "tv_resolved_conflicts": [
+    {
       "name": "Fulham vs Arsenal",
       "date": "2026-12-30",
       "category": "soccer-eng.1",
@@ -874,7 +892,16 @@
         "Sky Sports Football"
       ],
       "checked_at": "2026-12-22",
-      "status": "review Irish channel allocation"
+      "status": "resolved for Ireland; outdated alternative listing retained as evidence",
+      "resolved_channels": [
+        "Sky Sports Football",
+        "Sky Sports+ (stream)"
+      ],
+      "resolved_at": "2026-12-28",
+      "resolution_sources": [
+        "https://www.fotmob.com/tv-guide/ie",
+        "https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/"
+      ]
     },
     {
       "name": "Manchester United vs Sunderland",
@@ -889,7 +916,16 @@
         "Sky Sports Main Event"
       ],
       "checked_at": "2026-12-22",
-      "status": "review Irish channel allocation"
+      "status": "resolved for Ireland; outdated alternative listing retained as evidence",
+      "resolved_channels": [
+        "Sky Sports Main Event",
+        "Sky Sports+ (stream)"
+      ],
+      "resolved_at": "2026-12-28",
+      "resolution_sources": [
+        "https://www.fotmob.com/tv-guide/ie",
+        "https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/"
+      ]
     },
     {
       "name": "Newcastle United vs Nottingham Forest",
@@ -904,7 +940,16 @@
         "Sky Sports+"
       ],
       "checked_at": "2026-12-22",
-      "status": "review Irish channel allocation"
+      "status": "resolved for Ireland; outdated alternative listing retained as evidence",
+      "resolved_channels": [
+        "Sky Sports+",
+        "Sky Sports+ (stream)"
+      ],
+      "resolved_at": "2026-12-28",
+      "resolution_sources": [
+        "https://www.fotmob.com/tv-guide/ie",
+        "https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/"
+      ]
     },
     {
       "name": "Aston Villa vs Liverpool",
@@ -919,7 +964,16 @@
         "Sky Sports Premier League"
       ],
       "checked_at": "2026-12-22",
-      "status": "review Irish channel allocation"
+      "status": "resolved for Ireland; outdated alternative listing retained as evidence",
+      "resolved_channels": [
+        "Sky Sports Premier League",
+        "Sky Sports+ (stream)"
+      ],
+      "resolved_at": "2026-12-28",
+      "resolution_sources": [
+        "https://www.fotmob.com/tv-guide/ie",
+        "https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/"
+      ]
     }
   ]
 }

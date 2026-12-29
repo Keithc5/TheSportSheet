@@ -241,22 +241,22 @@ def attach_broadcaster_tv(events):
    health.append({"provider":provider,"status":"error","message":str(exc)[:160],"url":url})
  return health
 
-def attach_premier_league_tv(events, days=None):
- """Apply date + both clubs + known kickoff, with separate missing/conflict counts."""
- path=ROOT/"data"/"premier-league-tv-verified.json"
+def attach_verified_football_tv(events, days, category, filename):
+ """Apply date + competition + both clubs + known kickoff with missing/conflict counts."""
+ path=ROOT/"data"/filename
  if not path.exists():return {"verified_listings":0,"matched_fixtures":0,"missing_fixture_ids":[]}
  records=json.loads(path.read_text())
  relevant_days={str(day) for day in days} if days is not None else set()
  index=defaultdict(list)
  for e in events:
-  if e.get("category")=="soccer-eng.1":
+  if e.get("category")==category:
    date=dt.datetime.fromisoformat(e["start"]).astimezone(TZ).date().isoformat()
    index[date].append(e)
    if days is None:relevant_days.add(date)
  matched=set();missing=[];conflicts=[];active=0
  for row in records:
   date=row.get("date")
-  if date not in relevant_days or row.get("territory")!="IE" or not row.get("channels") or not row.get("source","").startswith("https://"):continue
+  if date not in relevant_days or row.get("category",category)!=category or row.get("territory")!="IE" or not row.get("channels") or not row.get("source","").startswith("https://"):continue
   active+=1
   parts=_fixture_parts(row)
   candidates=[e for e in index[date] if len(parts)==2 and _fixture_parts(e)==parts]
@@ -276,12 +276,22 @@ def attach_premier_league_tv(events, days=None):
     conflicts.append({"id":e["id"],"listing":row.get("kickoff"),"fixture":e.get("start")});continue
   e["channel"]=" / ".join(row["channels"])
   e["tv_source"]=row["source"]
-  e["tv_verification"]="fixture-specific-irish-listing"
+  e["tv_verification"]=row.get("confirmation") or "fixture-specific-irish-listing"
+  if row.get("checked_at"):e["tv_checked_at"]=row["checked_at"]
   e.setdefault("sources",[]).append({"provider":"irish-tv-guide","url":row["source"],"field":"channel"})
   if row.get("secondary_source","").startswith("https://"):
    e["sources"].append({"provider":"secondary-tv-reference","url":row["secondary_source"],"field":"channel"})
+  for url in row.get("additional_sources",[]):
+   if isinstance(url,str) and url.startswith("https://"):
+    e["sources"].append({"provider":"additional-tv-reference","url":url,"field":"channel"})
   matched.add(e["id"])
  return {"verified_listings":active,"archived_or_out_of_window_listings":len(records)-active,"matched_fixtures":len(matched),"missing_fixture_ids":missing,"time_conflicts":conflicts}
+
+def attach_premier_league_tv(events,days=None):
+ return attach_verified_football_tv(events,days,"soccer-eng.1","premier-league-tv-verified.json")
+
+def attach_championship_tv(events,days=None):
+ return attach_verified_football_tv(events,days,"soccer-eng.2","championship-tv-verified.json")
 
 def attach_tv(events,days):
  """Only exact-name, exact-date matches are safe. Never guess from a broadcast title."""
@@ -799,6 +809,7 @@ def main():
  attach_verified_overtime(events)
  tv=attach_tv(events,days)
  premier_league_tv_health=attach_premier_league_tv(events,days)
+ championship_tv_health=attach_championship_tv(events,days)
  broadcaster_tv_health=attach_broadcaster_tv(events)
  nfl_tv_health=attach_nfl_tv(events)
  events.extend(tv)
@@ -817,6 +828,7 @@ def main():
  inventory["validation_status"]="degraded" if any(r["missing"] or r["time_mismatches"] or r["ambiguous"] for r in expected_reports) else "checked-windows-pass"
  inventory["pending_kickoff_ids"]=pending
  inventory["tv_conflicts"]=[r for r in reference.get("tv_conflicts",[]) if dt.date.fromisoformat(r["date"]) in days]
+ inventory["tv_resolved_conflicts"]=[r for r in reference.get("tv_resolved_conflicts",[]) if dt.date.fromisoformat(r["date"]) in days]
  if inventory["missing_curated"] or inventory["missing_curated_channels"]:
   raise SystemExit("Curated fixtures or broadcasters lost; refusing to overwrite published feed: "+str(inventory))
  counts=dict(Counter(e["category"] for e in events))
@@ -847,6 +859,7 @@ def main():
   "tv_confirmed":sum(bool(e.get("channel")) for e in events),
   "nfl_tv_source":nfl_tv_health,
   "premier_league_tv_source":premier_league_tv_health,
+  "championship_tv_source":championship_tv_health,
   "broadcaster_tv_source":broadcaster_tv_health,
   "tv_unconfirmed":sum(not e.get("channel") for e in events),
   "f1_official_sessions":len(f1),

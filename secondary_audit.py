@@ -224,6 +224,9 @@ def tv_audit(events,now,fetcher):
         if "Sky Sports+" in match["channels"] and "Sky Sports+" not in common:common.append("Sky Sports+ (stream)")
         channel=" / ".join(common)
         if e.get("channel")==channel:continue
+        if e.get("tv_verification")=="cross-checked-dated-irish-listing":
+            conflicts.append({"name":e["name"],"reason":"Dated cross-checked Irish listing retained; recurring guide disagrees","confirmed":e.get("channel"),"candidate":channel})
+            continue
         e.update(channel=channel,tv_source=IRISH_TV,tv_verification="cross-checked-irish-broadcaster")
         for provider,url in (("irish-guide",IRISH_TV),("sky-broadcaster",SKY_TV)):
             evidence={"provider":provider,"url":url,"field":"channel"}
