@@ -50,18 +50,26 @@ class CompetitionTests(unittest.TestCase):
   self.assertEqual([len(x) for x in rounds],[64,32,16,8,4,2,1])
   self.assertEqual(sum(m[1] is not None for r in rounds for m in r),len(SEED['results']))
   self.assertEqual(rounds[2][0][0],['Luke Littler','Scott Williams'])
-  self.assertIsNone(rounds[2][0][1])
-  self.assertIsNone(rounds[-1][0][1])
+  # A live tournament seed advances; check the pending state on a fixed R1/R2 snapshot.
+  pending=f.advance(SEED,[r for r in SEED['results'] if max(r['scores'])==3])
+  self.assertIsNone(pending[2][0][1])
+  self.assertIsNone(pending[-1][0][1])
   self.assertEqual(rounds[1][16][0],['Gian van Veen','Henry Coates'])
 
  def test_parse_darts_result_only_with_exact_pair_and_final_score(self):
-  # include the existing source coverage so changed markup is detected.
-  links=''.join('<a>'+r['players'][0]+' '+str(r['scores'][0])+' '+r['players'][1]+' '+str(r['scores'][1])+'</a>' for r in SEED['results'])
-  page='<h1>World Championship 2026/27</h1>'+links+'<a>Gian van Veen 3 Henry Coates 1</a><a>Daryl Gurney 2 Mensur Suljovic 1</a>'
-  results=f.result_candidates(page,SEED,SEED['results'])
-  self.assertEqual(len(results),len(SEED['results'])+1)
+  # Use a fixed pre-result snapshot rather than rely on the current tournament state.
+  target=f.pair_key(['Gian van Veen','Henry Coates'])
+  invalid=f.pair_key(['Daryl Gurney','Mensur Suljovic'])
+  prior=[r for r in SEED['results'] if max(r['scores'])==3 and f.pair_key(r['players']) not in {target,invalid}]
+  links=''.join('<a>'+r['players'][0]+' '+str(r['scores'][0])+' '+r['players'][1]+' '+str(r['scores'][1])+'</a>' for r in prior)
+  page='<h1>World Championship 2026/27</h1>'+links+'<a>Gian van Veen 3 Henry Coates 0</a><a>Daryl Gurney 2 Mensur Suljovic 1</a>'
+  results=f.result_candidates(page,SEED,prior)
+  self.assertEqual(len(results),len(prior)+1)
+  self.assertEqual(f.result_index(results)[target]['scores'],[3,0])
+  self.assertNotIn(invalid,f.result_index(results))
   self.assertEqual(f.advance(SEED,results)[2][8][0][0],'Gian van Veen')
-  with self.assertRaises(ValueError): f.result_candidates('<h1>2026/27</h1>',SEED,SEED['results'])
+  with self.assertRaises(ValueError): f.result_candidates('<h1>2026/27</h1>',SEED,prior)
+  with self.assertRaises(ValueError): f.result_candidates(page+'<a>Gian van Veen 3 Henry Coates 1</a>',SEED,prior)
 
  @unittest.skipUnless(shutil.which('node'),'Node not installed')
  def test_actual_rendered_views(self):
