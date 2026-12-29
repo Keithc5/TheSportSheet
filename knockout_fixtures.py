@@ -21,7 +21,8 @@ def reconcile(events,draw,now):
     if not draw or draw.get("season")!="2026/27":return 0
     known={}
     for e in events:
-        if e.get("category")!="darts" or e.get("session"):continue
+        if e.get("category")!="darts" or e.get("competition")!="PDC World Championship" or e.get("session"):continue
+        if not str(e.get("start","")).startswith(("2026-12-","2027-01-")):continue
         parts=re.split(r"\s+(?:vs\.?|v\.?|versus)\s+",e.get("name",""),flags=re.I)
         if len(parts)==2:known[competitions.pair_key(parts)]=e
     added=0

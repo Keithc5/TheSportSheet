@@ -966,9 +966,9 @@
         "named_session_order"
       ],
       "status": "used-once",
-      "automation": "implemented-runtime-unverified",
+      "automation": "implemented-runtime-unparsed",
       "last_checked": "2026-12-29",
-      "notes": "Public dated article confirms both Dec 29 sessions, three matches each including mixed rounds. Fallback only for unparsed/incomplete official tournament tab, respects robots/access denials and hourly cadence. No future article URL is guessed; full session parser tested offline, runtime retrieval not yet proven.",
+      "notes": "Public dated article confirms both Dec 29 sessions, three matches each including mixed rounds. Fallback only for unparsed/incomplete official tournament tab, respects robots/access denials and hourly cadence. No future article URL is guessed; full session parser tested offline, runtime retrieval not yet proven. Actual 16:20 UTC collector returned zero parsed rows for tournament tab and day article; venue returned 15. Back off empty day-article checks for six hours until independently verified content changes.",
       "code": "pdc_order.py"
     },
     {
@@ -987,6 +987,23 @@
       "last_checked": "2026-12-29",
       "notes": "Two completed R3 results independently corroborated by The Sun day 16 report, retained in seed with already validated prerequisite bracket results. Not an automated source.",
       "code": "data/darts-draw-seed.json"
+    },
+    {
+      "id": "pdc-public-match-centre-worlds",
+      "name": "PDC public Match Centre tournament schedule",
+      "url": "https://matchcentre.pdc.tv/tournaments/paddy-power-world-darts-championship",
+      "type": "official-website",
+      "sports": [
+        "Darts"
+      ],
+      "data": [
+        "named_session_order"
+      ],
+      "status": "candidate",
+      "automation": "implemented-runtime-unverified",
+      "last_checked": "2026-12-29",
+      "notes": "Public indexed page lists dated sessions and bracket; independently discovered URL. Try only if other official pages are incomplete/unparsed, never after access denial. Robots checked, six-hour cooldown on unparsed content. Compact Jan 2/3 single-session headings accepted only with fully named, bracket-validated pairings. Actual runtime not yet verified.",
+      "code": "pdc_order.py"
     }
   ]
 }

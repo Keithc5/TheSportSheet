@@ -12,7 +12,12 @@ import pdc_order
 
 ROOT=Path(__file__).resolve().parents[1]
 SEED=json.loads((ROOT/'data/darts-draw-seed.json').read_text())
-DRAW=competitions.merge_draw_results(SEED,json.loads((ROOT/'data/competitions.json').read_text())['darts'])
+# Freeze the bracket at the evidence cutoff. Later live evening finals must
+# not invalidate this historical regression and stop the scheduled collector.
+CURRENT=competitions.merge_draw_results(SEED,json.loads((ROOT/'data/competitions.json').read_text())['darts'])
+ROUND3_PENDING={competitions.pair_key(p) for p in (("Stephen Bunting","Raymond van Barneveld"),("Michael van Gerwen","Ryan Joyce"))}
+EARLY_KEYS={competitions.pair_key(p) for rnd in competitions.advance(CURRENT,CURRENT['results'])[:3] for p,w in rnd if w and all(p)}-ROUND3_PENDING
+DRAW={**CURRENT,'results':[r for r in CURRENT['results'] if competitions.pair_key(r['players']) in EARLY_KEYS]}
 NOW=dt.datetime(2026,12,29,16,15,tzinfo=dt.timezone.utc)
 # Factual named order from the official Day 16 schedule; not archived page HTML.
 TODAY="""2026/27 World Championship
@@ -89,3 +94,35 @@ class DayOrder(unittest.TestCase):
         self.assertIsNone(new[0]['start_time'])
         self.assertEqual(new[0]['start'][:10],'2026-12-30')
         self.assertFalse(any('Dave Chisnall' in e['name'] and e.get('bracket_round')==4 for e in rows))
+
+    def test_match_centre_fallback_and_empty_cooldown(self):
+        with tempfile.TemporaryDirectory() as work, patch.object(pdc_order,'STATE',Path(work)/'order.json'):
+            page='<article>'+TODAY.replace('\n','<br>')+'</article>'
+            with patch.object(pdc_order,'download',side_effect=['shell','shell',page,'shell']) as download:
+                state=pdc_order.fetch_order(DRAW,NOW)
+                self.assertEqual(len(state['rows']),6)
+                self.assertTrue(all(r['source']==pdc_order.MATCH_CENTRE for r in state['rows']))
+                self.assertEqual(download.call_count,4)
+        with tempfile.TemporaryDirectory() as work, patch.object(pdc_order,'STATE',Path(work)/'order.json'):
+            with patch.object(pdc_order,'download',return_value='shell'):
+                pdc_order.fetch_order(DRAW,NOW)
+            with patch.object(pdc_order,'download',return_value='shell') as download:
+                pdc_order.fetch_order(DRAW,NOW+dt.timedelta(hours=1))
+                self.assertEqual([c.args[0] for c in download.call_args_list],[knockout_fixtures.PDC,pdc_order.VENUE])
+
+    def test_compact_final_weekend_named_session_only(self):
+        rounds=[[],[],[],[],[],[(['A Player','B Player'],None),(['C Player','D Player'],None)],[]]
+        page='Saturday January 2 (1930 GMT) Semi-Finals A Player v B Player C Player v D Player'
+        with patch.object(pdc_order.competitions,'advance',return_value=rounds):
+            rows=pdc_order.parse(page,DRAW)
+            self.assertEqual(len(rows),2)
+            self.assertTrue(all(r['session_start']=='2027-01-02T19:30:00+00:00' for r in rows))
+            self.assertEqual(pdc_order.parse(page.replace('C Player v D Player',''),DRAW),[])
+            self.assertEqual(pdc_order.parse(page.replace('Semi-Finals','Semi-Finals x3'),DRAW),[])
+
+    def test_other_tournament_pair_cannot_prevent_worlds_advancement(self):
+        rows=[{'category':'darts','competition':'Premier League Darts','name':'Alan Soutar vs Cam Crabtree','start':'2027-01-01T19:00:00+00:00'}]
+        knockout_fixtures.reconcile(rows,DRAW,NOW)
+        worlds=[e for e in rows if e.get('competition')=='PDC World Championship' and e['name']=='Alan Soutar vs Cam Crabtree']
+        self.assertEqual(len(worlds),1)
+        self.assertTrue(worlds[0]['time_tbc'])

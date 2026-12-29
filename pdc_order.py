@@ -24,11 +24,14 @@ VENUE="https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-cha
 PDC_ARTICLES={
     "2026-12-29":"https://www.pdc.tv/news/2026/december/29/2026-27-paddy-power-world-darts-championship---day-16-latest/",
 }
-PARSER_VERSION=4
+# Separate public match-centre schedule, discovered directly in the public
+# official index. Only try if the main official tab is unparsed, not denied.
+MATCH_CENTRE="https://matchcentre.pdc.tv/tournaments/paddy-power-world-darts-championship"
+PARSER_VERSION=5
 ROUND_LABELS={"round three":3,"round four":4,"quarter finals":5,"semi finals":6,"final":7}
 
 def official_source(url):
-    return url==knockout.PDC or url in PDC_ARTICLES.values()
+    return url in (knockout.PDC,MATCH_CENTRE) or url in PDC_ARTICLES.values()
 
 def rounds_for(day):
     if day.month==12:
@@ -128,6 +131,23 @@ def parse(text,draw):
         except ValueError:continue
         if not dt.date(2026,12,27)<=day<=dt.date(2027,1,3):continue
         section=flat[date.end():dates[k+1].start() if k+1<len(dates) else len(flat)]
+        # Late rounds have a single session time on the date heading itself,
+        # e.g. Saturday January 2 (1930 GMT), rather than "Evening Session".
+        if day.month==1 and day.day in (2,3):
+            special=re.match(r"\s*\(\s*(\d{1,2}):?(\d{2})\s*GMT\s*\)\s*(Semi[- ]Finals|Final)\b",section,re.I)
+            if special:
+                label=special[3].lower().replace("-"," ")
+                expected_label="semi finals" if day.day==2 else "final"
+                if label==expected_label:
+                    count=2 if day.day==2 else 1
+                    # The count follows the published knockout format; both
+                    # exact bracket pairings must still be explicitly named.
+                    tail=section[special.end():]
+                    published_count=re.match(r"^\s*[x×]\s*(\d)\b",tail,re.I)
+                    if published_count:
+                        if int(published_count[1])!=count:continue
+                        tail=tail[published_count.end():]
+                    section=f"Evening Session ({special[1]}:{special[2]} GMT) {special[3]} x{count} "+tail
         sessions=list(re.finditer(session_pattern,section,re.I))
         for n,sm in enumerate(sessions):
             h,m=int(sm[2]),int(sm[3])
@@ -222,12 +242,21 @@ def fetch_order(draw,now,force=False):
     if article and len(today_sessions)<2 and not attempts["pdc"].get("blocked"):
         previous=prior.get("pdc_article",{})
         article_last=timestamp(previous.get("checked_at"))
-        if not article_last or now-article_last>=dt.timedelta(hours=1):
+        if not article_last or now-article_last>=dt.timedelta(hours=6 if previous.get("status")=="empty-or-unparsed" else 1):
             extra,attempts["pdc_article"]=attempt_order(article,draw,now,previous,parse_html)
             extra=[{**r,"source":article} for r in extra if r["session_start"][:10]==day]
             official=merge_session_rows(official,extra)
         else:attempts["pdc_article"]=previous
     elif article and "pdc_article" in prior:attempts["pdc_article"]=prior["pdc_article"]
+    today_sessions={r["session_start"] for r in official if r["session_start"][:10]==day}
+    previous_centre=prior.get("match_centre",{})
+    centre_last=timestamp(previous_centre.get("checked_at"))
+    if (len(today_sessions)<2 and not attempts["pdc"].get("blocked")
+            and not attempts.get("pdc_article",{}).get("blocked")
+            and (not centre_last or now-centre_last>=dt.timedelta(hours=6 if previous_centre.get("status")=="empty-or-unparsed" else 1))):
+        extra,attempts["match_centre"]=attempt_order(MATCH_CENTRE,draw,now,previous_centre,parse_html)
+        official=merge_session_rows(official,[{**r,"source":MATCH_CENTRE} for r in extra])
+    elif previous_centre:attempts["match_centre"]=previous_centre
     venue=[]
     venue_last=timestamp(state.get("venue_last_attempt"))
     if not venue_last or now-venue_last>=dt.timedelta(hours=1):
