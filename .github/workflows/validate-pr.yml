@@ -23,6 +23,7 @@ jobs:
         run: |
           python -m json.tool data/expected-fixtures.json >/dev/null
           python -m json.tool data/verified-fixtures.json >/dev/null
+          python -m json.tool data/pdc-verified-order.json >/dev/null
           python -m json.tool data/snooker-verified-fixtures.json >/dev/null
           python -m json.tool data/snooker-quarterfinal-slots.json >/dev/null
           python -m json.tool data/gaa-verified-fixtures.json >/dev/null

@@ -3,6 +3,7 @@ The official page may be client-rendered; an unsuccessful parse is not an empty 
 """
 import datetime as dt
 import email.utils
+import hashlib
 import json
 import re
 import urllib.request
@@ -28,7 +29,8 @@ PDC_ARTICLES={
 # official index. Only try if the main official tab is unparsed, not denied.
 MATCH_CENTRE="https://matchcentre.pdc.tv/tournaments/paddy-power-world-darts-championship"
 PDC_NEWS="https://www.pdc.tv/news/"
-PARSER_VERSION=6
+CURATED=ROOT/"data/pdc-verified-order.json"
+PARSER_VERSION=7
 ROUND_LABELS={"round three":3,"round four":4,"quarter finals":5,"semi finals":6,"final":7}
 
 def official_source(url):
@@ -254,11 +256,73 @@ def merge_session_rows(primary,other):
     blocked={r["session_start"] for r in other if r["session_start"] in sessions or competitions.pair_key(r["players"]) in pairs}
     return primary+[r for r in other if r["session_start"] not in blocked]
 
+def curated_source(url,day):
+    if url==knockout.PDC:return True
+    parsed=urlsplit(str(url or ""))
+    if parsed.scheme!="https" or parsed.netloc!="www.pdc.tv" or parsed.query or parsed.fragment:return False
+    match=re.fullmatch(r"/news/(2026|2027)/(december|january)/(\d{1,2})/[a-zA-Z0-9-]+/?",parsed.path)
+    if not match:return False
+    try:published=dt.date(int(match[1]),MONTH[match[2].title()],int(match[3]))
+    except ValueError:return False
+    return dt.timedelta(0)<=day-published<=dt.timedelta(days=2)
+
+def read_curated(draw,now):
+    """Independently verified official facts, explicitly not a live parser result.
+
+    Accept all and only the bracket-validated names in a complete official
+    session. A reviewer/monitor supplies sources, not arbitrary kickoff times.
+    """
+    try:raw=CURATED.read_bytes()
+    except OSError:return [],None
+    digest=hashlib.sha256(raw).hexdigest()
+    try:
+        document=json.loads(raw)
+        if document.get("season")!=draw.get("season") or draw.get("season")!="2026/27":return [],digest
+        sessions=document["sessions"]
+        if not isinstance(sessions,list):return [],digest
+    except (ValueError,TypeError,KeyError,AttributeError):return [],digest
+    names={}
+    for rnd,matches in enumerate(competitions.advance(draw,draw["results"]),1):
+        for slot,(players,_) in enumerate(matches,1):
+            if all(players):names[competitions.pair_key(players)]=(rnd,slot,players)
+    out=[];seen=set();pairs=set()
+    for session in sessions:
+        try:
+            when=timestamp(session["session_start"]);checked=timestamp(session["checked_at"]);url=session["source"]
+            if not when or not checked or checked>now or when.utcoffset()!=dt.timedelta(0) or when.second or when.microsecond:return [],digest
+            day=when.date();hour=when.strftime("%H:%M")
+            if not dt.date(2026,12,27)<=day<=dt.date(2027,1,3):return [],digest
+            if not curated_source(url,day):return [],digest
+            if day.month==12:
+                if hour not in ("12:30","19:00"):return [],digest
+                rounds=[3,3,3] if day.day<29 or (day.day==29 and hour=="12:30") else [3,4,4] if day.day==29 else [4,4,4]
+            elif day.day==1 and hour in ("12:30","19:00"):rounds=[5,5]
+            elif day.day==2 and hour=="19:30":rounds=[6,6]
+            elif day.day==3 and hour=="20:00":rounds=[7]
+            else:return [],digest
+            matches=session["matches"]
+            if when in seen or not isinstance(matches,list) or [m["round"] for m in matches]!=rounds:return [],digest
+            seen.add(when)
+            for index,m in enumerate(matches,1):
+                players=m["players"]
+                if not isinstance(players,list) or len(players)!=2 or not all(isinstance(p,str) for p in players):return [],digest
+                key=competitions.pair_key(players)
+                if key in pairs or key not in names or names[key][0]!=m["round"]:return [],digest
+                pairs.add(key);rnd,slot,players=names[key]
+                start=when+dt.timedelta(minutes=15+90*(index-1))
+                if rnd==7:start=when
+                out.append({"players":players,"round":rnd,"slot":slot,"session_start":when.isoformat(),
+                            "match_order":index,"session_match_count":len(matches),"start":start.isoformat(),
+                            "source":url,"verification_mode":"curated-official","checked_at":checked.isoformat()})
+        except (ValueError,KeyError,TypeError,AttributeError):return [],digest
+    return out,digest
+
 def fetch_order(draw,now,force=False):
     state=json.loads(STATE.read_text()) if STATE.exists() else {}
     if draw.get("season")!="2026/27":return {"status":"unsupported-season","rows":[]}
+    curated,digest=read_curated(draw,now)
     last=timestamp(state.get("last_attempt"))
-    if state.get("parser_version")==PARSER_VERSION and last and now-last<dt.timedelta(minutes=15 if force else 60):return state
+    if state.get("parser_version")==PARSER_VERSION and state.get("curated_digest")==digest and last and now-last<dt.timedelta(minutes=15 if force else 60):return state
     attempts={};prior=state.get("attempts",{})
     official,attempts["pdc"]=attempt_order(knockout.PDC,draw,now,prior.get("pdc",{}),parse_html)
     official=[{**r,"source":knockout.PDC} for r in official]
@@ -312,17 +376,18 @@ def fetch_order(draw,now,force=False):
     # Preserve last-known complete official sessions against later partial
     # venue data; a newly verified official session replaces its previous rows.
     cached=state.get("rows",[])
-    known_official=[r for r in cached if official_source(r.get("source",knockout.PDC))]
+    known_official=[r for r in cached if official_source(r.get("source",knockout.PDC)) and r.get("verification_mode")!="curated-official"]
     official_all=merge_session_rows(official,known_official)
-    fresh=merge_session_rows(official_all,venue)
+    retained_curated=[r for r in cached if r.get("verification_mode")=="curated-official"] if not curated else []
+    fresh=merge_session_rows(merge_session_rows(official_all,curated or retained_curated),venue)
     cached_venue=[r for r in cached if r.get("source")==VENUE]
     combined=merge_session_rows(fresh,cached_venue)
-    if official or venue:
-        state.update(rows=combined,status="ok" if official else "partial-venue",last_success=now.isoformat())
+    if official or venue or curated:
+        state.update(rows=combined,status="ok" if official else "verified-curated" if curated else "partial-venue",last_success=now.isoformat())
         state.pop("message",None)
-        state["last_successful_sources"]=[name for name,rows_ in (("pdc",official),("venue",venue)) if rows_]
+        state["last_successful_sources"]=[name for name,rows_ in (("pdc",official),("curated-official",curated),("venue",venue)) if rows_]
     else:state.update(status="degraded",message="Neither page returned a newly verified complete named session; retaining last-known order")
-    state["attempts"]=attempts;state["parser_version"]=PARSER_VERSION;state["last_attempt"]=now.isoformat()
+    state["curated_digest"]=digest;state["curated_rows"]=len(curated);state["curated_current_day_rows"]=sum(r["session_start"][:10]==day for r in curated);state["attempts"]=attempts;state["parser_version"]=PARSER_VERSION;state["last_attempt"]=now.isoformat()
     STATE.write_text(json.dumps(state,indent=2)+"\n")
     return state
 
@@ -341,14 +406,14 @@ def apply(events,draw,state,now):
         # can both be updated, but never touch an unrelated tournament/season.
         if not e.get("bracket_generated") and not e.get("estimated_start"):continue
         if not str(e.get("start","")).startswith(("2026-12-","2027-01-")):continue
-        if not official_source(row.get("source",knockout.PDC)) and not e.get("bracket_generated"):continue
+        if not (official_source(row.get("source",knockout.PDC)) or row.get("verification_mode")=="curated-official") and not e.get("bracket_generated"):continue
         fields={k:row[k] for k in ("start","session_start","match_order","session_match_count")}
         fields.update(start_time=row["start"],time_tbc=False,estimated_start=True,verification="estimated",
                       detail=f'{e["detail"].split(" · ")[0]} · Match {row["match_order"]} of {row["session_match_count"]} · Estimated start',
                       start_source=row.get("source",knockout.PDC))
         if any(e.get(k)!=v for k,v in fields.items()):
             e.update(fields);e.pop("data_warning",None)
-            evidence={"provider":"pdc-official" if official_source(row.get("source",knockout.PDC)) else "alexandra-palace-venue","url":fields["start_source"],"field":"session_order"}
+            evidence={"provider":"pdc-official-curated" if row.get("verification_mode")=="curated-official" else "pdc-official" if official_source(row.get("source",knockout.PDC)) else "alexandra-palace-venue","url":fields["start_source"],"field":"session_order"}
             if evidence not in e.setdefault("sources",[]):e["sources"].append(evidence)
             changed+=1
     return changed
