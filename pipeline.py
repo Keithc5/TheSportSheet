@@ -19,13 +19,43 @@ def due(value,now,minutes):
     t=merge.timestamp(value);return not t or now-t>=dt.timedelta(minutes=minutes)
 def final_ids(events):
     return {e["id"]:e["category"] for e in events if e.get("completed") and e.get("result")}
+def fixture_evidence(rows,categories,report,audit,now):
+    """Report observed evidence, never present the existence of a reference as a passed check."""
+    categories=set(categories)
+    groups=[g for g in report.get("inventory",{}).get("independent_expected_groups",[])
+            if g.get("category") in categories and g.get("expected",0)>0]
+    def group_pass(g):
+        return (g.get("expected")==g.get("matched") and
+                g.get("expected")==g.get("exact_start_times",0)+g.get("matched_estimated_slots",0)
+                and not (g.get("missing") or g.get("time_mismatches") or g.get("ambiguous")))
+    # Full inventory reports are dated comparisons, not live coverage for all dates.
+    passed=[g for g in groups if group_pass(g)]
+    active={(e["category"],str(merge.kickoff(e).astimezone(fetch.TZ).date())) for e in rows
+            if merge.kickoff(e) and not e.get("time_tbc")}
+    live={}
+    for record in audit.get("checks",{}).values():
+        stamp=merge.timestamp(record.get("checked_at") or audit.get("checked_at"))
+        if not stamp or now-stamp>dt.timedelta(hours=24):continue
+        for c in record.get("coverage",[]):
+            key=(c.get("category"),c.get("date"))
+            if key[0] not in categories or not c.get("source_rows"):continue
+            if key not in live or stamp>live[key][0]:live[key]=(stamp,c)
+    valid={k for k,(_,c) in live.items() if c.get("status")=="checked-window"}
+    partial={k for k,(_,c) in live.items() if c.get("status")!="checked-window"}
+    return {"dated_groups_passed":len(passed),"dated_groups_checked":len(groups),
+            "live_scopes_passed":len(valid & active),"live_scopes_partial":len(partial & active),
+            "fixture_scopes":len(active),"fixture_scopes_unobserved":len(active-set(live)),
+            "independently_checked_categories":len({g["category"] for g in passed}|{k[0] for k in valid}),
+            "pending_kickoffs":sum(bool(e.get("time_tbc")) for e in rows),
+            "last_live_check":max((t.isoformat() for t,_ in live.values()),default=None),
+            "dated_failures":[g["group"] for g in groups if not group_pass(g)]}
+
 def health(feed,state,now):
     report=read(DATA/"source-health.json");scores=read(ROOT/"sources/score-refresh-state.json")
     order=read(ROOT/"sources/pdc-order-state.json")
     draw=read(ROOT/"sources/darts-refresh-state.json")
     sports={}
-    expected=read(DATA/"expected-fixtures.json").get("groups",[])
-    checked={g["category"] for g in expected if g["window_start"]<=str(now.astimezone(fetch.TZ).date())<=g["window_end"]}
+    audit=read(DATA/"independent-audit.json")
     labels=("Football","NFL","Rugby","Darts","GAA","Golf","Formula 1","Snooker")
     for label in labels:
         rows=[e for e in feed["events"] if e.get("sport")==label]
@@ -34,16 +64,20 @@ def health(feed,state,now):
                  now-merge.kickoff(e)>=dt.timedelta(hours=6)]
         overdue.extend(e["name"] for e in rows if e.get("bracket_generated") and not e.get("completed") and e.get("time_tbc") and merge.timestamp(e.get("earliest_session_start")) and now-merge.timestamp(e["earliest_session_start"])>=dt.timedelta(hours=6))
         groups=[v for k,v in scores.get("groups",{}).items() if k.split("/")[0] in categories]
-        failures=[k for k in categories if report.get("failed_sources",{}).get(k)]
-        checked_count=len(set(categories)&checked)
+        enabled=set(categories)|{k for k,v in fetch.LEAGUES.items() if v[2]==label}
+        failures=[k for k in sorted(enabled) if report.get("failed_sources",{}).get(k)]
+        evidence=fixture_evidence(rows,enabled,report,audit,now)
+        checked_count=evidence["independently_checked_categories"]
+        # Even all observed active windows cannot prove no omitted category/date fixtures.
+        status=("degraded" if overdue or failures or evidence["dated_failures"] else
+                "partial-validation" if checked_count or evidence["live_scopes_partial"] else "coverage-unverified")
         sports[label]={"fixtures":len(rows),"finals":sum(bool(e.get("completed") and e.get("result")) for e in rows),
            "unresolved":overdue,"tv_unconfirmed":sum(not e.get("channel") for e in rows),
            "categories":categories,"independently_checked_categories":checked_count,
            "last_score_check":max((g.get("last_success") or "" for g in groups),default="") or (draw.get("last_success") if label=="Darts" else None),
-           "failed_sources":failures,"status":"degraded" if overdue or failures else
-               "coverage-unverified" if not categories or checked_count<len(categories) or label in ("GAA","Golf","Formula 1","Snooker") else "checked-window",
+           "failed_sources":failures,"status":status,"fixture_audit":evidence,
            "result_collection":"official public fallback; coverage unverified" if label=="GAA" else "automatic classification source; race-window coverage unverified" if label=="Formula 1" else "manual/verified only" if label in ("Golf","Snooker") else "automatic primary; coverage varies"}
-    return {"independent_audit":read(DATA/"independent-audit.json"),"updated":now.isoformat(),"fixture_snapshot":feed.get("updated"),"last_full_check":state.get("full"),"last_full_attempt":state.get("full_attempt"),
+    return {"independent_audit":audit,"updated":now.isoformat(),"fixture_snapshot":feed.get("updated"),"last_full_check":state.get("full"),"last_full_attempt":state.get("full_attempt"),
        "last_incremental_check":state.get("incremental"),"sports":sports,"pdc_order_status":order.get("status","not checked"),
        "darts_result_status":draw.get("status","not checked"),"rugby_fallback":scores.get("rugby_fallback",{}),
        "fixture_requests_failed":report.get("failed_requests"),"fixture_validation":report.get("inventory",{}).get("validation_status","unknown"),
@@ -90,9 +124,9 @@ def main():
         if due(state.get("f1"),now,60 if f1_active else 1440):
             n,record=f1_results.run(current["events"],now);changed+=n
             state["f1"]=now.isoformat()
-            audit["checks"]["f1"]=record
+            audit["checks"]["f1"]={**record,"checked_at":now.isoformat(),"retained":False}
         elif "f1" in previous.get("checks",{}):
-            audit["checks"]["f1"]=previous["checks"]["f1"]
+            audit["checks"]["f1"]={**previous["checks"]["f1"],"checked_at":previous["checks"]["f1"].get("checked_at") or state.get("f1"),"retained":True}
         write(DATA/"independent-audit.json",audit)
         state["secondary"]=now.isoformat()
         changed+=gaa_schedule.reconcile(current["events"],now,fetch.collection_days(now.astimezone(fetch.TZ).date()))

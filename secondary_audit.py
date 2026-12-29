@@ -353,4 +353,6 @@ def run(events,now,fetcher=download,previous=None):
         n,record=gaa_audit(events,fetcher(GAA),now);changed+=n
     except Exception as exc:record={"status":"error","source":GAA,"message":str(exc)[:180]}
     report["gaa"]=record
+    for key,record in report.items():
+        if not key.startswith("football/"):record.update(checked_at=now.isoformat(),retained=False)
     return changed,{"checked_at":now.isoformat(),"checks":report,"football_window":{"dates":sorted(window),"fresh_checks":[str(d) for d in dates],"previously_checked_dates":sorted(k.split("/",1)[1] for k,v in report.items() if k.startswith("football/") and v.get("retained"))}}
