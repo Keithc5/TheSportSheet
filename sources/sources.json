@@ -1023,6 +1023,23 @@
       "last_checked": "2026-12-30",
       "notes": "Public indexed fixture page inspected for dated URC, Premiership and Top 14 fixtures. Use existing robots-aware bounded public download; deny access where disallowed. Independent audit only, no automatic insertion of unmatched fixtures or scores; no guarantee of whole-window completeness. Actual collector parser runtime and permission still to be verified.",
       "code": "secondary_audit.py"
+    },
+    {
+      "id": "gaa-public-results-index",
+      "name": "GAA official public fixtures & results index",
+      "url": "https://www.gaa.ie/fixtures-results/index",
+      "type": "official-website",
+      "sports": [
+        "GAA"
+      ],
+      "data": [
+        "final_scores"
+      ],
+      "status": "candidate",
+      "automation": "implemented-runtime-unverified",
+      "last_checked": "2026-12-30",
+      "notes": "Public indexed December results display dated competition, named teams and goals–points. Use only after primary successful but unparsed/empty result page and an overdue unresolved fixture; no retry after access denial. Exact team aliases and reverse score orientation only; real upcoming finals must still be validated.",
+      "code": "secondary_audit.py"
     }
   ]
 }
