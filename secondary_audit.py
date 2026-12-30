@@ -59,6 +59,7 @@ class Visible(Text):
     def handle_starttag(self,tag,attrs):
         super().handle_starttag(tag,attrs)
         if tag in ("h2","h3","h4"):self.parts.append("\n@heading\n")
+        if tag=="h5":self.parts.append("\n@subheading\n")
         if not self.skip:
             label=dict(attrs).get("aria-label","")
             if "Kick-off at" in label or "Full time" in label:self.parts.extend(["\n",label,"\n"])
@@ -123,7 +124,7 @@ def nfl(text,now):
         if match[2] is not None:row.update(result=f"{match[2]} – {match[3]}",overtime=bool(match[5]))
         out.append(row)
     return dedup(out)
-def reconcile(events,rows,url,now,requested_dates=()):
+def reconcile(events,rows,url,now,requested_dates=(),requested_categories=None):
     """Match only unique competition/date/team pairs; never invent a kickoff."""
     index=defaultdict(list)
     for e in events:
@@ -169,7 +170,8 @@ def reconcile(events,rows,url,now,requested_dates=()):
     result["unmatched_sheet"]=sum(len(v) for key,v in index.items() if key[:2] in covered and key not in source_index)
     # Compute denominator by competition/date. An absent category in a parsed
     # page is unobserved, not a zero-event confirmation.
-    scopes=covered|{key[:2] for key in index if key[0] in LEAGUES.values() and key[1] in requested_dates}
+    scoped_categories=set(LEAGUES.values() if requested_categories is None else requested_categories)
+    scopes=covered|{key[:2] for key in index if key[0] in scoped_categories and key[1] in requested_dates}
     coverage=[]
     for category,date in sorted(scopes):
         a={k:v for k,v in source_index.items() if k[:2]==(category,date)}
@@ -287,6 +289,67 @@ def tv_audit(events,now,fetcher):
         changed+=1
     return changed,{"status":"partial" if conflicts else "ok" if matched else "empty-or-unparsed","source":IRISH_TV,"secondary_source":SKY_TV,"matched":matched,"updated_channels":changed,"conflicts":conflicts,"irish_rows":len(irish),"broadcaster_rows":len(sky)}
 
+
+RUGBY_FIXTURES="https://www.skysports.com/rugby-union/fixtures"
+RUGBY_FIXTURE_LEAGUES={
+    "Gallagher Prem":"rugby-premiership",
+    "United Rugby Championship":"rugby-urc",
+    "Top 14":"rugby-top14",
+    "Investec Champions Cup":"rugby-champions",
+}
+def rugby_fixtures(text,now):
+    """Parse independently listed future matches only, never 0-0 as a final."""
+    month_pat=r"January|February|March|April|May|June|July|August|September|October|November|December"
+    day=None;year=None;category=None;rows=[]
+    today=now.astimezone(merge.TZ).date()
+    horizon=set(fetch.collection_days(today))
+    entries=lines(text)
+    for i,line in enumerate(entries):
+        if line in ("@heading","@subheading"):
+            category=None;continue
+        month=re.fullmatch(rf"({month_pat})\s+(20\d\d)",line,re.I)
+        if month:
+            year=int(month[2]);day=None;category=None;continue
+        d=re.fullmatch(rf"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(\d{{1,2}})(?:st|nd|rd|th)?\s+({month_pat})(?:\s+(20\d\d))?",line,re.I)
+        if d:
+            category=None
+            try:day=dt.date(int(d[3] or year),dt.datetime.strptime(d[2],"%B").month,int(d[1]))
+            except (TypeError,ValueError):day=None
+            continue
+        if line in RUGBY_FIXTURE_LEAGUES:
+            category=RUGBY_FIXTURE_LEAGUES[line];continue
+        if line in ("Rugby Champ","Allianz Premier 15s","European Rugby Challenge Cup","Six Nations","Women's Six Nations","International Match","Women's Internationals","Premiership Rugby Cup","The Rugby Championship","Rugby World Cup","Women's World Cup","Currie Cup","Bunnings NPC","Super Rugby","British and Irish Lions"):
+            category=None;continue
+        if not category or not day or day<today or day not in horizon:continue
+        fixture=re.fullmatch(r"(.+?)\s+0\s+0\s+(\d{2}:\d{2})\s+(.+)",line)
+        if not fixture and re.fullmatch(r"[^\d@]+(?:\s+\d+)?",line):
+            # Nested score cells can split the five visible fields across lines.
+            for size in range(2,6):
+                block=entries[i:i+size]
+                if len(block)!=size or any(x.startswith("@") for x in block):break
+                fixture=re.fullmatch(r"(.+?)\s+0\s+0\s+(\d{2}:\d{2})\s+(.+)"," ".join(block))
+                if fixture:break
+        if not fixture:continue
+        a,clock_text,b=fixture.groups()
+        if any(not re.search(r"[A-Za-z]",team) or "@" in team or merge.STOP.search(team) or re.search(r"\bFT\b",team) for team in (a,b)):continue
+        try:when=dt.datetime.combine(day,dt.time.fromisoformat(clock_text),merge.TZ)
+        except ValueError:continue
+        if when<=now:continue
+        rows.append({"category":category,"name":a+" vs "+b,"date":str(day),"start":when.isoformat()})
+    return dedup(rows)
+
+def rugby_fixture_audit(events,text,now):
+    rows=rugby_fixtures(text,now)
+    dates=sorted({r["date"] for r in rows})
+    future=[e for e in events if e.get("category") in RUGBY_FIXTURE_LEAGUES.values()
+            and merge.kickoff(e) and merge.kickoff(e)>now and not e.get("completed")
+            and not merge.STOP.search(str(e.get("match_status","")))]
+    report=reconcile(future,rows,RUGBY_FIXTURES,now,requested_dates=dates,
+                     requested_categories=RUGBY_FIXTURE_LEAGUES.values())
+    report.update(source=RUGBY_FIXTURES,source_rows=len(rows),observed_dates=dates,
+                  status="empty-or-unparsed" if not rows else "partial" if report["conflicts"] or report["missing_from_sheet"] or report["unmatched_sheet"] or any(g["status"]!="checked-window" for g in report["coverage"]) else "ok")
+    return report
+
 def rugby_audit(events,text,now):
     """Report *unique* comparisons, not parsed rows that can match duplicates."""
     targets=[e for e in events if e.get("category","").startswith("rugby") and merge.kickoff(e)
@@ -365,6 +428,9 @@ def run(events,now,fetcher=download,previous=None):
         n,record=rugby_audit(events,fetcher(rugby_fallback.URL),now);changed+=n
     except Exception as exc:record={"status":"error","source":rugby_fallback.URL,"message":str(exc)[:180]}
     report["rugby"]=record
+    try:record=rugby_fixture_audit(events,fetcher(RUGBY_FIXTURES),now)
+    except Exception as exc:record={"status":"error","source":RUGBY_FIXTURES,"message":str(exc)[:180]}
+    report["rugby_fixtures"]=record
     try:
         n,record=tv_audit(events,now,fetcher);changed+=n
     except Exception as exc:record={"status":"error","source":IRISH_TV,"message":str(exc)[:180]}
