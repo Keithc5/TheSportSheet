@@ -282,6 +282,60 @@ def irish_tv(text,now):
                 if name not in current["channels"]:current["channels"].append(name)
     if current:out.append(current)
     return [r for r in out if r["channels"]]
+
+FOTMOB_IE="https://www.fotmob.com/en-GB/tv-guide/ie"
+# Keep numbered linear Sky Sports+ distinct from the app-only stream.
+def channel_set(value):
+    return {re.sub(r"\s+"," ",part.strip()).casefold() for part in (value or "").split("/") if part.strip()}
+
+def fotmob_today(text,now):
+    flat=" ".join(text.split())
+    today=now.astimezone(merge.TZ).date()
+    if "Football TV Schedules in Ireland" not in flat:return []
+    label=today.strftime("%A, %B ")+str(today.day)+", "+str(today.year)
+    header=re.search(r"There (?:are|is) \d+ football match(?:es)? on TV in Ireland on "+re.escape(label)+r":",flat,re.I)
+    if not header:return []
+    body=flat[header.end():].split("Leagues on TV this week",1)[0].split("Available channels",1)[0]
+    allowed={c.casefold():c for c in ("Sky Sports Main Event","Sky Sports Premier League","Sky Sports Football","Sky Sports Cricket","Sky Sports Golf","Sky Sports Tennis","Sky Sports Mix","Sky Sports Action","Sky Sports+ HD","Sky Sports+ app")}
+    allowed.update({"sky sports+ hd":"Sky Sports+","sky sports+ app":"Sky Sports+ (stream)"})
+    rows=[]
+    for m in re.finditer(r"(?:^|(?<=\.))\s*([^.!?]{1,100}?)\s+vs\s+([^.!?]{1,100}?)\s+will be shown live on\s+(.+?),\s+with kick-off at\s+(\d{2}:\d{2})\s*\.",body,re.I):
+        channels=list(dict.fromkeys(allowed[c.strip().casefold()] for c in m[3].split(",") if c.strip().casefold() in allowed))
+        if not channels:continue
+        rows.append(dict(name=m[1].strip()+" vs "+m[2].strip(),time=m[4],date=str(today),channels=channels))
+    return list({(r["name"],r["date"],r["time"],tuple(sorted(r["channels"]))):r for r in rows}.values())
+
+def regional_tv_audit(events,text,now):
+    """Regional evidence audit only. Do not copy UK or unclear listings into the Irish sheet."""
+    rows=fotmob_today(text,now)
+    matched=0;confirmed=0;conflicts=[];unmatched=[];extra=[];verified=[]
+    for row in rows:
+        if sum((r["name"].casefold(),r["date"],r["time"])==(row["name"].casefold(),row["date"],row["time"]) for r in rows)!=1:
+            conflicts.append(dict(name=row["name"],reason="ambiguous Irish channel listings"));continue
+        possible=[]
+        for e in events:
+            when=merge.kickoff(e)
+            if not when or when<=now or e.get("sport")!="Football":continue
+            local=when.astimezone(merge.TZ)
+            if (str(local.date()),local.strftime("%H:%M"))!=(row["date"],row["time"]):continue
+            category=e.get("category")
+            # Full fixture identity/time must be unique across enabled competition rows.
+            if pair({**row,"category":category})==pair(e):possible.append(e)
+        if len(possible)!=1:
+            unmatched.append(dict(name=row["name"],reason="unmatched or ambiguous Irish listing"));continue
+        e=possible[0];matched+=1
+        existing=channel_set(e.get("channel"));regional=channel_set(" / ".join(row["channels"]))
+        if existing and existing<=regional:
+            confirmed+=1
+            verified.append(dict(name=e["name"],category=e["category"],channels=e["channel"]))
+        elif existing:
+            conflicts.append(dict(name=e["name"],category=e["category"],confirmed=e["channel"],candidate=" / ".join(row["channels"]),reason="Irish guide does not corroborate all displayed channels"))
+        if regional-existing:
+            extra.append(dict(name=e["name"],category=e["category"],channels=[c for c in row["channels"] if c.casefold() not in existing]))
+    return dict(status="empty-or-unparsed" if not rows else "partial" if conflicts or unmatched or extra else "ok",
+                source=FOTMOB_IE,source_rows=len(rows),matched=matched,confirmed_existing=confirmed,verified=verified,
+                conflicts=conflicts,unmatched=unmatched,additional_unconfirmed=extra,updated_channels=0)
+
 def tv_audit(events,now,fetcher):
     irish=irish_tv(fetcher(IRISH_TV),now)
     sky=fetch._sky_guide_entries(fetcher(SKY_TV),today=now.astimezone(merge.TZ).date())
@@ -299,7 +353,7 @@ def tv_audit(events,now,fetcher):
         # The Irish source corroborates streaming; require the primary listed channel from both.
         if "Sky Sports+" in match["channels"] and "Sky Sports+" not in common:common.append("Sky Sports+ (stream)")
         channel=" / ".join(common)
-        if e.get("channel")==channel:continue
+        if channel_set(e.get("channel"))==channel_set(channel):continue
         if e.get("tv_verification")=="cross-checked-dated-irish-listing":
             conflicts.append({"name":e["name"],"reason":"Dated cross-checked Irish listing retained; recurring guide disagrees","confirmed":e.get("channel"),"candidate":channel})
             continue
@@ -507,6 +561,8 @@ def run(events,now,fetcher=download,previous=None):
         n,record=tv_audit(events,now,fetcher);changed+=n
     except Exception as exc:record={"status":"error","source":IRISH_TV,"message":str(exc)[:180]}
     report["irish_tv"]=record
+    try:report["irish_tv_regional"]=regional_tv_audit(events,fetcher(FOTMOB_IE),now)
+    except Exception as exc:report["irish_tv_regional"]={"status":"error","source":FOTMOB_IE,"message":str(exc)[:180]}
     try:
         n,record=gaa_audit(events,fetcher(GAA),now);changed+=n
         # The public index is independently discoverable; do not retry an access denial.
