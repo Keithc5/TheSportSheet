@@ -1,6 +1,6 @@
 {
   "independent_audit": {
-    "checked_at": "2026-12-30T10:00:03.636561+00:00",
+    "checked_at": "2026-12-30T10:35:57.425716+00:00",
     "checks": {
       "football/2026-12-28": {
         "matched": 3,
@@ -114,9 +114,9 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-29",
         "source_rows": 17,
-        "checked_at": "2026-12-30T10:00:03.636561+00:00",
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
         "retained": false,
-        "parser_version": 3
+        "parser_version": 4
       },
       "football/2026-12-30": {
         "matched": 8,
@@ -172,9 +172,9 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
         "source_rows": 8,
-        "checked_at": "2026-12-30T10:00:03.636561+00:00",
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
         "retained": false,
-        "parser_version": 3
+        "parser_version": 4
       },
       "football/2026-12-31": {
         "matched": 0,
@@ -188,9 +188,9 @@
         "status": "empty-or-unparsed",
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-31",
         "source_rows": 0,
-        "checked_at": "2026-12-30T10:00:03.636561+00:00",
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
         "retained": false,
-        "parser_version": 3
+        "parser_version": 4
       },
       "football/2026-12-27": {
         "matched": 8,
@@ -402,9 +402,9 @@
         "status": "ok",
         "source": "https://www.skysports.com/football-scores-fixtures/2027-01-01",
         "source_rows": 13,
-        "checked_at": "2026-12-30T10:00:03.636561+00:00",
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
         "retained": false,
-        "parser_version": 3
+        "parser_version": 4
       },
       "football/2027-01-02": {
         "matched": 22,
@@ -1060,50 +1060,23 @@
         "status": "partial",
         "source": "https://www.skysports.com/football-scores-fixtures/2027-01-08",
         "source_rows": 2,
-        "checked_at": "2026-12-30T01:43:38.127044+00:00",
-        "retained": true,
-        "parser_version": 3
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
+        "retained": false,
+        "parser_version": 4
       },
       "football/2027-01-09": {
-        "matched": 7,
-        "missing_from_sheet": [
-          {
-            "category": "soccer-wsl",
-            "date": "2027-01-09",
-            "name": "London City Lionesses vs West Ham United Women"
-          },
-          {
-            "category": "soccer-ger.1",
-            "date": "2027-01-09",
-            "name": "Cologne vs SC Freiburg"
-          },
-          {
-            "category": "soccer-ger.1",
-            "date": "2027-01-09",
-            "name": "Eintracht Frankfurt vs Schalke"
-          },
-          {
-            "category": "soccer-ger.1",
-            "date": "2027-01-09",
-            "name": "Stuttgart vs FC Augsburg"
-          },
-          {
-            "category": "soccer-ger.1",
-            "date": "2027-01-09",
-            "name": "TSG Hoffenheim vs SV 07 Elversberg"
-          },
-          {
-            "category": "soccer-ger.1",
-            "date": "2027-01-09",
-            "name": "Mönchengladbach vs Bayern Munich"
-          }
-        ],
-        "unmatched_sheet": 6,
+        "matched": 13,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
         "conflicts": [],
         "recovered_finals": 0,
         "categories": {
-          "soccer-ger.1": {
+          "soccer-wsl": {
             "matched": 1,
+            "finals_verified": 0
+          },
+          "soccer-ger.1": {
+            "matched": 6,
             "finals_verified": 0
           },
           "soccer-esp.1": {
@@ -1138,16 +1111,16 @@
             "date": "2027-01-09",
             "source_rows": 6,
             "sheet_rows": 6,
-            "matched_unique": 1,
+            "matched_unique": 6,
             "source_pairs": 6,
             "source_timed": 6,
-            "matched_timed": 1,
-            "exact_start_times": 1,
+            "matched_timed": 6,
+            "exact_start_times": 6,
             "source_finals": 0,
             "source_finals_matched": 0,
             "finals_verified": 0,
-            "recall_pct": 16.7,
-            "status": "partial"
+            "recall_pct": 100.0,
+            "status": "checked-window"
           },
           {
             "category": "soccer-ita.1",
@@ -1186,70 +1159,38 @@
             "date": "2027-01-09",
             "source_rows": 1,
             "sheet_rows": 1,
-            "matched_unique": 0,
+            "matched_unique": 1,
             "source_pairs": 1,
             "source_timed": 1,
-            "matched_timed": 0,
-            "exact_start_times": 0,
+            "matched_timed": 1,
+            "exact_start_times": 1,
             "source_finals": 0,
             "source_finals_matched": 0,
             "finals_verified": 0,
-            "recall_pct": 0.0,
-            "status": "partial"
+            "recall_pct": 100.0,
+            "status": "checked-window"
           }
         ],
         "status": "partial",
         "source": "https://www.skysports.com/football-scores-fixtures/2027-01-09",
         "source_rows": 13,
-        "checked_at": "2026-12-30T08:44:01.302710+00:00",
-        "retained": true,
-        "parser_version": 3
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
+        "retained": false,
+        "parser_version": 4
       },
       "football/2027-01-10": {
-        "matched": 17,
-        "missing_from_sheet": [
-          {
-            "category": "soccer-wsl",
-            "date": "2027-01-10",
-            "name": "Aston Villa Women vs Everton Women"
-          },
-          {
-            "category": "soccer-wsl",
-            "date": "2027-01-10",
-            "name": "Crystal Palace Women vs Manchester United Women"
-          },
-          {
-            "category": "soccer-wsl",
-            "date": "2027-01-10",
-            "name": "Tottenham Hotspur Women vs Liverpool Women"
-          },
-          {
-            "category": "soccer-wsl",
-            "date": "2027-01-10",
-            "name": "Arsenal Women vs Brighton and Hove Albion Women"
-          },
-          {
-            "category": "soccer-wsl",
-            "date": "2027-01-10",
-            "name": "Charlton Athletic Women vs Birmingham City Women"
-          },
-          {
-            "category": "soccer-wsl",
-            "date": "2027-01-10",
-            "name": "Manchester City Women vs Chelsea Women"
-          },
-          {
-            "category": "soccer-ger.1",
-            "date": "2027-01-10",
-            "name": "Hamburg vs Bayer Leverkusen"
-          }
-        ],
-        "unmatched_sheet": 7,
+        "matched": 24,
+        "missing_from_sheet": [],
+        "unmatched_sheet": 0,
         "conflicts": [],
         "recovered_finals": 0,
         "categories": {
+          "soccer-wsl": {
+            "matched": 6,
+            "finals_verified": 0
+          },
           "soccer-ger.1": {
-            "matched": 1,
+            "matched": 2,
             "finals_verified": 0
           },
           "soccer-esp.1": {
@@ -1288,16 +1229,16 @@
             "date": "2027-01-10",
             "source_rows": 2,
             "sheet_rows": 2,
-            "matched_unique": 1,
+            "matched_unique": 2,
             "source_pairs": 2,
             "source_timed": 2,
-            "matched_timed": 1,
-            "exact_start_times": 1,
+            "matched_timed": 2,
+            "exact_start_times": 2,
             "source_finals": 0,
             "source_finals_matched": 0,
             "finals_verified": 0,
-            "recall_pct": 50.0,
-            "status": "partial"
+            "recall_pct": 100.0,
+            "status": "checked-window"
           },
           {
             "category": "soccer-ita.1",
@@ -1352,24 +1293,24 @@
             "date": "2027-01-10",
             "source_rows": 6,
             "sheet_rows": 6,
-            "matched_unique": 0,
+            "matched_unique": 6,
             "source_pairs": 6,
             "source_timed": 6,
-            "matched_timed": 0,
-            "exact_start_times": 0,
+            "matched_timed": 6,
+            "exact_start_times": 6,
             "source_finals": 0,
             "source_finals_matched": 0,
             "finals_verified": 0,
-            "recall_pct": 0.0,
-            "status": "partial"
+            "recall_pct": 100.0,
+            "status": "checked-window"
           }
         ],
         "status": "partial",
         "source": "https://www.skysports.com/football-scores-fixtures/2027-01-10",
         "source_rows": 24,
-        "checked_at": "2026-12-30T08:44:01.302710+00:00",
-        "retained": true,
-        "parser_version": 3
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
+        "retained": false,
+        "parser_version": 4
       },
       "football/2026-12-25": {
         "matched": 0,
@@ -1384,7 +1325,7 @@
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-25",
         "source_rows": 0,
         "checked_at": "2026-12-30T10:00:03.636561+00:00",
-        "retained": false,
+        "retained": true,
         "parser_version": 3
       },
       "football/2026-12-24": {
@@ -1400,7 +1341,7 @@
         "source": "https://www.skysports.com/football-scores-fixtures/2026-12-24",
         "source_rows": 0,
         "checked_at": "2026-12-30T10:00:03.636561+00:00",
-        "retained": false,
+        "retained": true,
         "parser_version": 3
       },
       "football/2026-12-23": {
@@ -1517,7 +1458,7 @@
         "status": "ok",
         "source": "https://www.skysports.com/nfl/fixtures-results",
         "source_rows": 16,
-        "checked_at": "2026-12-30T10:00:03.636561+00:00",
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
         "retained": false
       },
       "rugby": {
@@ -1544,7 +1485,7 @@
           }
         },
         "status": "ok",
-        "checked_at": "2026-12-30T10:00:03.636561+00:00",
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
         "retained": false
       },
       "irish_tv": {
@@ -1587,7 +1528,7 @@
         ],
         "irish_rows": 16,
         "broadcaster_rows": 11,
-        "checked_at": "2026-12-30T10:00:03.636561+00:00",
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
         "retained": false
       },
       "gaa": {
@@ -1597,7 +1538,7 @@
         "targets": 6,
         "date_sections": 3,
         "conflicts": [],
-        "checked_at": "2026-12-30T10:00:03.636561+00:00",
+        "checked_at": "2026-12-30T10:35:57.425716+00:00",
         "retained": false
       },
       "f1": {
@@ -1642,13 +1583,16 @@
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
-        "2026-12-25",
-        "2026-12-24"
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
       ],
       "previously_checked_dates": [
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
@@ -1657,17 +1601,14 @@
         "2027-01-04",
         "2027-01-05",
         "2027-01-06",
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10"
+        "2027-01-07"
       ]
     }
   },
-  "updated": "2026-12-30T10:35:55.719813+00:00",
-  "fixture_snapshot": "2026-12-30T10:00:16.149344+00:00",
-  "last_full_check": "2026-12-30T10:00:03.636561+00:00",
-  "last_full_attempt": "2026-12-30T10:00:03.636561+00:00",
+  "updated": "2026-12-30T10:35:57.425716+00:00",
+  "fixture_snapshot": "2026-12-30T10:36:06.769656+00:00",
+  "last_full_check": "2026-12-30T10:35:57.425716+00:00",
+  "last_full_attempt": "2026-12-30T10:35:57.425716+00:00",
   "last_incremental_check": "2026-12-30T10:00:03.636561+00:00",
   "scheduler": {
     "status": "delayed",
@@ -1698,20 +1639,20 @@
         "soccer-por.1",
         "soccer-wsl"
       ],
-      "independently_checked_categories": 8,
+      "independently_checked_categories": 9,
       "last_score_check": "2026-12-29T23:53:39.895316+00:00",
       "failed_sources": [],
       "status": "partial-validation",
       "fixture_audit": {
         "dated_groups_passed": 1,
         "dated_groups_checked": 1,
-        "live_scopes_passed": 43,
-        "live_scopes_partial": 4,
+        "live_scopes_passed": 47,
+        "live_scopes_partial": 0,
         "fixture_scopes": 50,
         "fixture_scopes_unobserved": 3,
-        "independently_checked_categories": 8,
+        "independently_checked_categories": 9,
         "pending_kickoffs": 0,
-        "last_live_check": "2026-12-30T10:00:03.636561+00:00",
+        "last_live_check": "2026-12-30T10:35:57.425716+00:00",
         "dated_failures": []
       },
       "result_collection": "automatic primary; coverage varies"
@@ -1737,7 +1678,7 @@
         "fixture_scopes_unobserved": 7,
         "independently_checked_categories": 1,
         "pending_kickoffs": 16,
-        "last_live_check": "2026-12-30T10:00:03.636561+00:00",
+        "last_live_check": "2026-12-30T10:35:57.425716+00:00",
         "dated_failures": []
       },
       "result_collection": "automatic primary; coverage varies"
