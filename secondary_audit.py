@@ -196,7 +196,9 @@ def reconcile(events,rows,url,now,requested_dates=(),requested_categories=None):
     return result
 
 GAA="https://www.gaa.ie/fixtures-results"
-def gaa_audit(events,text,now):
+GAA_INDEX="https://www.gaa.ie/fixtures-results/index"
+GAA_CLUB_ALIASES={"Uibh Laoire":("Iveleary",),"Tooreen":("Tuairín",)}
+def gaa_audit(events,text,now,source=GAA):
     # The official month selector may be client-rendered. A blank/partial
     # page is not evidence that fixtures do not exist.
     targets=[e for e in events if e.get("category")=="gaa" and merge.kickoff(e) and now-dt.timedelta(days=14)<=merge.kickoff(e)<=now+dt.timedelta(days=8)]
@@ -223,16 +225,24 @@ def gaa_audit(events,text,now):
         for section in sections_today:
             for c in re.split(r"(?=AIB GAA (?:Football|Hurling) All-Ireland)",section,flags=re.I):
                 if not re.match(rf"AIB GAA {sport} All-Ireland {level} Club Championship",c,re.I):continue
-                a,b=(re.escape(n) for n in names)
-                expression=rf"(?<!\w){a}\s+(?:Semi[- ]?Final|Quarter[- ]?Final|Final|Round\s+\d+)\s+(\d{{1,2}}-\d{{1,2}})\s+(\d{{1,2}}-\d{{1,2}})\s+Venue:\s+[^@]{{1,180}}?\s+{b}(?!\w)"
-                for r in re.finditer(expression,c,re.I):values.add(r.groups())
-        if len(values)!=1 or start+dt.timedelta(hours=2)>now:continue
+                def club_pattern(name):
+                    return "(?:"+"|".join(re.escape(n) for n in (name,*GAA_CLUB_ALIASES.get(name,())))+")"
+                a,b=map(club_pattern,names)
+                for home,away,reverse in ((a,b,False),(b,a,True)):
+                    expression=rf"(?<!\w){home}\s+(?:Semi[- ]?Final|Quarter[- ]?Final|Final|Round\s+\d+)\s+(\d{{1,2}}-\d{{1,2}})\s+(\d{{1,2}}-\d{{1,2}})\s+Venue:\s+[^@]{{1,180}}?\s+{away}(?!\w)"
+                    for r in re.finditer(expression,c,re.I):
+                        if merge.STOP.search(r[0]):continue
+                        values.add(r.groups()[::-1] if reverse else r.groups())
+        if start+dt.timedelta(hours=2)>now:continue
+        if len(values)>1:
+            conflicts.append({"name":e["name"],"reason":"ambiguous official score rows"});continue
+        if len(values)!=1:continue
         if values=={("0-0","0-0")}:continue
         score=" – ".join(values.pop());matched+=1
         if e.get("completed") and e.get("result") and e["result"]!=score:
             conflicts.append({"name":e["name"],"reason":"official GAA score disagreement","sheet":e["result"],"source":score})
-        elif merge.attach_score(e,{**e,"completed":True,"result":score,"match_status":"STATUS_FINAL","result_source":GAA,"result_verification":"official-gaa-final","result_sources":[{"provider":"gaa-official","url":GAA,"field":"final_score"}]},now):changed+=1
-    return changed,{"status":"partial" if conflicts or matched else "empty-or-unparsed" if targets else "no-current-targets","source":GAA,"matched":matched,"targets":len(targets),"date_sections":len(headings),"conflicts":conflicts}
+        elif merge.attach_score(e,{**e,"completed":True,"result":score,"match_status":"STATUS_FINAL","result_source":source,"result_verification":"official-gaa-final","result_sources":[{"provider":"gaa-official","url":source,"field":"final_score"}]},now):changed+=1
+    return changed,{"status":"partial" if conflicts or matched else "empty-or-unparsed" if targets else "no-current-targets","source":source,"matched":matched,"targets":len(targets),"date_sections":len(headings),"conflicts":conflicts}
 
 def irish_tv(text,now):
     if "Ireland TV guide" not in text:return []
@@ -437,6 +447,11 @@ def run(events,now,fetcher=download,previous=None):
     report["irish_tv"]=record
     try:
         n,record=gaa_audit(events,fetcher(GAA),now);changed+=n
+        # The public index is independently discoverable; do not retry an access denial.
+        past_targets=any(e.get("category")=="gaa" and not e.get("completed") and merge.kickoff(e) and now-dt.timedelta(days=14)<=merge.kickoff(e)<=now-dt.timedelta(hours=2) for e in events)
+        if record["status"]=="empty-or-unparsed" and past_targets:
+            n,fallback=gaa_audit(events,fetcher(GAA_INDEX),now,source=GAA_INDEX);changed+=n
+            fallback["primary_source"]=GAA;fallback["primary_status"]=record["status"];record=fallback
     except Exception as exc:record={"status":"error","source":GAA,"message":str(exc)[:180]}
     report["gaa"]=record
     for key,record in report.items():
