@@ -1018,10 +1018,10 @@
         "start_times",
         "competition_dates"
       ],
-      "status": "candidate",
-      "automation": "implemented-runtime-unverified",
+      "status": "partially-working",
+      "automation": "implemented-runtime-verified-window",
       "last_checked": "2026-12-30",
-      "notes": "Public indexed fixture page inspected for dated URC, Premiership and Top 14 fixtures. Use existing robots-aware bounded public download; deny access where disallowed. Independent audit only, no automatic insertion of unmatched fixtures or scores; no guarantee of whole-window completeness. Actual collector parser runtime and permission still to be verified.",
+      "notes": "Public indexed fixture page inspected for dated URC, Premiership and Top 14 fixtures. Use existing robots-aware bounded public download; deny access where disallowed. Independent audit only, no automatic insertion of unmatched fixtures or scores; no guarantee of whole-window completeness. Actual collector parser runtime and permission still to be verified. Collector 2026-12-30 10:40 UTC matched all 20 listed 1–3 January fixtures and exact times across URC, Premiership and Top 14, zero missing/conflicts; longer horizon unobserved.",
       "code": "secondary_audit.py"
     },
     {
@@ -1039,6 +1039,24 @@
       "automation": "implemented-runtime-unverified",
       "last_checked": "2026-12-30",
       "notes": "Public indexed December results display dated competition, named teams and goals–points. Use only after primary successful but unparsed/empty result page and an overdue unresolved fixture; no retry after access denial. Exact team aliases and reverse score orientation only; real upcoming finals must still be validated.",
+      "code": "secondary_audit.py"
+    },
+    {
+      "id": "sky-champions-cup-fixture-audit",
+      "name": "Sky Sports Investec Champions Cup fixtures",
+      "url": "https://www.skysports.com/rugby-union/competitions/investec-champions-cup/fixtures",
+      "type": "website",
+      "sports": [
+        "Rugby"
+      ],
+      "data": [
+        "fixtures",
+        "start_times"
+      ],
+      "status": "candidate",
+      "automation": "implemented-runtime-unverified",
+      "last_checked": "2026-12-30",
+      "notes": "Public indexed competition-specific schedule lists January fixtures beyond aggregate page. Same robots-aware bounded collector; only active horizon, named teams, explicit date/time and correct competition. Placeholder TBC rows excluded. Runtime unverified.",
       "code": "secondary_audit.py"
     }
   ]

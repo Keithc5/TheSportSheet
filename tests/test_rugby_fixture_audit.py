@@ -65,3 +65,23 @@ class RugbyFixtureTests(unittest.TestCase):
     p=audit.Visible()
     p.feed("<h3>January 2027</h3><h4>Saturday 2nd January</h4><h5>United Rugby Championship</h5><div>Connacht 0 0 17:15 Munster</div>")
     self.assertEqual(len(audit.rugby_fixtures("".join(p.parts),NOW)),1)
+
+ def test_champions_cup_page_without_repeated_league_headings(self):
+    text="""Investec Champions Cup Fixtures
+January 2027
+@heading
+Friday 8th January
+Glasgow Warriors 0 0 20:00 Leicester Tigers
+@heading
+Saturday 9th January
+Gloucester 0 0 13:00 Stormers
+TBC 0 0 15:00 TBC
+"""
+    rows=audit.rugby_fixtures(text,NOW,"rugby-champions")
+    self.assertEqual(len(rows),2)
+    self.assertTrue(all(r["category"]=="rugby-champions" for r in rows))
+    self.assertEqual(audit.rugby_fixtures(text.replace("Investec Champions Cup","Different cup"),NOW,"rugby-champions"),[])
+    report=audit.rugby_fixture_audit([dict(id="a",category="rugby-champions",name="Glasgow Warriors vs Leicester Tigers",start="2027-01-08T20:00:00+00:00")],text,NOW,source=audit.RUGBY_CHAMPIONS_FIXTURES,category_hint="rugby-champions")
+    self.assertEqual(report["matched"],1)
+    self.assertEqual(len(report["missing_from_sheet"]),1)
+    self.assertEqual(report["status"],"partial")
