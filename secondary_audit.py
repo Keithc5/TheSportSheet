@@ -322,7 +322,7 @@ def rugby_fixtures(text,now):
             category=None;continue
         if not category or not day or day<today or day not in horizon:continue
         fixture=re.fullmatch(r"(.+?)\s+0\s+0\s+(\d{2}:\d{2})\s+(.+)",line)
-        if not fixture and re.fullmatch(r"[^\d@]+(?:\s+\d+)?",line):
+        if not fixture and i+1<len(entries) and re.fullmatch(r"[^\d@]+(?:\s+\d+)?",line) and re.match(r"^0(?:\s|$)",entries[i+1]):
             # Nested score cells can split the five visible fields across lines.
             for size in range(2,6):
                 block=entries[i:i+size]
