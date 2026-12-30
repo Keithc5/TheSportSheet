@@ -1058,6 +1058,25 @@
       "last_checked": "2026-12-30",
       "notes": "Public indexed competition-specific schedule lists January fixtures beyond aggregate page. Same robots-aware bounded collector; only active horizon, named teams, explicit date/time and correct competition. Placeholder TBC rows excluded. Runtime unverified.",
       "code": "secondary_audit.py"
+    },
+    {
+      "id": "snooker-masters-public-results-2027",
+      "name": "Snooker.org 2027 Masters event table",
+      "url": "https://finals.snooker.org/res/index.asp?event=2560",
+      "type": "website",
+      "sports": [
+        "Snooker"
+      ],
+      "data": [
+        "fixtures",
+        "start_times",
+        "final_scores"
+      ],
+      "status": "candidate",
+      "automation": "implemented-runtime-unverified",
+      "last_checked": "2026-12-30",
+      "notes": "Public indexed event-specific 10–17 January 2027 page includes named first-round fixtures and future draw placeholders. Use only robots-aware public download, tournament/date/round and name identity, UTC dates and finished best-of frames. No access bypass or partial result publication. Real finals not yet played.",
+      "code": "snooker_results.py; secondary_audit.py"
     }
   ]
 }

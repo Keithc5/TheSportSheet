@@ -11,6 +11,7 @@ from collections import defaultdict
 import score_merge as merge
 import fetch
 import rugby_fallback
+import snooker_results
 from rugby_fallback import Text, UA
 
 FOOTBALL="https://www.skysports.com/football-scores-fixtures/"
@@ -73,7 +74,8 @@ def download(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":UA}),timeout=15) as r:
         raw=r.read(3_000_001)
     if len(raw)>3_000_000:raise ValueError("oversized source")
-    p=Visible();p.feed(raw.decode("utf-8",errors="replace"));return "".join(p.parts)
+    p=snooker_results.Table() if url==snooker_results.URL else Visible()
+    p.feed(raw.decode("utf-8",errors="replace"));return "".join(p.parts)
 
 def clock(text,day):
     m=re.fullmatch(r"(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)",text,re.I)
@@ -466,6 +468,10 @@ def run(events,now,fetcher=download,previous=None):
             fallback["primary_source"]=GAA;fallback["primary_status"]=record["status"];record=fallback
     except Exception as exc:record={"status":"error","source":GAA,"message":str(exc)[:180]}
     report["gaa"]=record
+    if any(e.get("category")=="snooker-masters" for e in events):
+        try:n,record=snooker_results.audit(events,fetcher(snooker_results.URL),now);changed+=n
+        except Exception as exc:record={"status":"error","source":snooker_results.URL,"message":str(exc)[:180]}
+        report["snooker_masters"]=record
     for key,record in report.items():
         if not key.startswith("football/"):record.update(checked_at=now.isoformat(),retained=False)
     return changed,{"checked_at":now.isoformat(),"checks":report,"football_window":{"dates":sorted(window),"fresh_checks":[str(d) for d in dates],"previously_checked_dates":sorted(k.split("/",1)[1] for k,v in report.items() if k.startswith("football/") and v.get("retained"))}}
