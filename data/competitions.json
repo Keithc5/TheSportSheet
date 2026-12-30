@@ -4637,7 +4637,7 @@
   "darts": {
     "name": "PDC World Championship",
     "season": "2026/27",
-    "checkedAt": "2026-12-30T20:50:11.624194+00:00",
+    "checkedAt": "2026-12-30T21:50:10.945037+00:00",
     "source": "PDC official draw; Dave.Sport results",
     "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
     "matches": [
@@ -6712,6 +6712,25 @@
         ],
         "source": "https://dave.sport/darts/world-darts-championship/draw/",
         "checked_at": "2026-12-30T20:50:11.624194+00:00",
+        "sources": [
+          {
+            "provider": "dave-sport",
+            "url": "https://dave.sport/darts/world-darts-championship/draw/",
+            "field": "final_score"
+          }
+        ]
+      },
+      {
+        "players": [
+          "Luke Humphries",
+          "Jermaine Wattimena"
+        ],
+        "scores": [
+          4,
+          1
+        ],
+        "source": "https://dave.sport/darts/world-darts-championship/draw/",
+        "checked_at": "2026-12-30T21:50:10.945037+00:00",
         "sources": [
           {
             "provider": "dave-sport",
