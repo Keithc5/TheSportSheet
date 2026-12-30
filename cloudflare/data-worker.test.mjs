@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {read} from "./data-worker.mjs";
+const host="https://example.workers.dev";
+let calls=[];
+const env={SPORT_DATA:{get:async k=>{calls.push(k);return {body:'{}',httpEtag:'"test"'}},head:async k=>{calls.push(k);return {httpEtag:'"test"'}}}};
+test("valid manifest is uncached and CORS readable",async()=>{const r=await read(new Request(host+"/current.json"),env);assert.equal(r.status,200);assert.equal(r.headers.get("cache-control"),"no-store");assert.equal(r.headers.get("access-control-allow-origin"),"*")});
+test("immutable snapshots and conditional request",async()=>{const p="/snapshots/"+"a".repeat(64)+"/events.json";let r=await read(new Request(host+p),env);assert.match(r.headers.get("cache-control"),/immutable/);r=await read(new Request(host+p,{headers:{"If-None-Match":'"test"'}}),env);assert.equal(r.status,304)});
+test("unknown path and write denied without touching storage",async()=>{const before=calls.length;assert.equal((await read(new Request(host+"/private.json"),env)).status,404);assert.equal((await read(new Request(host+"/current.json",{method:"PUT",body:"x"}),env)).status,405);assert.equal(calls.length,before)});
+test("missing manifest not cached",async()=>{const r=await read(new Request(host+"/current.json"),{SPORT_DATA:{get:async()=>null}});assert.equal(r.status,404);assert.equal(r.headers.get("cache-control"),"no-store")});

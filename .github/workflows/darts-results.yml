@@ -79,3 +79,17 @@ jobs:
           args=()
           if [ "$FORCE" = true ] || [ "$GITHUB_EVENT_NAME" = push ]; then args+=(--full); fi
           publish_phase maintenance "${args[@]}"
+      - name: Publish R2 shadow snapshot (optional)
+        if: ${{ success() && vars.R2_SHADOW_PUBLISH == 'true' }}
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_EC2_METADATA_DISABLED: "true"
+          AWS_MAX_ATTEMPTS: "2"
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+        run: |
+          aws --version
+          python cloudflare/publish_r2.py
