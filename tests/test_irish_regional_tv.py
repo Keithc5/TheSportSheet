@@ -36,3 +36,23 @@ class RegionalTVTests(unittest.TestCase):
         changed,r=audit.tv_audit([e],NOW,lambda url:"")
     self.assertEqual(changed,0);self.assertEqual(r["conflicts"],[])
     self.assertNotEqual(audit.channel_set("Sky Sports+"),audit.channel_set("Sky Sports+ (stream)"))
+
+ def test_only_exact_regional_confirmation_reclassifies_disagreement(self):
+    e=event("Fulham vs Arsenal","19:30","Sky Sports Football / Sky Sports+ (stream)")
+    reg=audit.regional_tv_audit([e],TEXT,NOW)
+    c=dict(name=e["name"],category=e["category"],date="2026-12-30",time="19:30",confirmed=e["channel"],candidate="Sky Sports Main Event")
+    report=audit.categorise_regional_disagreements(dict(status="partial",conflicts=[c,{**c,"date":"2027-01-03"}]),reg)
+    self.assertEqual(len(report["regional_confirmed_disagreements"]),1)
+    self.assertEqual(len(report["conflicts"]),1)
+    self.assertEqual(report["status"],"partial")
+ def test_blocked_snooker_source_is_not_retried(self):
+    calls=[]
+    def fetch(url):calls.append(url);return ""
+    previous={"checks":{"snooker_masters":{"status":"error","message":"robots contains undecodable directive","checked_at":"2026-12-30T09:00:00+00:00"}}}
+    e=dict(category="snooker-masters",name="A vs B",start="2027-01-10T13:00:00+00:00")
+    _,r=audit.run([e],NOW,fetcher=fetch,previous=previous)
+    self.assertNotIn(audit.snooker_results.URL,calls)
+    record=r["checks"]["snooker_masters"]
+    self.assertEqual(record["status"],"blocked")
+    self.assertTrue(record["access_recheck_required"])
+    self.assertEqual(record["checked_at"],"2026-12-30T09:00:00+00:00")
