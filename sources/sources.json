@@ -911,11 +911,11 @@
         "coverage_start_times",
         "irish_tv_channels"
       ],
-      "status": "used-once",
-      "automation": "manual",
-      "notes": "Jan 3 and Jan 10 live programmes corroborated with Irish schedule https://compound.ie/sport/golf/tgl-2027-prize-money-pay-schedule/ and independent event times. Jan 6 17:00 listing is not live event kickoff (02:00); excluded rather than treat as live. Broader recurring collection still outstanding.",
+      "status": "partially-working",
+      "automation": "implemented-runtime-verified-window",
+      "notes": "Jan 3 and Jan 10 live programmes corroborated with Irish schedule https://compound.ie/sport/golf/tgl-2027-prize-money-pay-schedule/ and independent event times. Jan 6 17:00 listing is not live event kickoff (02:00); excluded rather than treat as live. Broader recurring collection still outstanding. Live collector 2026-12-30 10:48 UTC confirmed both existing Jan 3/10 coverage times, flagged Jan 6 (17:00 listing vs independently listed live event 02:00) and did not publish it.",
       "last_checked": "2026-12-28",
-      "code": "data/golf-tv-sessions.json"
+      "code": "secondary_audit.py; data/golf-tv-sessions.json"
     },
     {
       "id": "fotmob-ireland-tv-manual",
@@ -1053,10 +1053,10 @@
         "fixtures",
         "start_times"
       ],
-      "status": "candidate",
-      "automation": "implemented-runtime-unverified",
+      "status": "partially-working",
+      "automation": "implemented-runtime-verified-window",
       "last_checked": "2026-12-30",
-      "notes": "Public indexed competition-specific schedule lists January fixtures beyond aggregate page. Same robots-aware bounded collector; only active horizon, named teams, explicit date/time and correct competition. Placeholder TBC rows excluded. Runtime unverified.",
+      "notes": "Public indexed competition-specific schedule lists January fixtures beyond aggregate page. Same robots-aware bounded collector; only active horizon, named teams, explicit date/time and correct competition. Placeholder TBC rows excluded. Runtime unverified. Live collector 2026-12-30 10:43 UTC matched all 12 Jan 8–10 fixtures and exact starts.",
       "code": "secondary_audit.py"
     },
     {
@@ -1072,10 +1072,10 @@
         "start_times",
         "final_scores"
       ],
-      "status": "candidate",
-      "automation": "implemented-runtime-unverified",
+      "status": "blocked",
+      "automation": "blocked-access-rules",
       "last_checked": "2026-12-30",
-      "notes": "Public indexed event-specific 10–17 January 2027 page includes named first-round fixtures and future draw placeholders. Use only robots-aware public download, tournament/date/round and name identity, UTC dates and finished best-of frames. No access bypass or partial result publication. Real finals not yet played.",
+      "notes": "Public indexed event-specific 10–17 January 2027 page includes named first-round fixtures and future draw placeholders. Use only robots-aware public download, tournament/date/round and name identity, UTC dates and finished best-of frames. No access bypass or partial result publication. Real finals not yet played. Runtime 2026-12-30 10:48 UTC could not decode a robots directive; fail closed and retain the blocker until explicit source review. No alternate host retries.",
       "code": "snooker_results.py; secondary_audit.py"
     },
     {
@@ -1090,10 +1090,10 @@
         "irish_tv_channels",
         "fixture_start_times"
       ],
-      "status": "candidate",
-      "automation": "implemented-runtime-unverified",
+      "status": "partially-working",
+      "automation": "implemented-runtime-verified-today",
       "last_checked": "2026-12-30",
-      "notes": "Public indexed explicit Ireland today summary checked against current dated fixtures. Require exact Ireland heading/date, unique known fixture and kickoff, distinguish Sky Sports+ HD linear from app-only. Audit only: additional/disagreeing channels remain unconfirmed until a second suitable regional source corroborates them. Permission-aware runtime; do not retry an access denial.",
+      "notes": "Public indexed explicit Ireland today summary checked against current dated fixtures. Require exact Ireland heading/date, unique known fixture and kickoff, distinguish Sky Sports+ HD linear from app-only. Audit only: additional/disagreeing channels remain unconfirmed until a second suitable regional source corroborates them. Permission-aware runtime; do not retry an access denial. Live collector 2026-12-30 10:49 UTC matched 7/7 Premier League fixtures and corroborated all currently published channels; extra Ipswich Cricket not confirmed.",
       "code": "secondary_audit.py"
     }
   ]
