@@ -33,11 +33,17 @@ LEAGUE_ALIASES={
     "soccer-fra.1":{"aj auxerre":"auxerre","as monaco":"monaco","stade rennais":"rennes",
                     "le havre ac":"le havre","rc lens":"lens"},
     "soccer-por.1":{"vit ria de guimaraes":"vitoria de guimaraes"},
+    "soccer-ger.1":{"fc cologne":"cologne","schalke 04":"schalke",
+                    "vfb stuttgart":"stuttgart","sv 07 elversberg":"sv elversberg",
+                    "borussia m nchengladbach":"m nchengladbach","hamburg sv":"hamburg"},
 }
-FOOTBALL_PARSER_VERSION=3
+FOOTBALL_PARSER_VERSION=4
 def pair(row):
     if row.get("category","").startswith("soccer-"):
         parts=tuple(ALIASES.get(n,n) for n in fetch._fixture_parts(row))
+        # The women’s league has its own category; only there is the provider suffix redundant.
+        if row["category"]=="soccer-wsl":
+            parts=tuple(fetch._club_key(n.removesuffix(" women")) for n in parts)
         aliases=LEAGUE_ALIASES.get(row["category"],{})
         return tuple(aliases.get(n,n) for n in parts)
     return merge.names(row)
