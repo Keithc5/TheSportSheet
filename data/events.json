@@ -6819,7 +6819,24 @@
       "match_order": 3,
       "session_match_count": 3,
       "start_time": "2026-12-30T15:45:00+00:00",
-      "verification": "estimated"
+      "verification": "estimated",
+      "completed": true,
+      "result": "0 \u2013 4",
+      "result_scores": [
+        0,
+        4
+      ],
+      "result_winner": "Gary Anderson",
+      "result_source": "https://dave.sport/darts/world-darts-championship/draw/",
+      "result_verification": "bracket-validated-final",
+      "result_sources": [
+        {
+          "provider": "dave-sport",
+          "url": "https://dave.sport/darts/world-darts-championship/draw/",
+          "field": "final_score"
+        }
+      ],
+      "result_checked_at": "2026-12-30T16:53:12.481737+00:00"
     },
     {
       "id": "verified-darts-20261230-r4-pm-1",
@@ -7336,6 +7353,37 @@
       "session_match_count": 3,
       "start_time": "2026-12-30T22:15:00+00:00",
       "verification": "estimated"
+    },
+    {
+      "id": "bracket-worlds-2026-r5-1",
+      "category": "darts",
+      "sport": "Darts",
+      "competition": "PDC World Championship",
+      "name": "Luke Littler vs Rob Cross",
+      "start": "2027-01-01T00:00:00+00:00",
+      "start_time": null,
+      "earliest_session_start": "2027-01-01T12:30:00+00:00",
+      "time_tbc": true,
+      "data_warning": "Both players confirmed by bracket; session/order not confirmed",
+      "verification": "bracket-confirmed-date",
+      "detail": "Quarter-Finals \u00b7 Players confirmed; session/time TBC",
+      "channel": "Sky Sports Darts",
+      "start_source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
+      "sources": [
+        {
+          "provider": "pdc-official",
+          "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
+          "field": "session_calendar"
+        },
+        {
+          "provider": "validated-bracket",
+          "url": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
+          "field": "fixture_pair"
+        }
+      ],
+      "bracket_generated": true,
+      "bracket_round": 5,
+      "bracket_slot": 1
     },
     {
       "id": "football-nfl-401873156",
@@ -13580,37 +13628,7 @@
       ],
       "verification": "coverage-only",
       "detail": "TV coverage, not tee time"
-    },
-    {
-      "id": "bracket-worlds-2026-r5-1",
-      "category": "darts",
-      "sport": "Darts",
-      "competition": "PDC World Championship",
-      "name": "Luke Littler vs Rob Cross",
-      "start": "2027-01-01T00:00:00+00:00",
-      "start_time": null,
-      "earliest_session_start": "2027-01-01T12:30:00+00:00",
-      "time_tbc": true,
-      "data_warning": "Both players confirmed by bracket; session/order not confirmed",
-      "verification": "bracket-confirmed-date",
-      "detail": "Quarter-Finals \u00b7 Players confirmed; session/time TBC",
-      "channel": "Sky Sports Darts",
-      "start_source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
-      "sources": [
-        {
-          "provider": "pdc-official",
-          "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
-          "field": "session_calendar"
-        },
-        {
-          "provider": "validated-bracket",
-          "url": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
-          "field": "fixture_pair"
-        }
-      ],
-      "bracket_generated": true,
-      "bracket_round": 5,
-      "bracket_slot": 1
     }
-  ]
+  ],
+  "dartsResultsUpdated": "2026-12-30T16:53:12.481737+00:00"
 }
