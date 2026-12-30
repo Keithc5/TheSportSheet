@@ -6941,12 +6941,9 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports Tennis / Sky Sports+ (stream)",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "1 – 3",
-      "score_checked_at": "2026-12-30T21:26:29.106790+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "1 – 3",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
@@ -6955,7 +6952,17 @@
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+      "result_checked_at": "2026-12-30T21:32:13.092491+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-eng.1-401879193",
@@ -6996,12 +7003,9 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports Golf / Sky Sports+ (stream)",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "0 – 1",
-      "score_checked_at": "2026-12-30T21:26:29.106806+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "0 – 2",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
@@ -7010,7 +7014,17 @@
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+      "result_checked_at": "2026-12-30T21:32:13.092515+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-eng.1-401879191",
@@ -7175,12 +7189,9 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports+ / Sky Sports+ (stream)",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "2 – 2",
-      "score_checked_at": "2026-12-30T21:26:29.106835+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "2 – 2",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
@@ -7189,7 +7200,17 @@
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+      "result_checked_at": "2026-12-30T21:32:13.092558+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-eng.1-401879194",
@@ -7229,8 +7250,8 @@
       "result": null,
       "live": true,
       "live_score": "2 – 1",
-      "score_checked_at": "2026-12-30T21:26:29.106842+00:00",
-      "match_status": "STATUS_HALFTIME",
+      "score_checked_at": "2026-12-30T21:32:13.092572+00:00",
+      "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
@@ -7279,7 +7300,7 @@
       "result": null,
       "live": true,
       "live_score": "0 – 2",
-      "score_checked_at": "2026-12-30T21:26:29.106869+00:00",
+      "score_checked_at": "2026-12-30T21:32:13.092587+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
@@ -7314,8 +7335,8 @@
       "result": null,
       "live": true,
       "live_score": "1 – 0",
-      "score_checked_at": "2026-12-30T21:26:29.002535+00:00",
-      "match_status": "STATUS_HALFTIME",
+      "score_checked_at": "2026-12-30T21:32:13.084459+00:00",
+      "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png"
@@ -13724,5 +13745,5 @@
       "bracket_slot": 3
     }
   ],
-  "dataRevision": "2026-12-30T21:26:29.109420+00:00"
+  "dataRevision": "2026-12-30T21:32:13.095792+00:00"
 }
