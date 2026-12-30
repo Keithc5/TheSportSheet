@@ -301,16 +301,19 @@ def tv_audit(events,now,fetcher):
 
 
 RUGBY_FIXTURES="https://www.skysports.com/rugby-union/fixtures"
+RUGBY_CHAMPIONS_FIXTURES="https://www.skysports.com/rugby-union/competitions/investec-champions-cup/fixtures"
 RUGBY_FIXTURE_LEAGUES={
     "Gallagher Prem":"rugby-premiership",
     "United Rugby Championship":"rugby-urc",
     "Top 14":"rugby-top14",
     "Investec Champions Cup":"rugby-champions",
 }
-def rugby_fixtures(text,now):
+def rugby_fixtures(text,now,category_hint=None):
     """Parse independently listed future matches only, never 0-0 as a final."""
     month_pat=r"January|February|March|April|May|June|July|August|September|October|November|December"
     day=None;year=None;category=None;rows=[]
+    # The league-specific page has no repeated competition headings. Require its title.
+    if category_hint=="rugby-champions" and "Investec Champions Cup" not in text:return []
     today=now.astimezone(merge.TZ).date()
     horizon=set(fetch.collection_days(today))
     entries=lines(text)
@@ -322,12 +325,14 @@ def rugby_fixtures(text,now):
             year=int(month[2]);day=None;category=None;continue
         d=re.fullmatch(rf"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(\d{{1,2}})(?:st|nd|rd|th)?\s+({month_pat})(?:\s+(20\d\d))?",line,re.I)
         if d:
-            category=None
+            category=category_hint
             try:day=dt.date(int(d[3] or year),dt.datetime.strptime(d[2],"%B").month,int(d[1]))
             except (TypeError,ValueError):day=None
             continue
         if line in RUGBY_FIXTURE_LEAGUES:
-            category=RUGBY_FIXTURE_LEAGUES[line];continue
+            category=RUGBY_FIXTURE_LEAGUES[line]
+            if category_hint and category!=category_hint:category=None
+            continue
         if line in ("Rugby Champ","Allianz Premier 15s","European Rugby Challenge Cup","Six Nations","Women's Six Nations","International Match","Women's Internationals","Premiership Rugby Cup","The Rugby Championship","Rugby World Cup","Women's World Cup","Currie Cup","Bunnings NPC","Super Rugby","British and Irish Lions"):
             category=None;continue
         if not category or not day or day<today or day not in horizon:continue
@@ -341,22 +346,23 @@ def rugby_fixtures(text,now):
                 if fixture:break
         if not fixture:continue
         a,clock_text,b=fixture.groups()
-        if any(not re.search(r"[A-Za-z]",team) or "@" in team or merge.STOP.search(team) or re.search(r"\bFT\b",team) for team in (a,b)):continue
+        if any(not re.search(r"[A-Za-z]",team) or "@" in team or merge.STOP.search(team) or re.search(r"\bFT\b|\bTBC\b|\bTBD\b|to be decided",team,re.I) for team in (a,b)):continue
         try:when=dt.datetime.combine(day,dt.time.fromisoformat(clock_text),merge.TZ)
         except ValueError:continue
         if when<=now:continue
         rows.append({"category":category,"name":a+" vs "+b,"date":str(day),"start":when.isoformat()})
     return dedup(rows)
 
-def rugby_fixture_audit(events,text,now):
-    rows=rugby_fixtures(text,now)
+def rugby_fixture_audit(events,text,now,source=RUGBY_FIXTURES,category_hint=None):
+    rows=rugby_fixtures(text,now,category_hint)
+    categories={category_hint} if category_hint else set(RUGBY_FIXTURE_LEAGUES.values())
     dates=sorted({r["date"] for r in rows})
-    future=[e for e in events if e.get("category") in RUGBY_FIXTURE_LEAGUES.values()
+    future=[e for e in events if e.get("category") in categories
             and merge.kickoff(e) and merge.kickoff(e)>now and not e.get("completed")
             and not merge.STOP.search(str(e.get("match_status","")))]
-    report=reconcile(future,rows,RUGBY_FIXTURES,now,requested_dates=dates,
-                     requested_categories=RUGBY_FIXTURE_LEAGUES.values())
-    report.update(source=RUGBY_FIXTURES,source_rows=len(rows),observed_dates=dates,
+    report=reconcile(future,rows,source,now,requested_dates=dates,
+                     requested_categories=categories)
+    report.update(source=source,source_rows=len(rows),observed_dates=dates,
                   status="empty-or-unparsed" if not rows else "partial" if report["conflicts"] or report["missing_from_sheet"] or report["unmatched_sheet"] or any(g["status"]!="checked-window" for g in report["coverage"]) else "ok")
     return report
 
@@ -441,6 +447,12 @@ def run(events,now,fetcher=download,previous=None):
     try:record=rugby_fixture_audit(events,fetcher(RUGBY_FIXTURES),now)
     except Exception as exc:record={"status":"error","source":RUGBY_FIXTURES,"message":str(exc)[:180]}
     report["rugby_fixtures"]=record
+    # The aggregate source exposes only the next few fixture dates. A separate
+    # competition page covers the next Champions Cup rounds within our window.
+    if any(e.get("category")=="rugby-champions" and merge.kickoff(e) and merge.kickoff(e)>now for e in events):
+        try:record=rugby_fixture_audit(events,fetcher(RUGBY_CHAMPIONS_FIXTURES),now,source=RUGBY_CHAMPIONS_FIXTURES,category_hint="rugby-champions")
+        except Exception as exc:record={"status":"error","source":RUGBY_CHAMPIONS_FIXTURES,"message":str(exc)[:180]}
+        report["rugby_champions_fixtures"]=record
     try:
         n,record=tv_audit(events,now,fetcher);changed+=n
     except Exception as exc:record={"status":"error","source":IRISH_TV,"message":str(exc)[:180]}
