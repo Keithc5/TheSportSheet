@@ -327,7 +327,7 @@ def regional_tv_audit(events,text,now):
         existing=channel_set(e.get("channel"));regional=channel_set(" / ".join(row["channels"]))
         if existing and existing<=regional:
             confirmed+=1
-            verified.append(dict(name=e["name"],category=e["category"],channels=e["channel"]))
+            verified.append(dict(name=e["name"],category=e["category"],date=row["date"],time=row["time"],channels=e["channel"]))
         elif existing:
             conflicts.append(dict(name=e["name"],category=e["category"],confirmed=e["channel"],candidate=" / ".join(row["channels"]),reason="Irish guide does not corroborate all displayed channels"))
         if regional-existing:
@@ -335,6 +335,22 @@ def regional_tv_audit(events,text,now):
     return dict(status="empty-or-unparsed" if not rows else "partial" if conflicts or unmatched or extra else "ok",
                 source=FOTMOB_IE,source_rows=len(rows),matched=matched,confirmed_existing=confirmed,verified=verified,
                 conflicts=conflicts,unmatched=unmatched,additional_unconfirmed=extra,updated_channels=0)
+
+
+def categorise_regional_disagreements(primary,regional):
+    """Preserve disagreement evidence; a corroborated Irish listing is not a missing channel."""
+    verified={(r["name"],r["category"],r["date"],r["time"]):channel_set(r["channels"])
+              for r in regional.get("verified",[])}
+    still=[];confirmed=[]
+    for c in primary.get("conflicts",[]):
+        key=tuple(c.get(k) for k in ("name","category","date","time"))
+        if c.get("confirmed") and verified.get(key)==channel_set(c["confirmed"]):
+            confirmed.append({**c,"regional_source":regional["source"],"resolution":"Displayed Irish channels independently corroborated; other channel assignments unconfirmed"})
+        else:still.append(c)
+    primary["conflicts"]=still
+    primary["regional_confirmed_disagreements"]=confirmed
+    # Preserve partial status while listing territory ambiguities or incomplete windows.
+    return primary
 
 def tv_audit(events,now,fetcher):
     irish=irish_tv(fetcher(IRISH_TV),now)
@@ -355,7 +371,7 @@ def tv_audit(events,now,fetcher):
         channel=" / ".join(common)
         if channel_set(e.get("channel"))==channel_set(channel):continue
         if e.get("tv_verification")=="cross-checked-dated-irish-listing":
-            conflicts.append({"name":e["name"],"reason":"Dated cross-checked Irish listing retained; recurring guide disagrees","confirmed":e.get("channel"),"candidate":channel})
+            conflicts.append({"name":e["name"],"category":e["category"],"date":day,"time":clock,"reason":"Dated cross-checked Irish listing retained; recurring guide disagrees","confirmed":e.get("channel"),"candidate":channel})
             continue
         e.update(channel=channel,tv_source=IRISH_TV,tv_verification="cross-checked-irish-broadcaster")
         for provider,url in (("irish-guide",IRISH_TV),("sky-broadcaster",SKY_TV)):
@@ -563,6 +579,7 @@ def run(events,now,fetcher=download,previous=None):
     report["irish_tv"]=record
     try:report["irish_tv_regional"]=regional_tv_audit(events,fetcher(FOTMOB_IE),now)
     except Exception as exc:report["irish_tv_regional"]={"status":"error","source":FOTMOB_IE,"message":str(exc)[:180]}
+    categorise_regional_disagreements(report["irish_tv"],report["irish_tv_regional"])
     try:
         n,record=gaa_audit(events,fetcher(GAA),now);changed+=n
         # The public index is independently discoverable; do not retry an access denial.
@@ -576,9 +593,14 @@ def run(events,now,fetcher=download,previous=None):
         try:report["golf_tgl_tv"]=golf_tv_audit(events,fetcher(GOLF_TV),now)
         except Exception as exc:report["golf_tgl_tv"]={"status":"error","source":GOLF_TV,"message":str(exc)[:180]}
     if any(e.get("category")=="snooker-masters" for e in events):
-        try:n,record=snooker_results.audit(events,fetcher(snooker_results.URL),now);changed+=n
-        except Exception as exc:record={"status":"error","source":snooker_results.URL,"message":str(exc)[:180]}
+        prior=previous.get("checks",{}).get("snooker_masters",{})
+        if prior.get("status")=="blocked" or (prior.get("status")=="error" and "robots" in prior.get("message","").casefold()):
+            record={**prior,"status":"blocked","source":snooker_results.URL,"access_recheck_required":True,"retained":True}
+        else:
+            try:n,record=snooker_results.audit(events,fetcher(snooker_results.URL),now);changed+=n
+            except PermissionError as exc:record={"status":"blocked","source":snooker_results.URL,"message":str(exc)[:180],"access_recheck_required":True}
+            except Exception as exc:record={"status":"error","source":snooker_results.URL,"message":str(exc)[:180]}
         report["snooker_masters"]=record
     for key,record in report.items():
-        if not key.startswith("football/"):record.update(checked_at=now.isoformat(),retained=False)
+        if not key.startswith("football/") and not record.get("retained"):record.update(checked_at=now.isoformat(),retained=False)
     return changed,{"checked_at":now.isoformat(),"checks":report,"football_window":{"dates":sorted(window),"fresh_checks":[str(d) for d in dates],"previously_checked_dates":sorted(k.split("/",1)[1] for k,v in report.items() if k.startswith("football/") and v.get("retained"))}}
