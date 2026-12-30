@@ -19,6 +19,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_*.py'
       - name: Validate rugby score rendering
         run: node tests/test_rugby_badges.js
+      - name: Validate Cloudflare scheduler
+        run: node --test cloudflare/worker.test.mjs
       - name: Validate data files
         run: |
           python -m json.tool data/expected-fixtures.json >/dev/null

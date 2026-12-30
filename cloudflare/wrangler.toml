@@ -1,0 +1,12 @@
+name = "the-sport-sheet-scheduler"
+main = "worker.mjs"
+compatibility_date = "2026-12-30"
+
+[vars]
+ENABLE_DISPATCH = "false"
+
+[triggers]
+crons = ["* * * * *"]
+
+[observability]
+enabled = true
