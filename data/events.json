@@ -6936,8 +6936,8 @@
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
       "live": true,
-      "live_score": "0 – 0",
-      "score_checked_at": "2026-12-30T19:32:10.055253+00:00",
+      "live_score": "0 – 1",
+      "score_checked_at": "2026-12-30T19:38:14.773349+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250"
     },
     {
@@ -6992,7 +6992,7 @@
       "tv_checked_at": "2026-12-28",
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2026-12-30T19:32:10.055274+00:00",
+      "score_checked_at": "2026-12-30T19:38:14.773372+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250"
     },
     {
@@ -7047,7 +7047,7 @@
       "tv_checked_at": "2026-12-28",
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2026-12-30T19:32:10.055284+00:00",
+      "score_checked_at": "2026-12-30T19:38:14.773383+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250"
     },
     {
@@ -7091,7 +7091,7 @@
       "channel": "Sky Sports Main Event / Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_IN_PROGRESS",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
@@ -7101,8 +7101,8 @@
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
       "live": true,
-      "live_score": "0 – 0",
-      "score_checked_at": "2026-12-30T19:32:10.055291+00:00",
+      "live_score": "1 – 0",
+      "score_checked_at": "2026-12-30T19:38:14.773390+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250"
     },
     {
@@ -7146,7 +7146,7 @@
       "channel": "Sky Sports+ / Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_FIRST_HALF",
+      "match_status": "STATUS_IN_PROGRESS",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
@@ -7157,7 +7157,7 @@
       "tv_checked_at": "2026-12-28",
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2026-12-30T19:32:10.055300+00:00",
+      "score_checked_at": "2026-12-30T19:38:14.773399+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=250"
     },
     {
@@ -13650,5 +13650,5 @@
       "bracket_slot": 1
     }
   ],
-  "dataRevision": "2026-12-30T19:32:10.057442+00:00"
+  "dataRevision": "2026-12-30T19:38:14.781225+00:00"
 }
