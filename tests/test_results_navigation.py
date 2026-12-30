@@ -13,13 +13,14 @@ class ResultsNavigationTests(unittest.TestCase):
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm');
 const api=require('./app/competition-links.js');
+const tv=require('./app/tv-channels.js');
 const now=Date.parse('2026-12-23T12:00:00Z');
 class FixedDate extends Date { constructor(...args){super(...(args.length?args:[now]))} static now(){return now} }
 function harness(path){
  const nodes=new Map();
  function el(id){if(!nodes.has(id))nodes.set(id,{dataset:{},innerHTML:'',value:'',selectedOptions:[{textContent:'Ireland / Dublin'}],classList:{toggle(){}},setAttribute(){},addEventListener(){},querySelectorAll(){return []},replaceChildren(){}});return nodes.get(id)}
  const doc={getElementById:el,querySelectorAll(){return []},addEventListener(){}};
- const browser={SportSheetCompetitionLinks:{...api,mount(){}},history:{state:null,replaceState(s){this.state=s},pushState(s){this.state=s}},addEventListener(){},scrollTo(){},scrollY:0};
+ const browser={SportSheetTVChannels:tv,SportSheetCompetitionLinks:{...api,mount(){}},history:{state:null,replaceState(s){this.state=s},pushState(s){this.state=s}},addEventListener(){},scrollTo(){},scrollY:0};
  const ctx=vm.createContext({document:doc,window:browser,localStorage:{getItem(){return null},setItem(){}},Date:FixedDate,Intl,navigator:{},fetch:()=>new Promise(()=>{}),setInterval(){}});
  vm.runInContext(fs.readFileSync(path,'utf8').match(/<script>([\s\S]+)<\/script>/)[1],ctx);
  return {el,run:code=>vm.runInContext(code,ctx)};
