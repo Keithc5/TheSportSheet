@@ -64,18 +64,27 @@ class Visible(Text):
         if not self.skip:
             label=dict(attrs).get("aria-label","")
             if "Kick-off at" in label or "Full time" in label:self.parts.extend(["\n",label,"\n"])
+def robots_lines(raw):
+    # Legacy robots files sometimes have non-UTF-8 comments. Keep ASCII rules
+    # intact; fail closed if an undecodable byte occurs in an actual directive.
+    decoded=raw.decode("utf-8-sig",errors="replace")
+    rules=[line.split("#",1)[0] for line in decoded.splitlines()]
+    if any("\ufffd" in rule for rule in rules):raise PermissionError("robots contains undecodable directive")
+    return rules
+
 def download(url):
     host=urlsplit(url)
     robot=urllib.robotparser.RobotFileParser(f"{host.scheme}://{host.netloc}/robots.txt")
     with urllib.request.urlopen(urllib.request.Request(robot.url,headers={"User-Agent":UA}),timeout=10) as r:
-        robot.parse(r.read(300000).decode("utf-8").splitlines())
+        robot.parse(robots_lines(r.read(300000)))
     if not robot.can_fetch(UA,url):raise PermissionError("robots denied source")
     if robot.crawl_delay(UA) or robot.request_rate(UA):raise PermissionError("source requests explicit crawl pacing; not enabled")
     with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":UA}),timeout=15) as r:
         raw=r.read(3_000_001)
+        encoding=getattr(r.headers,"get_content_charset",lambda:None)() or "utf-8"
     if len(raw)>3_000_000:raise ValueError("oversized source")
     p=snooker_results.Table() if url==snooker_results.URL else Visible()
-    p.feed(raw.decode("utf-8",errors="replace"));return "".join(p.parts)
+    p.feed(raw.decode(encoding,errors="replace"));return "".join(p.parts)
 
 def clock(text,day):
     m=re.fullmatch(r"(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)",text,re.I)
@@ -368,6 +377,45 @@ def rugby_fixture_audit(events,text,now,source=RUGBY_FIXTURES,category_hint=None
                   status="empty-or-unparsed" if not rows else "partial" if report["conflicts"] or report["missing_from_sheet"] or report["unmatched_sheet"] or any(g["status"]!="checked-window" for g in report["coverage"]) else "ok")
     return report
 
+
+GOLF_TV="https://www.skysports.com/watch/golf-on-sky"
+def golf_tv_audit(events,text,now):
+    """Check only named TGL programmes against previously verified live coverage."""
+    day=None;name=None;rows=[]
+    today=now.astimezone(merge.TZ).date()
+    horizon=set(fetch.collection_days(today))
+    for line in lines(text):
+        heading=re.fullmatch(r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\s+(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)(?:\s+(20\d\d))?",line,re.I)
+        if heading:
+            name=None
+            try:
+                month=dt.datetime.strptime(heading[2],"%B").month
+                day=dt.date(int(heading[3]),month,int(heading[1])) if heading[3] else min([dt.date(y,month,int(heading[1])) for y in (today.year-1,today.year,today.year+1)],key=lambda d:abs(d-today))
+            except ValueError:day=None
+            continue
+        if line.startswith("@"):name=None;continue
+        if not day or day not in horizon:continue
+        if not name:
+            match=re.fullmatch(r"TGL:\s*(.+?)\s+v(?:s\.?)?\s+([^(),]+)",line,re.I)
+            if match:name=match[1]+" vs "+match[2]
+            continue
+        # A channel must be on the immediately following listing line, not
+        # borrowed from a neighbouring programme. Coverage isn't a tee time.
+        listing=re.search(r"(?:^|,\s*)Sky Sports Golf\s*\((\d{2}:\d{2})\)\s*$",line,re.I)
+        if listing and not re.search(r"replay|highlights|repeat",line,re.I):
+            try:when=dt.datetime.combine(day,dt.time.fromisoformat(listing[1]),merge.TZ)
+            except ValueError:name=None;continue
+            if when>now:rows.append(dict(category="golf-tgl",name=name,date=str(day),start=when.isoformat(),channel="Sky Sports Golf"))
+        name=None
+    rows=dedup(rows)
+    targets=[e for e in events if e.get("category")=="golf-tgl" and merge.kickoff(e) and merge.kickoff(e)>now]
+    report=reconcile(targets,rows,GOLF_TV,now)
+    # A new broadcast slot, e.g. a delayed replay, cannot be published without
+    # separately confirmed event time. The audit never creates a fixture.
+    report["unverified_listings"]=report.pop("missing_from_sheet")
+    report.update(source=GOLF_TV,source_rows=len(rows),status="empty-or-unparsed" if not rows else "partial" if report["conflicts"] or report["unverified_listings"] or report["unmatched_sheet"] else "ok")
+    return report
+
 def rugby_audit(events,text,now):
     """Report *unique* comparisons, not parsed rows that can match duplicates."""
     targets=[e for e in events if e.get("category","").startswith("rugby") and merge.kickoff(e)
@@ -468,6 +516,9 @@ def run(events,now,fetcher=download,previous=None):
             fallback["primary_source"]=GAA;fallback["primary_status"]=record["status"];record=fallback
     except Exception as exc:record={"status":"error","source":GAA,"message":str(exc)[:180]}
     report["gaa"]=record
+    if any(e.get("category")=="golf-tgl" and merge.kickoff(e) and merge.kickoff(e)>now for e in events):
+        try:report["golf_tgl_tv"]=golf_tv_audit(events,fetcher(GOLF_TV),now)
+        except Exception as exc:report["golf_tgl_tv"]={"status":"error","source":GOLF_TV,"message":str(exc)[:180]}
     if any(e.get("category")=="snooker-masters" for e in events):
         try:n,record=snooker_results.audit(events,fetcher(snooker_results.URL),now);changed+=n
         except Exception as exc:record={"status":"error","source":snooker_results.URL,"message":str(exc)[:180]}
