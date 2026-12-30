@@ -21,6 +21,8 @@ jobs:
         run: node tests/test_rugby_badges.js
       - name: Validate Cloudflare scheduler
         run: node --test cloudflare/worker.test.mjs
+      - name: Validate R2 data reader
+        run: node --test cloudflare/data-worker.test.mjs
       - name: Validate data files
         run: |
           python -m json.tool data/expected-fixtures.json >/dev/null
