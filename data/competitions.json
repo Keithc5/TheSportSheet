@@ -4637,7 +4637,7 @@
   "darts": {
     "name": "PDC World Championship",
     "season": "2026/27",
-    "checkedAt": "2026-12-29T23:50:19Z",
+    "checkedAt": "2026-12-30T16:38:23.690046+00:00",
     "source": "PDC official draw; Dave.Sport results",
     "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
     "matches": [
@@ -6643,6 +6643,44 @@
           }
         ],
         "checked_at": "2026-12-29T23:50:19Z"
+      },
+      {
+        "players": [
+          "Andrew Gilding",
+          "Martin Schindler"
+        ],
+        "scores": [
+          4,
+          3
+        ],
+        "source": "https://dave.sport/darts/world-darts-championship/draw/",
+        "checked_at": "2026-12-30T16:38:23.690046+00:00",
+        "sources": [
+          {
+            "provider": "dave-sport",
+            "url": "https://dave.sport/darts/world-darts-championship/draw/",
+            "field": "final_score"
+          }
+        ]
+      },
+      {
+        "players": [
+          "Alan Soutar",
+          "Cam Crabtree"
+        ],
+        "scores": [
+          4,
+          3
+        ],
+        "source": "https://dave.sport/darts/world-darts-championship/draw/",
+        "checked_at": "2026-12-30T16:38:23.690046+00:00",
+        "sources": [
+          {
+            "provider": "dave-sport",
+            "url": "https://dave.sport/darts/world-darts-championship/draw/",
+            "field": "final_score"
+          }
+        ]
       }
     ]
   }
