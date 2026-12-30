@@ -1004,6 +1004,25 @@
       "last_checked": "2026-12-29",
       "notes": "Public indexed page lists dated sessions and bracket; independently discovered URL. Try only if other official pages are incomplete/unparsed, never after access denial. Robots checked, six-hour cooldown on unparsed content. Compact Jan 2/3 single-session headings accepted only with fully named, bracket-validated pairings. Actual runtime not yet verified.",
       "code": "pdc_order.py"
+    },
+    {
+      "id": "sky-rugby-fixture-audit",
+      "name": "Sky Sports Rugby Union fixtures",
+      "url": "https://www.skysports.com/rugby-union/fixtures",
+      "type": "website",
+      "sports": [
+        "Rugby"
+      ],
+      "data": [
+        "fixtures",
+        "start_times",
+        "competition_dates"
+      ],
+      "status": "candidate",
+      "automation": "implemented-runtime-unverified",
+      "last_checked": "2026-12-30",
+      "notes": "Public indexed fixture page inspected for dated URC, Premiership and Top 14 fixtures. Use existing robots-aware bounded public download; deny access where disallowed. Independent audit only, no automatic insertion of unmatched fixtures or scores; no guarantee of whole-window completeness. Actual collector parser runtime and permission still to be verified.",
+      "code": "secondary_audit.py"
     }
   ]
 }
