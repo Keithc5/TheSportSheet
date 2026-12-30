@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T17:02:31.717910+00:00",
+  "checked_at": "2026-12-30T18:08:12.674402+00:00",
   "checks": {
     "football/2026-12-28": {
       "matched": 3,
@@ -113,7 +113,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-29",
       "source_rows": 17,
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -171,7 +171,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
       "source_rows": 8,
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -187,7 +187,7 @@
       "status": "empty-or-unparsed",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-31",
       "source_rows": 0,
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -266,7 +266,7 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-27",
       "source_rows": 8,
       "checked_at": "2026-12-30T17:02:31.717910+00:00",
-      "retained": false,
+      "retained": true,
       "parser_version": 4
     },
     "football/2026-12-26": {
@@ -343,8 +343,8 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-26",
       "source_rows": 24,
-      "checked_at": "2026-12-30T10:41:49.768872+00:00",
-      "retained": true,
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
+      "retained": false,
       "parser_version": 4
     },
     "football/2027-01-01": {
@@ -401,7 +401,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-01",
       "source_rows": 13,
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -1308,7 +1308,7 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-10",
       "source_rows": 24,
       "checked_at": "2026-12-30T17:02:31.717910+00:00",
-      "retained": false,
+      "retained": true,
       "parser_version": 4
     },
     "football/2026-12-25": {
@@ -1355,8 +1355,8 @@
       "status": "empty-or-unparsed",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-23",
       "source_rows": 0,
-      "checked_at": "2026-12-30T10:40:02.448277+00:00",
-      "retained": true,
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
+      "retained": false,
       "parser_version": 4
     },
     "nfl": {
@@ -1457,34 +1457,34 @@
       "status": "ok",
       "source": "https://www.skysports.com/nfl/fixtures-results",
       "source_rows": 16,
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false
     },
     "rugby": {
       "source": "https://www.skysports.com/rugby-union/results",
-      "matched": 6,
-      "targets": 6,
+      "matched": 3,
+      "targets": 3,
       "conflicts": [],
       "unmatched": [],
       "categories": {
-        "rugby-top14": {
-          "targets": 2,
-          "matched": 2,
-          "finals_verified": 2
-        },
         "rugby-urc": {
-          "targets": 2,
-          "matched": 2,
-          "finals_verified": 2
+          "targets": 1,
+          "matched": 1,
+          "finals_verified": 1
+        },
+        "rugby-top14": {
+          "targets": 1,
+          "matched": 1,
+          "finals_verified": 1
         },
         "rugby-premiership": {
-          "targets": 2,
-          "matched": 2,
-          "finals_verified": 2
+          "targets": 1,
+          "matched": 1,
+          "finals_verified": 1
         }
       },
       "status": "ok",
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false
     },
     "rugby_fixtures": {
@@ -1630,7 +1630,7 @@
         "2027-01-03"
       ],
       "status": "ok",
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false
     },
     "rugby_champions_fixtures": {
@@ -1704,7 +1704,7 @@
         "2027-01-10"
       ],
       "status": "ok",
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false
     },
     "irish_tv": {
@@ -1751,7 +1751,7 @@
           "resolution": "Displayed Irish channels independently corroborated; other channel assignments unconfirmed"
         }
       ],
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false
     },
     "irish_tv_regional": {
@@ -1823,7 +1823,7 @@
         }
       ],
       "updated_channels": 0,
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false
     },
     "gaa": {
@@ -1833,7 +1833,7 @@
       "targets": 6,
       "date_sections": 3,
       "conflicts": [],
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false
     },
     "golf_tgl_tv": {
@@ -1908,7 +1908,7 @@
       "source": "https://www.skysports.com/watch/golf-on-sky",
       "source_rows": 3,
       "status": "partial",
-      "checked_at": "2026-12-30T17:02:31.717910+00:00",
+      "checked_at": "2026-12-30T18:08:12.674402+00:00",
       "retained": false
     },
     "snooker_masters": {
@@ -1961,16 +1961,15 @@
       "2026-12-30",
       "2026-12-31",
       "2027-01-01",
-      "2027-01-10",
-      "2026-12-27"
+      "2026-12-23",
+      "2026-12-26"
     ],
     "previously_checked_dates": [
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "2026-12-28",
       "2027-01-02",
       "2027-01-03",
@@ -1979,7 +1978,8 @@
       "2027-01-06",
       "2027-01-07",
       "2027-01-08",
-      "2027-01-09"
+      "2027-01-09",
+      "2027-01-10"
     ]
   }
 }
