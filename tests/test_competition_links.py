@@ -17,7 +17,8 @@ class CompetitionTests(unittest.TestCase):
   for page, prefix in ((ROOT/'index.html','./app/'),(ROOT/'app/index.html','./')):
    text=page.read_text()
    self.assertIn('href="'+prefix+'competition-links.css?v=13"',text)
-   self.assertIn('src="'+prefix+'competition-links.js?v=13"',text)
+   version=14 if page==ROOT/'index.html' else 13
+   self.assertIn('src="'+prefix+f'competition-links.js?v={version}"',text)
    self.assertIn('data-view="competitions"',text)
    self.assertIn('SportSheetCompetitionLinks?.mount(',text)
    self.assertIn('SportSheetCompetitionLinks?.eventLink(',text)
