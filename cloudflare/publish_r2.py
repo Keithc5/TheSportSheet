@@ -6,12 +6,14 @@ import json
 import os
 import subprocess
 import tempfile
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
 FILES = ("events.json", "competitions.json", "data-health.json", "score-version.json")
 BUCKET = "the-sport-sheet-data"
+# Cloudflare expires snapshots/ after seven days. Refresh unchanged objects early.
+REFRESH_BEFORE_EXPIRY = timedelta(days=5)
 
 
 def snapshot(data_dir):
@@ -41,11 +43,26 @@ def snapshot(data_dir):
     return payload, manifest
 
 
+def needs_retention_refresh(current, now):
+    """Refresh identical generation bytes before their R2 lifecycle expiry."""
+    try:
+        retained = datetime.fromisoformat(current.get("retainedAt") or current["publishedAt"])
+        age = now - retained
+    except (KeyError, TypeError, ValueError):
+        return True
+    return age < timedelta(0) or age >= REFRESH_BEFORE_EXPIRY
+
+
 def publish(data_dir, store):
     payload, manifest = snapshot(data_dir)
     current = store.current()
     if current and current.get("generation") == manifest["generation"]:
-        return "unchanged"
+        now = datetime.fromisoformat(manifest["publishedAt"])
+        if not needs_retention_refresh(current, now):
+            return "unchanged"
+        # Preserve source publication freshness: rewriting identical content is not new sports data.
+        manifest["retainedAt"] = manifest["publishedAt"]
+        manifest["publishedAt"] = current.get("publishedAt") or manifest["publishedAt"]
     for name in FILES:
         store.put(manifest["files"][name]["path"], payload[name], immutable=True)
     # A reader sees either the previous complete generation or the new one.
