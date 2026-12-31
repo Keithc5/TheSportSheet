@@ -23,6 +23,8 @@ jobs:
         run: node --test cloudflare/worker.test.mjs
       - name: Validate R2 data reader
         run: node --test cloudflare/data-worker.test.mjs
+      - name: Validate R2 browser snapshot canary
+        run: node --test tests/test_r2_snapshot.js
       - name: Validate data files
         run: |
           python -m json.tool data/expected-fixtures.json >/dev/null

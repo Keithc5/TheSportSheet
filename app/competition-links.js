@@ -315,9 +315,10 @@
   return pending;
  }
  // Mount after the host switches its normal navigation to the competitions view.
- function mount(element,key,url,state={},backLabel='Back to Tables & draws'){
+ function mount(element,key,url,state={},backLabel='Back to Tables & draws',snapshot=null){
   const token=String(Math.random());element.dataset.competitionRender=token;
   if(!key){element.innerHTML=renderDirectory();return}
+  if(snapshot){element.innerHTML=renderDetail(key,snapshot,state,backLabel);return}
   const initial=cached;
   element.innerHTML=renderDetail(key,initial,state,backLabel);
   const content=element.querySelector('[data-competition-content]');
