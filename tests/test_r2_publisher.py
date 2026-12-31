@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from cloudflare.publish_r2 import FILES, publish, snapshot, AwsStore
 
@@ -51,6 +52,31 @@ class TestPublisher(unittest.TestCase):
         publish(self.path, store)
         self.assertEqual(publish(self.path, store), "unchanged")
         self.assertEqual(len(store.writes), 5)
+
+    def test_refresh_unchanged_generation_before_lifecycle_expiration(self):
+        store = Store()
+        generation = publish(self.path, store)
+        old = store.current()
+        old["publishedAt"] = (datetime.now(timezone.utc)-timedelta(days=5, hours=1)).isoformat()
+        store.objects["current.json"] = json.dumps(old).encode()
+        self.assertEqual(publish(self.path, store), generation)
+        self.assertEqual(len(store.writes), 10)
+        self.assertEqual(store.writes[-1], "current.json")
+        refreshed = store.current()
+        self.assertEqual(refreshed["publishedAt"], old["publishedAt"])
+        self.assertGreater(refreshed["retainedAt"], old["publishedAt"])
+        self.assertEqual(publish(self.path, store), "unchanged")
+
+    def test_repair_expired_generation_after_collector_outage(self):
+        store = Store()
+        generation = publish(self.path, store)
+        old = store.current()
+        old["publishedAt"] = (datetime.now(timezone.utc)-timedelta(days=8)).isoformat()
+        store.objects = {"current.json": json.dumps(old).encode()}
+        self.assertEqual(publish(self.path, store), generation)
+        self.assertEqual(len(store.objects), 5)
+        for name in FILES:
+            self.assertIn(old["files"][name]["path"], store.objects)
 
     def test_failed_upload_preserves_previous_manifest(self):
         store = Store()
