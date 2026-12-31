@@ -28,3 +28,8 @@ Optional Wrangler deployment: from this directory run `npx wrangler deploy`, the
 - [ ] Release 3: sport-specific latency, source limits, resilience, README and reduce ChatGPT dependency
 
 Local verification: `node --test cloudflare/worker.test.mjs` (11 tests). This is not a production runtime guarantee. The one-minute cron only dispatches at most once per five minutes of observed collector starts, and cannot eliminate GitHub runner queuing or upstream delays. All current provider throttles remain unchanged. CPU and API limits must be validated in real deployed logs. No billing changes required for this first trial.
+
+
+### R2 snapshot retention
+
+The production bucket `the-sport-sheet-data` has an enabled lifecycle expiration of 7 days for `snapshots/` only, with `current.json` excluded. Keep Standard storage. The existing single writer refreshes identical generation bytes at 5 days to avoid expiry and restores an expired generation on recovery. `retainedAt` records this retention refresh separately from `publishedAt`; it does not assert new sport data. This does not change the collector's fixture or results windows. If the collector is unavailable for over seven days, Pages remains the fallback until R2 publication resumes. Monitor R2 storage and operations as volume grows; the lifecycle is not a hard billing cap.
