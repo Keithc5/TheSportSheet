@@ -83,5 +83,21 @@ for(const [e,first,second] of [[nfl,"Buffalo Bills","Chicago Bears"],[soccer,"Li
  mobile.run('events='+JSON.stringify([{...e,completed:false}])+';render()');assert.match(mobile.el('fixtures').innerHTML,/Score not yet confirmed/);assert.doesNotMatch(mobile.el('fixtures').innerHTML,/fixture-final-score/);
  mobile.run('events='+JSON.stringify([{...e,verification:'stale-source-fallback',data_warning:'Source request failed'}])+';render()');assertCentred(mobile.el('fixtures').innerHTML,first,e.result,second);assert.match(mobile.el('fixtures').innerHTML,/Last known data/);
 }
+// Seven results under one competition heading, with the original TV and favourites.
+const seven=Array.from({length:7},(_,i)=>({...soccer,id:'pl-'+i,channel:'Sky Sports Main Event / Sky Sports+ (stream)'}));
+mobile.run('events='+JSON.stringify(seven)+';dayOffset=-1;selectedDay="2026-12-20";render()');
+let slim=mobile.el('fixtures').innerHTML;
+assert.equal((slim.match(/class="phone-competition-heading"/g)||[]).length,1);
+assert.equal((slim.match(/class="fixture football fixture-finished"/g)||[]).length,7);
+assert.equal((slim.match(/class="fixture-final-score"/g)||[]).length,7);
+assert.equal((slim.match(/class="channel-number">401<\/span>/g)||[]).length,7);
+assert.equal((slim.match(/Sky Sports\+ stream/g)||[]).length,7);
+assert.equal((slim.match(/data-fav="pl-/g)||[]).length,7);
+assert.equal((slim.match(/data-competition="soccer-eng.1"/g)||[]).length,1);
+assert.doesNotMatch(slim,/class="meta"/);
+mobile.run('events='+JSON.stringify([...seven,nfl])+';render()');
+assert.equal((mobile.el('fixtures').innerHTML.match(/class="phone-competition-heading"/g)||[]).length,2);
+
 """
   subprocess.run(['node','-e',script],cwd=ROOT,check=True)
+
