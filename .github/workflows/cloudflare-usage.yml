@@ -1,0 +1,26 @@
+name: Cloudflare usage protection
+on:
+  schedule:
+    - cron: '0 9 * * *'
+      timezone: 'Europe/Dublin'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cloudflare-usage-monitor
+  cancel-in-progress: false
+jobs:
+  usage:
+    if: vars.CF_USAGE_MONITOR_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check Cloudflare free-tier limits
+        env:
+          CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: python cloudflare/usage_guard.py
