@@ -7522,15 +7522,23 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports Action",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "37 – 30",
-      "score_checked_at": "2027-01-01T04:36:08.515948+00:00",
-      "match_status": "STATUS_IN_PROGRESS",
+      "completed": true,
+      "result": "37 – 30",
+      "match_status": "STATUS_FINAL",
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "broadcaster-confirmed",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=250",
+      "result_checked_at": "2027-01-01T04:42:09.285523+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=250",
+          "field": "final_score"
+        }
+      ],
+      "overtime": true
     },
     {
       "id": "soccer-eng.2-401879660",
@@ -14027,5 +14035,5 @@
     }
   ],
   "dartsResultsUpdated": "2027-01-01T03:01:27.400469+00:00",
-  "dataRevision": "2027-01-01T04:36:08.518265+00:00"
+  "dataRevision": "2027-01-01T04:42:09.287665+00:00"
 }
