@@ -8284,7 +8284,7 @@
       "channel": "Sky Sports Football / Sky Sports Main Event / Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_FIRST_HALF",
+      "match_status": "STATUS_HALFTIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
@@ -8295,7 +8295,7 @@
       "tv_checked_at": "2026-12-28",
       "live": true,
       "live_score": "0 – 2",
-      "score_checked_at": "2027-01-01T18:15:05.038702+00:00",
+      "score_checked_at": "2027-01-01T18:21:10.642007+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101&limit=250"
     },
     {
@@ -14215,5 +14215,5 @@
     }
   ],
   "dartsResultsUpdated": "2027-01-01T15:45:08.198031+00:00",
-  "dataRevision": "2027-01-01T18:15:05.040744+00:00"
+  "dataRevision": "2027-01-01T18:21:10.644444+00:00"
 }
