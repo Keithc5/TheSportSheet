@@ -4637,7 +4637,7 @@
   "darts": {
     "name": "PDC World Championship",
     "season": "2026/27",
-    "checkedAt": "2026-12-30T23:54:13.687431+00:00",
+    "checkedAt": "2027-01-01T14:21:08.526672+00:00",
     "source": "PDC official draw; Dave.Sport results",
     "sourceUrl": "https://w.pdc.tv/tournaments/paddy-power-world-darts-championship",
     "matches": [
@@ -6750,6 +6750,25 @@
         ],
         "source": "https://dave.sport/darts/world-darts-championship/draw/",
         "checked_at": "2026-12-30T23:54:13.687431+00:00",
+        "sources": [
+          {
+            "provider": "dave-sport",
+            "url": "https://dave.sport/darts/world-darts-championship/draw/",
+            "field": "final_score"
+          }
+        ]
+      },
+      {
+        "players": [
+          "Alan Soutar",
+          "Ryan Joyce"
+        ],
+        "scores": [
+          1,
+          5
+        ],
+        "source": "https://dave.sport/darts/world-darts-championship/draw/",
+        "checked_at": "2027-01-01T14:21:08.526672+00:00",
         "sources": [
           {
             "provider": "dave-sport",
