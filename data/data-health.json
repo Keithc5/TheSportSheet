@@ -1871,10 +1871,10 @@
       ]
     }
   },
-  "updated": "2027-01-01T23:22:12.505008+00:00",
-  "fixture_snapshot": "2027-01-01T19:21:18.883644+00:00",
-  "last_full_check": "2027-01-01T19:21:09.287712+00:00",
-  "last_full_attempt": "2027-01-01T19:21:09.287712+00:00",
+  "updated": "2027-01-01T23:22:14.252875+00:00",
+  "fixture_snapshot": "2027-01-01T23:22:21.041537+00:00",
+  "last_full_check": "2027-01-01T23:22:14.252875+00:00",
+  "last_full_attempt": "2027-01-01T23:22:14.252875+00:00",
   "last_incremental_check": "2027-01-01T22:40:09.448014+00:00",
   "scheduler": {
     "status": "delayed",
@@ -1892,7 +1892,7 @@
       "fixtures": 189,
       "finals": 79,
       "unresolved": [],
-      "tv_unconfirmed": 134,
+      "tv_unconfirmed": 141,
       "categories": [
         "soccer-bel.1",
         "soccer-eng.1",
@@ -1950,10 +1950,10 @@
       "result_collection": "automatic primary; coverage varies"
     },
     "Rugby": {
-      "fixtures": 50,
-      "finals": 18,
+      "fixtures": 51,
+      "finals": 19,
       "unresolved": [],
-      "tv_unconfirmed": 33,
+      "tv_unconfirmed": 34,
       "categories": [
         "rugby-champions",
         "rugby-premiership",
@@ -1963,9 +1963,9 @@
       "independently_checked_categories": 4,
       "last_score_check": "2027-01-01T23:22:12.507309+00:00",
       "failed_sources": [],
-      "status": "partial-validation",
+      "status": "degraded",
       "fixture_audit": {
-        "dated_groups_passed": 3,
+        "dated_groups_passed": 2,
         "dated_groups_checked": 3,
         "live_scopes_passed": 9,
         "live_scopes_partial": 0,
@@ -1974,7 +1974,9 @@
         "independently_checked_categories": 4,
         "pending_kickoffs": 0,
         "last_live_check": "2027-01-01T22:46:11.900465+00:00",
-        "dated_failures": []
+        "dated_failures": [
+          "prem"
+        ]
       },
       "result_collection": "automatic primary; coverage varies"
     },
@@ -1998,7 +2000,7 @@
         "fixture_scopes": 9,
         "fixture_scopes_unobserved": 9,
         "independently_checked_categories": 1,
-        "pending_kickoffs": 4,
+        "pending_kickoffs": 6,
         "last_live_check": null,
         "dated_failures": []
       },
@@ -2116,7 +2118,7 @@
     "changed": 0
   },
   "fixture_requests_failed": 0,
-  "fixture_validation": "checked-windows-pass",
+  "fixture_validation": "degraded",
   "incremental_issues": [],
   "full_error": null
 }
