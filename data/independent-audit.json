@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T23:31:29.860385+00:00",
+  "checked_at": "2027-01-01T00:37:09.409853+00:00",
   "checks": {
     "football/2026-12-28": {
       "matched": 3,
@@ -172,7 +172,7 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-30",
       "source_rows": 8,
       "checked_at": "2026-12-31T23:31:29.860385+00:00",
-      "retained": false,
+      "retained": true,
       "parser_version": 4
     },
     "football/2026-12-31": {
@@ -187,7 +187,7 @@
       "status": "empty-or-unparsed",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-31",
       "source_rows": 0,
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -265,8 +265,8 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-27",
       "source_rows": 8,
-      "checked_at": "2026-12-31T16:02:21.911864+00:00",
-      "retained": true,
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
+      "retained": false,
       "parser_version": 4
     },
     "football/2026-12-26": {
@@ -401,7 +401,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-01",
       "source_rows": 13,
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -519,7 +519,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-02",
       "source_rows": 22,
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -637,8 +637,8 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-03",
       "source_rows": 18,
-      "checked_at": "2026-12-31T19:19:07.888955+00:00",
-      "retained": true,
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
+      "retained": false,
       "parser_version": 4
     },
     "football/2027-01-04": {
@@ -869,8 +869,8 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-21",
       "source_rows": 4,
-      "checked_at": "2026-12-31T14:56:15.620064+00:00",
-      "retained": true,
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
+      "retained": false,
       "parser_version": 4
     },
     "football/2027-01-06": {
@@ -986,7 +986,7 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-07",
       "source_rows": 3,
       "checked_at": "2026-12-31T23:31:29.860385+00:00",
-      "retained": false,
+      "retained": true,
       "parser_version": 4
     },
     "football/2027-01-08": {
@@ -1060,7 +1060,7 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-08",
       "source_rows": 2,
       "checked_at": "2026-12-31T23:31:29.860385+00:00",
-      "retained": false,
+      "retained": true,
       "parser_version": 4
     },
     "football/2027-01-09": {
@@ -1457,7 +1457,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/nfl/fixtures-results",
       "source_rows": 16,
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false
     },
     "rugby": {
@@ -1468,7 +1468,7 @@
       "unmatched": [],
       "categories": {},
       "status": "no-current-targets",
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false
     },
     "rugby_fixtures": {
@@ -1614,7 +1614,7 @@
         "2027-01-03"
       ],
       "status": "ok",
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false
     },
     "rugby_champions_fixtures": {
@@ -1688,34 +1688,203 @@
         "2027-01-10"
       ],
       "status": "ok",
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false
     },
     "irish_tv": {
-      "status": "empty-or-unparsed",
+      "status": "ok",
       "source": "https://footballontv.com/competitions?competition=Premier+League&country=IE&sport=football",
       "secondary_source": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
-      "matched": 0,
-      "updated_channels": 0,
+      "matched": 10,
+      "updated_channels": 7,
       "conflicts": [],
-      "irish_rows": 0,
+      "irish_rows": 14,
       "broadcaster_rows": 13,
       "regional_confirmed_disagreements": [],
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false
     },
     "irish_tv_regional": {
-      "status": "empty-or-unparsed",
+      "status": "partial",
       "source": "https://www.fotmob.com/en-GB/tv-guide/ie",
-      "source_rows": 0,
-      "matched": 0,
-      "confirmed_existing": 0,
-      "verified": [],
+      "source_rows": 32,
+      "matched": 13,
+      "confirmed_existing": 13,
+      "verified": [
+        {
+          "name": "Leeds United vs Everton",
+          "category": "soccer-eng.1",
+          "date": "2027-01-01",
+          "time": "20:00",
+          "channels": "Sky Sports Main Event / Sky Sports Premier League / Sky Sports+ (stream)"
+        },
+        {
+          "name": "Millwall vs Wolverhampton Wanderers",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "12:30",
+          "channels": "Sky Sports Football / Sky Sports+ (stream)"
+        },
+        {
+          "name": "Birmingham City vs Portsmouth",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "Bristol City vs West Ham United",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "Derby County vs Blackburn Rovers",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "Middlesbrough vs Preston North End",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "Norwich City vs Lincoln City",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "Southampton vs Cardiff City",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "Swansea City vs Charlton Athletic",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "Watford vs Queens Park Rangers",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "West Bromwich Albion vs Stoke City",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ / Sky Sports+ (stream)"
+        },
+        {
+          "name": "Wrexham vs Bolton Wanderers",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "15:00",
+          "channels": "Sky Sports+ (stream)"
+        },
+        {
+          "name": "Burnley vs Sheffield United",
+          "category": "soccer-eng.2",
+          "date": "2027-01-01",
+          "time": "17:30",
+          "channels": "Sky Sports Football / Sky Sports Main Event / Sky Sports+ (stream)"
+        }
+      ],
       "conflicts": [],
-      "unmatched": [],
+      "unmatched": [
+        {
+          "name": "AFC Wimbledon vs Peterborough United",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Barnsley vs Notts County",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Blackpool vs Doncaster Rovers",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Bromley vs Stevenage",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Leyton Orient vs Oxford United",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Reading vs Milton Keynes Dons",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Sheffield Wednesday vs Huddersfield Town",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Wigan Athletic vs Bradford City",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Wycombe Wanderers vs Leicester City",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Accrington Stanley vs Shrewsbury Town",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Colchester United vs Rotherham United",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Crewe Alexandra vs Oldham Athletic",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Grimsby Town vs Tranmere Rovers",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Newport County vs Barnet",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Port Vale vs Fleetwood Town",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Rochdale vs Chesterfield",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Swindon Town vs Crawley Town",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "Walsall vs Cheltenham Town",
+          "reason": "unmatched or ambiguous Irish listing"
+        },
+        {
+          "name": "York City vs Salford City",
+          "reason": "unmatched or ambiguous Irish listing"
+        }
+      ],
       "additional_unconfirmed": [],
       "updated_channels": 0,
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false
     },
     "gaa": {
@@ -1723,9 +1892,9 @@
       "source": "https://www.gaa.ie/fixtures-results",
       "matched": 0,
       "targets": 6,
-      "date_sections": 3,
+      "date_sections": 8,
       "conflicts": [],
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false
     },
     "golf_tgl_tv": {
@@ -1800,7 +1969,7 @@
       "source": "https://www.skysports.com/watch/golf-on-sky",
       "source_rows": 3,
       "status": "partial",
-      "checked_at": "2026-12-31T23:31:29.860385+00:00",
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
       "retained": false
     },
     "snooker_masters": {
@@ -1820,8 +1989,8 @@
       "errors": [],
       "attribution": "Jolpica F1 • CC BY-NC-SA 4.0",
       "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-      "checked_at": "2026-12-31T00:24:16.094746+00:00",
-      "retained": true
+      "checked_at": "2027-01-01T00:37:09.409853+00:00",
+      "retained": false
     }
   },
   "football_window": {
@@ -1849,27 +2018,27 @@
       "2027-01-10"
     ],
     "fresh_checks": [
-      "2026-12-30",
       "2026-12-31",
       "2027-01-01",
       "2027-01-02",
-      "2027-01-07",
-      "2027-01-08"
+      "2027-01-03",
+      "2026-12-21",
+      "2026-12-27"
     ],
     "previously_checked_dates": [
-      "2026-12-21",
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2027-01-03",
+      "2026-12-30",
       "2027-01-04",
       "2027-01-05",
       "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
       "2027-01-09",
       "2027-01-10"
     ]
