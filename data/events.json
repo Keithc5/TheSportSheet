@@ -8264,12 +8264,9 @@
       "verification": "single-source",
       "detail": "",
       "channel": "Sky Sports Football / Sky Sports Main Event / Sky Sports+ (stream)",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "3 – 2",
-      "score_checked_at": "2027-01-01T19:27:19.537277+00:00",
-      "match_status": "STATUS_IN_PROGRESS",
+      "completed": true,
+      "result": "4 – 2",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
@@ -8278,7 +8275,17 @@
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101&limit=250",
+      "result_checked_at": "2027-01-01T19:33:06.298316+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "verified-darts-20270101-world-championship-quarter-finals-evening",
@@ -14113,5 +14120,5 @@
     }
   ],
   "dartsResultsUpdated": "2027-01-01T19:21:18.901195+00:00",
-  "dataRevision": "2027-01-01T19:27:19.539358+00:00"
+  "dataRevision": "2027-01-01T19:33:06.302004+00:00"
 }
