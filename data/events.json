@@ -8284,7 +8284,7 @@
       "channel": "Sky Sports Football / Sky Sports Main Event / Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_IN_PROGRESS",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
@@ -8292,7 +8292,11 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
-      "tv_checked_at": "2026-12-28"
+      "tv_checked_at": "2026-12-28",
+      "live": true,
+      "live_score": "0 – 2",
+      "score_checked_at": "2027-01-01T18:09:25.339339+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101&limit=250"
     },
     {
       "id": "verified-darts-20270101-world-championship-quarter-finals-evening",
@@ -14211,5 +14215,5 @@
     }
   ],
   "dartsResultsUpdated": "2027-01-01T15:45:08.198031+00:00",
-  "dataRevision": "2027-01-01T17:09:06.400874+00:00"
+  "dataRevision": "2027-01-01T18:09:25.341141+00:00"
 }
