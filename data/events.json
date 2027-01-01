@@ -8284,7 +8284,7 @@
       "channel": "Sky Sports Football / Sky Sports Main Event / Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_IN_PROGRESS",
+      "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
@@ -8294,8 +8294,8 @@
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
       "live": true,
-      "live_score": "3 – 2",
-      "score_checked_at": "2027-01-01T19:03:07.814611+00:00",
+      "live_score": "2 – 2",
+      "score_checked_at": "2027-01-01T19:09:32.376652+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101&limit=250"
     },
     {
@@ -14215,5 +14215,5 @@
     }
   ],
   "dartsResultsUpdated": "2027-01-01T15:45:08.198031+00:00",
-  "dataRevision": "2027-01-01T19:03:07.816898+00:00"
+  "dataRevision": "2027-01-01T19:09:32.378702+00:00"
 }
