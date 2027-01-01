@@ -8439,7 +8439,7 @@
       "channel": "Sky Sports Main Event / Sky Sports Premier League / Sky Sports+ (stream)",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_IN_PROGRESS",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
@@ -8450,7 +8450,7 @@
       "tv_checked_at": "2026-12-28",
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2027-01-01T20:03:26.352037+00:00",
+      "score_checked_at": "2027-01-01T20:09:06.066281+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101&limit=250"
     },
     {
@@ -14208,5 +14208,5 @@
     }
   ],
   "dartsResultsUpdated": "2027-01-01T19:21:18.901195+00:00",
-  "dataRevision": "2027-01-01T20:03:26.354087+00:00"
+  "dataRevision": "2027-01-01T20:09:06.074894+00:00"
 }
