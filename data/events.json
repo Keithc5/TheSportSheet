@@ -7524,12 +7524,12 @@
       "channel": "Sky Sports Action",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_IN_PROGRESS",
+      "match_status": "STATUS_HALFTIME",
       "tv_source": "https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/",
       "tv_verification": "broadcaster-confirmed",
       "live": true,
       "live_score": "17 – 17",
-      "score_checked_at": "2027-01-01T02:43:09.395956+00:00",
+      "score_checked_at": "2027-01-01T02:49:10.157619+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=250"
     },
     {
@@ -14027,5 +14027,5 @@
     }
   ],
   "dartsResultsUpdated": "2026-12-31T22:55:45.083105+00:00",
-  "dataRevision": "2027-01-01T02:43:09.398010+00:00"
+  "dataRevision": "2027-01-01T02:49:10.160055+00:00"
 }
