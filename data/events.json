@@ -8460,9 +8460,9 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Sky Sports Main Event / Sky Sports Premier League / Sky Sports+ (stream)",
-      "completed": false,
-      "result": null,
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "3 – 1",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
@@ -8471,10 +8471,17 @@
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
-      "live": true,
-      "live_score": "3 – 1",
-      "score_checked_at": "2027-01-01T21:52:06.754886+00:00",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101&limit=250",
+      "result_checked_at": "2027-01-01T21:58:04.990890+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "bracket-worlds-2026-r5-1",
@@ -14231,5 +14238,5 @@
     }
   ],
   "dartsResultsUpdated": "2027-01-01T20:40:07.041080+00:00",
-  "dataRevision": "2027-01-01T21:52:06.758895+00:00"
+  "dataRevision": "2027-01-01T21:58:05.019031+00:00"
 }
