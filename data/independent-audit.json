@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T05:15:12.509882+00:00",
+  "checked_at": "2027-01-02T06:21:12.447879+00:00",
   "checks": {
     "football/2026-12-28": {
       "matched": 3,
@@ -35,8 +35,8 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-28",
       "source_rows": 3,
-      "checked_at": "2027-01-01T21:40:33.347007+00:00",
-      "retained": true,
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
+      "retained": false,
       "parser_version": 4
     },
     "football/2026-12-29": {
@@ -401,7 +401,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-01",
       "source_rows": 13,
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -519,7 +519,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-02",
       "source_rows": 22,
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -637,7 +637,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-03",
       "source_rows": 18,
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -695,7 +695,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-04",
       "source_rows": 2,
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false,
       "parser_version": 4
     },
@@ -870,7 +870,7 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-21",
       "source_rows": 4,
       "checked_at": "2027-01-02T05:15:12.509882+00:00",
-      "retained": false,
+      "retained": true,
       "parser_version": 4
     },
     "football/2027-01-06": {
@@ -1308,7 +1308,7 @@
       "source": "https://www.skysports.com/football-scores-fixtures/2027-01-10",
       "source_rows": 24,
       "checked_at": "2027-01-02T05:15:12.509882+00:00",
-      "retained": false,
+      "retained": true,
       "parser_version": 4
     },
     "football/2026-12-25": {
@@ -1323,8 +1323,8 @@
       "status": "empty-or-unparsed",
       "source": "https://www.skysports.com/football-scores-fixtures/2026-12-25",
       "source_rows": 0,
-      "checked_at": "2027-01-01T20:40:10.357869+00:00",
-      "retained": true,
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
+      "retained": false,
       "parser_version": 4
     },
     "football/2026-12-24": {
@@ -1457,7 +1457,7 @@
       "status": "ok",
       "source": "https://www.skysports.com/nfl/fixtures-results",
       "source_rows": 16,
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false
     },
     "rugby": {
@@ -1480,7 +1480,7 @@
         }
       },
       "status": "partial",
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false
     },
     "rugby_fixtures": {
@@ -1630,7 +1630,7 @@
         "2027-01-08"
       ],
       "status": "ok",
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false
     },
     "rugby_champions_fixtures": {
@@ -1704,7 +1704,7 @@
         "2027-01-10"
       ],
       "status": "ok",
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false
     },
     "irish_tv": {
@@ -1717,7 +1717,7 @@
       "irish_rows": 13,
       "broadcaster_rows": 12,
       "regional_confirmed_disagreements": [],
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false
     },
     "irish_tv_regional": {
@@ -1764,7 +1764,7 @@
       ],
       "additional_unconfirmed": [],
       "updated_channels": 0,
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false
     },
     "gaa": {
@@ -1774,7 +1774,7 @@
       "targets": 6,
       "date_sections": 8,
       "conflicts": [],
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false
     },
     "golf_tgl_tv": {
@@ -1849,7 +1849,7 @@
       "source": "https://www.skysports.com/watch/golf-on-sky",
       "source_rows": 3,
       "status": "partial",
-      "checked_at": "2027-01-02T05:15:12.509882+00:00",
+      "checked_at": "2027-01-02T06:21:12.447879+00:00",
       "retained": false
     },
     "snooker_masters": {
@@ -1902,17 +1902,16 @@
       "2027-01-02",
       "2027-01-03",
       "2027-01-04",
-      "2026-12-21",
-      "2027-01-10"
+      "2026-12-25",
+      "2026-12-28"
     ],
     "previously_checked_dates": [
+      "2026-12-21",
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2026-12-28",
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
@@ -1920,7 +1919,8 @@
       "2027-01-06",
       "2027-01-07",
       "2027-01-08",
-      "2027-01-09"
+      "2027-01-09",
+      "2027-01-10"
     ]
   }
 }
