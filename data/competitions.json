@@ -4,7 +4,7 @@
     "soccer-eng.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:08+00:00",
       "groups": [
         {
           "name": "2026-27 English Premier League",
@@ -22,6 +22,18 @@
               "team": "Arsenal"
             },
             {
+              "p": 19,
+              "w": 11,
+              "d": 4,
+              "l": 4,
+              "gf": 41,
+              "ga": 14,
+              "gd": 27,
+              "pts": 37,
+              "rank": 2,
+              "team": "Brighton & Hove Albion"
+            },
+            {
               "p": 18,
               "w": 10,
               "d": 5,
@@ -30,20 +42,8 @@
               "ga": 22,
               "gd": 12,
               "pts": 35,
-              "rank": 2,
-              "team": "Manchester City"
-            },
-            {
-              "p": 18,
-              "w": 10,
-              "d": 4,
-              "l": 4,
-              "gf": 37,
-              "ga": 12,
-              "gd": 25,
-              "pts": 34,
               "rank": 3,
-              "team": "Brighton & Hove Albion"
+              "team": "Manchester City"
             },
             {
               "p": 19,
@@ -182,24 +182,24 @@
               "w": 4,
               "d": 5,
               "l": 9,
-              "gf": 25,
-              "ga": 35,
-              "gd": -10,
-              "pts": 17,
-              "rank": 15,
-              "team": "Manchester United"
-            },
-            {
-              "p": 18,
-              "w": 4,
-              "d": 5,
-              "l": 9,
               "gf": 16,
               "ga": 27,
               "gd": -11,
               "pts": 17,
-              "rank": 16,
+              "rank": 15,
               "team": "Sunderland"
+            },
+            {
+              "p": 19,
+              "w": 4,
+              "d": 5,
+              "l": 10,
+              "gf": 27,
+              "ga": 39,
+              "gd": -12,
+              "pts": 17,
+              "rank": 16,
+              "team": "Manchester United"
             },
             {
               "p": 18,
@@ -256,7 +256,7 @@
     "soccer-eng.2": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:08+00:00",
       "groups": [
         {
           "name": "2026-27 English League Championship",
@@ -556,7 +556,7 @@
     "soccer-esp.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:08+00:00",
       "groups": [
         {
           "name": "2026-27 LALIGA",
@@ -586,14 +586,14 @@
               "team": "Real Madrid"
             },
             {
-              "p": 18,
-              "w": 12,
+              "p": 19,
+              "w": 13,
               "d": 2,
               "l": 4,
-              "gf": 39,
-              "ga": 22,
-              "gd": 17,
-              "pts": 38,
+              "gf": 41,
+              "ga": 23,
+              "gd": 18,
+              "pts": 41,
               "rank": 3,
               "team": "Atlético Madrid"
             },
@@ -682,13 +682,13 @@
               "team": "Espanyol"
             },
             {
-              "p": 17,
+              "p": 18,
               "w": 6,
               "d": 3,
-              "l": 8,
-              "gf": 21,
-              "ga": 32,
-              "gd": -11,
+              "l": 9,
+              "gf": 22,
+              "ga": 34,
+              "gd": -12,
               "pts": 21,
               "rank": 11,
               "team": "Rayo Vallecano"
@@ -808,7 +808,7 @@
     "soccer-ger.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:08+00:00",
       "groups": [
         {
           "name": "2026-27 German Bundesliga",
@@ -1036,7 +1036,7 @@
     "soccer-ita.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:08+00:00",
       "groups": [
         {
           "name": "2026-2027 Italian Serie A",
@@ -1162,6 +1162,18 @@
               "team": "Napoli"
             },
             {
+              "p": 17,
+              "w": 6,
+              "d": 2,
+              "l": 9,
+              "gf": 13,
+              "ga": 23,
+              "gd": -10,
+              "pts": 20,
+              "rank": 11,
+              "team": "Cagliari"
+            },
+            {
               "p": 16,
               "w": 5,
               "d": 4,
@@ -1170,7 +1182,7 @@
               "ga": 25,
               "gd": -3,
               "pts": 19,
-              "rank": 11,
+              "rank": 12,
               "team": "Torino"
             },
             {
@@ -1182,29 +1194,17 @@
               "ga": 31,
               "gd": -5,
               "pts": 19,
-              "rank": 12,
+              "rank": 13,
               "team": "Monza"
             },
             {
-              "p": 16,
+              "p": 17,
               "w": 5,
               "d": 2,
-              "l": 9,
-              "gf": 11,
-              "ga": 22,
-              "gd": -11,
-              "pts": 17,
-              "rank": 13,
-              "team": "Cagliari"
-            },
-            {
-              "p": 16,
-              "w": 5,
-              "d": 2,
-              "l": 9,
-              "gf": 15,
-              "ga": 27,
-              "gd": -12,
+              "l": 10,
+              "gf": 16,
+              "ga": 29,
+              "gd": -13,
               "pts": 17,
               "rank": 14,
               "team": "Genoa"
@@ -1288,7 +1288,7 @@
     "soccer-fra.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:09+00:00",
       "groups": [
         {
           "name": "French Ligue 1 2026-27",
@@ -1516,7 +1516,7 @@
     "soccer-por.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:08+00:00",
       "groups": [
         {
           "name": "2026-2027 Portuguese Liga",
@@ -1744,7 +1744,7 @@
     "soccer-ned.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:08+00:00",
       "groups": [
         {
           "name": "2026-2027 Dutch Eredivisie",
@@ -1972,7 +1972,7 @@
     "soccer-bel.1": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:09+00:00",
       "groups": [
         {
           "name": "Pro League",
@@ -2200,7 +2200,7 @@
     "soccer-uefa.champions": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:08+00:00",
       "groups": [
         {
           "name": "League Phase",
@@ -2644,7 +2644,7 @@
     "soccer-uefa.europa": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:09+00:00",
       "groups": [
         {
           "name": "League Phase",
@@ -3088,7 +3088,7 @@
     "soccer-nations": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:09+00:00",
       "groups": [
         {
           "name": "Group A1",
@@ -3813,7 +3813,7 @@
     "soccer-fifa.world": {
       "source": "ESPN",
       "season": "2026",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:09+00:00",
       "groups": [
         {
           "name": "Group A",
@@ -4456,7 +4456,7 @@
     "soccer-wsl": {
       "source": "ESPN",
       "season": "2026/27",
-      "checkedAt": "2027-01-02T11:32:11+00:00",
+      "checkedAt": "2027-01-02T15:38:09+00:00",
       "groups": [
         {
           "name": "2026-27 English Women's Super League",
