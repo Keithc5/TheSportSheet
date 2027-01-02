@@ -8746,8 +8746,8 @@
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "live": true,
-      "live_score": "1 – 1",
-      "score_checked_at": "2027-01-02T14:26:06.276443+00:00",
+      "live_score": "1 – 2",
+      "score_checked_at": "2027-01-02T14:32:05.140404+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -8777,9 +8777,9 @@
       "verification": "cross-referenced",
       "completed": false,
       "live": true,
-      "live_score": "22 – 16",
-      "score_checked_at": "2027-01-02T14:26:06.249582+00:00",
-      "match_status": "STATUS_FIRST_HALF",
+      "live_score": "27 – 16",
+      "score_checked_at": "2027-01-02T14:32:05.216018+00:00",
+      "match_status": "STATUS_HALFTIME",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -8803,12 +8803,16 @@
       "channel": "",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "live": true,
+      "live_score": "2 – 1",
+      "score_checked_at": "2027-01-02T14:32:05.207292+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=250"
     },
     {
       "id": "soccer-ita.1-401875042",
@@ -8831,12 +8835,16 @@
       "channel": "",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_SCHEDULED",
+      "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "live": true,
+      "live_score": "1 – 1",
+      "score_checked_at": "2027-01-02T14:32:05.207304+00:00",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=250"
     },
     {
       "id": "verified-gaa-20270102-naomh-padraig-uisce-chaoin-vs-milltown",
@@ -14327,5 +14335,5 @@
       "detail": "TV coverage, not tee time"
     }
   ],
-  "dataRevision": "2027-01-02T14:26:06.403165+00:00"
+  "dataRevision": "2027-01-02T14:32:05.261111+00:00"
 }

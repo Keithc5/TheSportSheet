@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T14:26:06.078323+00:00",
+  "checked_at": "2027-01-02T14:32:05.012008+00:00",
   "groups": {
     "soccer-por.1/2026-12-28": {
       "last_attempt": "2026-12-28T22:44:22.103285+00:00",
@@ -122,15 +122,15 @@
       "next_attempt": "2027-01-01T22:58:04.794225+00:00"
     },
     "soccer-ita.1/2027-01-02": {
-      "last_attempt": "2027-01-02T13:26:07.026302+00:00",
+      "last_attempt": "2027-01-02T14:32:05.012008+00:00",
       "status": "ok",
       "count": 5,
-      "last_success": "2027-01-02T13:26:07.026302+00:00",
-      "matched": 1,
-      "changed": 1,
+      "last_success": "2027-01-02T14:32:05.012008+00:00",
+      "matched": 2,
+      "changed": 2,
       "failures": 0,
-      "unresolved": 0,
-      "next_attempt": "2027-01-02T14:26:07.026302+00:00"
+      "unresolved": 2,
+      "next_attempt": "2027-01-02T14:37:05.012008+00:00"
     },
     "soccer-eng.1/2027-01-02": {
       "last_attempt": "2027-01-02T14:26:06.078323+00:00",
@@ -144,26 +144,26 @@
       "next_attempt": "2027-01-02T15:26:06.078323+00:00"
     },
     "soccer-esp.1/2027-01-02": {
-      "last_attempt": "2027-01-02T14:26:06.078323+00:00",
+      "last_attempt": "2027-01-02T14:32:05.012008+00:00",
       "status": "ok",
       "count": 4,
-      "last_success": "2027-01-02T14:26:06.078323+00:00",
+      "last_success": "2027-01-02T14:32:05.012008+00:00",
       "matched": 1,
       "changed": 1,
       "failures": 0,
       "unresolved": 1,
-      "next_attempt": "2027-01-02T14:31:06.078323+00:00"
+      "next_attempt": "2027-01-02T14:37:05.012008+00:00"
     },
     "rugby-top14/2027-01-02": {
-      "last_attempt": "2027-01-02T14:26:06.078323+00:00",
+      "last_attempt": "2027-01-02T14:32:05.012008+00:00",
       "status": "ok",
       "count": 7,
-      "last_success": "2027-01-02T14:26:06.078323+00:00",
+      "last_success": "2027-01-02T14:32:05.012008+00:00",
       "matched": 1,
       "changed": 1,
       "failures": 0,
       "unresolved": 1,
-      "next_attempt": "2027-01-02T14:31:06.078323+00:00"
+      "next_attempt": "2027-01-02T14:37:05.012008+00:00"
     }
   },
   "unsupported_active": [
@@ -171,6 +171,16 @@
       "id": "verified-gaa-20270102-naomh-padraig-uisce-chaoin-vs-milltown",
       "category": "gaa",
       "name": "Naomh P\u00e1draig Uisce Chaoin vs Milltown"
+    },
+    {
+      "id": "verified-gaa-20270102-uibh-laoire-vs-caherlistrane",
+      "category": "gaa",
+      "name": "Uibh Laoire vs Caherlistrane"
+    },
+    {
+      "id": "verified-gaa-20270102-canovee-vs-ardagh",
+      "category": "gaa",
+      "name": "Canovee vs Ardagh"
     }
   ],
   "rugby_fallback": {
