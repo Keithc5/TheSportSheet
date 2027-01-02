@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T12:26:10.656182+00:00",
+  "checked_at": "2027-01-02T12:32:26.565106+00:00",
   "groups": {
     "soccer-por.1/2026-12-28": {
       "last_attempt": "2026-12-28T22:44:22.103285+00:00",
@@ -122,20 +122,31 @@
       "next_attempt": "2027-01-01T22:58:04.794225+00:00"
     },
     "soccer-ita.1/2027-01-02": {
-      "last_attempt": "2027-01-02T12:26:10.656182+00:00",
+      "last_attempt": "2027-01-02T12:32:26.565106+00:00",
       "status": "ok",
       "count": 5,
-      "last_success": "2027-01-02T12:26:10.656182+00:00",
+      "last_success": "2027-01-02T12:32:26.565106+00:00",
       "matched": 1,
       "changed": 1,
       "failures": 0,
       "unresolved": 1,
-      "next_attempt": "2027-01-02T12:31:10.656182+00:00"
+      "next_attempt": "2027-01-02T12:37:26.565106+00:00"
+    },
+    "soccer-eng.1/2027-01-02": {
+      "last_attempt": "2027-01-02T12:32:26.565106+00:00",
+      "status": "ok",
+      "count": 7,
+      "last_success": "2027-01-02T12:32:26.565106+00:00",
+      "matched": 1,
+      "changed": 0,
+      "failures": 0,
+      "unresolved": 1,
+      "next_attempt": "2027-01-02T12:37:26.565106+00:00"
     }
   },
   "unsupported_active": [],
   "rugby_fallback": {
-    "last_attempt": "2027-01-02T11:32:07.650684+00:00",
+    "last_attempt": "2027-01-02T12:32:26.565106+00:00",
     "status": "empty-or-unmatched",
     "matched": 0,
     "changed": 0
