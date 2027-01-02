@@ -8784,8 +8784,8 @@
       "verification": "cross-referenced",
       "completed": false,
       "live": true,
-      "live_score": "34 – 26",
-      "score_checked_at": "2027-01-02T15:08:07.609399+00:00",
+      "live_score": "34 – 21",
+      "score_checked_at": "2027-01-02T15:14:05.948319+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20270102&limit=250"
     },
@@ -8810,15 +8810,15 @@
       "channel": "",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_HALFTIME",
+      "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "live": true,
-      "live_score": "2 – 1",
-      "score_checked_at": "2027-01-02T15:08:07.618058+00:00",
+      "live_score": "3 – 1",
+      "score_checked_at": "2027-01-02T15:14:05.931970+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -8842,7 +8842,7 @@
       "channel": "",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_HALFTIME",
+      "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
@@ -8850,7 +8850,7 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "live": true,
       "live_score": "1 – 1",
-      "score_checked_at": "2027-01-02T15:08:07.618070+00:00",
+      "score_checked_at": "2027-01-02T15:14:05.931980+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -9229,8 +9229,8 @@
       "verification": "cross-referenced",
       "completed": false,
       "live": true,
-      "live_score": "0 – 0",
-      "score_checked_at": "2027-01-02T15:08:07.607608+00:00",
+      "live_score": "0 – 7",
+      "score_checked_at": "2027-01-02T15:14:06.549767+00:00",
       "match_status": "STATUS_FIRST_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20270102&limit=250"
     },
@@ -9258,7 +9258,13 @@
       "detail": "Stadio Sergio Lanfranchi",
       "checked_at": "2026-12-22",
       "start_time": "2027-01-02T15:00:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "cross-referenced",
+      "completed": false,
+      "live": true,
+      "live_score": "0 – 5",
+      "score_checked_at": "2027-01-02T15:14:06.549779+00:00",
+      "match_status": "STATUS_FIRST_HALF",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20270102&limit=250"
     },
     {
       "id": "verified-rugby-urc-20270102-scarlets-vs-dragons",
@@ -9287,8 +9293,8 @@
       "verification": "cross-referenced",
       "completed": false,
       "live": true,
-      "live_score": "5 – 0",
-      "score_checked_at": "2027-01-02T15:08:07.607632+00:00",
+      "live_score": "19 – 0",
+      "score_checked_at": "2027-01-02T15:14:06.549786+00:00",
       "match_status": "STATUS_FIRST_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20270102&limit=250"
     },
@@ -9367,7 +9373,13 @@
       "detail": "",
       "checked_at": "2026-12-22",
       "start_time": "2027-01-02T15:05:00+00:00",
-      "verification": "cross-referenced"
+      "verification": "cross-referenced",
+      "completed": false,
+      "live": true,
+      "live_score": "0 – 0",
+      "score_checked_at": "2027-01-02T15:14:05.980773+00:00",
+      "match_status": "STATUS_FIRST_HALF",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/267979/scoreboard?dates=20270102&limit=250"
     },
     {
       "id": "soccer-esp.1-401882753",
@@ -14354,5 +14366,5 @@
       "detail": "TV coverage, not tee time"
     }
   ],
-  "dataRevision": "2027-01-02T15:08:07.620306+00:00"
+  "dataRevision": "2027-01-02T15:14:06.552122+00:00"
 }
