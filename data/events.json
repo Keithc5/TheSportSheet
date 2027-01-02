@@ -9505,18 +9505,25 @@
       "verification": "single-source",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "0 – 0",
-      "score_checked_at": "2027-01-02T17:06:07.144142+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "0 – 0",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
+      "result_checked_at": "2027-01-02T17:12:05.888145+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "verified-rugby-top14-20270102-bordeaux-begles-vs-perpignan",
@@ -9572,7 +9579,7 @@
       "completed": false,
       "live": true,
       "live_score": "34 – 20",
-      "score_checked_at": "2027-01-02T17:06:07.059897+00:00",
+      "score_checked_at": "2027-01-02T17:12:05.932999+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20270102&limit=250"
     },
@@ -9603,8 +9610,8 @@
       "verification": "cross-referenced",
       "completed": false,
       "live": true,
-      "live_score": "13 – 17",
-      "score_checked_at": "2027-01-02T17:06:07.059909+00:00",
+      "live_score": "13 – 20",
+      "score_checked_at": "2027-01-02T17:12:05.933006+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20270102&limit=250"
     },
@@ -9636,7 +9643,7 @@
       "completed": false,
       "live": true,
       "live_score": "7 – 19",
-      "score_checked_at": "2027-01-02T17:06:07.059920+00:00",
+      "score_checked_at": "2027-01-02T17:12:05.933014+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20270102&limit=250"
     },
@@ -9669,7 +9676,7 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2027-01-02T17:06:07.084670+00:00",
+      "score_checked_at": "2027-01-02T17:12:05.893915+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -9701,7 +9708,7 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2027-01-02T17:06:07.115637+00:00",
+      "score_checked_at": "2027-01-02T17:12:05.885294+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -14501,5 +14508,5 @@
       "detail": "TV coverage, not tee time"
     }
   ],
-  "dataRevision": "2027-01-02T17:06:07.149501+00:00"
+  "dataRevision": "2027-01-02T17:12:05.951719+00:00"
 }
