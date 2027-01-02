@@ -9050,18 +9050,25 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "2 – 0",
-      "score_checked_at": "2027-01-02T16:54:10.134796+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "2 – 0",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_checked_at": "2027-01-02T17:00:04.973791+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-eng.1-401879184",
@@ -9088,18 +9095,25 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "4 – 3",
-      "score_checked_at": "2027-01-02T16:54:10.134804+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "4 – 4",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_checked_at": "2027-01-02T17:00:04.973804+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-eng.1-401879181",
@@ -9136,12 +9150,9 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "Premier Sports 1",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "2 – 1",
-      "score_checked_at": "2027-01-02T16:54:10.134813+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "2 – 1",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
@@ -9150,7 +9161,17 @@
       "tv_source": "https://www.fotmob.com/tv-guide/ie",
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_checked_at": "2027-01-02T17:00:04.973815+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-eng.1-401879179",
@@ -9177,18 +9198,25 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "1 – 0",
-      "score_checked_at": "2027-01-02T16:54:10.134820+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "1 – 0",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_checked_at": "2027-01-02T17:00:04.973823+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-eng.1-401879178",
@@ -9215,18 +9243,25 @@
       "verification": "cross-referenced",
       "detail": "",
       "channel": "",
-      "completed": false,
-      "result": null,
-      "live": true,
-      "live_score": "0 – 1",
-      "score_checked_at": "2027-01-02T16:54:10.134826+00:00",
-      "match_status": "STATUS_SECOND_HALF",
+      "completed": true,
+      "result": "0 – 1",
+      "match_status": "STATUS_FULL_TIME",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       ],
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250"
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+      "result_checked_at": "2027-01-02T17:00:04.973832+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "verified-rugby-urc-20270102-sharks-vs-lions",
@@ -9436,12 +9471,20 @@
       "checked_at": "2026-12-22",
       "start_time": "2027-01-02T15:05:00+00:00",
       "verification": "cross-referenced",
-      "completed": false,
-      "live": true,
-      "live_score": "40 – 31",
-      "score_checked_at": "2027-01-02T16:54:09.558248+00:00",
-      "match_status": "STATUS_SECOND_HALF",
-      "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/267979/scoreboard?dates=20270102&limit=250"
+      "completed": true,
+      "match_status": "STATUS_FINAL",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/267979/scoreboard?dates=20270102&limit=250",
+      "result": "40 – 31",
+      "result_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/267979/scoreboard?dates=20270102&limit=250",
+      "result_checked_at": "2027-01-02T17:00:04.980784+00:00",
+      "result_verification": "provider-confirmed-final",
+      "result_sources": [
+        {
+          "provider": "espn",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/rugby/267979/scoreboard?dates=20270102&limit=250",
+          "field": "final_score"
+        }
+      ]
     },
     {
       "id": "soccer-esp.1-401882753",
@@ -9466,7 +9509,7 @@
       "result": null,
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2027-01-02T16:54:09.623409+00:00",
+      "score_checked_at": "2027-01-02T17:00:04.980149+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
@@ -9528,8 +9571,8 @@
       "verification": "cross-referenced",
       "completed": false,
       "live": true,
-      "live_score": "15 – 20",
-      "score_checked_at": "2027-01-02T16:54:09.570478+00:00",
+      "live_score": "27 – 20",
+      "score_checked_at": "2027-01-02T17:00:05.001689+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20270102&limit=250"
     },
@@ -9561,7 +9604,7 @@
       "completed": false,
       "live": true,
       "live_score": "10 – 17",
-      "score_checked_at": "2027-01-02T16:54:09.570484+00:00",
+      "score_checked_at": "2027-01-02T17:00:05.001696+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20270102&limit=250"
     },
@@ -9592,8 +9635,8 @@
       "verification": "cross-referenced",
       "completed": false,
       "live": true,
-      "live_score": "0 – 12",
-      "score_checked_at": "2027-01-02T16:54:09.570491+00:00",
+      "live_score": "5 – 19",
+      "score_checked_at": "2027-01-02T17:00:05.001702+00:00",
       "match_status": "STATUS_SECOND_HALF",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/rugby/270559/scoreboard?dates=20270102&limit=250"
     },
@@ -9626,7 +9669,7 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2027-01-02T16:54:09.704827+00:00",
+      "score_checked_at": "2027-01-02T17:00:05.013128+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -14454,5 +14497,5 @@
       "detail": "TV coverage, not tee time"
     }
   ],
-  "dataRevision": "2027-01-02T16:54:10.146086+00:00"
+  "dataRevision": "2027-01-02T17:00:05.014818+00:00"
 }
