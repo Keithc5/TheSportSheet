@@ -8697,7 +8697,7 @@
       "channel": "TNT Sports 1 / TNT Sports Ultimate",
       "completed": false,
       "result": null,
-      "match_status": "STATUS_HALFTIME",
+      "match_status": "STATUS_SECOND_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
@@ -8707,8 +8707,8 @@
       "tv_verification": "cross-checked-dated-irish-listing",
       "tv_checked_at": "2026-12-28",
       "live": true,
-      "live_score": "1 – 0",
-      "score_checked_at": "2027-01-02T13:32:05.850370+00:00",
+      "live_score": "1 – 1",
+      "score_checked_at": "2027-01-02T13:38:07.925443+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -8740,7 +8740,7 @@
       "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "live": true,
       "live_score": "0 – 1",
-      "score_checked_at": "2027-01-02T13:32:05.816582+00:00",
+      "score_checked_at": "2027-01-02T13:38:07.930999+00:00",
       "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102&limit=250"
     },
     {
@@ -14314,5 +14314,5 @@
       "detail": "TV coverage, not tee time"
     }
   ],
-  "dataRevision": "2027-01-02T13:32:05.858788+00:00"
+  "dataRevision": "2027-01-02T13:38:08.194715+00:00"
 }
