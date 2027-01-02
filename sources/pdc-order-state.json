@@ -1,8 +1,8 @@
 {
   "status": "verified-curated",
-  "last_attempt": "2027-01-02T15:26:14.991928+00:00",
+  "last_attempt": "2027-01-02T16:30:07.513599+00:00",
   "parser_version": 7,
-  "venue_last_attempt": "2027-01-02T15:26:14.991928+00:00",
+  "venue_last_attempt": "2027-01-02T16:30:07.513599+00:00",
   "rows": [
     {
       "players": [
@@ -381,7 +381,7 @@
       "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
     }
   ],
-  "last_success": "2027-01-02T15:26:14.991928+00:00",
+  "last_success": "2027-01-02T16:30:07.513599+00:00",
   "last_successful_sources": [
     "curated-official",
     "venue"
@@ -391,26 +391,26 @@
       "status": "empty-or-unparsed",
       "rows": 0,
       "source": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info",
-      "checked_at": "2027-01-02T15:26:14.991928+00:00"
+      "checked_at": "2027-01-02T16:30:07.513599+00:00"
     },
     "pdc_news": {
       "status": "empty-or-unparsed",
       "rows": 0,
       "source": "https://www.pdc.tv/news/",
-      "checked_at": "2027-01-02T15:26:14.991928+00:00"
+      "checked_at": "2027-01-02T16:30:07.513599+00:00"
     },
     "match_centre": {
       "status": "error",
       "message": "<urlopen error [Errno -2] Name or service not known>",
       "source": "https://matchcentre.pdc.tv/tournaments/paddy-power-world-darts-championship",
-      "checked_at": "2027-01-02T15:26:14.991928+00:00",
-      "next_attempt": "2027-01-02T16:26:14.991928+00:00"
+      "checked_at": "2027-01-02T16:30:07.513599+00:00",
+      "next_attempt": "2027-01-02T17:30:07.513599+00:00"
     },
     "venue": {
       "status": "ok",
       "rows": 25,
       "source": "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
-      "checked_at": "2027-01-02T15:26:14.991928+00:00"
+      "checked_at": "2027-01-02T16:30:07.513599+00:00"
     }
   },
   "curated_digest": "10c6efdf1bd47523f3b8dbd43ea5b7c60a59db490e677d0b46bc5173e353b15d",
