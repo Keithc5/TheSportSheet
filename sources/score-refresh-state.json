@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T15:02:06.587692+00:00",
+  "checked_at": "2027-01-02T15:08:07.443406+00:00",
   "groups": {
     "soccer-por.1/2026-12-28": {
       "last_attempt": "2026-12-28T22:44:22.103285+00:00",
@@ -122,15 +122,15 @@
       "next_attempt": "2027-01-01T22:58:04.794225+00:00"
     },
     "soccer-ita.1/2027-01-02": {
-      "last_attempt": "2027-01-02T15:02:06.587692+00:00",
+      "last_attempt": "2027-01-02T15:08:07.443406+00:00",
       "status": "ok",
       "count": 5,
-      "last_success": "2027-01-02T15:02:06.587692+00:00",
+      "last_success": "2027-01-02T15:08:07.443406+00:00",
       "matched": 2,
       "changed": 2,
       "failures": 0,
       "unresolved": 2,
-      "next_attempt": "2027-01-02T15:07:06.587692+00:00"
+      "next_attempt": "2027-01-02T15:13:07.443406+00:00"
     },
     "soccer-eng.1/2027-01-02": {
       "last_attempt": "2027-01-02T14:26:06.078323+00:00",
@@ -155,26 +155,37 @@
       "next_attempt": "2027-01-02T15:56:09.063429+00:00"
     },
     "rugby-top14/2027-01-02": {
-      "last_attempt": "2027-01-02T15:02:06.587692+00:00",
+      "last_attempt": "2027-01-02T15:08:07.443406+00:00",
       "status": "ok",
       "count": 7,
-      "last_success": "2027-01-02T15:02:06.587692+00:00",
+      "last_success": "2027-01-02T15:08:07.443406+00:00",
       "matched": 1,
       "changed": 1,
       "failures": 0,
       "unresolved": 1,
-      "next_attempt": "2027-01-02T15:07:06.587692+00:00"
+      "next_attempt": "2027-01-02T15:13:07.443406+00:00"
     },
     "rugby-urc/2027-01-02": {
-      "last_attempt": "2027-01-02T15:02:06.587692+00:00",
+      "last_attempt": "2027-01-02T15:08:07.443406+00:00",
       "status": "ok",
       "count": 7,
-      "last_success": "2027-01-02T15:02:06.587692+00:00",
+      "last_success": "2027-01-02T15:08:07.443406+00:00",
       "matched": 3,
-      "changed": 0,
+      "changed": 2,
       "failures": 0,
       "unresolved": 3,
-      "next_attempt": "2027-01-02T15:07:06.587692+00:00"
+      "next_attempt": "2027-01-02T15:13:07.443406+00:00"
+    },
+    "rugby-premiership/2027-01-02": {
+      "last_attempt": "2027-01-02T15:08:07.443406+00:00",
+      "status": "ok",
+      "count": 3,
+      "last_success": "2027-01-02T15:08:07.443406+00:00",
+      "matched": 1,
+      "changed": 0,
+      "failures": 0,
+      "unresolved": 1,
+      "next_attempt": "2027-01-02T15:13:07.443406+00:00"
     }
   },
   "unsupported_active": [
