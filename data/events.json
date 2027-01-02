@@ -8634,13 +8634,14 @@
       "result": null,
       "live": true,
       "live_score": "0 – 0",
-      "score_checked_at": "2027-01-02T11:32:17.138843+00:00",
+      "score_checked_at": "2027-01-02T11:38:20.738306+00:00",
       "match_status": "STATUS_FIRST_HALF",
       "team_logos": [
         "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
         "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
       ],
-      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png"
+      "competition_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+      "score_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=250"
     },
     {
       "id": "soccer-eng.1-401878728",
@@ -14298,5 +14299,5 @@
       "detail": "TV coverage, not tee time"
     }
   ],
-  "dataRevision": "2027-01-02T11:32:10.245321+00:00"
+  "dataRevision": "2027-01-02T11:38:20.739956+00:00"
 }
